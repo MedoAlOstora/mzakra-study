@@ -52,6 +52,7 @@
   var lang = 'en';
   var answers = {};
   var graded = false;
+  var lastResult = null;
 
   function esc(t) {
     return String(t == null ? '' : t)
@@ -194,7 +195,9 @@
     return html + '</section>';
   }
 
-  function grade() {
+  /* save=false بيتنادى لما نبدّل اللغة بعد التسليم: بنعيد رسم النتيجة من غير
+     ما نحفظ محاولة تانية. */
+  function grade(save) {
     graded = true;
     var got = 0, right = 0;
     qs.forEach(function (q, n) {
@@ -219,19 +222,22 @@
       }
       if (ex) ex.hidden = false;
     });
-    saveAttempt({
-      key: subjectId + '/' + paperId,
-      subjectId: subjectId,
-      paperId: paperId,
-      titleAr: paper.titleAr,
-      titleEn: paper.titleEn,
-      subjectNameAr: subject ? subject.nameAr : '',
-      score: got,
-      total: objectiveMarks,
-      correct: right,
-      questions: objective.length,
-      at: Date.now()
-    });
+    lastResult = { got: got, right: right };
+    if (save !== false) {
+      saveAttempt({
+        key: subjectId + '/' + paperId,
+        subjectId: subjectId,
+        paperId: paperId,
+        titleAr: paper.titleAr,
+        titleEn: paper.titleEn,
+        subjectNameAr: subject ? subject.nameAr : '',
+        score: got,
+        total: objectiveMarks,
+        correct: right,
+        questions: objective.length,
+        at: Date.now()
+      });
+    }
     // بعد التسليم الكارت هو اللى بيمسك الأدوات، فبنخفى شريط التسليم/البدء من جديد
     // فوقه عشان مايبقاش فيه زرارين بيعملوا نفس الحاجة.
     var acts = document.getElementById('paper-actions');
@@ -260,6 +266,7 @@
   function reset() {
     answers = {};
     graded = false;
+    lastResult = null;
     paint();
   }
 
@@ -302,8 +309,9 @@
     if (tgt.closest('#paper-reset') || tgt.closest('#paper-again')) { reset(); return; }
     if (tgt.closest('#paper-lang')) {
       lang = lang === 'en' ? 'ar' : 'en';
-      graded = false;
       paint();
+      // لو الورقة متسلّمة، بنعرض النتيجة تانى بلغة تانية بدل ما تختفى.
+      if (graded && lastResult) grade(false);
     }
   });
 

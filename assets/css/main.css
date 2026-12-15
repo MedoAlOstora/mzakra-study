@@ -153,3 +153,4 @@
 /* كارت نتيجة الورقة السابقة: الدرجة هى أول حاجة العين تقع عليها */
 .paper-result{padding:20px 22px}
 @media (max-width:520px){.paper-result .paper-score{font-size:28px}}
+.tag--paper{background:rgba(124,140,248,.20);border-color:rgba(124,140,248,.55);color:#aab4ff}

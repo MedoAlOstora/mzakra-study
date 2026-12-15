@@ -122,6 +122,28 @@
     });
   }
 
+  /* امتحانات سابقة مسجّلة كامتحانات عادية (ليها درجات ولوحة متصدرين) — زي
+     امتحانى الكتابة التقنية ٢٠٢٥ و٢٠٢٦. بتاخد لون الأوراق السابقة نفسه
+     (card--paper) عشان تتعرف من نظرة، وبتفضل امتحانات شغالة عادى. */
+  function markPastExams() {
+    var finals = subject.finals || [];
+    finals.forEach(function (f) {
+      if (!f.pastPaper) return;
+      var links = document.querySelectorAll('#panel-exams a[href]');
+      for (var i = 0; i < links.length; i++) {
+        var href = links[i].getAttribute('href') || '';
+        try { href = decodeURIComponent(href); } catch (e) {}
+        if (href.indexOf('exam=' + f.id) < 0) continue;
+        var card = links[i].closest('.card');
+        if (card) {
+          card.classList.add('card--paper');
+          var tag = card.querySelector('.tag');
+          if (tag) tag.textContent = 'امتحان سابق';
+        }
+      }
+    });
+  }
+
   var tries = 0;
   (function place() {
     var panel = document.getElementById('panel-exams');
@@ -140,5 +162,6 @@
     bumpExamsCount();
     markMidterms();
     markBanks();
+    markPastExams();
   })();
 })();

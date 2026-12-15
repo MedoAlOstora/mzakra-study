@@ -61,6 +61,25 @@ def conv_block(b):
             })
         out['items'] = items
     elif t == 'diagram':
+        if b.get('kind') == 'set':
+            # Muse gives labels and notes but no geometry, so the drawing is laid
+            # out here: A and B overlapping inside the universal rectangle, C
+            # inside A, with each region's elements placed in that region.
+            b = dict(b)
+            b['venn'] = {
+                'w': 520, 'h': 360, 'universe': True, 'universeLabel': 'U',
+                'circles': [
+                    {'cx': 190, 'cy': 180, 'r': 110, 'label': 'A'},
+                    {'cx': 330, 'cy': 180, 'r': 110, 'label': 'B'},
+                    {'cx': 165, 'cy': 228, 'r': 45, 'label': 'C'},
+                ],
+                'regions': [
+                    {'x': 225, 'y': 140, 'text': '{4}'},
+                    {'x': 266, 'y': 184, 'text': '{3,7}'},
+                    {'x': 372, 'y': 150, 'text': '{0,5,9}'},
+                    {'x': 165, 'y': 232, 'text': '{1,2}'},
+                ],
+            }
         return b
     else:
         return b
@@ -139,7 +158,21 @@ def main():
     for n in CHAPTERS:
         L = by_n.get(n)
         if L is None:
-            sys.exit('lecture %d not found on the site' % n)
+            # a chapter Muse wrote that has no lecture PDF on the site: it still
+            # gets a card with its summary and quiz, with no lecture file.
+            spec0 = json.load(open(os.path.join(SRC, '%02d-summary.json' % n), encoding='utf-8'))
+            L = {
+                'n': n,
+                'hasSummary': False,
+                'hasQuiz': False,
+                'summary': None,
+                'quiz': None,
+                'file': None,
+                'titleAr': spec0.get('title_ar') or '',
+                'titleEn': spec0.get('title_en') or '',
+            }
+            sub['lectures'].append(L)
+            by_n[n] = L
         spec = json.load(open(os.path.join(SRC, '%02d-summary.json' % n), encoding='utf-8'))
         qspec = json.load(open(os.path.join(SRC, '%02d-quiz.json' % n), encoding='utf-8'))
         L['summary'] = conv_summary(spec, n)

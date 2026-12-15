@@ -4,12 +4,12 @@ function be(e){var t=e&&e.title&&e.title.en||"",n=e&&e.subjectNameEn||"";return 
   function openStore(){try{return JSON.parse(localStorage.getItem(LS)||"{}")}catch(e){return{}}}
   function saveLocal(key,answers,sec){var st=openStore(),rec=st[key]||{};rec.answers=answers;rec.activeSec=sec||0;rec.at=Date.now();st[key]=rec;try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}}
   function clearLocal(key){try{var st=openStore();delete st[key];localStorage.setItem(LS,JSON.stringify(st))}catch(e){}}
-  function localExam(key){
+  function examKeyHit(subId,key,id){if(!id)return false;if(key===subId+"/"+id)return true;if(key.indexOf(subId+"/")!==0)return false;var rest=key.slice(subId.length+1);return rest===id||rest.slice(-id.length)===id}function localExam(key){
     var C=window.MZ_CONTENT||{subjects:[]},ex=null,i,j,sub,ls,fs;
     for(i=0;i<C.subjects.length&&!ex;i++){sub=C.subjects[i];ls=sub.lectures||[];fs=sub.finals||[];
-      for(j=0;j<ls.length;j++)if(ls[j].quiz&&(ls[j].quiz.key===key||sub.id+"/"+ls[j].quiz.key===key)){ex={key:ls[j].quiz.key,title:{ar:ls[j].quiz.titleAr,en:ls[j].quiz.titleEn},subjectName:sub.nameAr,subjectNameEn:sub.nameEn,scope:"lecture",totalMarks:ls[j].quiz.totalMarks,questions:ls[j].quiz.questions};break}
+      for(j=0;j<ls.length;j++)if(ls[j].quiz&&(ls[j].quiz.key===key||examKeyHit(sub.id,key,"lecture-"+ls[j].n))){ex={key:ls[j].quiz.key,title:{ar:ls[j].quiz.titleAr,en:ls[j].quiz.titleEn},subjectName:sub.nameAr,subjectNameEn:sub.nameEn,scope:"lecture",totalMarks:ls[j].quiz.totalMarks,questions:ls[j].quiz.questions};break}
       if(ex)break;
-      for(j=0;j<fs.length;j++)if(fs[j].key===key||fs[j].id===key||sub.id+"/"+fs[j].id===key){ex={key:fs[j].key,title:{ar:fs[j].titleAr,en:fs[j].titleEn},subjectName:sub.nameAr,subjectNameEn:sub.nameEn,scope:"final",totalMarks:fs[j].totalMarks,questions:fs[j].questions};break}
+      for(j=0;j<fs.length;j++)if(fs[j].key===key||examKeyHit(sub.id,key,fs[j].id)){ex={key:fs[j].key,title:{ar:fs[j].titleAr,en:fs[j].titleEn},subjectName:sub.nameAr,subjectNameEn:sub.nameEn,scope:"final",totalMarks:fs[j].totalMarks,questions:fs[j].questions};break}
     }
     return ex;
   }

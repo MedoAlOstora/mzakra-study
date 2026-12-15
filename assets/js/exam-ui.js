@@ -7,9 +7,9 @@ function be(e){var t=e&&e.title&&e.title.en||"",n=e&&e.subjectNameEn||"";return 
   function localExam(key){
     var C=window.MZ_CONTENT||{subjects:[]},ex=null,i,j,sub,ls,fs;
     for(i=0;i<C.subjects.length&&!ex;i++){sub=C.subjects[i];ls=sub.lectures||[];fs=sub.finals||[];
-      for(j=0;j<ls.length;j++)if(ls[j].quiz&&ls[j].quiz.key===key){ex={key:key,title:{ar:ls[j].quiz.titleAr,en:ls[j].quiz.titleEn},subjectName:sub.nameAr,subjectNameEn:sub.nameEn,scope:"lecture",totalMarks:ls[j].quiz.totalMarks,questions:ls[j].quiz.questions};break}
+      for(j=0;j<ls.length;j++)if(ls[j].quiz&&(ls[j].quiz.key===key||sub.id+"/"+ls[j].quiz.key===key)){ex={key:ls[j].quiz.key,title:{ar:ls[j].quiz.titleAr,en:ls[j].quiz.titleEn},subjectName:sub.nameAr,subjectNameEn:sub.nameEn,scope:"lecture",totalMarks:ls[j].quiz.totalMarks,questions:ls[j].quiz.questions};break}
       if(ex)break;
-      for(j=0;j<fs.length;j++)if(fs[j].key===key){ex={key:key,title:{ar:fs[j].titleAr,en:fs[j].titleEn},subjectName:sub.nameAr,subjectNameEn:sub.nameEn,scope:"final",totalMarks:fs[j].totalMarks,questions:fs[j].questions};break}
+      for(j=0;j<fs.length;j++)if(fs[j].key===key||fs[j].id===key||sub.id+"/"+fs[j].id===key){ex={key:fs[j].key,title:{ar:fs[j].titleAr,en:fs[j].titleEn},subjectName:sub.nameAr,subjectNameEn:sub.nameEn,scope:"final",totalMarks:fs[j].totalMarks,questions:fs[j].questions};break}
     }
     return ex;
   }

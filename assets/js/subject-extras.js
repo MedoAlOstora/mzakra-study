@@ -24,7 +24,8 @@
 
   var hasMidterm = !!subject.midterm;
   var papers = subject.papers || [];
-  if (!hasMidterm && !papers.length) return;
+  /* مفيش رجوع بدري هنا: subjects تانية عندها ميدتيرم (زى OOP) ومش عندها
+     لا ورقة PDF ولا امتحانات سابقة، وبرضه محتاجة كارت الميدتيرم ياخد لونه. */
 
   function esc(t) {
     return String(t == null ? '' : t)

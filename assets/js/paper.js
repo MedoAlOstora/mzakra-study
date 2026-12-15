@@ -1,12 +1,16 @@
-/* امتحان سابق — ورقة أسئلة مقالية بإجاباتها النموذجية.
+/* امتحان سابق — ورقة أسئلة بإجاباتها.
 
-   تُقرأ الورقة من subject.papers في content.js: العنوان بالعربى والإنجليزى،
-   وبيانات الورقة الأصلية، وقايمة أسئلة كل واحد فيها question{ar,en} و
-   modelAnswer{ar,en}.
+   تُقرأ من subject.papers في content.js. كل ورقة فيها قايمة أسئلة، وكل سؤال
+   نوعه واحد من:
+     mcq   اختيار من متعدد: بياخد درجة، وبيتصحح لما تضغط «صحّح الامتحان»
+     tf    صح/غلط: بياخد درجة، وبيتصحح بنفس الزرار
+     short سؤال قصير: زر «عرض الحل» ومفيش درجات
+     essay سؤال مقالى: زر «عرض الحل» ومفيش درجات
 
-   الأسئلة بتفتح بالإنجليزى زى باقى بنك المقال، مع زر عائم «العربية» بيقلب
-   الصفحة كلها. كل سؤال فيه زر «إظهار الإجابة» بيظهر الحل النموذجى ويخفيه.
-   الورقة مش امتحان على الموقع: مفيش درجات ولا محاولات ولا لوحة متصدرين. */
+   الدرجات على الأسئلة اللى بتتصحح آليًا بس. الورقة مش امتحان على الموقع:
+   مفيش محاولة بتتسجل، ومفيش نتيجة بتروح للباك إند، ومفيش لوحة متصدرين.
+
+   الأسئلة بتفتح بالإنجليزى زى باقى بنك المقال، مع زر عائم «العربية». */
 (function () {
   'use strict';
 
@@ -32,6 +36,8 @@
   }
 
   var lang = 'en';
+  var answers = {};
+  var graded = false;
 
   function esc(t) {
     return String(t == null ? '' : t)
@@ -41,6 +47,17 @@
   function pick(pair) {
     if (!pair) return '';
     return pair[lang] || pair.ar || pair.en || '';
+  }
+  function t(en, arText) {
+    return lang === 'en' ? en : arText;
+  }
+  function typeOf(q) {
+    if (q.type) return q.type;
+    return q.choices ? 'mcq' : 'essay';
+  }
+  function scored(q) {
+    var ty = typeOf(q);
+    return ty === 'mcq' || ty === 'tf';
   }
 
   document.title = pick({ ar: paper.titleAr, en: paper.titleEn }) + ' — مذاكرة';
@@ -58,37 +75,143 @@
       + esc(subject.nameAr) + '</a>';
   }
 
+  var qs = paper.questions || [];
+  var objective = qs.filter(scored);
+  var objectiveMarks = objective.reduce(function (n, q) { return n + (Number(q.marks) || 0); }, 0);
+
+  function head() {
+    var intro = lang === 'en'
+      ? 'Answer the multiple-choice and true/false questions, then press «Check answers». '
+        + 'The written questions carry no marks: press «Show answer» to read the model answer. '
+        + 'This is a past paper, not a site exam: nothing is recorded and there is no leaderboard.'
+      : 'جاوب أسئلة الاختيار وصح/غلط وبعدين اضغط «صحّح الامتحان». '
+        + 'الأسئلة المكتوبة ملهاش درجات: اضغط «عرض الحل» تشوف الإجابة النموذجية. '
+        + 'دى ورقة امتحان سابقة مش امتحان على الموقع: مفيش حاجة بتتسجل ومفيش لوحة متصدرين.';
+
+    var scoreLine = objective.length
+      ? '<p class="meta" id="paper-score">' + t('Marks on the auto-graded questions: ', 'درجات الأسئلة اللى بتتصحح آليًا: ')
+        + objectiveMarks + ' ' + t('marks', 'درجة') + ' · ' + objective.length + ' ' + t('questions', 'سؤال')
+        + '</p>'
+      : '';
+
+    return '<section class="group"><div class="group-head"><h2>'
+      + t('Questions', 'الأسئلة') + '</h2><span class="count">' + qs.length + ' '
+      + t('questions', 'سؤال') + '</span></div>'
+      + '<p class="group-sub">' + intro + '</p>' + scoreLine;
+  }
+
+  function choiceList(q, idx) {
+    var ch = q.choices || { ar: [], en: [] };
+    var arr = (lang === 'en' ? ch.en : ch.ar) || ch.ar || [];
+    var name = 'q' + idx;
+    var html = '<div class="paper-choices">';
+    arr.forEach(function (c, ci) {
+      html += '<label class="paper-choice" data-ci="' + ci + '">'
+        + '<input type="radio" name="' + name + '" value="' + ci + '"'
+        + (answers[idx] === ci ? ' checked' : '') + '>'
+        + '<span>' + esc(c) + '</span></label>';
+    });
+    return html + '</div>';
+  }
+
+  function tfList(idx) {
+    var opts = lang === 'en' ? ['True', 'False'] : ['صح', 'غلط'];
+    var html = '<div class="paper-choices">';
+    opts.forEach(function (c, ci) {
+      var v = ci === 0 ? 'true' : 'false';
+      html += '<label class="paper-choice" data-ci="' + ci + '">'
+        + '<input type="radio" name="q' + idx + '" value="' + v + '"'
+        + (answers[idx] === v ? ' checked' : '') + '>'
+        + '<span>' + esc(c) + '</span></label>';
+    });
+    return html + '</div>';
+  }
+
   function body() {
-    var qs = paper.questions || [];
-    var head = lang === 'en'
-      ? '<p class="group-sub">Read the question, try it yourself, then press «Show answer». '
-        + 'This is a past paper, not a site exam: no marks, no attempt and no leaderboard.</p>'
-      : '<p class="group-sub">اقرأ السؤال وحاول تحله بنفسك، وبعدين اضغط «إظهار الإجابة». '
-        + 'دى ورقة امتحان سابقة مش امتحان على الموقع: مفيش درجات ولا محاولة ولا لوحة متصدرين.</p>';
-
-    var html = '<section class="group"><div class="group-head"><h2>'
-      + (lang === 'en' ? 'Questions and answers' : 'الأسئلة والإجابات')
-      + '</h2><span class="count">' + (lang === 'en' ? qs.length + ' questions' : String(qs.length) + ' سؤال')
-      + '</span></div>' + head;
-
+    var html = head();
     qs.forEach(function (q, n) {
+      var ty = typeOf(q);
       var id = 'q' + (n + 1);
-      var label = (lang === 'en' ? 'Question ' : 'سؤال ') + q.no;
+      var label = (lang === 'en' ? 'Question ' : 'سؤال ') + (q.no || (n + 1));
       var dir = lang === 'en' ? 'ltr' : 'rtl';
-      html += '<article class="panel" style="margin-bottom:12px">'
+      var marksTxt = scored(q)
+        ? '<span class="meta">' + (Number(q.marks) || 0) + ' ' + t('marks', 'درجة') + '</span>'
+        : '<span class="meta">' + t('no marks', 'بدون درجات') + '</span>';
+
+      html += '<article class="panel' + (scored(q) ? ' paper-q--scored' : ' paper-q--open')
+        + '" style="margin-bottom:12px" data-q="' + n + '">'
         + '<div class="card-top"><div class="card-tags"><span class="tag tag--summary">'
-        + esc(label) + '</span></div></div>'
-        + '<p dir="' + dir + '" style="margin:8px 0 14px;line-height:1.8">'
-        + esc(pick(q.question)) + '</p>'
-        + '<button class="btn btn--accent" type="button" data-sol="' + id
-        + '" aria-expanded="false">' + (lang === 'en' ? 'Show answer' : 'إظهار الإجابة') + '</button>'
-        + '<div id="sol-' + id + '" hidden style="margin-top:14px;padding:14px 16px;'
-        + 'border-radius:12px;background:rgba(127,127,127,.10);line-height:1.9;white-space:pre-wrap" dir="'
-        + dir + '">' + esc(pick(q.modelAnswer)) + '</div>'
-        + '</article>';
+        + esc(label) + '</span></div>' + marksTxt + '</div>'
+        + '<p dir="' + dir + '" style="margin:8px 0 12px;line-height:1.8">' + esc(pick(q.question)) + '</p>';
+
+      if (ty === 'mcq') html += choiceList(q, n);
+      else if (ty === 'tf') html += tfList(n);
+
+      if (scored(q)) {
+        html += '<p class="paper-feedback" id="fb-' + n + '" hidden style="margin:10px 0 0"></p>';
+        if (q.explanation) {
+          html += '<div id="ex-' + n + '" hidden style="margin-top:10px;line-height:1.9" dir="' + dir + '">'
+            + esc(pick(q.explanation)) + '</div>';
+        }
+      } else {
+        html += '<button class="btn btn--accent" type="button" data-sol="' + id
+          + '" aria-expanded="false">' + t('Show answer', 'عرض الحل') + '</button>'
+          + '<div id="sol-' + id + '" hidden style="margin-top:14px;padding:14px 16px;'
+          + 'border-radius:12px;background:rgba(127,127,127,.10);line-height:1.9;white-space:pre-wrap" dir="'
+          + dir + '">' + esc(pick(q.modelAnswer)) + '</div>';
+      }
+
+      html += '</article>';
     });
 
+    if (objective.length) {
+      html += '<div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 8px">'
+        + '<button class="btn btn--accent" type="button" id="paper-grade">'
+        + t('Check answers', 'صحّح الامتحان') + '</button>'
+        + '<button class="btn" type="button" id="paper-reset">'
+        + t('Start over', 'من الأول') + '</button></div>'
+        + '<p id="paper-result" class="meta" style="margin:0 0 6px"></p>';
+    }
+
     return html + '</section>';
+  }
+
+  function grade() {
+    graded = true;
+    var got = 0, right = 0;
+    qs.forEach(function (q, n) {
+      if (!scored(q)) return;
+      var fb = document.getElementById('fb-' + n);
+      var ex = document.getElementById('ex-' + n);
+      var card = document.querySelector('[data-q="' + n + '"]');
+      var ok = false;
+      if (typeOf(q) === 'mcq') ok = answers[n] === q.correctIndex;
+      else ok = String(answers[n]) === String(q.correct);
+      if (ok) { got += Number(q.marks) || 0; right++; }
+      if (card) {
+        card.classList.toggle('is-right', ok);
+        card.classList.toggle('is-wrong', !ok);
+      }
+      if (fb) {
+        fb.hidden = false;
+        fb.textContent = ok
+          ? t('Correct.', 'إجابة صحيحة.')
+          : (answers[n] == null ? t('Not answered.', 'مش مجاوب.') : t('Wrong.', 'إجابة غلط.'));
+        fb.style.color = ok ? '#6ee7a8' : '#f08a8a';
+      }
+      if (ex) ex.hidden = false;
+    });
+    var out = document.getElementById('paper-result');
+    if (out) {
+      out.textContent = t('Your score: ', 'درجتك: ') + got + ' / ' + objectiveMarks
+        + '  ·  ' + right + ' / ' + objective.length + ' ' + t('correct', 'صح');
+    }
+  }
+
+  function reset() {
+    answers = {};
+    graded = false;
+    paint();
   }
 
   function paint() {
@@ -97,27 +220,40 @@
     if (btn) btn.textContent = lang === 'en' ? 'العربية' : 'English';
   }
 
+  document.addEventListener('change', function (e) {
+    var inp = e.target;
+    if (!inp || inp.type !== 'radio') return;
+    var card = inp.closest('[data-q]');
+    if (!card) return;
+    var n = Number(card.getAttribute('data-q'));
+    answers[n] = typeOf(qs[n]) === 'tf' ? inp.value : Number(inp.value);
+    if (graded) grade();
+  });
+
   document.addEventListener('click', function (e) {
-    var t = e.target;
-    if (!t || !t.closest) return;
-    var toggle = t.closest('[data-sol]');
+    var tgt = e.target;
+    if (!tgt || !tgt.closest) return;
+    var toggle = tgt.closest('[data-sol]');
     if (toggle) {
       var box = document.getElementById('sol-' + toggle.getAttribute('data-sol'));
       if (!box) return;
       var open = !box.hasAttribute('hidden');
       if (open) {
         box.setAttribute('hidden', '');
-        toggle.textContent = lang === 'en' ? 'Show answer' : 'إظهار الإجابة';
+        toggle.textContent = t('Show answer', 'عرض الحل');
         toggle.setAttribute('aria-expanded', 'false');
       } else {
         box.removeAttribute('hidden');
-        toggle.textContent = lang === 'en' ? 'Hide answer' : 'إخفاء الإجابة';
+        toggle.textContent = t('Hide answer', 'إخفاء الحل');
         toggle.setAttribute('aria-expanded', 'true');
       }
       return;
     }
-    if (t.closest('#paper-lang')) {
+    if (tgt.closest('#paper-grade')) { grade(); return; }
+    if (tgt.closest('#paper-reset')) { reset(); return; }
+    if (tgt.closest('#paper-lang')) {
       lang = lang === 'en' ? 'ar' : 'en';
+      graded = false;
       paint();
     }
   });

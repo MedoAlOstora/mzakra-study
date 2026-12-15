@@ -130,3 +130,13 @@
 .card--midterm{border:2px solid #d99a1a;background:linear-gradient(180deg,rgba(217,154,26,.12),rgba(217,154,26,0) 65%)}
 .card--midterm .tag--summary{background:rgba(217,154,26,.20);border-color:rgba(217,154,26,.55);color:#e9bb66}
 .card--midterm .card-foot .btn--accent{background:#d99a1a;border-color:#d99a1a;color:#191307}
+
+/* كروت الامتحانات السابقة: لون مختلف عن الميدتيرم وعن الكويزات */
+.card--paper{border:2px solid #7c8cf8;background:linear-gradient(180deg,rgba(124,140,248,.12),rgba(124,140,248,0) 65%)}
+.card--paper .tag--summary{background:rgba(124,140,248,.20);border-color:rgba(124,140,248,.55);color:#aab4ff}
+.card--paper .card-foot .btn--accent{background:#7c8cf8;border-color:#7c8cf8;color:#0d1020}
+
+/* كروت بنك الأسئلة: لون مختلف عن الكويزات العادية */
+.card--bank{border:2px solid #3fb6a8;background:linear-gradient(180deg,rgba(63,182,168,.12),rgba(63,182,168,0) 65%)}
+.card--bank .tag--summary{background:rgba(63,182,168,.20);border-color:rgba(63,182,168,.55);color:#8fe0d5}
+.card--bank .card-foot .btn--accent{background:#3fb6a8;border-color:#3fb6a8;color:#07211e}

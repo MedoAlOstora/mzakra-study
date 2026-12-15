@@ -48,7 +48,7 @@
 
   function paperCard(p) {
     var n = (p.questions || []).length;
-    return '<article class="card" data-paper="' + esc(p.id) + '">'
+    return '<article class="card card--paper" data-paper="' + esc(p.id) + '">'
       + '<div class="card-top"><div class="card-tags"><span class="tag tag--summary">'
       + esc(p.tagAr || ('امتحان ' + p.year)) + '</span></div>'
       + '<span class="meta">' + String(n) + ' سؤال</span></div>'
@@ -105,6 +105,23 @@
     });
   }
 
+  /* كروت بنك الأسئلة ليها لون مختلف برضه، زى الميدتيرم والامتحانات السابقة. */
+  function markBanks() {
+    var finals = subject.finals || [];
+    finals.forEach(function (f) {
+      var isBank = /bank|بنك/i.test(String(f.id) + ' ' + String(f.key) + ' ' + String(f.titleAr) + ' ' + String(f.titleEn));
+      if (!isBank) return;
+      var links = document.querySelectorAll('#panel-exams a[href]');
+      for (var i = 0; i < links.length; i++) {
+        var href = links[i].getAttribute('href') || '';
+        try { href = decodeURIComponent(href); } catch (e) {}
+        if (href.indexOf('exam=' + f.id) < 0) continue;
+        var card = links[i].closest('.card');
+        if (card) card.classList.add('card--bank');
+      }
+    });
+  }
+
   var tries = 0;
   (function place() {
     var panel = document.getElementById('panel-exams');
@@ -122,5 +139,6 @@
     }
     bumpExamsCount();
     markMidterms();
+    markBanks();
   })();
 })();

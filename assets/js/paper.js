@@ -66,6 +66,34 @@
   function t(en, arText) {
     return lang === 'en' ? en : arText;
   }
+  /* الإجابة ممكن تكون واحدة (modelAnswer) أو إجابتين موسومتين (solutions):
+     مختصرة وموسّعة، وكل واحدة بعنوانها. والكود جوه أي إجابة لو محصور بين
+     ``` بيتعرض فى بلوك كود زى باقى الموقع بدل نص عادى. */
+  function answerText(text) {
+    var parts = String(text == null ? '' : text).split('```');
+    var out = '', i, chunk;
+    for (i = 0; i < parts.length; i++) {
+      chunk = parts[i];
+      if (i % 2 === 1) {
+        chunk = chunk.replace(/^[A-Za-z0-9+#]*\n/, '').replace(/\s+$/, '');
+        if (chunk) out += '<pre class="paper-code" dir="ltr">' + esc(chunk) + '</pre>';
+      } else if (chunk.trim()) {
+        out += '<div class="sol-text">' + esc(chunk) + '</div>';
+      }
+    }
+    return out;
+  }
+  function answerBody(q) {
+    var list = q.solutions;
+    if (!list || !list.length) return answerText(pick(q.modelAnswer));
+    var out = '', i;
+    for (i = 0; i < list.length; i++) {
+      out += '<div class="sol-part">'
+        + '<div class="sol-label">' + esc(pick(list[i].label)) + '</div>'
+        + answerText(pick(list[i].text)) + '</div>';
+    }
+    return out;
+  }
   function typeOf(q) {
     if (q.type) return q.type;
     return q.choices ? 'mcq' : 'essay';
@@ -187,7 +215,7 @@
           + '" aria-expanded="false">' + t('Show answer', 'عرض الحل') + '</button>'
           + '<div id="sol-' + id + '" hidden style="margin-top:14px;padding:14px 16px;'
           + 'border-radius:12px;background:rgba(127,127,127,.10);line-height:1.9;white-space:pre-wrap" dir="'
-          + dir + '">' + esc(pick(q.modelAnswer)) + '</div>';
+          + dir + '">' + answerBody(q) + '</div>';
       }
 
       html += '</article>';

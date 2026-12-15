@@ -205,6 +205,9 @@ FIGURES = {
 
 ANS = {}
 
+# إجابتين لسؤال واحد: مختصرة وموسّعة، كل واحدة بعنوانها.
+SOLS = {}
+
 
 def ans(paper, no, ar, en):
     ANS[(paper, no)] = (ar.strip('\n'), en.strip('\n'))
@@ -262,7 +265,14 @@ Nothing is printed.
 sample1 inherits from sample, so new sample1() runs the sample constructor first and sets index = 0. Then z.add() increases index by one, so it becomes 1. But there is no Console.WriteLine anywhere in the program, so it compiles, runs and ends without any output; the value 1 stays inside the object and is never shown.
 ''')
 
-ans('oop-2026', '3', '''
+SOLS[('oop-2026', '3')] = [
+    {
+        'labelAr': 'إجابة مختصرة — المطلوب المباشر',
+        'labelEn': 'Short answer — the direct requirement',
+        'aAr': '''
+شجرة الوراثة كما هي في الورقة، كل نوع وارث من النوع اللي فوقه.
+
+```csharp
 class Vehicle
 {
 }
@@ -306,39 +316,233 @@ class Trucks : Vehicle
 class Truck : Trucks
 {
 }
+```
+
+الرسم بيوصّف علاقة وراثة بس: كل كلاس وارث بيكتب اسم اللي فوقه بعد النقطتين، فبياخد كل أعضائه ويزود عليها. مفيش خصائص ولا دوال في الرسم، فالكلاسات فاضية والوراثة نفسها هي المطلوبة. وللتأكد إن العلاقة شغالة: Scooter و Bus يقدروا يتحطوا في متغير من نوع Vehicle، و GetType().Name بيرجع اسم الكلاس الحقيقي فيطبع Scooter و Bus.
+''',
+        'aEn': '''
+The inheritance tree exactly as the paper draws it, each type inheriting from the one above it.
+
+```csharp
+class Vehicle
+{
+}
+
+class Bikes : Vehicle
+{
+}
+
+class Scooter : Bikes
+{
+}
+
+class Bicycle : Bikes
+{
+}
+
+class Cars : Vehicle
+{
+}
+
+class Car : Cars
+{
+}
+
+class Van : Cars
+{
+}
+
+class Buses : Vehicle
+{
+}
+
+class Bus : Buses
+{
+}
+
+class Trucks : Vehicle
+{
+}
+
+class Truck : Trucks
+{
+}
+```
+
+The drawing describes one thing only, inheritance: each derived class names the class above it after the colon, so it gets all of that class's members and adds its own. There are no properties and no methods in the drawing, so the classes are empty and the inheritance itself is what the question asks for. To see the relationship work: a Scooter and a Bus can both be held in a Vehicle variable, and GetType().Name returns the real class, printing Scooter and Bus.
+''',
+    },
+    {
+        'labelAr': 'إجابة موسّعة — interface وخصائص تفرّق بين المركبات',
+        'labelEn': 'Full answer — an interface and attributes that tell the vehicles apart',
+        'aAr': '''
+نفس الشجرة، بس مع interface وخصائص تفرّق بين المركبات فعلاً.
+
+```csharp
+interface IVehicle
+{
+    int Wheels { get; set; }
+    double MaxSpeed { get; set; }
+    string Describe();
+}
+
+abstract class Vehicle : IVehicle
+{
+    private int wheels;
+    private double maxSpeed;
+
+    public int Wheels
+    {
+        get { return wheels; }
+        set { if (value > 0) { wheels = value; } }
+    }
+
+    public double MaxSpeed
+    {
+        get { return maxSpeed; }
+        set { if (value > 0) { maxSpeed = value; } }
+    }
+
+    public abstract string Describe();
+}
+
+class Bikes : Vehicle
+{
+}
+
+class Cars : Vehicle
+{
+}
+
+class Buses : Vehicle
+{
+}
+
+class Trucks : Vehicle
+{
+}
+
+class Scooter : Bikes
+{
+    public Scooter() { Wheels = 2; MaxSpeed = 60; }
+
+    public override string Describe()
+    {
+        return "Scooter: " + Wheels + " wheels, max " + MaxSpeed + " km/h";
+    }
+}
+
+class Bicycle : Bikes
+{
+    public Bicycle() { Wheels = 2; MaxSpeed = 25; }
+
+    public override string Describe()
+    {
+        return "Bicycle: " + Wheels + " wheels, max " + MaxSpeed + " km/h";
+    }
+}
+
+class Car : Cars
+{
+    public Car() { Wheels = 4; MaxSpeed = 180; }
+
+    public override string Describe()
+    {
+        return "Car: " + Wheels + " wheels, max " + MaxSpeed + " km/h";
+    }
+}
+
+class Van : Cars
+{
+    public Van() { Wheels = 4; MaxSpeed = 140; }
+
+    public override string Describe()
+    {
+        return "Van: " + Wheels + " wheels, max " + MaxSpeed + " km/h";
+    }
+}
+
+class Bus : Buses
+{
+    public Bus() { Wheels = 6; MaxSpeed = 100; }
+
+    public override string Describe()
+    {
+        return "Bus: " + Wheels + " wheels, max " + MaxSpeed + " km/h";
+    }
+}
+
+class Truck : Trucks
+{
+    public Truck() { Wheels = 6; MaxSpeed = 90; }
+
+    public override string Describe()
+    {
+        return "Truck: " + Wheels + " wheels, max " + MaxSpeed + " km/h";
+    }
+}
 
 class Program
 {
     static void Main(string[] args)
     {
-        Vehicle a = new Scooter();
-        Vehicle b = new Bus();
-        Console.WriteLine(a.GetType().Name);
-        Console.WriteLine(b.GetType().Name);
+        IVehicle[] all = { new Scooter(), new Bicycle(), new Car(), new Van(), new Bus(), new Truck() };
+        for (int i = 0; i < all.Length; i++)
+        {
+            Console.WriteLine(all[i].Describe());
+        }
+        Console.ReadLine();
     }
 }
+```
 
 الناتج:
-Scooter
-Bus
 
-الرسم شجرة وراثة: Vehicle فوق الكل، وتحته أربع كلاسات Bikes و Cars و Buses و Trucks كلهم وارثين منه، وتحت Bikes نوعين Scooter و Bicycle، وتحت Cars نوعين Car و Van، وتحت Buses نوع واحد Bus، وتحت Trucks نوع واحد Truck. في C# الوراثة بتتكتب بنقطتين : بعد اسم الكلاس الوارث، فالكلاس الوارث بيبقى عنده كل حاجة في اللي فوقه ويزود عليها.
+```csharp
+Scooter: 2 wheels, max 60 km/h
+Bicycle: 2 wheels, max 25 km/h
+Car: 4 wheels, max 180 km/h
+Van: 4 wheels, max 140 km/h
+Bus: 6 wheels, max 100 km/h
+Truck: 6 wheels, max 90 km/h
+```
 
-الرسم مفيهوش أي خصائص ولا دوال، فالأكلاس فاضية والوراثة نفسها هي المطلوبة. البرنامج اللي تحت بيورّي إن العلاقة شغالة: Scooter و Bus الاتنين يقدروا يتحطوا في متغير من نوع Vehicle، و GetType().Name بيرجع اسم الكلاس الحقيقي، فبيطبع Scooter و Bus.
-''', '''
-class Vehicle
+ليه كده: الـ interface بيقول أي مركبة لازم تقدّم عدد العجلات والسرعة القصوى ووصف لنفسها، والكلاس المجرّد Vehicle بيحتفظ بالقيمتين وبيرفض أي قيمة صفر أو سالبة في الـ setter من غير ما يرمي استثناء، والشجرة زي ما هي: Bikes و Cars و Buses و Trucks تحت Vehicle وكل نوع حقيقي تحت مجموعته. والفرق بين المركبات بقى محسوس: سكوتر وبسكليتة ٢ عجلة بسرعات مختلفة، عربية وفان ٤ عجلات، أتوبيس وتريلا ٦ عجلات، وكل واحد بيحط قيمه في الـ constructor وبيرجع وصفه من Describe.
+
+ولو المطلوب كان من غير interface: نفس الشجرة وتتحط الخصائص في Vehicle مباشرة، والفرق إن الـ interface بيفصل المطلوب من أي مركبة عن التنفيذ المشترك، فأي كلاس جديد لازم يطبّق نفس الأعضاء.
+''',
+        'aEn': '''
+The same tree, with an interface and attributes that actually tell the vehicles apart.
+
+```csharp
+interface IVehicle
 {
+    int Wheels { get; set; }
+    double MaxSpeed { get; set; }
+    string Describe();
+}
+
+abstract class Vehicle : IVehicle
+{
+    private int wheels;
+    private double maxSpeed;
+
+    public int Wheels
+    {
+        get { return wheels; }
+        set { if (value > 0) { wheels = value; } }
+    }
+
+    public double MaxSpeed
+    {
+        get { return maxSpeed; }
+        set { if (value > 0) { maxSpeed = value; } }
+    }
+
+    public abstract string Describe();
 }
 
 class Bikes : Vehicle
-{
-}
-
-class Scooter : Bikes
-{
-}
-
-class Bicycle : Bikes
 {
 }
 
@@ -346,19 +550,7 @@ class Cars : Vehicle
 {
 }
 
-class Car : Cars
-{
-}
-
-class Van : Cars
-{
-}
-
 class Buses : Vehicle
-{
-}
-
-class Bus : Buses
 {
 }
 
@@ -366,29 +558,97 @@ class Trucks : Vehicle
 {
 }
 
+class Scooter : Bikes
+{
+    public Scooter() { Wheels = 2; MaxSpeed = 60; }
+
+    public override string Describe()
+    {
+        return "Scooter: " + Wheels + " wheels, max " + MaxSpeed + " km/h";
+    }
+}
+
+class Bicycle : Bikes
+{
+    public Bicycle() { Wheels = 2; MaxSpeed = 25; }
+
+    public override string Describe()
+    {
+        return "Bicycle: " + Wheels + " wheels, max " + MaxSpeed + " km/h";
+    }
+}
+
+class Car : Cars
+{
+    public Car() { Wheels = 4; MaxSpeed = 180; }
+
+    public override string Describe()
+    {
+        return "Car: " + Wheels + " wheels, max " + MaxSpeed + " km/h";
+    }
+}
+
+class Van : Cars
+{
+    public Van() { Wheels = 4; MaxSpeed = 140; }
+
+    public override string Describe()
+    {
+        return "Van: " + Wheels + " wheels, max " + MaxSpeed + " km/h";
+    }
+}
+
+class Bus : Buses
+{
+    public Bus() { Wheels = 6; MaxSpeed = 100; }
+
+    public override string Describe()
+    {
+        return "Bus: " + Wheels + " wheels, max " + MaxSpeed + " km/h";
+    }
+}
+
 class Truck : Trucks
 {
+    public Truck() { Wheels = 6; MaxSpeed = 90; }
+
+    public override string Describe()
+    {
+        return "Truck: " + Wheels + " wheels, max " + MaxSpeed + " km/h";
+    }
 }
 
 class Program
 {
     static void Main(string[] args)
     {
-        Vehicle a = new Scooter();
-        Vehicle b = new Bus();
-        Console.WriteLine(a.GetType().Name);
-        Console.WriteLine(b.GetType().Name);
+        IVehicle[] all = { new Scooter(), new Bicycle(), new Car(), new Van(), new Bus(), new Truck() };
+        for (int i = 0; i < all.Length; i++)
+        {
+            Console.WriteLine(all[i].Describe());
+        }
+        Console.ReadLine();
     }
 }
+```
 
 Output:
-Scooter
-Bus
 
-The drawing is an inheritance tree: Vehicle is at the top, the four classes Bikes, Cars, Buses and Trucks inherit from it, Bikes has two kinds under it (Scooter and Bicycle), Cars has two (Car and Van), Buses has one (Bus) and Trucks has one (Truck). In C# inheritance is written with a colon after the derived class name, and the derived class gets everything its parent has plus its own members.
+```csharp
+Scooter: 2 wheels, max 60 km/h
+Bicycle: 2 wheels, max 25 km/h
+Car: 4 wheels, max 180 km/h
+Van: 4 wheels, max 140 km/h
+Bus: 6 wheels, max 100 km/h
+Truck: 6 wheels, max 90 km/h
+```
 
-The drawing carries no fields or methods, so the classes are empty and the relationship itself is what the question asks for. The program shows it works: a Scooter and a Bus both fit in a Vehicle variable, and GetType().Name returns the real class, printing Scooter and Bus.
-''')
+Why it is written that way: the interface states what every vehicle must offer, its number of wheels, its top speed and a description of itself; the abstract Vehicle holds the two values and rejects zero or negative input in the setters without throwing; and the tree stays as printed, Bikes, Cars, Buses and Trucks under Vehicle, with each concrete type under its group. The kinds now differ in something you can read: a scooter and a bicycle are 2 wheels at different speeds, a car and a van are 4, a bus and a truck are 6, and each one sets its own values in its constructor and returns its own description from Describe.
+
+If the interface is not wanted: the same tree with the properties placed directly in Vehicle, and the difference is that the interface separates what any vehicle must offer from the shared implementation, so every new class has to supply the same members.
+''',
+    },
+]
 
 ans('oop-2025', '1.b.1', '''
 الـ constructors أربع أنواع:
@@ -1303,6 +1563,11 @@ def main():
             if k in FIGURES:
                 q['image'] = FIGURES[k]
                 seen.add(('fig',) + k)
+            if k in SOLS:
+                q['sols'] = SOLS[k]
+                q.pop('aAr', None)
+                q.pop('aEn', None)
+                seen.add(('sol',) + k)
             if k in ANS:
                 q['aAr'], q['aEn'] = ANS[k]
                 seen.add(('ans',) + k)
@@ -1311,7 +1576,8 @@ def main():
                 seen.add(('exp',) + k)
 
     want = (set(('code',) + k for k in CODE) | set(('fig',) + k for k in FIGURES)
-            | set(('ans',) + k for k in ANS) | set(('exp',) + k for k in FIX_MCQ_EXP))
+            | set(('ans',) + k for k in ANS) | set(('exp',) + k for k in FIX_MCQ_EXP)
+            | set(('sol',) + k for k in SOLS))
     missing = want - seen
     if missing:
         raise SystemExit('not applied: %s' % sorted(missing))
@@ -1326,8 +1592,8 @@ def main():
 
     open(SPEC, 'w', encoding='utf-8').write(
         json.dumps(spec, ensure_ascii=False, indent=1) + '\n')
-    print('patched: code %d, figures %d, answers %d, explanations %d'
-          % (len(CODE), len(FIGURES), len(ANS), len(FIX_MCQ_EXP)))
+    print('patched: code %d, figures %d, answers %d, explanations %d, two-answer %d'
+          % (len(CODE), len(FIGURES), len(ANS), len(FIX_MCQ_EXP), len(SOLS)))
 
 
 if __name__ == '__main__':

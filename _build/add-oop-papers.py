@@ -57,7 +57,14 @@ def main():
                 item['correct'] = bool(q['correct'])
                 item['explanation'] = {'ar': q['expAr'], 'en': q['expEn']}
             else:
-                item['modelAnswer'] = {'ar': q['aAr'], 'en': q['aEn']}
+                if q.get('sols'):
+                    item['solutions'] = [
+                        {'label': {'ar': x['labelAr'], 'en': x['labelEn']},
+                         'text': {'ar': x['aAr'], 'en': x['aEn']}}
+                        for x in q['sols']
+                    ]
+                else:
+                    item['modelAnswer'] = {'ar': q['aAr'], 'en': q['aEn']}
             qs.append(item)
 
         papers.append({

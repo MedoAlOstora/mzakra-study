@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" role="img" aria-label="Society and Member UML class diagram">
+  <rect x="0" y="0" width="820" height="470" fill="#ffffff"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#1a2233">
+
+    <!-- Society -->
+    <g>
+      <rect x="30" y="60" width="400" height="166" fill="#ffffff" stroke="#33415c" stroke-width="2"/>
+      <rect x="30" y="60" width="400" height="38" fill="#e8eef8" stroke="#33415c" stroke-width="2"/>
+      <text x="230" y="86" font-size="17" font-weight="700" text-anchor="middle">Society</text>
+      <line x1="30" y1="132" x2="430" y2="132" stroke="#33415c" stroke-width="2"/>
+      <text x="42" y="122" font-size="15">name: String</text>
+      <text x="42" y="154" font-size="14">void addMember(String name, String address)</text>
+      <text x="42" y="178" font-size="14">void addSeniorMember(String name, String address, int fee)</text>
+      <text x="42" y="202" font-size="14">int getFeeTotal()</text>
+    </g>
+
+    <!-- Member -->
+    <g>
+      <rect x="470" y="60" width="300" height="178" fill="#ffffff" stroke="#33415c" stroke-width="2"/>
+      <rect x="470" y="60" width="300" height="38" fill="#e8eef8" stroke="#33415c" stroke-width="2"/>
+      <text x="620" y="86" font-size="17" font-weight="700" text-anchor="middle">Member</text>
+      <line x1="470" y1="150" x2="770" y2="150" stroke="#33415c" stroke-width="2"/>
+      <text x="482" y="122" font-size="15">name: String</text>
+      <text x="482" y="144" font-size="15">address: String</text>
+      <text x="482" y="174" font-size="15">String getName()</text>
+      <text x="482" y="198" font-size="15">String getAddress()</text>
+      <text x="482" y="222" font-size="15">int getFee()</text>
+    </g>
+
+    <!-- association Society -> Member -->
+    <g stroke="#33415c" stroke-width="2" fill="none">
+      <path d="M430 140 H462"/>
+      <path d="M452 133 L464 140 L452 147"/>
+    </g>
+
+    <!-- StandardMember -->
+    <g>
+      <rect x="380" y="330" width="170" height="98" fill="#ffffff" stroke="#33415c" stroke-width="2"/>
+      <rect x="380" y="330" width="170" height="34" fill="#e8eef8" stroke="#33415c" stroke-width="2"/>
+      <text x="465" y="353" font-size="15" font-weight="700" text-anchor="middle">StandardMember</text>
+      <line x1="380" y1="390" x2="550" y2="390" stroke="#33415c" stroke-width="2"/>
+      <text x="392" y="412" font-size="14">int getFee()</text>
+    </g>
+
+    <!-- SeniorMember -->
+    <g>
+      <rect x="580" y="330" width="170" height="98" fill="#ffffff" stroke="#33415c" stroke-width="2"/>
+      <rect x="580" y="330" width="170" height="34" fill="#e8eef8" stroke="#33415c" stroke-width="2"/>
+      <text x="665" y="353" font-size="15" font-weight="700" text-anchor="middle">SeniorMember</text>
+      <line x1="580" y1="390" x2="750" y2="390" stroke="#33415c" stroke-width="2"/>
+      <text x="592" y="383" font-size="14">int fee</text>
+      <text x="592" y="412" font-size="14">int getFee()</text>
+    </g>
+
+    <!-- inheritance -->
+    <g stroke="#33415c" stroke-width="2" fill="none">
+      <path d="M465 330 V290 H620"/>
+      <path d="M665 330 V290 H620"/>
+      <path d="M620 290 V252"/>
+      <path d="M602 268 L620 240 L638 268 Z" fill="#ffffff"/>
+    </g>
+
+  </g>
+</svg>

@@ -1,375 +1,558 @@
 {
-  "papers": [
+ "papers": [
+  {
+   "id": "oop-2026",
+   "year": 2026,
+   "titleAr": "امتحان تصميم موجه الكائنات — 2026",
+   "titleEn": "Object Oriented Design — 2026 final",
+   "metaAr": "كلية الحاسبات والمعلومات — جامعة كفر الشيخ · المادة: تصميم موجه الكائنات · المستوى: الثانية · نهائي 14/1/2026 · الزمن 3 ساعات · الدرجة 60",
+   "metaEn": "Faculty of Computers and Information, Kafr El-Sheikh University · Object Oriented Design · Level 2 · Final, 14/1/2026 · 3 hours · 60 marks",
+   "noteAr": "الورقة 4 صفحات: سؤال 1 اختيار من متعدد (20 درجة)، سؤال 2 أربع أكواد تطلع ناتجها (20 درجة)، سؤال 3 رسم علاقة تكتبها بكود C# (20 درجة). أكواد الورقة منقولة نصًا ومكتوبة بصندوق كود زي ما هي مطبوعة، والرسم (شجرة Vehicle) مرسوم من جديد بنفس محتواه. الإجابات من قواعد C# نفسها مش من العلامات المكتوبة بالقلم على الورقة.",
+   "noteEn": "The paper is 4 pages: Q1 multiple choice (20 marks), Q2 four code snippets to trace (20 marks), Q3 a class relationship to write in C# (20 marks). The paper's code is transcribed word for word and shown in a code block, and the Vehicle tree is redrawn with the same content. The answers come from C# itself, not from the handwritten marks on the scan.",
+   "questions": [
     {
-      "id": "oop-2026",
-      "year": 2026,
-      "titleAr": "امتحان تصميم موجه الكائنات — 2026",
-      "titleEn": "Object Oriented Design — 2026 final",
-      "metaAr": "كلية الحاسبات والمعلومات — جامعة كفر الشيخ · المادة: تصميم موجه الكائنات · المستوى: الثانية · نهائي 14/1/2026 · الزمن 3 ساعات · الدرجة 60",
-      "metaEn": "Faculty of Computers and Information, Kafr El-Sheikh University · Object Oriented Design · Level 2 · Final, 14/1/2026 · 3 hours · 60 marks",
-      "noteAr": "الورقة 4 صفحات: سؤال 1 اختيار من متعدد (20 درجة)، سؤال 2 أربع أكواد تطلع ناتجها (20 درجة)، سؤال 3 رسم علاقة تكتبها بكود C# (20 درجة). الأكواد والرسم منقولة من الورقة زي ما هي بصورة، والإجابات من قواعد C# نفسها مش من العلامات المكتوبة بالقلم على الورقة.",
-      "noteEn": "The paper is 4 pages: Q1 multiple choice (20 marks), Q2 four code snippets to trace (20 marks), Q3 a class relationship to write in C# (20 marks). The code listings and the diagram are shown as printed on the paper; the answers come from C# itself, not from the handwritten marks on the scan.",
-      "questions": [
-        {
-          "no": "1", "type": "mcq", "marks": 2,
-          "qAr": "عملية تعريف دالتين أو أكثر داخل نفس الكلاس بنفس الاسم لكن بقائمة بارامترات مختلفة اسمها إيه؟",
-          "qEn": "The process of defining two or more methods within the same class that have same name but different parameters list?",
-          "cAr": ["التحميل الزائد للدوال (Method overloading)", "التغليف (Encapsulation)", "إعادة تعريف الدالة (Method overriding)", "لا شيء مما ذُكر"],
-          "cEn": ["Method overloading.", "Encapsulation.", "Method overriding.", "None of the mentioned."],
-          "correct": 0,
-          "expAr": "نفس الاسم مع بارامترات مختلفة = Overloading. أما الـ Overriding فبيعرّف نفس التوقيع في كلاس وارث.",
-          "expEn": "Same name with a different parameter list is overloading; overriding redefines the same signature in a derived class."
-        },
-        {
-          "no": "2", "type": "mcq", "marks": 2,
-          "qAr": "إيه اللي هيطبعه الكود ده؟",
-          "qEn": "What will be the output of the following C# code?",
-          "image": "assets/papers/oop-2026-q1-2.jpg",
-          "cAr": ["1000 / 0 / 100", "0 / 0 / 100", "خطأ وقت الترجمة", "1000 / 98.125 / 100"],
-          "cEn": ["1000 / 0 / 100", "0 / 0 / 100", "Compile time error", "1000 / 98.125 / 100"],
-          "correct": 3,
-          "expAr": "vol(10) بتاخد نسخة int وترجع 1000. vol(2.5f, 5) بتاخد نسخة float وترجع 3.14 × 2.5 × 2.5 × 5 = 98.125. vol(-5, 4, 5) بتاخد نسخة long وترجع ‎-5 × 4 × 5 = ‎-100، والاختيار المطبوع في الورقة بيقول 100 فـ d هو المقصود.",
-          "expEn": "vol(10) picks the int overload and returns 1000. vol(2.5f, 5) picks the float overload and returns 3.14 × 2.5 × 2.5 × 5 = 98.125. vol(-5, 4, 5) picks the long overload and returns -5 × 4 × 5 = -100, while the printed option shows 100, so d is the intended answer."
-        },
-        {
-          "no": "3", "type": "mcq", "marks": 2,
-          "qAr": "عملية تعريف دالة بمصطلحاتها هي، يعني دالة بتنادي نفسها؟",
-          "qEn": "What is the process of defining a method in terms of itself, that is a method that calls itself?",
-          "cAr": ["تعدد الأشكال (Polymorphism)", "التجريد (Abstraction)", "التغليف (Encapsulation)", "الاستدعاء الذاتي (Recursion)"],
-          "cEn": ["Polymorphism.", "Abstraction", "Encapsulation", "Recursion"],
-          "correct": 3,
-          "expAr": "الدالة اللي بتنادي نفسها اسمها Recursion.",
-          "expEn": "A method that calls itself is recursion."
-        },
-        {
-          "no": "4", "type": "mcq", "marks": 2,
-          "qAr": "أنهي العبارات صح؟",
-          "qEn": "Which statements are correct?",
-          "cAr": [
-            "لو الكلاس الأساسي فيه دالة fun() والكلاس الوارث مفيهوش أي دالة بالاسم ده، فكائن الكلاس الوارث يقدر يوصل لـ fun().",
-            "الكلاس D يقدر يورث من الكلاس C اللي وارث من B اللي وارث من A.",
-            "لو الكلاس الأساسي والكلاس الوارث فيهم دالة بنفس الاسم، فدالة الكلاس الوارث هي اللي هتتنادى من كائن الكلاس الوارث.",
-            "كل ما ذُكر."
-          ],
-          "cEn": [
-            "If a base class consists of a member function fun() and a derived class do not have any function with this name. An object of derived class can access fun().",
-            "A class D can be derived from class C, which is derived from class B, which in turn is derived from class A.",
-            "If a base class and a derived class each include a member function with same name, the member function of the derived class will be called by object of derived class.",
-            "All of the mentioned."
-          ],
-          "correct": 3,
-          "expAr": "التلاتة صح: الوراثة المتعددة المستويات مسموحة، والدالة الموروثة متاحة لو مش متعرّفة في الوارث، ولو متعرّفة في الوارث هي اللي بتتغطي.",
-          "expEn": "All three hold: multi-level inheritance is allowed, an inherited function stays reachable unless the derived class declares its own, and a same-named derived function hides the base one."
-        },
-        {
-          "no": "5", "type": "mcq", "marks": 2,
-          "qAr": "أنهي كلمة محجوزة بتُستخدم للرجوع لعضو في الكلاس الأساسي من كلاس فرعي؟",
-          "qEn": "Which of these keywords is used to refer to member of base class from a sub class?",
-          "cAr": ["upper", "this", "base", "لا شيء مما ذُكر"],
-          "cEn": ["upper", "this", "base", "none of the mentioned"],
-          "correct": 2,
-          "expAr": "base بترجع لعضو الكلاس الأساسي، و this بترجع للكائن الحالي.",
-          "expEn": "base reaches the base class member; this is the current object."
-        },
-        {
-          "no": "6", "type": "mcq", "marks": 2,
-          "qAr": "أنهي معامل لازم يُستخدم عشان كلاس يورث من كلاس؟",
-          "qEn": "Which of these operators must be used to inherit a class?",
-          "cAr": [":", "::", "&", "extends"],
-          "cEn": [":", "::", "&", "extends"],
-          "correct": 0,
-          "expAr": "في C# الوراثة بتتكتب بالنقطتين: class Child : Parent.",
-          "expEn": "In C# inheritance is written with the colon: class Child : Parent."
-        },
-        {
-          "no": "7", "type": "mcq", "marks": 2,
-          "qAr": "قدرة الكائن في C# إنه ياخد أشكال مختلفة وبالتالي يظهر سلوك مختلف حسب السياق تُعرف باسم ______",
-          "qEn": "The capability of an object in C# to take a number of different forms and hence display behavior as according is known as ______",
-          "cAr": ["التغليف (Encapsulation)", "التجريد (Abstraction)", "تعدد الأشكال (Polymorphism)", "لا شيء مما ذُكر"],
-          "cEn": ["Encapsulation", "Abstraction", "Polymorphism", "None of the mentioned"],
-          "correct": 2,
-          "expAr": "الكائن اللي بياخد أكتر من شكل = Polymorphism (زي الـ overloading والـ overriding).",
-          "expEn": "One object taking several forms is polymorphism, through overloading and overriding."
-        },
-        {
-          "no": "8", "type": "mcq", "marks": 2,
-          "qAr": "أنهي كلمة محجوزة بتتغير بيها بيانات وسلوك الكلاس الأساسي عن طريق استبدال عضو من الكلاس الأساسي بعضو جديد في الكلاس الوارث؟",
-          "qEn": "Which of the following keyword is used to change data and behavior of a base class by replacing a member of the base class with a new derived member?",
-          "cAr": ["Overloads", "Overrides", "new", "base"],
-          "cEn": ["Overloads", "Overrides", "new", "base"],
-          "correct": 2,
-          "expAr": "new بتخفي العضو الموروث وتستبدله بعضو جديد في الكلاس الوارث.",
-          "expEn": "new hides the inherited member and replaces it with a new one in the derived class."
-        },
-        {
-          "no": "9", "type": "mcq", "marks": 2,
-          "qAr": "أنهي العبارات صح؟",
-          "qEn": "Which of the following statements is correct?",
-          "cAr": [
-            "كل كلاس وارث مش بيكون عنده نسخته الخاصة من الدالة الافتراضية (virtual).",
-            "لو الكلاس الوارث مش عنده نسخته الخاصة من الدالة الافتراضية، بتُستخدم اللي في الكلاس الأساسي.",
-            "الدوال افتراضيًا بتكون virtual.",
-            "كل ما ذُكر."
-          ],
-          "cEn": [
-            "Each derived class does not have its own version of a virtual method",
-            "If a derived class does not have its own version of virtual method then one in base class is used",
-            "By default methods are virtual",
-            "All of the mentioned"
-          ],
-          "correct": 1,
-          "expAr": "لو الوارث معرّفش override، النسخة اللي في الأساسي هي اللي بتشتغل. والدوال في C# مش virtual افتراضيًا.",
-          "expEn": "Without an override the base version runs; C# methods are not virtual by default."
-        },
-        {
-          "no": "10", "type": "mcq", "marks": 2,
-          "qAr": "أنهي العبارات صح عن الكائنات في C#؟",
-          "qEn": "Which of the following statements about objects in C# is correct?",
-          "cAr": [
-            "كل حاجة بتستخدمها في C# كائن، بما فيها Windows Forms والكنترولز.",
-            "الكائنات عندها دوال وأحداث بتسمح لها تنفّذ أفعال.",
-            "كل الكائنات اللي بتتعمل من نفس الكلاس بتاخد نفس عدد البايتات في الذاكرة.",
-            "كل ما ذُكر."
-          ],
-          "cEn": [
-            "Everything you use in C# is an object, including Windows Forms and controls",
-            "Objects have methods and events that allow them to perform actions",
-            "All objects created from a class will occupy equal number of bytes in memory",
-            "All of the mentioned."
-          ],
-          "correct": 3,
-          "expAr": "التلاتة صح: كل حاجة كائن، والكائنات عندها دوال وأحداث، وكائنات نفس الكلاس بنفس الحجم في الذاكرة.",
-          "expEn": "All three hold: everything is an object, objects carry methods and events, and instances of one class occupy the same number of bytes."
-        },
-        {
-          "no": "2.a", "type": "essay",
-          "qAr": "إيه اللي هيطبعه الكود ده؟",
-          "qEn": "What will be the output of the following C# code?",
-          "image": "assets/papers/oop-2026-q2-a.jpg",
-          "aAr": "الناتج سطر واحد: 25 100000 12.34\n\nليه: i = 25 فهي أكبر من صفر فدالة int بترجع i نفسها = 25. و l = 100000 أكبر من صفر فدالة long بترجع l = 100000. و d = 12.34 أكبر من صفر فدالة double بترجع d = 12.34. الأرقام اللي فوق السطور في الصورة هي علامات بالقلم مش جزء من الورقة.",
-          "aEn": "One line: 25 100000 12.34\n\nWhy: i = 25 is greater than zero, so the int overload returns i itself (25); l = 100000 returns l (100000); d = 12.34 returns d (12.34). The pen marks on the scan are not part of the paper."
-        },
-        {
-          "no": "2.b", "type": "essay",
-          "qAr": "إيه اللي هيطبعه الكود ده؟",
-          "qEn": "What will be the output of the following C# code?",
-          "image": "assets/papers/oop-2026-q2-b.jpg",
-          "aAr": "سطرين:\n90 100 12\n12 14.78\n\nfun(b, c, 12) بتطبع k + \" \" + y + \" \" + n يعني 90 100 12، و fun1(12, 14.78f) بتطبع t + \" \" + z يعني 12 14.78.\n\nملاحظة على الورقة نفسها: الدالة fun بارامترها اسمه k لكن جواها return (x); و x مش معرّف في أي مكان، فالكود زي ما هو مطبوع مش هيترجم. الإجابة فوق هي الناتج المقصود لو الـ return بقت return (k);.",
-          "aEn": "Two lines:\n90 100 12\n12 14.78\n\nfun(b, c, 12) prints k + \" \" + y + \" \" + n, giving 90 100 12; fun1(12, 14.78f) prints t + \" \" + z, giving 12 14.78.\n\nNote on the paper itself: fun declares its first parameter as k but returns (x), and x is not declared anywhere, so the listing as printed would not compile. The output above is the intended one, with return (k);."
-        },
-        {
-          "no": "2.c", "type": "essay",
-          "qAr": "إيه اللي هيطبعه الكود ده؟",
-          "qEn": "What will be the output of the following C# code?",
-          "image": "assets/papers/oop-2026-q2-c.jpg",
-          "aAr": "الناتج: 2\n\nالكائن obj نوعه sample1، فـ obj.display() بتنادي النسخة اللي في sample1 اللي بتطبع j، و j = 2. النسخة اللي في sample بتطبع i ومش هي اللي بتتنادى.",
-          "aEn": "Output: 2\n\nobj is a sample1, so obj.display() runs the sample1 version, which prints j = 2. The sample version that prints i is not the one called."
-        },
-        {
-          "no": "2.d", "type": "essay",
-          "qAr": "إيه اللي هيطبعه الكود ده؟",
-          "qEn": "What will be the output of the following C# code?",
-          "image": "assets/papers/oop-2026-q2-d.jpg",
-          "aAr": "الكود مش بيطبع أي حاجة.\n\nadd() بتزوّد index واحد (بيقى 1) لكن مفيش أي Console.WriteLine في البرنامج، فالبرنامج بيخلص من غير أي ناتج على الشاشة.",
-          "aEn": "Nothing is printed.\n\nadd() increases index to 1, but there is no Console.WriteLine anywhere in the program, so it ends without output."
-        },
-        {
-          "no": "3", "type": "essay",
-          "qAr": "مثّل العلاقة دي بكود C#.",
-          "qEn": "Represent the following relationship using C# code.",
-          "image": "assets/papers/oop-2026-q3.jpg",
-          "aAr": "class Vehicle { }\nclass Bikes : Vehicle { }\nclass Scooter : Bikes { }\nclass Bicycle : Bikes { }\nclass Cars : Vehicle { }\nclass Car : Cars { }\nclass Van : Cars { }\nclass Buses : Vehicle { }\nclass Bus : Buses { }\nclass Trucks : Vehicle { }\nclass Truck : Trucks { }\n\nكل مستوى بيورث من اللي فوقه بـ :، والصور اللي تحت الأسماء في الرسم بتوضح أمثلة على كل نوع (سكوتر وعجلة تحت Bikes، عربية وفان تحت Cars، أتوبيس تحت Buses، شاحنة تحت Trucks).",
-          "aEn": "class Vehicle { }\nclass Bikes : Vehicle { }\nclass Scooter : Bikes { }\nclass Bicycle : Bikes { }\nclass Cars : Vehicle { }\nclass Car : Cars { }\nclass Van : Cars { }\nclass Buses : Vehicle { }\nclass Bus : Buses { }\nclass Trucks : Vehicle { }\nclass Truck : Trucks { }\n\nEach level inherits from the one above it with the colon. The pictures under the names show examples of each kind (scooter and bicycle under Bikes, car and van under Cars, bus under Buses, truck under Trucks)."
-        }
-      ]
+     "no": "1",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "عملية تعريف دالتين أو أكثر داخل نفس الكلاس بنفس الاسم لكن بقائمة بارامترات مختلفة اسمها إيه؟",
+     "qEn": "The process of defining two or more methods within the same class that have same name but different parameters list?",
+     "cAr": [
+      "التحميل الزائد للدوال (Method overloading)",
+      "التغليف (Encapsulation)",
+      "إعادة تعريف الدالة (Method overriding)",
+      "لا شيء مما ذُكر"
+     ],
+     "cEn": [
+      "Method overloading.",
+      "Encapsulation.",
+      "Method overriding.",
+      "None of the mentioned."
+     ],
+     "correct": 0,
+     "expAr": "نفس الاسم مع بارامترات مختلفة = Overloading. أما الـ Overriding فبيعرّف نفس التوقيع في كلاس وارث.",
+     "expEn": "Same name with a different parameter list is overloading; overriding redefines the same signature in a derived class."
     },
     {
-      "id": "oop-2025",
-      "year": 2025,
-      "titleAr": "امتحان البرمجة الكائنية — 2025",
-      "titleEn": "Object Oriented Programming — 2025 final",
-      "metaAr": "كلية الحاسبات والمعلومات — جامعة كفر الشيخ · كود المادة CS-241 · المستوى الثاني · نهائي 15/1/2025 · الزمن 180 دقيقة · الدرجة 60",
-      "metaEn": "Faculty of Computers and Information, Kafr El-Sheikh University · CS-241 · Level 2 · Final, 15/1/2025 · 180 minutes · 60 marks",
-      "noteAr": "الورقة 3 صفحات: سؤال 1 (30 درجة) فيه فراغات وأسئلة مقالية وكود ناقص وتصميم نظام بنكي، وسؤال 2 (30 درجة) فيه اختيار من متعدد وتصحيح كود وتحويل UML لكود وتصميم كلاس. الورقة مش بتطبع درجة لكل سؤال، فحطينا درجتين لكل سؤال اختيار من متعدد والباقي بدون درجات. الأكواد والرسم منقولة من الورقة بصورة، والإجابات من المادة نفسها مش من العلامات المكتوبة بالقلم.",
-      "noteEn": "The paper is 3 pages: Q1 (30 marks) has fill-in-the-blanks, essay questions, a code completion and a banking system design; Q2 (30 marks) has multiple choice, code fixing, a UML-to-code question and a class design. The paper prints no per-question marks, so the multiple-choice items carry two marks each and the rest carry none. The code and the UML are shown as printed; the answers come from the subject material, not from the handwritten marks.",
-      "questions": [
-        {
-          "no": "1.a.1", "type": "short",
-          "qAr": "املأ الفراغ: ......... دوال بترجع معلومات عن حالة الكائن.",
-          "qEn": "Fill the blank: ......... methods return information about the state of an object.",
-          "aAr": "دوال الوصول (Accessor / get) — زي getName() اللي بترجع قيمة خاصية من غير ما تغيّرها.",
-          "aEn": "Accessor (get) methods — such as getName(), which returns a field without changing it."
-        },
-        {
-          "no": "1.a.2", "type": "short",
-          "qAr": "املأ الفراغ: ......... دوال بتغيّر قيم بعض الخصائص.",
-          "qEn": "Fill the blank: ......... methods change the values of some fields.",
-          "aAr": "دوال التعديل (Mutator / set) — زي setName() اللي بتغيّر قيمة خاصية.",
-          "aEn": "Mutator (set) methods — such as setName(), which changes a field."
-        },
-        {
-          "no": "1.a.3", "type": "short",
-          "qAr": "املأ الفراغ: الدوال أو الخصائص اللي مش ممكن تتوصل مباشرة من بره الكائن بتتعرّف بـ .........",
-          "qEn": "Fill the blank: Methods or fields that CANNOT be accessed directly from outside an object are declared .........",
-          "aAr": "private.",
-          "aEn": "private."
-        },
-        {
-          "no": "1.a.4", "type": "short",
-          "qAr": "املأ الفراغ: الكائن بيتعمل بـ ......... statement.",
-          "qEn": "Fill the blank: An object is created by ......... statement.",
-          "aAr": "new — زي Student s = new Student(\"Ali\", \"123\");",
-          "aEn": "new — as in Student s = new Student(\"Ali\", \"123\");"
-        },
-        {
-          "no": "1.a.5", "type": "short",
-          "qAr": "املأ الفراغ: ......... بنفس اسم الكلاس ودائماً معرّف public.",
-          "qEn": "Fill the blank: ......... same name of class and always declared public.",
-          "aAr": "الـ Constructor (المُنشئ).",
-          "aEn": "The constructor."
-        },
-        {
-          "no": "1.b.1", "type": "essay",
-          "qAr": "إيه أنواع الـ constructors (مع أمثلة برمجية)؟",
-          "qEn": "What are the types of constructors (with programming examples)?",
-          "aAr": "1) الـ Default constructor: من غير بارامترات.\npublic Student() { name = \"\"; credits = 0; }\n\n2) الـ Parameterized constructor: بياخد بارامترات.\npublic Student(string n, int c) { name = n; credits = c; }\n\n3) الـ Copy constructor: بياخد كائن من نفس الكلاس وينسخ بياناته.\npublic Student(Student s) { name = s.name; credits = s.credits; }\n\n4) الـ Static constructor: بيشتغل مرة واحدة قبل أول استخدام للكلاس، ومن غير access modifier.\nstatic Student() { count = 0; }",
-          "aEn": "1) Default constructor: no parameters.\npublic Student() { name = \"\"; credits = 0; }\n\n2) Parameterized constructor: takes parameters.\npublic Student(string n, int c) { name = n; credits = c; }\n\n3) Copy constructor: takes an object of the same class and copies its data.\npublic Student(Student s) { name = s.name; credits = s.credits; }\n\n4) Static constructor: runs once before the class is used and takes no access modifier.\nstatic Student() { count = 0; }"
-        },
-        {
-          "no": "1.b.2", "type": "essay",
-          "qAr": "إيه الفرق بين abstract class و interface (مع أمثلة برمجية)؟",
-          "qEn": "What is the difference between abstract and interface (with programming examples)?",
-          "aAr": "abstract class: كلاس عادي فيه تنفيذ جاهز ودوال abstract من غير تنفيذ، والكلاس الوارث بيورث منه كلاس واحد بس (وراثة واحدة)، وممكن يكون فيه خصائص وحقول و constructors.\nabstract class Shape { protected int x; public abstract double Area(); public void Move() { x++; } }\nclass Circle : Shape { public double R; public override double Area() { return 3.14 * R * R; } }\n\ninterface: عقد فيه توقيعات بس، والكلاس بياخده بالـ implements (في C# بيورث منه أكتر من interface)، ومفيهوش حقول ولا تنفيذ.\ninterface IDrawable { void Draw(); }\nclass Circle : IDrawable { public void Draw() { /* ... */ } }",
-          "aEn": "An abstract class can hold ready-made code plus abstract members with no body, has fields and constructors, and a class inherits from one abstract class only.\nabstract class Shape { protected int x; public abstract double Area(); public void Move() { x++; } }\nclass Circle : Shape { public double R; public override double Area() { return 3.14 * R * R; } }\n\nAn interface is a contract of signatures only; a class can implement several interfaces and it carries no fields or implementation.\ninterface IDrawable { void Draw(); }\nclass Circle : IDrawable { public void Draw() { /* ... */ } }"
-        },
-        {
-          "no": "1.b.3", "type": "essay",
-          "qAr": "إيه أهمية معالجة الاستثناءات (مع أمثلة برمجية)؟",
-          "qEn": "What is the importance of exception handling (with programming examples)?",
-          "aAr": "معالجة الاستثناءات بتخلي البرنامج يتعامل مع الأخطاء وقت التشغيل من غير ما يقف فجأة، وبتفصل كود معالجة الخطأ عن الكود الأساسي، وبتخلي فيه رسالة مفهومة للمستخدم وتنظيف للموارد (finally).\ntry\n{\n    int x = int.Parse(Console.ReadLine());\n    Console.WriteLine(10 / x);\n}\ncatch (DivideByZeroException)\n{\n    Console.WriteLine(\"مش مسموح بالقسمة على صفر\");\n}\ncatch (FormatException)\n{\n    Console.WriteLine(\"المدخل مش رقم\");\n}\nfinally\n{\n    Console.WriteLine(\"خلصنا\");\n}",
-          "aEn": "Exception handling lets a program deal with run-time errors without crashing, keeps the error code apart from the main logic, gives the user a clear message and releases resources in finally.\ntry\n{\n    int x = int.Parse(Console.ReadLine());\n    Console.WriteLine(10 / x);\n}\ncatch (DivideByZeroException)\n{\n    Console.WriteLine(\"Cannot divide by zero\");\n}\ncatch (FormatException)\n{\n    Console.WriteLine(\"Input is not a number\");\n}\nfinally\n{\n    Console.WriteLine(\"Done\");\n}"
-        },
-        {
-          "no": "1.b.4", "type": "essay",
-          "qAr": "اذكر access modifiers في OOP (مع أمثلة برمجية)؟",
-          "qEn": "State the oop access modifiers (with programming examples)?",
-          "aAr": "public: متاح من أي مكان.\npublic int Id;\n\nprivate: جوه الكلاس بس (الافتراضي للأعضاء).\nprivate int credits;\n\nprotected: جوه الكلاس والكلاسات الوارثة.\nprotected string name;\n\ninternal: جوه نفس الـ assembly.\ninternal int count;\n\nprotected internal و private protected: تركيبات بين الاتنين.",
-          "aEn": "public: reachable from anywhere.\npublic int Id;\n\nprivate: inside the class only (the default for members).\nprivate int credits;\n\nprotected: inside the class and its derived classes.\nprotected string name;\n\ninternal: inside the same assembly.\ninternal int count;\n\nprotected internal and private protected combine the two."
-        },
-        {
-          "no": "1.c", "type": "essay",
-          "qAr": "الكلاس ده فيه تعليقات. اكتب تعريف الدوال في الأماكن الفاضلة (..........) بحيث كل دالة تعمل اللي التعليق اللي قبلها بيقوله (اكتب الكود بس).",
-          "qEn": "Consider the following class definition that has comments. Add method definitions in the blank areas denoted by .......... for each method as the comment that precedes it indicates (complete question - write only ......... required).",
-          "image": "assets/papers/oop-2025-q1-c.jpg",
-          "aAr": "public String getName() { return name; }\n\npublic void setName(String newName) { name = newName; }\n\npublic String getID() { return id; }\n\npublic void addCredits(int points) { credits = credits + points; }\n\npublic void checkGraduated()\n{\n    if (credits < 132) { Console.WriteLine(\"Not yet graduated\"); }\n    else { Console.WriteLine(\"Graduated\"); }\n}\n\npublic void print()\n{\n    Console.WriteLine(name + \" \" + id);\n}",
-          "aEn": "public String getName() { return name; }\n\npublic void setName(String newName) { name = newName; }\n\npublic String getID() { return id; }\n\npublic void addCredits(int points) { credits = credits + points; }\n\npublic void checkGraduated()\n{\n    if (credits < 132) { Console.WriteLine(\"Not yet graduated\"); }\n    else { Console.WriteLine(\"Graduated\"); }\n}\n\npublic void print()\n{\n    Console.WriteLine(name + \" \" + id);\n}"
-        },
-        {
-          "no": "1.d", "type": "essay",
-          "qAr": "صمّم نظام بنكي بسيط بـ OOP في C#: كلاس abstract اسمه Account فيه AccountNumber و AccountHolder و Balance ودوال abstract للـ Deposit و Withdraw، وكلاسين SavingsAccount و CheckingAccount (الأول بيحسب فايدة والتاني بيسمح بالسحب على المكشوف بحد)، و interface اسمه IDrawable فيه Draw() بيتنفذ في AccountStatement، وكلاس Bank فيه لستة حسابات بإضافة وحذف وعرض، و Withdraw ترمي استثناء لو المبلغ أكبر من الرصيد في SavingsAccount وتطبّق سياسة السحب على المكشوف في CheckingAccount، و Main فيه تجربة.",
-          "qEn": "Design a simple banking system in C#: an abstract class Account with AccountNumber, AccountHolder, Balance and abstract Deposit(decimal) and Withdraw(decimal); SavingsAccount (calculates interest) and CheckingAccount (allows overdraft up to a limit); an interface IDrawable with Draw() implemented by AccountStatement; a Bank class holding a list of accounts with add, remove and display; Withdraw throws when the amount exceeds the balance in SavingsAccount and applies the overdraft policy in CheckingAccount; a Main that demonstrates it.",
-          "aAr": "abstract class Account\n{\n    public int AccountNumber { get; set; }\n    public string AccountHolder { get; set; }\n    public decimal Balance { get; protected set; }\n    public abstract void Deposit(decimal amount);\n    public abstract void Withdraw(decimal amount);\n}\n\nclass SavingsAccount : Account\n{\n    public decimal Rate = 0.1m;\n    public override void Deposit(decimal amount) { Balance += amount; }\n    public override void Withdraw(decimal amount)\n    {\n        if (amount > Balance) throw new Exception(\"الرصيد مش كفاية\");\n        Balance -= amount;\n    }\n    public decimal Interest() { return Balance * Rate; }\n}\n\nclass CheckingAccount : Account\n{\n    public decimal Limit = 1000m;\n    public override void Deposit(decimal amount) { Balance += amount; }\n    public override void Withdraw(decimal amount)\n    {\n        if (Balance - amount < -Limit) throw new Exception(\"تعديت حد السحب على المكشوف\");\n        Balance -= amount;\n    }\n}\n\ninterface IDrawable { void Draw(); }\n\nclass AccountStatement : IDrawable\n{\n    private Account acc;\n    public AccountStatement(Account a) { acc = a; }\n    public void Draw()\n    {\n        Console.WriteLine(acc.AccountNumber + \" - \" + acc.AccountHolder + \" - \" + acc.Balance);\n    }\n}\n\nclass Bank\n{\n    private List<Account> accounts = new List<Account>();\n    public void Add(Account a) { accounts.Add(a); }\n    public void Remove(Account a) { accounts.Remove(a); }\n    public void DisplayAll() { foreach (Account a in accounts) Console.WriteLine(a.AccountHolder + \": \" + a.Balance); }\n}\n\nclass Program\n{\n    static void Main()\n    {\n        SavingsAccount s = new SavingsAccount { AccountNumber = 1, AccountHolder = \"Ali\" };\n        CheckingAccount c = new CheckingAccount { AccountNumber = 2, AccountHolder = \"Mona\" };\n        Bank b = new Bank();\n        b.Add(s); b.Add(c);\n        s.Deposit(500); s.Withdraw(200);\n        c.Deposit(100); c.Withdraw(900);\n        new AccountStatement(s).Draw();\n        b.DisplayAll();\n    }\n}",
-          "aEn": "abstract class Account\n{\n    public int AccountNumber { get; set; }\n    public string AccountHolder { get; set; }\n    public decimal Balance { get; protected set; }\n    public abstract void Deposit(decimal amount);\n    public abstract void Withdraw(decimal amount);\n}\n\nclass SavingsAccount : Account\n{\n    public decimal Rate = 0.1m;\n    public override void Deposit(decimal amount) { Balance += amount; }\n    public override void Withdraw(decimal amount)\n    {\n        if (amount > Balance) throw new Exception(\"Insufficient balance\");\n        Balance -= amount;\n    }\n    public decimal Interest() { return Balance * Rate; }\n}\n\nclass CheckingAccount : Account\n{\n    public decimal Limit = 1000m;\n    public override void Deposit(decimal amount) { Balance += amount; }\n    public override void Withdraw(decimal amount)\n    {\n        if (Balance - amount < -Limit) throw new Exception(\"Overdraft limit exceeded\");\n        Balance -= amount;\n    }\n}\n\ninterface IDrawable { void Draw(); }\n\nclass AccountStatement : IDrawable\n{\n    private Account acc;\n    public AccountStatement(Account a) { acc = a; }\n    public void Draw()\n    {\n        Console.WriteLine(acc.AccountNumber + \" - \" + acc.AccountHolder + \" - \" + acc.Balance);\n    }\n}\n\nclass Bank\n{\n    private List<Account> accounts = new List<Account>();\n    public void Add(Account a) { accounts.Add(a); }\n    public void Remove(Account a) { accounts.Remove(a); }\n    public void DisplayAll() { foreach (Account a in accounts) Console.WriteLine(a.AccountHolder + \": \" + a.Balance); }\n}\n\nclass Program\n{\n    static void Main()\n    {\n        SavingsAccount s = new SavingsAccount { AccountNumber = 1, AccountHolder = \"Ali\" };\n        CheckingAccount c = new CheckingAccount { AccountNumber = 2, AccountHolder = \"Mona\" };\n        Bank b = new Bank();\n        b.Add(s); b.Add(c);\n        s.Deposit(500); s.Withdraw(200);\n        c.Deposit(100); c.Withdraw(900);\n        new AccountStatement(s).Draw();\n        b.DisplayAll();\n    }\n}"
-        },
-        {
-          "no": "2.a.1", "type": "mcq", "marks": 2,
-          "qAr": "......... مش ممكن يتوصل ليه من بره الكلاس",
-          "qEn": "......... cannot accessed outside class",
-          "cAr": ["private", "public", "protected", "كل ما ذُكر"],
-          "cEn": ["private", "public", "protected", "all above"],
-          "correct": 0,
-          "expAr": "private مقفول على الكلاس نفسه.",
-          "expEn": "private is closed to the class itself."
-        },
-        {
-          "no": "2.a.2", "type": "mcq", "marks": 2,
-          "qAr": "......... ممكن يتوصل ليه جوه الكلاس والكلاس اللي بيورث منه",
-          "qEn": "......... can be accessed in the class and class inherit from it",
-          "cAr": ["private", "public", "protected", "كل ما ذُكر"],
-          "cEn": ["private", "public", "protected", "all above"],
-          "correct": 2,
-          "expAr": "protected متاح للكلاس والكلاسات الوارثة.",
-          "expEn": "protected is open to the class and to derived classes."
-        },
-        {
-          "no": "2.a.3", "type": "mcq", "marks": 2,
-          "qAr": "الدالة اللي بتتنادى أوتوماتيك كل مرة بيتعمل فيها كائن هي",
-          "qEn": "A method that is called automatically each time an object is created is a",
-          "cAr": ["constructor", "accessor function", "mutator method", "لا شيء مما ذُكر"],
-          "cEn": ["constructor", "accessor function", "mutator method", "None of the above"],
-          "correct": 0,
-          "expAr": "الـ constructor بيشتغل لحظة إنشاء الكائن.",
-          "expEn": "The constructor runs the moment the object is created."
-        },
-        {
-          "no": "2.a.4", "type": "mcq", "marks": 2,
-          "qAr": "أنهي واحدة مش من الدعائم الأساسية للبرمجة الكائنية؟",
-          "qEn": "Which of the following is not one of the major supports of object-oriented programming?",
-          "cAr": ["Encapsulation", "Data Hiding", "Inheritance", "Structured Programming"],
-          "cEn": ["Encapsulation", "Data Hiding", "Inheritance", "Structured Programming"],
-          "correct": 3,
-          "expAr": "البرمجة المهيكلة (Structured Programming) أسلوب تاني مش من دعائم OOP.",
-          "expEn": "Structured programming is a different style, not one of the OOP pillars."
-        },
-        {
-          "no": "2.a.5", "type": "mcq", "marks": 2,
-          "qAr": "......... إخفاء تفاصيل التنفيذ",
-          "qEn": "......... hiding implementation details",
-          "cAr": ["Encapsulation", "Data Hiding", "Inheritance", "Structured Programming"],
-          "cEn": ["Encapsulation", "Data Hiding", "Inheritance", "Structured Programming"],
-          "correct": 0,
-          "expAr": "التغليف (Encapsulation) هو اللي بيخفي تفاصيل التنفيذ ويسمح بالوصول من خلال دوال.",
-          "expEn": "Encapsulation is what hides implementation details and exposes access through methods."
-        },
-        {
-          "no": "2.a.6", "type": "mcq", "marks": 2,
-          "qAr": "......... هو نسخة من الكلاس",
-          "qEn": "......... is instance of class",
-          "cAr": ["Abstract", "new", "object", "كل ما ذُكر"],
-          "cEn": ["Abstract", "new", "object", "all above"],
-          "correct": 2,
-          "expAr": "الكائن (object) هو النسخة من الكلاس، و new هي الكلمة اللي بتعمله.",
-          "expEn": "The object is the instance of a class; new is the keyword that creates it."
-        },
-        {
-          "no": "2.b", "type": "essay",
-          "qAr": "الكود ده فيه أخطاء. إيه هي وإزاي تصلحها؟",
-          "qEn": "How would you fix them?",
-          "image": "assets/papers/oop-2025-q2-b.jpg",
-          "aAr": "الأخطاء:\n1) كلاس Employee مش معرّف كـ public، فمش بيتشاف من بره.\n2) getDeptment اسمه غلط إملائي (الصح getDepartment).\n3) كلاس Manager بيورث بـ implements وده مش C# — الصح :.\n4) name و id في Employee معرّفين private، فـ Manager مش شايفهم؛ لازم protected أو نستخدم خصائص.\n5) الدوال getName و getId و getDepartment بترجع void مع إنها بترجع قيم.\n6) في getDeptment الـ return مكتوب جوه الدالة بشكل غلط (return department; } }).\n\nالإصلاح:\npublic class Employee\n{\n    protected string name;\n    protected int id;\n    public Employee(string name, int id) { this.name = name; this.id = id; }\n    public string getName() { return name; }\n    public int getId() { return id; }\n}\n\npublic class Manager : Employee\n{\n    private string department;\n    public Manager(string name, int id, string department) : base(name, id)\n    { this.department = department; }\n    public string getDepartment() { return department; }\n}",
-          "aEn": "Problems:\n1) class Employee is not public, so it cannot be reached from outside.\n2) getDeptment is misspelled (should be getDepartment).\n3) Manager uses implements, which is not C# — it should be :.\n4) name and id are private in Employee, so Manager cannot see them; they need to be protected (or exposed as properties).\n5) getName, getId and getDepartment return void although they return values.\n6) getDepartment closes with a malformed brace (return department; } }).\n\nFixed:\npublic class Employee\n{\n    protected string name;\n    protected int id;\n    public Employee(string name, int id) { this.name = name; this.id = id; }\n    public string getName() { return name; }\n    public int getId() { return id; }\n}\n\npublic class Manager : Employee\n{\n    private string department;\n    public Manager(string name, int id, string department) : base(name, id)\n    { this.department = department; }\n    public string getDepartment() { return department; }\n}"
-        },
-        {
-          "no": "2.c", "type": "essay",
-          "qAr": "حوّل الـ UML ده لكود.",
-          "qEn": "Convert this UML to code.",
-          "image": "assets/papers/oop-2025-q2-c.jpg",
-          "aAr": "class Society\n{\n    public string name;\n    public void addMember(string name, string address) { }\n    public void addSeniorMember(string name, string address, int fee) { }\n    public int getFeeTotal() { return 0; }\n}\n\nclass Member\n{\n    public string name;\n    public string address;\n    public string getName() { return name; }\n    public string getAddress() { return address; }\n    public int getFee() { return 0; }\n}\n\nclass StandardMember : Member\n{\n    public int getFee() { return 0; }\n}\n\nclass SeniorMember : Member\n{\n    public int fee;\n    public int getFee() { return fee; }\n}\n\nالسهم من Society لـ Member معناه إن Society عندها أعضاء (association)، والوراثة من Member لـ StandardMember و SeniorMember بتتكتب بـ :.",
-          "aEn": "class Society\n{\n    public string name;\n    public void addMember(string name, string address) { }\n    public void addSeniorMember(string name, string address, int fee) { }\n    public int getFeeTotal() { return 0; }\n}\n\nclass Member\n{\n    public string name;\n    public string address;\n    public string getName() { return name; }\n    public string getAddress() { return address; }\n    public int getFee() { return 0; }\n}\n\nclass StandardMember : Member\n{\n    public int getFee() { return 0; }\n}\n\nclass SeniorMember : Member\n{\n    public int fee;\n    public int getFee() { return fee; }\n}\n\nThe arrow from Society to Member is an association (Society holds members), and the inheritance from Member to StandardMember and SeniorMember is written with :."
-        },
-        {
-          "no": "2.d", "type": "essay",
-          "qAr": "صمّم كلاس في C# يمثّل الوقت بالساعات والدقايق والثواني، وفيه دوال لجمع وقت وعرضه بشكل مقروء.",
-          "qEn": "Design a class in C# that represents time using hours, minutes, and seconds. Include methods to add time and display the time in a readable format.",
-          "aAr": "class Time\n{\n    private int hours, minutes, seconds;\n\n    public Time(int h, int m, int s) { hours = h; minutes = m; seconds = s; Normalize(); }\n\n    private void Normalize()\n    {\n        minutes += seconds / 60; seconds %= 60;\n        hours += minutes / 60; minutes %= 60;\n        hours %= 24;\n    }\n\n    public void Add(Time t)\n    {\n        hours += t.hours; minutes += t.minutes; seconds += t.seconds;\n        Normalize();\n    }\n\n    public string ToReadable()\n    {\n        return hours.ToString(\"00\") + \":\" + minutes.ToString(\"00\") + \":\" + seconds.ToString(\"00\");\n    }\n}\n\n// Time a = new Time(1, 50, 40);\n// a.Add(new Time(0, 20, 30));\n// Console.WriteLine(a.ToReadable());  // 02:11:10",
-          "aEn": "class Time\n{\n    private int hours, minutes, seconds;\n\n    public Time(int h, int m, int s) { hours = h; minutes = m; seconds = s; Normalize(); }\n\n    private void Normalize()\n    {\n        minutes += seconds / 60; seconds %= 60;\n        hours += minutes / 60; minutes %= 60;\n        hours %= 24;\n    }\n\n    public void Add(Time t)\n    {\n        hours += t.hours; minutes += t.minutes; seconds += t.seconds;\n        Normalize();\n    }\n\n    public string ToReadable()\n    {\n        return hours.ToString(\"00\") + \":\" + minutes.ToString(\"00\") + \":\" + seconds.ToString(\"00\");\n    }\n}\n\n// Time a = new Time(1, 50, 40);\n// a.Add(new Time(0, 20, 30));\n// Console.WriteLine(a.ToReadable());  // 02:11:10"
-        },
-        {
-          "no": "2.e", "type": "essay",
-          "qAr": "صلّح الكود ده.",
-          "qEn": "fix this code",
-          "image": "assets/papers/oop-2025-q2-e.jpg",
-          "aAr": "المشكلة: البارامترات ليها نفس أسماء الحقول، فـ x = x; بتسند البارامتر لنفسه والحقول مش بتتغيّر. الحل: استخدم this.\n\npublic class Test\n{\n    int x;\n    int y;\n    public Test(int x, int y)\n    {\n        this.x = x;\n        this.y = y;\n    }\n}",
-          "aEn": "The problem: the parameters share the fields' names, so x = x; assigns the parameter to itself and the fields never change. Use this.\n\npublic class Test\n{\n    int x;\n    int y;\n    public Test(int x, int y)\n    {\n        this.x = x;\n        this.y = y;\n    }\n}"
-        },
-        {
-          "no": "2.f", "type": "essay",
-          "qAr": "اكتب برنامج C# بيطلب من المستخدم رقمين ويعمل قسمة، مع معالجة القسمة على صفر: لو المستخدم حاول يقسم على صفر تظهر رسالة خطأ مناسبة وتسمح له يدخل الأرقام تاني.",
-          "qEn": "Create a C# program that prompts the user to enter two numbers and performs division. Implement exception handling to manage division by zero errors. If the user attempts to divide by zero, display an appropriate error message and allow them to re-enter the numbers.",
-          "aAr": "class Program\n{\n    static void Main()\n    {\n        while (true)\n        {\n            try\n            {\n                Console.Write(\"Enter first number: \");\n                int a = int.Parse(Console.ReadLine());\n                Console.Write(\"Enter second number: \");\n                int b = int.Parse(Console.ReadLine());\n                Console.WriteLine(\"Result = \" + (a / b));\n                break;\n            }\n            catch (DivideByZeroException)\n            {\n                Console.WriteLine(\"Cannot divide by zero, try again.\");\n            }\n            catch (FormatException)\n            {\n                Console.WriteLine(\"Please enter valid numbers.\");\n            }\n        }\n    }\n}",
-          "aEn": "class Program\n{\n    static void Main()\n    {\n        while (true)\n        {\n            try\n            {\n                Console.Write(\"Enter first number: \");\n                int a = int.Parse(Console.ReadLine());\n                Console.Write(\"Enter second number: \");\n                int b = int.Parse(Console.ReadLine());\n                Console.WriteLine(\"Result = \" + (a / b));\n                break;\n            }\n            catch (DivideByZeroException)\n            {\n                Console.WriteLine(\"Cannot divide by zero, try again.\");\n            }\n            catch (FormatException)\n            {\n                Console.WriteLine(\"Please enter valid numbers.\");\n            }\n        }\n    }\n}"
-        }
-      ]
+     "no": "2",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "إيه اللي هيطبعه الكود ده؟",
+     "qEn": "What will be the output of the following C# code?",
+     "cAr": [
+      "1000 / 0 / 100",
+      "0 / 0 / 100",
+      "خطأ وقت الترجمة",
+      "1000 / 98.125 / 100"
+     ],
+     "cEn": [
+      "1000 / 0 / 100",
+      "0 / 0 / 100",
+      "Compile time error",
+      "1000 / 98.125 / 100"
+     ],
+     "correct": 3,
+     "expAr": "vol(10) بتنادي نسخة int وبترجع 1000. vol(2.5f, 5) بتنادي نسخة float وبترجع 3.14 × 2.5 × 2.5 × 5 = 98.125. vol(5l, 4, 5) بتنادي نسخة long وبترجع 5 × 4 × 5 = 100. فالناتج 1000 / 98.125 / 100، وده الخيار d.",
+     "expEn": "vol(10) picks the int overload and returns 1000. vol(2.5f, 5) picks the float overload and returns 3.14 × 2.5 × 2.5 × 5 = 98.125. vol(5l, 4, 5) picks the long overload and returns 5 × 4 × 5 = 100. So the output is 1000 / 98.125 / 100, which is option d.",
+     "code": "class Program\n{\n    static void Main(string[] args)\n    {\n        Console.WriteLine( vol(10));\n        Console.WriteLine( vol(2.5f, 5));\n        Console.WriteLine( vol( 5l, 4, 5));\n        Console.ReadLine();\n    }\n    static int vol(int x)\n    {\n        return(x * x * x);\n    }\n    static float vol(float r,  int h)\n    {\n        return(3.14f * r * r * h);\n    }\n    static long vol(long l,  int b,  int h)\n    {\n        return(l * b * h);\n    }\n}"
+    },
+    {
+     "no": "3",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "عملية تعريف دالة بمصطلحاتها هي، يعني دالة بتنادي نفسها؟",
+     "qEn": "What is the process of defining a method in terms of itself, that is a method that calls itself?",
+     "cAr": [
+      "تعدد الأشكال (Polymorphism)",
+      "التجريد (Abstraction)",
+      "التغليف (Encapsulation)",
+      "الاستدعاء الذاتي (Recursion)"
+     ],
+     "cEn": [
+      "Polymorphism.",
+      "Abstraction",
+      "Encapsulation",
+      "Recursion"
+     ],
+     "correct": 3,
+     "expAr": "الدالة اللي بتنادي نفسها اسمها Recursion.",
+     "expEn": "A method that calls itself is recursion."
+    },
+    {
+     "no": "4",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "أنهي العبارات صح؟",
+     "qEn": "Which statements are correct?",
+     "cAr": [
+      "لو الكلاس الأساسي فيه دالة fun() والكلاس الوارث مفيهوش أي دالة بالاسم ده، فكائن الكلاس الوارث يقدر يوصل لـ fun().",
+      "الكلاس D يقدر يورث من الكلاس C اللي وارث من B اللي وارث من A.",
+      "لو الكلاس الأساسي والكلاس الوارث فيهم دالة بنفس الاسم، فدالة الكلاس الوارث هي اللي هتتنادى من كائن الكلاس الوارث.",
+      "كل ما ذُكر."
+     ],
+     "cEn": [
+      "If a base class consists of a member function fun() and a derived class do not have any function with this name. An object of derived class can access fun().",
+      "A class D can be derived from class C, which is derived from class B, which in turn is derived from class A.",
+      "If a base class and a derived class each include a member function with same name, the member function of the derived class will be called by object of derived class.",
+      "All of the mentioned."
+     ],
+     "correct": 3,
+     "expAr": "التلاتة صح: الوراثة المتعددة المستويات مسموحة، والدالة الموروثة متاحة لو مش متعرّفة في الوارث، ولو متعرّفة في الوارث هي اللي بتتغطي.",
+     "expEn": "All three hold: multi-level inheritance is allowed, an inherited function stays reachable unless the derived class declares its own, and a same-named derived function hides the base one."
+    },
+    {
+     "no": "5",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "أنهي كلمة محجوزة بتُستخدم للرجوع لعضو في الكلاس الأساسي من كلاس فرعي؟",
+     "qEn": "Which of these keywords is used to refer to member of base class from a sub class?",
+     "cAr": [
+      "upper",
+      "this",
+      "base",
+      "لا شيء مما ذُكر"
+     ],
+     "cEn": [
+      "upper",
+      "this",
+      "base",
+      "none of the mentioned"
+     ],
+     "correct": 2,
+     "expAr": "base بترجع لعضو الكلاس الأساسي، و this بترجع للكائن الحالي.",
+     "expEn": "base reaches the base class member; this is the current object."
+    },
+    {
+     "no": "6",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "أنهي معامل لازم يُستخدم عشان كلاس يورث من كلاس؟",
+     "qEn": "Which of these operators must be used to inherit a class?",
+     "cAr": [
+      ":",
+      "::",
+      "&",
+      "extends"
+     ],
+     "cEn": [
+      ":",
+      "::",
+      "&",
+      "extends"
+     ],
+     "correct": 0,
+     "expAr": "في C# الوراثة بتتكتب بالنقطتين: class Child : Parent.",
+     "expEn": "In C# inheritance is written with the colon: class Child : Parent."
+    },
+    {
+     "no": "7",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "قدرة الكائن في C# إنه ياخد أشكال مختلفة وبالتالي يظهر سلوك مختلف حسب السياق تُعرف باسم ______",
+     "qEn": "The capability of an object in C# to take a number of different forms and hence display behavior as according is known as ______",
+     "cAr": [
+      "التغليف (Encapsulation)",
+      "التجريد (Abstraction)",
+      "تعدد الأشكال (Polymorphism)",
+      "لا شيء مما ذُكر"
+     ],
+     "cEn": [
+      "Encapsulation",
+      "Abstraction",
+      "Polymorphism",
+      "None of the mentioned"
+     ],
+     "correct": 2,
+     "expAr": "الكائن اللي بياخد أكتر من شكل = Polymorphism (زي الـ overloading والـ overriding).",
+     "expEn": "One object taking several forms is polymorphism, through overloading and overriding."
+    },
+    {
+     "no": "8",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "أنهي كلمة محجوزة بتتغير بيها بيانات وسلوك الكلاس الأساسي عن طريق استبدال عضو من الكلاس الأساسي بعضو جديد في الكلاس الوارث؟",
+     "qEn": "Which of the following keyword is used to change data and behavior of a base class by replacing a member of the base class with a new derived member?",
+     "cAr": [
+      "Overloads",
+      "Overrides",
+      "new",
+      "base"
+     ],
+     "cEn": [
+      "Overloads",
+      "Overrides",
+      "new",
+      "base"
+     ],
+     "correct": 2,
+     "expAr": "new بتخفي العضو الموروث وتستبدله بعضو جديد في الكلاس الوارث.",
+     "expEn": "new hides the inherited member and replaces it with a new one in the derived class."
+    },
+    {
+     "no": "9",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "أنهي العبارات صح؟",
+     "qEn": "Which of the following statements is correct?",
+     "cAr": [
+      "كل كلاس وارث مش بيكون عنده نسخته الخاصة من الدالة الافتراضية (virtual).",
+      "لو الكلاس الوارث مش عنده نسخته الخاصة من الدالة الافتراضية، بتُستخدم اللي في الكلاس الأساسي.",
+      "الدوال افتراضيًا بتكون virtual.",
+      "كل ما ذُكر."
+     ],
+     "cEn": [
+      "Each derived class does not have its own version of a virtual method",
+      "If a derived class does not have its own version of virtual method then one in base class is used",
+      "By default methods are virtual",
+      "All of the mentioned"
+     ],
+     "correct": 1,
+     "expAr": "لو الوارث معرّفش override، النسخة اللي في الأساسي هي اللي بتشتغل. والدوال في C# مش virtual افتراضيًا.",
+     "expEn": "Without an override the base version runs; C# methods are not virtual by default."
+    },
+    {
+     "no": "10",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "أنهي العبارات صح عن الكائنات في C#؟",
+     "qEn": "Which of the following statements about objects in C# is correct?",
+     "cAr": [
+      "كل حاجة بتستخدمها في C# كائن، بما فيها Windows Forms والكنترولز.",
+      "الكائنات عندها دوال وأحداث بتسمح لها تنفّذ أفعال.",
+      "كل الكائنات اللي بتتعمل من نفس الكلاس بتاخد نفس عدد البايتات في الذاكرة.",
+      "كل ما ذُكر."
+     ],
+     "cEn": [
+      "Everything you use in C# is an object, including Windows Forms and controls",
+      "Objects have methods and events that allow them to perform actions",
+      "All objects created from a class will occupy equal number of bytes in memory",
+      "All of the mentioned."
+     ],
+     "correct": 3,
+     "expAr": "التلاتة صح: كل حاجة كائن، والكائنات عندها دوال وأحداث، وكائنات نفس الكلاس بنفس الحجم في الذاكرة.",
+     "expEn": "All three hold: everything is an object, objects carry methods and events, and instances of one class occupy the same number of bytes."
+    },
+    {
+     "no": "2.a",
+     "type": "essay",
+     "qAr": "إيه اللي هيطبعه الكود ده؟",
+     "qEn": "What will be the output of the following C# code?",
+     "aAr": "الناتج سطر واحد: 25 100000 12.34\n\nليه: i قيمته -25 سالب، فدالة fun(int) بترجع i * -1 = 25. و l قيمته -100000 سالب، فدالة fun(long) بترجع l * -1 = 100000. و d قيمته -12.34 سالب، فدالة fun(double) بترجع d * -1 = 12.34. الكمبيوتر بيختار النسخة اللي نوع بارامترها مطابق لنوع المتغير اللي بنمرّره (int لـ int، long لـ long، double لـ double) من غير أي تحويل، فكل نداء بيروح للنسخة الصح. وبعدين Console.WriteLine بيكتب j ثم m ثم e بينهم مسافة، والنتيجة 25 ثم 100000 ثم 12.34.",
+     "aEn": "One line: 25 100000 12.34\n\nWhy: i is -25, so the int overload returns i * -1 = 25. l is -100000, so the long overload returns l * -1 = 100000. d is -12.34, so the double overload returns d * -1 = 12.34. The compiler picks the overload whose parameter type matches the argument exactly (int to int, long to long, double to double) with no conversion, so each call lands on the right version. Console.WriteLine then prints j, m and e separated by a space: 25, 100000 and 12.34.",
+     "code": "class maths\n{\n    public int fun(int i)\n    {\n        return(i > 0 ? i : i * -1);\n    }\n    public long fun(long l)\n    {\n        return(l > 0 ? l : l * -1);\n    }\n    public double fun( double dd)\n    {\n        return(dd > 0 ? dd : dd * -1);\n    }\n}\nclass Program\n{\n    static void Main(string[] args)\n    {\n        maths obj = new maths();\n        int i = -25;\n        int j ;\n        long l = -100000 ;\n        long m;\n        double d = -12.34;\n        double e;\n        j = obj.fun(i);\n        m = obj.fun(l);\n        e = obj.fun(d);\n        Console.WriteLine(j + \" \" + m + \" \" + e);\n        Console.ReadLine();\n    }\n}"
+    },
+    {
+     "no": "2.b",
+     "type": "essay",
+     "qAr": "إيه اللي هيطبعه الكود ده؟",
+     "qEn": "What will be the output of the following C# code?",
+     "aAr": "الكود زي ما هو مطبوع مش هيترجم، وفيه خطأين:\n1) الدالة fun بارامتراتها (k, y, n) لكن جواها return (x); و x مش معرّف في أي مكان في البرنامج.\n2) المتغير i معرّف مرتين: float i; وبعديها int i = obj.fun(b, c, 12);\n\nلو اتصلّحوا (return (k); وشيلنا التعريف التاني لـ i) الناتج سطرين:\n90 100 12\n12 14.78\n\nfun(b, c, 12) بتطبع k + \" \" + y + \" \" + n يعني 90 100 12، وبترجع 90 اللي بيتخزن في i ومش بيتطبع. و fun1(12, 14.78f) بتطبع t + \" \" + z يعني 12 14.78، وبترجع 12 اللي بيتخزن في j ومش بيتطبع. مفيش أي طباعة لـ i أو j بعد كده، فالناتج هو السطرين دول بس.",
+     "aEn": "The listing as printed would not compile, for two reasons:\n1) fun declares its parameters as (k, y, n) but its body returns (x), and x is not declared anywhere in the program.\n2) i is declared twice: float i; and then int i = obj.fun(b, c, 12);\n\nWith those fixed (return (k); and one declaration of i) the output is two lines:\n90 100 12\n12 14.78\n\nfun(b, c, 12) prints k + \" \" + y + \" \" + n, giving 90 100 12, and returns 90, which is stored in i and never printed. fun1(12, 14.78f) prints t + \" \" + z, giving 12 14.78, and returns 12, stored in j and never printed. Nothing prints i or j afterwards, so the two lines above are the whole output.",
+     "code": "class maths\n{\n    public int fun(int k, int y, int n)\n    {\n        Console.WriteLine(k + \" \" + y + \" \" + n);\n        return (x);\n    }\n    public int fun1(int t, float z)\n    {\n        Console.WriteLine(t + \" \" + z);\n        return t;\n    }\n}\nclass Program\n{\n    static void Main(string[] args)\n    {\n        maths obj = new maths();\n        int b = 90;\n        int c = 100;\n        int d ;\n        float i;\n        int i = obj.fun(b, c, 12);\n        int j = (obj.fun1(12, 14.78f));\n        Console.ReadLine();\n    }\n}"
+    },
+    {
+     "no": "2.c",
+     "type": "essay",
+     "qAr": "إيه اللي هيطبعه الكود ده؟",
+     "qEn": "What will be the output of the following C# code?",
+     "aAr": "الناتج: 2\n\nobj نوعه sample1، فـ obj.display() بتنادي النسخة اللي في sample1 اللي بتطبع j، و j = 2. النسخة اللي في sample بتطبع i بتتخبّى لأن sample1 عرّفت دالة بنفس الاسم، فمش هي اللي بتتنادى. و i = 1 متخزن في الكائن بس مفيش حاجة طبعتعه، فالسطر اللي بيظهر على الشاشة هو 2.",
+     "aEn": "Output: 2\n\nobj is a sample1, so obj.display() runs the sample1 version, which prints j = 2. The sample version that prints i is hidden because sample1 declares a method with the same name, so it is never called. i = 1 is stored in the object but nothing prints it, so the only line on the screen is 2.",
+     "code": "class sample\n{\n    public int i;\n    void display()\n    {\n        Console.WriteLine(i);\n    }\n}\nclass sample1 : sample\n{\n    public int j;\n    public void display()\n    {\n        Console.WriteLine(j);\n    }\n}\nclass Program\n{\n    static void Main(string[] args)\n    {\n        sample1 obj = new sample1();\n        obj.i = 1;\n        obj.j = 2;\n        obj.display();\n        Console.ReadLine();\n    }\n}"
+    },
+    {
+     "no": "2.d",
+     "type": "essay",
+     "qAr": "إيه اللي هيطبعه الكود ده؟",
+     "qEn": "What will be the output of the following C# code?",
+     "aAr": "الكود مش بيطبع أي حاجة.\n\nsample1 وارث من sample، فلما بنعمل new sample1() الـ constructor بتاع sample بيشتغل الأول ويحط index = 0. وبعدين z.add() بتزوّد index واحد فيبقى 1. لكن مفيش Console.WriteLine في البرنامج كله، فالبرنامج بيترجم ويشتغل ويخلص من غير أي ناتج على الشاشة، والقيمة 1 بتفضل جوه الكائن بس.",
+     "aEn": "Nothing is printed.\n\nsample1 inherits from sample, so new sample1() runs the sample constructor first and sets index = 0. Then z.add() increases index by one, so it becomes 1. But there is no Console.WriteLine anywhere in the program, so it compiles, runs and ends without any output; the value 1 stays inside the object and is never shown.",
+     "code": "class sample\n{\n    protected int index;\n    public sample()\n    {\n        index = 0;\n    }\n}\nclass sample1 : sample\n{\n    public void add()\n    {\n        index += 1;\n    }\n}\nclass Program\n{\n    static void Main(string[] args)\n    {\n        sample1 z = new sample1();\n        z.add();\n    }\n}"
+    },
+    {
+     "no": "3",
+     "type": "essay",
+     "qAr": "مثّل العلاقة دي بكود C#.",
+     "qEn": "Represent the following relationship using C# code.",
+     "aAr": "class Vehicle\n{\n}\n\nclass Bikes : Vehicle\n{\n}\n\nclass Scooter : Bikes\n{\n}\n\nclass Bicycle : Bikes\n{\n}\n\nclass Cars : Vehicle\n{\n}\n\nclass Car : Cars\n{\n}\n\nclass Van : Cars\n{\n}\n\nclass Buses : Vehicle\n{\n}\n\nclass Bus : Buses\n{\n}\n\nclass Trucks : Vehicle\n{\n}\n\nclass Truck : Trucks\n{\n}\n\nclass Program\n{\n    static void Main(string[] args)\n    {\n        Vehicle a = new Scooter();\n        Vehicle b = new Bus();\n        Console.WriteLine(a.GetType().Name);\n        Console.WriteLine(b.GetType().Name);\n    }\n}\n\nالناتج:\nScooter\nBus\n\nالرسم شجرة وراثة: Vehicle فوق الكل، وتحته أربع كلاسات Bikes و Cars و Buses و Trucks كلهم وارثين منه، وتحت Bikes نوعين Scooter و Bicycle، وتحت Cars نوعين Car و Van، وتحت Buses نوع واحد Bus، وتحت Trucks نوع واحد Truck. في C# الوراثة بتتكتب بنقطتين : بعد اسم الكلاس الوارث، فالكلاس الوارث بيبقى عنده كل حاجة في اللي فوقه ويزود عليها.\n\nالرسم مفيهوش أي خصائص ولا دوال، فالأكلاس فاضية والوراثة نفسها هي المطلوبة. البرنامج اللي تحت بيورّي إن العلاقة شغالة: Scooter و Bus الاتنين يقدروا يتحطوا في متغير من نوع Vehicle، و GetType().Name بيرجع اسم الكلاس الحقيقي، فبيطبع Scooter و Bus.",
+     "aEn": "class Vehicle\n{\n}\n\nclass Bikes : Vehicle\n{\n}\n\nclass Scooter : Bikes\n{\n}\n\nclass Bicycle : Bikes\n{\n}\n\nclass Cars : Vehicle\n{\n}\n\nclass Car : Cars\n{\n}\n\nclass Van : Cars\n{\n}\n\nclass Buses : Vehicle\n{\n}\n\nclass Bus : Buses\n{\n}\n\nclass Trucks : Vehicle\n{\n}\n\nclass Truck : Trucks\n{\n}\n\nclass Program\n{\n    static void Main(string[] args)\n    {\n        Vehicle a = new Scooter();\n        Vehicle b = new Bus();\n        Console.WriteLine(a.GetType().Name);\n        Console.WriteLine(b.GetType().Name);\n    }\n}\n\nOutput:\nScooter\nBus\n\nThe drawing is an inheritance tree: Vehicle is at the top, the four classes Bikes, Cars, Buses and Trucks inherit from it, Bikes has two kinds under it (Scooter and Bicycle), Cars has two (Car and Van), Buses has one (Bus) and Trucks has one (Truck). In C# inheritance is written with a colon after the derived class name, and the derived class gets everything its parent has plus its own members.\n\nThe drawing carries no fields or methods, so the classes are empty and the relationship itself is what the question asks for. The program shows it works: a Scooter and a Bus both fit in a Vehicle variable, and GetType().Name returns the real class, printing Scooter and Bus.",
+     "image": "assets/papers/oop-2026-q3.svg"
     }
-  ]
+   ]
+  },
+  {
+   "id": "oop-2025",
+   "year": 2025,
+   "titleAr": "امتحان البرمجة الكائنية — 2025",
+   "titleEn": "Object Oriented Programming — 2025 final",
+   "metaAr": "كلية الحاسبات والمعلومات — جامعة كفر الشيخ · كود المادة CS-241 · المستوى الثاني · نهائي 15/1/2025 · الزمن 180 دقيقة · الدرجة 60",
+   "metaEn": "Faculty of Computers and Information, Kafr El-Sheikh University · CS-241 · Level 2 · Final, 15/1/2025 · 180 minutes · 60 marks",
+   "noteAr": "الورقة 3 صفحات: سؤال 1 (30 درجة) فيه فراغات وأسئلة مقالية وكود ناقص وتصميم نظام بنكي، وسؤال 2 (30 درجة) فيه اختيار من متعدد وتصحيح كود وتحويل UML لكود وتصميم كلاس. الورقة مش بتطبع درجة لكل سؤال، فحطينا درجتين لكل سؤال اختيار من متعدد والباقي بدون درجات. الأكواد منقولة نصًا ومكتوبة بصندوق كود، ورسم الـ UML (Society و Member) مرسوم من جديد بنفس محتواه. الإجابات من المادة نفسها مش من العلامات المكتوبة بالقلم.",
+   "noteEn": "The paper is 3 pages: Q1 (30 marks) has fill-in-the-blanks, essay questions, a code completion and a banking system design; Q2 (30 marks) has multiple choice, code fixing, a UML-to-code question and a class design. The paper prints no per-question marks, so the multiple-choice items carry two marks each and the rest carry none. The code is transcribed word for word into code blocks, and the Society/Member UML is redrawn with the same content. The answers come from the subject material, not from the handwritten marks.",
+   "questions": [
+    {
+     "no": "1.a.1",
+     "type": "short",
+     "qAr": "املأ الفراغ: ......... دوال بترجع معلومات عن حالة الكائن.",
+     "qEn": "Fill the blank: ......... methods return information about the state of an object.",
+     "aAr": "دوال الوصول (Accessor / get) — زي getName() اللي بترجع قيمة خاصية من غير ما تغيّرها.",
+     "aEn": "Accessor (get) methods — such as getName(), which returns a field without changing it."
+    },
+    {
+     "no": "1.a.2",
+     "type": "short",
+     "qAr": "املأ الفراغ: ......... دوال بتغيّر قيم بعض الخصائص.",
+     "qEn": "Fill the blank: ......... methods change the values of some fields.",
+     "aAr": "دوال التعديل (Mutator / set) — زي setName() اللي بتغيّر قيمة خاصية.",
+     "aEn": "Mutator (set) methods — such as setName(), which changes a field."
+    },
+    {
+     "no": "1.a.3",
+     "type": "short",
+     "qAr": "املأ الفراغ: الدوال أو الخصائص اللي مش ممكن تتوصل مباشرة من بره الكائن بتتعرّف بـ .........",
+     "qEn": "Fill the blank: Methods or fields that CANNOT be accessed directly from outside an object are declared .........",
+     "aAr": "private.",
+     "aEn": "private."
+    },
+    {
+     "no": "1.a.4",
+     "type": "short",
+     "qAr": "املأ الفراغ: الكائن بيتعمل بـ ......... statement.",
+     "qEn": "Fill the blank: An object is created by ......... statement.",
+     "aAr": "new — زي Student s = new Student(\"Ali\", \"123\");",
+     "aEn": "new — as in Student s = new Student(\"Ali\", \"123\");"
+    },
+    {
+     "no": "1.a.5",
+     "type": "short",
+     "qAr": "املأ الفراغ: ......... بنفس اسم الكلاس ودائماً معرّف public.",
+     "qEn": "Fill the blank: ......... same name of class and always declared public.",
+     "aAr": "الـ Constructor (المُنشئ).",
+     "aEn": "The constructor."
+    },
+    {
+     "no": "1.b.1",
+     "type": "essay",
+     "qAr": "إيه أنواع الـ constructors (مع أمثلة برمجية)؟",
+     "qEn": "What are the types of constructors (with programming examples)?",
+     "aAr": "الـ constructors أربع أنواع:\n\n1) الـ Default constructor: من غير بارامترات، ولو مكتبتش أي constructor في الكلاس C# بتعمل واحد فاضي زيه.\npublic Student() { name = \"\"; credits = 0; }\n\n2) الـ Parameterized constructor: بياخد بارامترات وبيستخدم عشان نعمل الكائن بقيم من الأول.\npublic Student(string n, int c) { name = n; credits = c; }\n\n3) الـ Copy constructor: بياخد كائن من نفس الكلاس وينسخ بياناته في الكائن الجديد.\npublic Student(Student s) { name = s.name; credits = s.credits; }\n\n4) الـ Static constructor: بيشتغل مرة واحدة بس قبل أول استخدام للكلاس، ومن غير access modifier ومن غير بارامترات.\nstatic Student() { count = 0; }",
+     "aEn": "There are four kinds of constructors:\n\n1) Default constructor: no parameters; if a class declares no constructor at all, C# supplies an empty one like this.\npublic Student() { name = \"\"; credits = 0; }\n\n2) Parameterized constructor: takes parameters so the object is created with its values already set.\npublic Student(string n, int c) { name = n; credits = c; }\n\n3) Copy constructor: takes an object of the same class and copies its data into the new object.\npublic Student(Student s) { name = s.name; credits = s.credits; }\n\n4) Static constructor: runs once, before the class is used the first time, with no access modifier and no parameters.\nstatic Student() { count = 0; }"
+    },
+    {
+     "no": "1.b.2",
+     "type": "essay",
+     "qAr": "إيه الفرق بين abstract class و interface (مع أمثلة برمجية)؟",
+     "qEn": "What is the difference between abstract and interface (with programming examples)?",
+     "aAr": "abstract class: كلاس عادي فيه تنفيذ جاهز ودوال abstract من غير تنفيذ، وفيه حقول و constructors، والكلاس الوارث بيورث منه كلاس واحد بس (وراثة واحدة).\nabstract class Shape\n{\n    protected int x;\n    public abstract double Area();\n    public void Move() { x = x + 1; }\n}\nclass Circle : Shape\n{\n    public double R;\n    public override double Area() { return 3.14 * R * R; }\n}\n\ninterface: عقد فيه توقيعات الدوال بس من غير أي تنفيذ، والكلاس بياخده بنفس نقطتين الوراثة في C#، وممكن الكلاس الواحد ياخد أكتر من interface، ومفيهوش حقول.\ninterface IDrawable\n{\n    void Draw();\n}\nclass Square : IDrawable\n{\n    public void Draw() { Console.WriteLine(\"square\"); }\n}\n\nالفرق في سطر: الـ abstract class بيقول «ده الأساس وشوية كود جاهز وريثه لازم يكمّل»، والـ interface بيقول «أي كلاس ياخدني لازم يعمل الدوال دي»، والاتنين مش بيتعمل منهم كائن.",
+     "aEn": "abstract class: a normal class with ready-made code plus abstract members with no body, fields and constructors; a class inherits from one abstract class only.\nabstract class Shape\n{\n    protected int x;\n    public abstract double Area();\n    public void Move() { x = x + 1; }\n}\nclass Circle : Shape\n{\n    public double R;\n    public override double Area() { return 3.14 * R * R; }\n}\n\ninterface: a contract of method signatures only, with no implementation; a class takes it with the same colon as inheritance, a class can take several interfaces, and it holds no fields.\ninterface IDrawable\n{\n    void Draw();\n}\nclass Square : IDrawable\n{\n    public void Draw() { Console.WriteLine(\"square\"); }\n}\n\nIn one line: an abstract class says \"this is the base, here is shared code, finish the rest\", an interface says \"any class that takes me must implement these methods\", and neither can be instantiated."
+    },
+    {
+     "no": "1.b.3",
+     "type": "essay",
+     "qAr": "إيه أهمية معالجة الاستثناءات (مع أمثلة برمجية)؟",
+     "qEn": "What is the importance of exception handling (with programming examples)?",
+     "aAr": "معالجة الاستثناءات مهمة لأنها:\n1) بتمنع البرنامج إنه يقف فجأة لما يحصل خطأ وقت التشغيل.\n2) بتفصل كود معالجة الخطأ عن الكود الأساسي، فالقراءة تبقى أسهل.\n3) بتطلع رسالة مفهومة للمستخدم بدل ما البرنامج يقع.\n4) الـ finally بتنضّف الموارد (ملفات واتصالات) سواء حصل خطأ أو لأ.\n\ntry\n{\n    int x = int.Parse(Console.ReadLine());\n    Console.WriteLine(10 / x);\n}\ncatch (DivideByZeroException)\n{\n    Console.WriteLine(\"Cannot divide by zero\");\n}\ncatch (FormatException)\n{\n    Console.WriteLine(\"Input is not a number\");\n}\nfinally\n{\n    Console.WriteLine(\"Done\");\n}",
+     "aEn": "Exception handling matters because it:\n1) stops the program from crashing on a run-time error;\n2) keeps the error-handling code apart from the main logic, which keeps it readable;\n3) shows the user a clear message instead of a crash;\n4) releases resources in finally whether an error happened or not.\n\ntry\n{\n    int x = int.Parse(Console.ReadLine());\n    Console.WriteLine(10 / x);\n}\ncatch (DivideByZeroException)\n{\n    Console.WriteLine(\"Cannot divide by zero\");\n}\ncatch (FormatException)\n{\n    Console.WriteLine(\"Input is not a number\");\n}\nfinally\n{\n    Console.WriteLine(\"Done\");\n}"
+    },
+    {
+     "no": "1.b.4",
+     "type": "essay",
+     "qAr": "اذكر access modifiers في OOP (مع أمثلة برمجية)؟",
+     "qEn": "State the oop access modifiers (with programming examples)?",
+     "aAr": "public: متاح من أي مكان.\npublic int Id;\n\nprivate: جوه الكلاس بس، وهو الافتراضي لأعضاء الكلاس.\nprivate int credits;\n\nprotected: جوه الكلاس والكلاسات الوارثة.\nprotected string name;\n\ninternal: جوه نفس الـ assembly بس.\ninternal int count;\n\nprotected internal: من نفس الـ assembly أو من كلاس وارث.\nprivate protected: من كلاس وارث في نفس الـ assembly بس.\n\nمثال بيوضح الفرق:\nclass Employee\n{\n    public int Id;\n    protected string name;\n    private int salary;\n}\nclass Manager : Employee\n{\n    public void Show()\n    {\n        Console.WriteLine(Id);\n        Console.WriteLine(name);\n        Console.WriteLine(salary);\n    }\n}\nالسطر الأخير مش هيترجم لأن salary private، وده اللي بيخلي private يمنع الوصول من الكلاس الوارث.",
+     "aEn": "public: reachable from anywhere.\npublic int Id;\n\nprivate: inside the class only, and the default for class members.\nprivate int credits;\n\nprotected: inside the class and its derived classes.\nprotected string name;\n\ninternal: inside the same assembly only.\ninternal int count;\n\nprotected internal: same assembly or a derived class.\nprivate protected: a derived class inside the same assembly only.\n\nAn example that shows the difference:\nclass Employee\n{\n    public int Id;\n    protected string name;\n    private int salary;\n}\nclass Manager : Employee\n{\n    public void Show()\n    {\n        Console.WriteLine(Id);\n        Console.WriteLine(name);\n        Console.WriteLine(salary);\n    }\n}\nThe last line does not compile because salary is private, which is exactly what private blocks."
+    },
+    {
+     "no": "1.c",
+     "type": "essay",
+     "qAr": "الكلاس ده فيه تعليقات. اكتب تعريف الدوال في الأماكن الفاضلة (..........) بحيث كل دالة تعمل اللي التعليق اللي قبلها بيقوله (اكتب الكود بس).",
+     "qEn": "Consider the following class definition that has comments. Add method definitions in the blank areas denoted by .......... for each method as the comment that precedes it indicates (complete question - write only ......... required).",
+     "aAr": "public class Student {\nprivate String name;\nprivate String id;\nprivate int credits;\npublic Student (String fullName, String studentID) {\nname = fullName ;\nid = studentID ;\ncredits = 0 ;\n}\npublic String getFullName () { return name; }\npublic void setName (String newName) { name = newName; }\npublic String getID () { return id; }\npublic void addCredits (int points) { credits = credits + points; }\npublic void checkGraduated () {\nif (credits < 132) { Console.WriteLine(\"Not yet grdauated\"); }\nelse { Console.WriteLine(\"Graduated\"); }\n}\npublic void print () {\nConsole.WriteLine(name + \" \" + id);\n}\n}\n\nترتيب الفراغات زي التعليقات اللي قبلها: الأول getFullName (بترجع name)، والتاني setName (بتغيّر name)، والتالت getID (بترجع id)، والرابع addCredits (بتزوّد credits)، والخامس checkGraduated (بتقارن credits بـ 132)، والسادس print (بتطبع name و id).\n\nملاحظة على الورقة: بعد credits = 0 ; فيه قوس مفتوح { في مكان قوس قفل الـ constructor، والكود فوق بيقفل الـ constructor هناك. والباقي منقول زي ما هو مطبوع، بما فيه كلمة \"Not yet grdauated\" المطبوعة غلط في الورقة.",
+     "aEn": "public class Student {\nprivate String name;\nprivate String id;\nprivate int credits;\npublic Student (String fullName, String studentID) {\nname = fullName ;\nid = studentID ;\ncredits = 0 ;\n}\npublic String getFullName () { return name; }\npublic void setName (String newName) { name = newName; }\npublic String getID () { return id; }\npublic void addCredits (int points) { credits = credits + points; }\npublic void checkGraduated () {\nif (credits < 132) { Console.WriteLine(\"Not yet grdauated\"); }\nelse { Console.WriteLine(\"Graduated\"); }\n}\npublic void print () {\nConsole.WriteLine(name + \" \" + id);\n}\n}\n\nThe blanks in the order of the comments: getFullName (returns name), setName (changes name), getID (returns id), addCredits (adds to credits), checkGraduated (compares credits with 132) and print (prints name and id).\n\nNote on the paper: after credits = 0 ; there is an opening brace where the constructor's closing brace belongs, and the code above closes the constructor there. Everything else is transcribed as printed, including the misspelled \"Not yet grdauated\".",
+     "code": "public class Student {\nprivate String name;\nprivate String id;\nprivate int credits;\npublic Student (String fullName, String studentID) {\nname = fullName ;\nid = studentID ;\ncredits = 0 ;\n{\n// Return the full name of this student .\n.........\n// Set a new name for this student .\n.........\n// Return the student ID of this student .\n.........\n// Add some credit points to the student's accumulated credits .\n.........\n// Check the number of credit points this student has accumulated .\n// If it is less than 132, then print \"Not yet grdauated\", otherwise print \"Graduated\"\n.........\n// Print the student's name and ID number to the output terminal .\n.........\n}"
+    },
+    {
+     "no": "1.d",
+     "type": "essay",
+     "qAr": "صمّم نظام بنكي بسيط بـ OOP في C#: كلاس abstract اسمه Account فيه AccountNumber و AccountHolder و Balance ودوال abstract للـ Deposit و Withdraw، وكلاسين SavingsAccount و CheckingAccount (الأول بيحسب فايدة والتاني بيسمح بالسحب على المكشوف بحد)، و interface اسمه IDrawable فيه Draw() بيتنفذ في AccountStatement، وكلاس Bank فيه لستة حسابات بإضافة وحذف وعرض، و Withdraw ترمي استثناء لو المبلغ أكبر من الرصيد في SavingsAccount وتطبّق سياسة السحب على المكشوف في CheckingAccount، و Main فيه تجربة.",
+     "qEn": "Design a simple banking system in C#: an abstract class Account with AccountNumber, AccountHolder, Balance and abstract Deposit(decimal) and Withdraw(decimal); SavingsAccount (calculates interest) and CheckingAccount (allows overdraft up to a limit); an interface IDrawable with Draw() implemented by AccountStatement; a Bank class holding a list of accounts with add, remove and display; Withdraw throws when the amount exceeds the balance in SavingsAccount and applies the overdraft policy in CheckingAccount; a Main that demonstrates it.",
+     "aAr": "using System;\nusing System.Collections.Generic;\n\nabstract class Account\n{\n    public int AccountNumber { get; set; }\n    public string AccountHolder { get; set; }\n    public decimal Balance { get; protected set; }\n    public abstract void Deposit(decimal amount);\n    public abstract void Withdraw(decimal amount);\n}\n\nclass SavingsAccount : Account\n{\n    public decimal Rate { get; set; }\n    public SavingsAccount() { Rate = 0.1m; }\n    public override void Deposit(decimal amount)\n    {\n        if (amount <= 0) { Console.WriteLine(\"Amount must be positive\"); return; }\n        Balance = Balance + amount;\n    }\n    public override void Withdraw(decimal amount)\n    {\n        if (amount <= 0) { Console.WriteLine(\"Amount must be positive\"); return; }\n        if (amount > Balance) { throw new InvalidOperationException(\"Amount exceeds the balance\"); }\n        Balance = Balance - amount;\n    }\n    public decimal Interest() { return Balance * Rate; }\n}\n\nclass CheckingAccount : Account\n{\n    public decimal Limit { get; set; }\n    public CheckingAccount() { Limit = 1000m; }\n    public override void Deposit(decimal amount)\n    {\n        if (amount <= 0) { Console.WriteLine(\"Amount must be positive\"); return; }\n        Balance = Balance + amount;\n    }\n    public override void Withdraw(decimal amount)\n    {\n        if (amount <= 0) { Console.WriteLine(\"Amount must be positive\"); return; }\n        if (Balance - amount < -Limit) { Console.WriteLine(\"Overdraft limit exceeded\"); return; }\n        Balance = Balance - amount;\n    }\n}\n\ninterface IDrawable\n{\n    void Draw();\n}\n\nclass AccountStatement : IDrawable\n{\n    private Account account;\n    public AccountStatement(Account a) { account = a; }\n    public void Draw()\n    {\n        Console.WriteLine(account.AccountNumber + \" | \" + account.AccountHolder + \" | \" + account.Balance);\n    }\n}\n\nclass Bank\n{\n    private List<Account> accounts = new List<Account>();\n    public void Add(Account a) { accounts.Add(a); }\n    public void Remove(Account a) { accounts.Remove(a); }\n    public void Display()\n    {\n        foreach (Account a in accounts) { new AccountStatement(a).Draw(); }\n    }\n}\n\nclass Program\n{\n    static void Main()\n    {\n        SavingsAccount s = new SavingsAccount();\n        s.AccountNumber = 1;\n        s.AccountHolder = \"Ali\";\n        CheckingAccount c = new CheckingAccount();\n        c.AccountNumber = 2;\n        c.AccountHolder = \"Mona\";\n        Bank bank = new Bank();\n        bank.Add(s);\n        bank.Add(c);\n        s.Deposit(500);\n        s.Withdraw(200);\n        c.Deposit(100);\n        c.Withdraw(900);\n        bank.Display();\n        Console.WriteLine(s.Interest());\n        try\n        {\n            s.Withdraw(1000);\n        }\n        catch (InvalidOperationException ex)\n        {\n            Console.WriteLine(ex.Message);\n        }\n    }\n}\n\nالناتج:\n1 | Ali | 300\n2 | Mona | -800\n30.0\nAmount exceeds the balance\n\nالشرح: Account كلاس abstract فيه البيانات ودالتين abstract، فمينفعش نعمل منه كائن مباشرة. SavingsAccount بيحسب الفايدة وبيسمح بالسحب في حدود الرصيد، ولو المبلغ أكبر بيرمي استثناء زي ما السؤال طالب. CheckingAccount بيسمح بالسحب على المكشوف لحد Limit. الـ IDrawable بيتنفذ في AccountStatement اللي بيطبع بيان الحساب، والـ Bank بيحفظ الحسابات في List ويضيف ويشيل ويعرض. الـ Main بيعمل حسابين ويجرب كل حاجة: الأول بيخلص على 300 والتاني على -800، والفايدة 300 × 0.1 = 30، والمحاولة الأخيرة بترمي الاستثناء فالـ catch بيطبع رسالته.",
+     "aEn": "using System;\nusing System.Collections.Generic;\n\nabstract class Account\n{\n    public int AccountNumber { get; set; }\n    public string AccountHolder { get; set; }\n    public decimal Balance { get; protected set; }\n    public abstract void Deposit(decimal amount);\n    public abstract void Withdraw(decimal amount);\n}\n\nclass SavingsAccount : Account\n{\n    public decimal Rate { get; set; }\n    public SavingsAccount() { Rate = 0.1m; }\n    public override void Deposit(decimal amount)\n    {\n        if (amount <= 0) { Console.WriteLine(\"Amount must be positive\"); return; }\n        Balance = Balance + amount;\n    }\n    public override void Withdraw(decimal amount)\n    {\n        if (amount <= 0) { Console.WriteLine(\"Amount must be positive\"); return; }\n        if (amount > Balance) { throw new InvalidOperationException(\"Amount exceeds the balance\"); }\n        Balance = Balance - amount;\n    }\n    public decimal Interest() { return Balance * Rate; }\n}\n\nclass CheckingAccount : Account\n{\n    public decimal Limit { get; set; }\n    public CheckingAccount() { Limit = 1000m; }\n    public override void Deposit(decimal amount)\n    {\n        if (amount <= 0) { Console.WriteLine(\"Amount must be positive\"); return; }\n        Balance = Balance + amount;\n    }\n    public override void Withdraw(decimal amount)\n    {\n        if (amount <= 0) { Console.WriteLine(\"Amount must be positive\"); return; }\n        if (Balance - amount < -Limit) { Console.WriteLine(\"Overdraft limit exceeded\"); return; }\n        Balance = Balance - amount;\n    }\n}\n\ninterface IDrawable\n{\n    void Draw();\n}\n\nclass AccountStatement : IDrawable\n{\n    private Account account;\n    public AccountStatement(Account a) { account = a; }\n    public void Draw()\n    {\n        Console.WriteLine(account.AccountNumber + \" | \" + account.AccountHolder + \" | \" + account.Balance);\n    }\n}\n\nclass Bank\n{\n    private List<Account> accounts = new List<Account>();\n    public void Add(Account a) { accounts.Add(a); }\n    public void Remove(Account a) { accounts.Remove(a); }\n    public void Display()\n    {\n        foreach (Account a in accounts) { new AccountStatement(a).Draw(); }\n    }\n}\n\nclass Program\n{\n    static void Main()\n    {\n        SavingsAccount s = new SavingsAccount();\n        s.AccountNumber = 1;\n        s.AccountHolder = \"Ali\";\n        CheckingAccount c = new CheckingAccount();\n        c.AccountNumber = 2;\n        c.AccountHolder = \"Mona\";\n        Bank bank = new Bank();\n        bank.Add(s);\n        bank.Add(c);\n        s.Deposit(500);\n        s.Withdraw(200);\n        c.Deposit(100);\n        c.Withdraw(900);\n        bank.Display();\n        Console.WriteLine(s.Interest());\n        try\n        {\n            s.Withdraw(1000);\n        }\n        catch (InvalidOperationException ex)\n        {\n            Console.WriteLine(ex.Message);\n        }\n    }\n}\n\nOutput:\n1 | Ali | 300\n2 | Mona | -800\n30.0\nAmount exceeds the balance\n\nHow it works: Account is abstract and holds the data plus two abstract methods, so no object is created from it directly. SavingsAccount computes interest and only withdraws within the balance, throwing when the amount is larger, as the question asks. CheckingAccount allows an overdraft up to Limit. IDrawable is implemented by AccountStatement, which prints one account line, and Bank keeps a List of accounts with add, remove and display. Main creates two accounts and exercises everything: the first ends at 300 and the second at -800, interest is 300 times 0.1 = 30, and the last withdrawal throws so the catch prints its message."
+    },
+    {
+     "no": "2.a.1",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "......... مش ممكن يتوصل ليه من بره الكلاس",
+     "qEn": "......... cannot accessed outside class",
+     "cAr": [
+      "private",
+      "public",
+      "protected",
+      "كل ما ذُكر"
+     ],
+     "cEn": [
+      "private",
+      "public",
+      "protected",
+      "all above"
+     ],
+     "correct": 0,
+     "expAr": "private مقفول على الكلاس نفسه.",
+     "expEn": "private is closed to the class itself."
+    },
+    {
+     "no": "2.a.2",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "......... ممكن يتوصل ليه جوه الكلاس والكلاس اللي بيورث منه",
+     "qEn": "......... can be accessed in the class and class inherit from it",
+     "cAr": [
+      "private",
+      "public",
+      "protected",
+      "كل ما ذُكر"
+     ],
+     "cEn": [
+      "private",
+      "public",
+      "protected",
+      "all above"
+     ],
+     "correct": 2,
+     "expAr": "protected متاح للكلاس والكلاسات الوارثة.",
+     "expEn": "protected is open to the class and to derived classes."
+    },
+    {
+     "no": "2.a.3",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "الدالة اللي بتتنادى أوتوماتيك كل مرة بيتعمل فيها كائن هي",
+     "qEn": "A method that is called automatically each time an object is created is a",
+     "cAr": [
+      "constructor",
+      "accessor function",
+      "mutator method",
+      "لا شيء مما ذُكر"
+     ],
+     "cEn": [
+      "constructor",
+      "accessor function",
+      "mutator method",
+      "None of the above"
+     ],
+     "correct": 0,
+     "expAr": "الـ constructor بيشتغل لحظة إنشاء الكائن.",
+     "expEn": "The constructor runs the moment the object is created."
+    },
+    {
+     "no": "2.a.4",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "أنهي واحدة مش من الدعائم الأساسية للبرمجة الكائنية؟",
+     "qEn": "Which of the following is not one of the major supports of object-oriented programming?",
+     "cAr": [
+      "Encapsulation",
+      "Data Hiding",
+      "Inheritance",
+      "Structured Programming"
+     ],
+     "cEn": [
+      "Encapsulation",
+      "Data Hiding",
+      "Inheritance",
+      "Structured Programming"
+     ],
+     "correct": 3,
+     "expAr": "البرمجة المهيكلة (Structured Programming) أسلوب تاني مش من دعائم OOP.",
+     "expEn": "Structured programming is a different style, not one of the OOP pillars."
+    },
+    {
+     "no": "2.a.5",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "......... إخفاء تفاصيل التنفيذ",
+     "qEn": "......... hiding implementation details",
+     "cAr": [
+      "Encapsulation",
+      "Data Hiding",
+      "Inheritance",
+      "Structured Programming"
+     ],
+     "cEn": [
+      "Encapsulation",
+      "Data Hiding",
+      "Inheritance",
+      "Structured Programming"
+     ],
+     "correct": 0,
+     "expAr": "التغليف (Encapsulation) هو اللي بيخفي تفاصيل التنفيذ ويسمح بالوصول من خلال دوال.",
+     "expEn": "Encapsulation is what hides implementation details and exposes access through methods."
+    },
+    {
+     "no": "2.a.6",
+     "type": "mcq",
+     "marks": 2,
+     "qAr": "......... هو نسخة من الكلاس",
+     "qEn": "......... is instance of class",
+     "cAr": [
+      "Abstract",
+      "new",
+      "object",
+      "كل ما ذُكر"
+     ],
+     "cEn": [
+      "Abstract",
+      "new",
+      "object",
+      "all above"
+     ],
+     "correct": 2,
+     "expAr": "الكائن (object) هو النسخة من الكلاس، و new هي الكلمة اللي بتعمله.",
+     "expEn": "The object is the instance of a class; new is the keyword that creates it."
+    },
+    {
+     "no": "2.b",
+     "type": "essay",
+     "qAr": "الكود ده فيه أخطاء. إيه هي وإزاي تصلحها؟",
+     "qEn": "How would you fix them?",
+     "aAr": "الأخطاء اللي في الكود:\n1) كلاس Employee مش معرّف public، فمش بيتشاف من بره.\n2) الـ constructor مكتوب فيه name = name; و id = id; من غير this.، فالبارامتر بيتسند لنفسه والحقول بتفضل فاضية وصفر.\n3) getName و getId و getDeptment معرّفين void مع إنهم بيرجعوا قيم، وده خطأ ترجمة.\n4) name و id معرّفين private في Employee، فكلاس Manager مش شايفهم؛ لازم protected أو نستخدم خصائص.\n5) كلاس Manager مكتوب implements Emp وده مش C#، والصح : والمفروض يورث من Employee مش من كلاس اسمه Emp.\n6) اسم الدالة getDeptment غلط إملائي، والصح getDepartment.\n7) آخر سطر في Manager فيه أقواس زيادة: return department; } } }.\n\nبعد الإصلاح:\npublic class Employee\n{\n    protected string name;\n    protected int id;\n    public Employee(string name, int id)\n    {\n        this.name = name;\n        this.id = id;\n    }\n    public string getName() { return name; }\n    public int getId() { return id; }\n}\n\npublic class Manager : Employee\n{\n    private string department;\n    public Manager(string name, int id, string department) : base(name, id)\n    {\n        this.department = department;\n    }\n    public string getDepartment() { return department; }\n}\n\nبكده الكود بيترجم: Manager بيورث من Employee ويستخدم base عشان يمرّر name و id للـ constructor بتاع الأب، والحقول protected فالكلاس الوارث شايفها.",
+     "aEn": "The problems in the code:\n1) class Employee is not public, so it cannot be reached from outside.\n2) The constructor writes name = name; and id = id; without this., so the parameter is assigned to itself and the fields stay empty and zero.\n3) getName, getId and getDeptment are declared void although they return values, which is a compile error.\n4) name and id are private in Employee, so Manager cannot see them; they need to be protected (or exposed as properties).\n5) Manager is written as implements Emp, which is not C#, and it should inherit from Employee, not from a class named Emp.\n6) getDeptment is misspelled; it should be getDepartment.\n7) The last line of Manager has extra braces: return department; } } }.\n\nAfter fixing:\npublic class Employee\n{\n    protected string name;\n    protected int id;\n    public Employee(string name, int id)\n    {\n        this.name = name;\n        this.id = id;\n    }\n    public string getName() { return name; }\n    public int getId() { return id; }\n}\n\npublic class Manager : Employee\n{\n    private string department;\n    public Manager(string name, int id, string department) : base(name, id)\n    {\n        this.department = department;\n    }\n    public string getDepartment() { return department; }\n}\n\nNow it compiles: Manager inherits from Employee, uses base to pass name and id to the parent constructor, and the protected fields are visible to the derived class.",
+     "code": "class Employee {\nprivate String name;\n  private int id;\npublic Employee (String name, int id) {\nname = name;\nid = id; }\npublic void getName () { return name; }\npublic void getId () { return id; } }\nclass Manager implements Emp {\nprivate String department;\npublic Manager (String name, int id, String department) {\nthis.name = name;\nthis.id = id;\nthis.department = department;}\npublic void getDeptment () { return department; } } }"
+    },
+    {
+     "no": "2.c",
+     "type": "essay",
+     "qAr": "حوّل الـ UML ده لكود.",
+     "qEn": "Convert this UML to code.",
+     "aAr": "using System.Collections.Generic;\n\nclass Member\n{\n    public string name;\n    public string address;\n    public string getName() { return name; }\n    public string getAddress() { return address; }\n    public virtual int getFee() { return 0; }\n}\n\nclass StandardMember : Member\n{\n    public override int getFee() { return 0; }\n}\n\nclass SeniorMember : Member\n{\n    public int fee;\n    public override int getFee() { return fee; }\n}\n\nclass Society\n{\n    public string name;\n    private List<Member> members = new List<Member>();\n    public void addMember(string name, string address)\n    {\n        StandardMember m = new StandardMember();\n        m.name = name;\n        m.address = address;\n        members.Add(m);\n    }\n    public void addSeniorMember(string name, string address, int fee)\n    {\n        SeniorMember m = new SeniorMember();\n        m.name = name;\n        m.address = address;\n        m.fee = fee;\n        members.Add(m);\n    }\n    public int getFeeTotal()\n    {\n        int total = 0;\n        foreach (Member m in members) { total = total + m.getFee(); }\n        return total;\n    }\n}\n\nالشرح: كل مستطيل في الرسم بقى كلاس. Member فيه name و address والدوال التلاتة، و getFee متعرّفة virtual عشان الكلاسات الوارثة تعيد تعريفها. السهم من Society لـ Member معناه association، يعني Society عندها مجموعة من الأعضاء، عشان كده حطينا List<Member> جواها وهي اللي بتعمل الأعضاء في addMember و addSeniorMember. المثلث المفتوح معناه وراثة، فـ StandardMember و SeniorMember وارثين من Member وبيعيدوا تعريف getFee. SeniorMember عنده حقل fee بيرجعه، و StandardMember مفيهوش حقل fee في الرسم فبيرجع 0. getFeeTotal بتجمع الفلوس بس لما بتنادي getFee على نوع Member، فكل عضو بيرجع قيمته هو.",
+     "aEn": "using System.Collections.Generic;\n\nclass Member\n{\n    public string name;\n    public string address;\n    public string getName() { return name; }\n    public string getAddress() { return address; }\n    public virtual int getFee() { return 0; }\n}\n\nclass StandardMember : Member\n{\n    public override int getFee() { return 0; }\n}\n\nclass SeniorMember : Member\n{\n    public int fee;\n    public override int getFee() { return fee; }\n}\n\nclass Society\n{\n    public string name;\n    private List<Member> members = new List<Member>();\n    public void addMember(string name, string address)\n    {\n        StandardMember m = new StandardMember();\n        m.name = name;\n        m.address = address;\n        members.Add(m);\n    }\n    public void addSeniorMember(string name, string address, int fee)\n    {\n        SeniorMember m = new SeniorMember();\n        m.name = name;\n        m.address = address;\n        m.fee = fee;\n        members.Add(m);\n    }\n    public int getFeeTotal()\n    {\n        int total = 0;\n        foreach (Member m in members) { total = total + m.getFee(); }\n        return total;\n    }\n}\n\nHow it maps: every box in the drawing becomes a class. Member holds name, address and the three methods, and getFee is virtual so the derived classes can override it. The arrow from Society to Member is an association, meaning Society holds a set of members, which is why it carries a List<Member> and creates the members inside addMember and addSeniorMember. The open triangle is inheritance, so StandardMember and SeniorMember derive from Member and override getFee. SeniorMember has a fee field and returns it; StandardMember has no fee field in the drawing, so it returns 0. getFeeTotal sums the fees by calling getFee on a Member reference, so each member returns its own value.",
+     "image": "assets/papers/oop-2025-q2-c.svg"
+    },
+    {
+     "no": "2.d",
+     "type": "essay",
+     "qAr": "صمّم كلاس في C# يمثّل الوقت بالساعات والدقايق والثواني، وفيه دوال لجمع وقت وعرضه بشكل مقروء.",
+     "qEn": "Design a class in C# that represents time using hours, minutes, and seconds. Include methods to add time and display the time in a readable format.",
+     "aAr": "class Time\n{\n    private int hours;\n    private int minutes;\n    private int seconds;\n\n    public Time(int h, int m, int s)\n    {\n        hours = h;\n        minutes = m;\n        seconds = s;\n        Normalize();\n    }\n\n    private void Normalize()\n    {\n        minutes = minutes + seconds / 60;\n        seconds = seconds % 60;\n        hours = hours + minutes / 60;\n        minutes = minutes % 60;\n        hours = hours % 24;\n    }\n\n    public void Add(Time t)\n    {\n        hours = hours + t.hours;\n        minutes = minutes + t.minutes;\n        seconds = seconds + t.seconds;\n        Normalize();\n    }\n\n    public string ToReadable()\n    {\n        return hours.ToString(\"00\") + \":\" + minutes.ToString(\"00\") + \":\" + seconds.ToString(\"00\");\n    }\n}\n\nclass Program\n{\n    static void Main(string[] args)\n    {\n        Time a = new Time(1, 50, 40);\n        a.Add(new Time(0, 20, 30));\n        Console.WriteLine(a.ToReadable());\n    }\n}\n\nالناتج:\n02:11:10\n\nالشرح: الحقول private فالوقت متحمي من التعديل المباشر، والـ constructor بياخد الساعات والدقايق والثواني وبينادي Normalize عشان يظبط القيم لو دخلت أكبر من حدودها. Add بتجمع الوقت التاني على الحالي وبعدين تنادي Normalize تاني. Normalize بتحوّل الثواني الزيادة لدقايق والدقايق الزيادة لساعات وبترجع الساعات لجوه الـ 24. ToReadable بتطبع كل جزء برقمين، و 1:50:40 + 0:20:30 = 2:11:10.",
+     "aEn": "class Time\n{\n    private int hours;\n    private int minutes;\n    private int seconds;\n\n    public Time(int h, int m, int s)\n    {\n        hours = h;\n        minutes = m;\n        seconds = s;\n        Normalize();\n    }\n\n    private void Normalize()\n    {\n        minutes = minutes + seconds / 60;\n        seconds = seconds % 60;\n        hours = hours + minutes / 60;\n        minutes = minutes % 60;\n        hours = hours % 24;\n    }\n\n    public void Add(Time t)\n    {\n        hours = hours + t.hours;\n        minutes = minutes + t.minutes;\n        seconds = seconds + t.seconds;\n        Normalize();\n    }\n\n    public string ToReadable()\n    {\n        return hours.ToString(\"00\") + \":\" + minutes.ToString(\"00\") + \":\" + seconds.ToString(\"00\");\n    }\n}\n\nclass Program\n{\n    static void Main(string[] args)\n    {\n        Time a = new Time(1, 50, 40);\n        a.Add(new Time(0, 20, 30));\n        Console.WriteLine(a.ToReadable());\n    }\n}\n\nOutput:\n02:11:10\n\nHow it works: the fields are private so the time cannot be changed from outside; the constructor takes hours, minutes and seconds and calls Normalize so out-of-range values are pulled back into shape. Add sums the other time into the current one and normalizes again. Normalize carries extra seconds into minutes, extra minutes into hours and wraps hours inside 24. ToReadable prints each part with two digits, and 1:50:40 + 0:20:30 = 2:11:10."
+    },
+    {
+     "no": "2.e",
+     "type": "essay",
+     "qAr": "صلّح الكود ده.",
+     "qEn": "fix this code",
+     "aAr": "المشكلة: البارامترات ليها نفس أسماء الحقول، فـ x = x; بتسند البارامتر لنفسه والحقول مش بتتغيّر، فالكائن بيفضل بقيم صفر. الحل: نستخدم this. عشان نحدد إن اللي على الشمال هو الحقل.\n\npublic class Test\n{\n    private int x;\n    private int y;\n    public Test(int x, int y)\n    {\n        this.x = x;\n        this.y = y;\n    }\n}\n\nبعد الإصلاح new Test(5, 7) بيخلي x = 5 و y = 7، وقبل الإصلاح كانوا هيفضلوا 0 و 0.",
+     "aEn": "The problem: the parameters have the same names as the fields, so x = x; assigns the parameter to itself and the fields never change, leaving the object at zero. The fix is to use this. so the left-hand side is the field.\n\npublic class Test\n{\n    private int x;\n    private int y;\n    public Test(int x, int y)\n    {\n        this.x = x;\n        this.y = y;\n    }\n}\n\nAfter the fix new Test(5, 7) leaves x = 5 and y = 7; before it, both stayed 0.",
+     "code": "public class Test\n{\nint x;\nint y;\npublic Test (int x, int y)\n{\nx = x;\ny = y; } }"
+    },
+    {
+     "no": "2.f",
+     "type": "essay",
+     "qAr": "اكتب برنامج C# بيطلب من المستخدم رقمين ويعمل قسمة، مع معالجة القسمة على صفر: لو المستخدم حاول يقسم على صفر تظهر رسالة خطأ مناسبة وتسمح له يدخل الأرقام تاني.",
+     "qEn": "Create a C# program that prompts the user to enter two numbers and performs division. Implement exception handling to manage division by zero errors. If the user attempts to divide by zero, display an appropriate error message and allow them to re-enter the numbers.",
+     "aAr": "class Program\n{\n    static void Main()\n    {\n        while (true)\n        {\n            try\n            {\n                Console.Write(\"Enter first number: \");\n                int a = int.Parse(Console.ReadLine());\n                Console.Write(\"Enter second number: \");\n                int b = int.Parse(Console.ReadLine());\n                Console.WriteLine(\"Result = \" + (a / b));\n                break;\n            }\n            catch (DivideByZeroException)\n            {\n                Console.WriteLine(\"Cannot divide by zero, try again.\");\n            }\n            catch (FormatException)\n            {\n                Console.WriteLine(\"Please enter valid numbers.\");\n            }\n        }\n    }\n}\n\nالشرح: الـ while (true) بتخلي البرنامج يفضل يسأل لحد ما القسمة تنجح، والـ break بعد الطباعة هي اللي بتخرج من اللفة. لو b = 0 القسمة على صفر في int بترمي DivideByZeroException فالـ catch بيطبع الرسالة ويرجع يسأل تاني. ولو المستخدم كتب حاجة مش رقم، int.Parse بترمي FormatException فالـ catch التاني بيطبع رسالته. يعني الرسالة بتظهر والمستخدم بيدخل الأرقام تاني زي ما السؤال طالب.",
+     "aEn": "class Program\n{\n    static void Main()\n    {\n        while (true)\n        {\n            try\n            {\n                Console.Write(\"Enter first number: \");\n                int a = int.Parse(Console.ReadLine());\n                Console.Write(\"Enter second number: \");\n                int b = int.Parse(Console.ReadLine());\n                Console.WriteLine(\"Result = \" + (a / b));\n                break;\n            }\n            catch (DivideByZeroException)\n            {\n                Console.WriteLine(\"Cannot divide by zero, try again.\");\n            }\n            catch (FormatException)\n            {\n                Console.WriteLine(\"Please enter valid numbers.\");\n            }\n        }\n    }\n}\n\nHow it works: while (true) keeps asking until the division succeeds, and the break after printing is what leaves the loop. If b is 0, integer division throws DivideByZeroException, the catch prints the message and the loop asks again. If the user types something that is not a number, int.Parse throws FormatException and the second catch prints its message. So the error shows and the user re-enters the numbers, as the question asks."
+    }
+   ]
+  }
+ ]
 }

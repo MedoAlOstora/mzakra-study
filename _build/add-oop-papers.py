@@ -4,8 +4,9 @@
 They live in subject.papers, not in subject.finals, so the backend never sees
 them: no leaderboard, no attempt, nothing to rank. Multiple-choice questions
 carry marks and are graded on the page; the written questions only reveal a
-model answer. A question may carry an `image` (a crop of the printed paper for
-a code listing or a diagram) that is shown right under the question text.
+model answer. A question may carry `code` (the paper's listing transcribed as
+text, shown in a code block) or `image` (a diagram redrawn for the site), shown
+right under the question text.
 """
 import json
 import os
@@ -40,6 +41,8 @@ def main():
                 if not os.path.exists(os.path.join(SITE, img)):
                     sys.exit('%s %s: missing image %s' % (p['id'], q['no'], img))
                 item['image'] = img
+            if q.get('code'):
+                item['code'] = q['code']
             if ty == 'mcq':
                 item['marks'] = q['marks']
                 item['choices'] = {'ar': q['cAr'], 'en': q['cEn']}

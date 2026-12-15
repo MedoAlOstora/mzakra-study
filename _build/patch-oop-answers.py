@@ -273,49 +273,27 @@ SOLS[('oop-2026', '3')] = [
 شجرة الوراثة كما هي في الورقة، كل نوع وارث من النوع اللي فوقه.
 
 ```csharp
-class Vehicle
-{
-}
+class Vehicle{ }
 
-class Bikes : Vehicle
-{
-}
+class Bikes : Vehicle{ }
 
-class Scooter : Bikes
-{
-}
+class Scooter : Bikes{ }
 
-class Bicycle : Bikes
-{
-}
+class Bicycle : Bikes{ }
 
-class Cars : Vehicle
-{
-}
+class Cars : Vehicle{ }
 
-class Car : Cars
-{
-}
+class Car : Cars{ }
 
-class Van : Cars
-{
-}
+class Van : Cars{ }
 
-class Buses : Vehicle
-{
-}
+class Buses : Vehicle{ }
 
-class Bus : Buses
-{
-}
+class Bus : Buses{ }
 
-class Trucks : Vehicle
-{
-}
+class Trucks : Vehicle{ }
 
-class Truck : Trucks
-{
-}
+class Truck : Trucks{ }
 ```
 
 الرسم بيوصّف علاقة وراثة بس: كل كلاس وارث بيكتب اسم اللي فوقه بعد النقطتين، فبياخد كل أعضائه ويزود عليها. مفيش خصائص ولا دوال في الرسم، فالكلاسات فاضية والوراثة نفسها هي المطلوبة. وللتأكد إن العلاقة شغالة: Scooter و Bus يقدروا يتحطوا في متغير من نوع Vehicle، و GetType().Name بيرجع اسم الكلاس الحقيقي فيطبع Scooter و Bus.
@@ -324,49 +302,27 @@ class Truck : Trucks
 The inheritance tree exactly as the paper draws it, each type inheriting from the one above it.
 
 ```csharp
-class Vehicle
-{
-}
+class Vehicle{ }
 
-class Bikes : Vehicle
-{
-}
+class Bikes : Vehicle{ }
 
-class Scooter : Bikes
-{
-}
+class Scooter : Bikes{ }
 
-class Bicycle : Bikes
-{
-}
+class Bicycle : Bikes{ }
 
-class Cars : Vehicle
-{
-}
+class Cars : Vehicle{ }
 
-class Car : Cars
-{
-}
+class Car : Cars{ }
 
-class Van : Cars
-{
-}
+class Van : Cars{ }
 
-class Buses : Vehicle
-{
-}
+class Buses : Vehicle{ }
 
-class Bus : Buses
-{
-}
+class Bus : Buses{ }
 
-class Trucks : Vehicle
-{
-}
+class Trucks : Vehicle{ }
 
-class Truck : Trucks
-{
-}
+class Truck : Trucks{ }
 ```
 
 The drawing describes one thing only, inheritance: each derived class names the class above it after the colon, so it gets all of that class's members and adds its own. There are no properties and no methods in the drawing, so the classes are empty and the inheritance itself is what the question asks for. To see the relationship work: a Scooter and a Bus can both be held in a Vehicle variable, and GetType().Name returns the real class, printing Scooter and Bus.

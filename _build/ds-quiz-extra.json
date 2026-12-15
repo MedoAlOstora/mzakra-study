@@ -1,0 +1,155 @@
+{
+ "drop": {
+  "7": [
+   "q11",
+   "q12",
+   "q13",
+   "q14",
+   "q15"
+  ]
+ },
+ "add": {
+  "3": [
+   {
+    "id": "x1",
+    "type": "mcq",
+    "answer_mode": "mcq",
+    "marks": 1,
+    "question_en": "A full binary tree has \\(12\\) leaves. How many internal vertices does it have?",
+    "question_ar": "شجرة ثنائية كاملة فيها \\(12\\) ورقة (leaf). كم عدد الرؤوس الداخلية (internal vertices) فيها؟",
+    "choices_en": [
+     "\\(11\\)",
+     "\\(12\\)",
+     "\\(13\\)",
+     "\\(24\\)"
+    ],
+    "choices_ar": [
+     "\\(11\\)",
+     "\\(12\\)",
+     "\\(13\\)",
+     "\\(24\\)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Every internal vertex has exactly two children in a full binary tree, so the leaves are one more than the internal vertices: \\(L=I+1\\), so \\(I=12-1=11\\).",
+    "explanation_ar": "في الشجرة الثنائية الكاملة كل رأس داخلي له ابنان بالضبط، فعدد الأوراق يزيد عن عدد الرؤوس الداخلية بواحد: \\(L=I+1\\)، إذن \\(I=12-1=11\\)."
+   },
+   {
+    "id": "x2",
+    "type": "mcq",
+    "answer_mode": "mcq",
+    "marks": 1,
+    "question_en": "A tree has root \\(A\\) with left subtree \\(B\\) whose children are \\(D,E\\), and right subtree \\(C\\) whose children are \\(F,G\\). What is the inorder traversal?",
+    "question_ar": "شجرة جذرها \\(A\\)، شجرتها اليسرى \\(B\\) وأبناؤها \\(D,E\\)، وشجرتها اليمنى \\(C\\) وأبناؤها \\(F,G\\). ما ترتيب المرور الداخلي (inorder)؟",
+    "choices_en": [
+     "\\(D\\,B\\,E\\,A\\,F\\,C\\,G\\)",
+     "\\(A\\,B\\,D\\,E\\,C\\,F\\,G\\)",
+     "\\(D\\,E\\,B\\,F\\,G\\,C\\,A\\)",
+     "\\(D\\,B\\,E\\,A\\,C\\,F\\,G\\)"
+    ],
+    "choices_ar": [
+     "\\(D\\,B\\,E\\,A\\,F\\,C\\,G\\)",
+     "\\(A\\,B\\,D\\,E\\,C\\,F\\,G\\)",
+     "\\(D\\,E\\,B\\,F\\,G\\,C\\,A\\)",
+     "\\(D\\,B\\,E\\,A\\,C\\,F\\,G\\)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Inorder visits the left subtree, then the root, then the right subtree: \\(D,B,E\\) then \\(A\\) then \\(F,C,G\\).",
+    "explanation_ar": "المرور الداخلي يزور الشجرة اليسرى ثم الجذر ثم اليمنى: \\(D,B,E\\) ثم \\(A\\) ثم \\(F,C,G\\)."
+   },
+   {
+    "id": "x3",
+    "type": "mcq",
+    "answer_mode": "mcq",
+    "marks": 1,
+    "question_en": "Which traversal of a binary search tree lists its keys in ascending order?",
+    "question_ar": "أي نوع من المرور على شجرة البحث الثنائية يعطي المفاتيح بترتيب تصاعدي؟",
+    "choices_en": [
+     "Preorder",
+     "Inorder",
+     "Postorder",
+     "Level order"
+    ],
+    "choices_ar": [
+     "preorder",
+     "inorder",
+     "postorder",
+     "level order"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Inorder goes left, root, right, and in a binary search tree everything to the left of a node is smaller, so the keys come out sorted.",
+    "explanation_ar": "المرور الداخلي يزور اليسار ثم الجذر ثم اليمين، وكل ما في يسار العقدة أصغر منها في شجرة البحث، فالمفاتيح تطلع مرتبة."
+   }
+  ],
+  "6": [
+   {
+    "id": "x1",
+    "type": "mcq",
+    "answer_mode": "mcq",
+    "marks": 1,
+    "question_en": "A connected graph has \\(n\\) vertices. How many edges does Kruskal's algorithm keep in the spanning tree it builds?",
+    "question_ar": "جراف متصل فيه \\(n\\) رأس. كم ضلع بيحتفظ بيه خوارزم كروسكال في الشجرة الشاملة اللي بيبنيها؟",
+    "choices_en": [
+     "\\(n\\)",
+     "\\(n-1\\)",
+     "\\(n+1\\)",
+     "\\(2n\\)"
+    ],
+    "choices_ar": [
+     "\\(n\\)",
+     "\\(n-1\\)",
+     "\\(n+1\\)",
+     "\\(2n\\)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A spanning tree on \\(n\\) vertices always has \\(n-1\\) edges, so Kruskal stops once it has added \\(n-1\\) edges without forming a cycle.",
+    "explanation_ar": "الشجرة الشاملة على \\(n\\) رأس دايمًا فيها \\(n-1\\) ضلع، فكروسكال بيقف لما يضيف \\(n-1\\) ضلع من غير ما يكوّن دورة."
+   },
+   {
+    "id": "x2",
+    "type": "mcq",
+    "answer_mode": "mcq",
+    "marks": 1,
+    "question_en": "Dijkstra's algorithm can return a wrong shortest path when the graph contains:",
+    "question_ar": "خوارزم دايكسترا ممكن ترجع أقصر مسار غلط لو الجراف فيه:",
+    "choices_en": [
+     "negative edge weights",
+     "more than one component",
+     "cycles whose weights are all positive",
+     "parallel edges"
+    ],
+    "choices_ar": [
+     "أوزان أضلاع سالبة",
+     "أكثر من مكوّن متصل",
+     "دورات كل أوزانها موجبة",
+     "أضلاع متوازية"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Dijkstra finalises a vertex on the assumption that no later path can be shorter; a negative edge breaks that, which is why Bellman-Ford is used instead.",
+    "explanation_ar": "دايكسترا بتثبّت الرأس على أساس إن مفيش مسار أقصر هيظهر بعد كده، والضلع السالب بيكسر الافتراض ده، فبنستخدم بلمان-فورد بدلًا منها."
+   },
+   {
+    "id": "x3",
+    "type": "mcq",
+    "answer_mode": "mcq",
+    "marks": 1,
+    "question_en": "Prim's algorithm starts at \\(A\\) on the graph \\(A\\text{-}B\\ 2,\\ A\\text{-}C\\ 5,\\ B\\text{-}C\\ 1,\\ B\\text{-}D\\ 6,\\ C\\text{-}D\\ 3\\). Which edge is added second?",
+    "question_ar": "بريم بيبدأ من \\(A\\) على الجراف \\(A\\text{-}B\\ 2,\\ A\\text{-}C\\ 5,\\ B\\text{-}C\\ 1,\\ B\\text{-}D\\ 6,\\ C\\text{-}D\\ 3\\). أي ضلع يتضاف تاني؟",
+    "choices_en": [
+     "\\(B\\text{-}C\\)",
+     "\\(C\\text{-}D\\)",
+     "\\(A\\text{-}C\\)",
+     "\\(B\\text{-}D\\)"
+    ],
+    "choices_ar": [
+     "\\(B\\text{-}C\\)",
+     "\\(C\\text{-}D\\)",
+     "\\(A\\text{-}C\\)",
+     "\\(B\\text{-}D\\)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The first edge is \\(A\\text{-}B\\) with weight 2. From the set \\(\\{A,B\\}\\) the cheapest edge leaving the tree is \\(B\\text{-}C\\) with weight 1, so it is added second.",
+    "explanation_ar": "أول ضلع هو \\(A\\text{-}B\\) بوزن 2. ومن المجموعة \\(\\{A,B\\}\\) أرخص ضلع خارج الشجرة هو \\(B\\text{-}C\\) بوزن 1، فبيتضاف تاني."
+   }
+  ]
+ }
+}

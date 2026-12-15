@@ -108,9 +108,15 @@ def conv_summary(spec, n):
     }
 
 
+EXTRA = json.load(open(os.path.join(SITE, '_build/ds-quiz-extra.json'), encoding='utf-8'))
+
+
 def conv_quiz(spec, n):
+    drop = set((EXTRA.get('drop') or {}).get(str(n)) or [])
+    questions = [q for q in (spec.get('questions') or []) if q.get('id') not in drop]
+    questions += (EXTRA.get('add') or {}).get(str(n)) or []
     qs = []
-    for i, q in enumerate(spec.get('questions') or [], 1):
+    for i, q in enumerate(questions, 1):
         typ = q.get('type')
         key = '%s/lecture-%d/q%d' % (SUBJECT, n, i)
         item = {

@@ -58,6 +58,8 @@ def main():
             'titleEn': p['titleEn'],
             'metaAr': p['metaAr'],
             'metaEn': p['metaEn'],
+            'noteAr': p.get('noteAr', ''),
+            'noteEn': p.get('noteEn', ''),
             'questions': qs,
         })
     sub['papers'] = papers

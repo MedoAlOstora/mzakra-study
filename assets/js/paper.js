@@ -97,6 +97,9 @@
     return '<section class="group"><div class="group-head"><h2>'
       + t('Questions', 'الأسئلة') + '</h2><span class="count">' + qs.length + ' '
       + t('questions', 'سؤال') + '</span></div>'
+      + (paper.noteAr || paper.noteEn
+        ? '<p class="group-sub" dir="auto">' + esc(pick({ ar: paper.noteAr, en: paper.noteEn })) + '</p>'
+        : '')
       + '<p class="group-sub">' + intro + '</p>' + scoreLine;
   }
 

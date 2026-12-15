@@ -1,0 +1,202 @@
+[
+{
+"n": 41,
+"en": "What is the ideal length of a technical report abstract?",
+"ar": "إيه الطول المثالى لملخص التقرير الفنى؟",
+"opts_en": [
+"50-100 words",
+"100-200 words",
+"200-300 words",
+"No word limit"
+],
+"opts_ar": [
+"50-100 كلمة",
+"100-200 كلمة",
+"200-300 كلمة",
+"من غير حد للكلمات"
+],
+"k": 2,
+"ex_en": "The ideal abstract length is 200-300 words.",
+"ex_ar": "الطول المثالى للملخص من 200 لـ 300 كلمة."
+},
+{
+"n": 42,
+"en": "What makes a good title for a technical report?",
+"ar": "إيه اللى بيخلى عنوان التقرير الفنى كويس؟",
+"opts_en": [
+"It should be cryptic and mysterious.",
+"It should be informative, clear, and meaningful.",
+"It should include a lot of symbols.",
+"It should be very long to cover all details."
+],
+"opts_ar": [
+"لازم يكون غامض ومبهم.",
+"لازم يكون مفيد وواضح وله معنى.",
+"لازم فيه رموز كتير.",
+"لازم يكون طويل جدًا يغطى كل التفاصيل."
+],
+"k": 1,
+"ex_en": "A good title is informative, clear and meaningful.",
+"ex_ar": "العنوان الكويس مفيد وواضح وله معنى."
+},
+{
+"n": 43,
+"en": "Why is the abstract important in a technical report?",
+"ar": "ليه الملخص مهم فى التقرير الفنى؟",
+"opts_en": [
+"It is the least-read part of the report.",
+"It provides only experimental data.",
+"It replaces the title and keywords.",
+"It sells the paper by summarizing key points."
+],
+"opts_ar": [
+"لأنه أقل جزء بيتقرأ فى التقرير.",
+"لأنه بيقدّم بيانات تجريبية بس.",
+"لأنه بيستبدل العنوان والكلمات المفتاحية.",
+"لأنه بيسوّق الورقة بتلخيص النقاط الأساسية."
+],
+"k": 3,
+"ex_en": "The abstract sells the paper by summarizing key points.",
+"ex_ar": "الملخص بيسوّق الورقة بتلخيص النقاط الأساسية."
+},
+{
+"n": 44,
+"en": "What should be included in a technical report abstract?",
+"ar": "إيه اللى لازم يكون فى ملخص التقرير الفنى؟",
+"opts_en": [
+"The author's biography",
+"A summary of contributions and experimental results",
+"A detailed explanation of the methodology",
+"A list of references"
+],
+"opts_ar": [
+"سيرة المؤلف",
+"ملخص الإسهامات والنتائج التجريبية",
+"شرح مفصّل للمنهجية",
+"قائمة مراجع"
+],
+"k": 1,
+"ex_en": "An abstract summarizes contributions and experimental results.",
+"ex_ar": "الملخص بيلخّص الإسهامات والنتائج التجريبية."
+},
+{
+"n": 45,
+"en": "Which of the following sections is NOT included in the project proposal template?",
+"ar": "أى من الأقسام دى مش موجود فى قالب مقترح المشروع؟",
+"opts_en": [
+"Title Page",
+"Methodology",
+"Technical Report Writing",
+"Impact Assessment"
+],
+"opts_ar": [
+"صفحة العنوان",
+"المنهجية",
+"كتابة التقرير الفنى",
+"تقييم الأثر"
+],
+"k": 2,
+"ex_en": "\"Technical Report Writing\" is not a proposal template section.",
+"ex_ar": "\"كتابة التقرير الفنى\" مش قسم من أقسام قالب المقترح."
+},
+{
+"n": 46,
+"en": "Which framework is recommended for defining project objectives?",
+"ar": "أى إطار موصى به لتحديد أهداف المشروع؟",
+"opts_en": [
+"SWOT analysis",
+"SMART criteria",
+"PESTLE framework",
+"KPI model"
+],
+"opts_ar": [
+"تحليل SWOT",
+"معايير SMART",
+"إطار PESTLE",
+"نموذج KPI"
+],
+"k": 1,
+"ex_en": "SMART criteria are recommended for defining objectives.",
+"ex_ar": "معايير SMART هى الموصى بها لتحديد الأهداف."
+},
+{
+"n": 47,
+"en": "Which of the following is NOT part of SMART criteria?",
+"ar": "أى مما يلى ليس جزءًا من معايير SMART؟",
+"opts_en": [
+"Specific",
+"Measurable",
+"Arbitrary",
+"Time-bound"
+],
+"opts_ar": [
+"محدد (Specific)",
+"قابل للقياس (Measurable)",
+"اعتباطى (Arbitrary)",
+"محدد بزمن (Time-bound)"
+],
+"k": 2,
+"ex_en": "\"Arbitrary\" is not part of SMART.",
+"ex_ar": "\"اعتباطى\" مش جزء من SMART."
+},
+{
+"n": 48,
+"en": "What does the \"Scope of Work\" clarify?",
+"ar": "\"نطاق العمل\" بيوضّح إيه؟",
+"opts_en": [
+"Only the budget details",
+"Deliverables, timeline, and inclusions/exclusions of the project",
+"The project's methodology",
+"The stakeholders involved"
+],
+"opts_ar": [
+"تفاصيل الميزانية بس",
+"المخرجات والجدول الزمنى وما يشمله المشروع وما لا يشمله",
+"منهجية المشروع",
+"أصحاب المصلحة المعنيين"
+],
+"k": 1,
+"ex_en": "Scope of Work clarifies deliverables, timeline and inclusions/exclusions.",
+"ex_ar": "نطاق العمل بيوضّح المخرجات والجدول الزمنى وما يشمله المشروع وما لا يشمله."
+},
+{
+"n": 49,
+"en": "What should the Budget in proposal include?",
+"ar": "إيه اللى لازم تتضمنه الميزانية فى المقترح؟",
+"opts_en": [
+"Key performance indicators",
+"Risk mitigation strategies",
+"Funding sources and cost breakdown",
+"The project's title and executive summary"
+],
+"opts_ar": [
+"مؤشرات الأداء الأساسية",
+"استراتيجيات تخفيف المخاطر",
+"مصادر التمويل وتفصيل التكاليف",
+"عنوان المشروع والملخص التنفيذى"
+],
+"k": 2,
+"ex_en": "The budget includes funding sources and a cost breakdown.",
+"ex_ar": "الميزانية بتتضمن مصادر التمويل وتفصيل التكاليف."
+},
+{
+"n": 50,
+"en": "What is recommended to enhance the readability of a project proposal?",
+"ar": "إيه الموصى به لتحسين قرائية مقترح المشروع؟",
+"opts_en": [
+"Use long paragraphs and technical jargon",
+"Include headings, bullet points, and visuals",
+"Focus solely on quantitative measures",
+"Avoid proofreading to save time"
+],
+"opts_ar": [
+"استخدام فقرات طويلة ومصطلحات فنية",
+"استخدام عناوين ونقاط ورسوم",
+"التركيز على المقاييس الكمية بس",
+"تجنب التدقيق لتوفير الوقت"
+],
+"k": 1,
+"ex_en": "Headings, bullet points and visuals improve readability.",
+"ex_ar": "العناوين والنقاط والرسوم بتحسّن القرائية."
+}
+]

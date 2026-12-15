@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "A relation \\(R\\) on a set \\(A\\) is, by definition, a subset of:",
+  "question_ar": "العلاقة \\(R\\) على المجموعة \\(A\\) هي بالتعريف مجموعة جزئية من:",
+  "choices_en": [
+   "\\(A\\)",
+   "\\(A\\times A\\)",
+   "\\(P(A)\\)",
+   "\\(A\\cup A\\)"
+  ],
+  "choices_ar": [
+   "\\(A\\)",
+   "\\(A\\times A\\)",
+   "\\(P(A)\\)",
+   "\\(A\\cup A\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "A relation is a set of ordered pairs taken from \\(A\\times A\\), and order matters: \\((1,2)\\ne(2,1)\\).",
+  "explanation_ar": "العلاقة مجموعة أزواج مرتبة من \\(A\\times A\\)، والترتيب مهم: \\((1,2)\\ne(2,1)\\).",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "On \\(A=\\{1,2,3\\}\\), which property does \\(R=\\{(1,1),(1,2),(2,2),(3,3)\\}\\) fail?",
+  "question_ar": "على \\(A=\\{1,2,3\\}\\)، أي خاصية تفشل فيها \\(R=\\{(1,1),(1,2),(2,2),(3,3)\\}\\)؟",
+  "choices_en": [
+   "Reflexive",
+   "Symmetric",
+   "Transitive",
+   "None of them"
+  ],
+  "choices_ar": [
+   "الانعكاسية",
+   "التماثل",
+   "التعدي",
+   "ولا واحدة"
+  ],
+  "correct_index": 1,
+  "explanation_en": "The diagonal is complete, so it is reflexive, and every chain closes, so it is transitive; but \\((1,2)\\) has no \\((2,1)\\), so it is not symmetric.",
+  "explanation_ar": "القطر كامل فهي انعكاسية، وكل سلسلة بتقفل فهي متعدية، لكن \\((1,2)\\) ملهاش \\((2,1)\\) فهي غير متماثلة.",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "On \\(A=\\{1,2,3\\}\\), the relation \\(R=\\{(1,2),(2,3),(1,3)\\}\\) is:",
+  "question_ar": "على \\(A=\\{1,2,3\\}\\)، العلاقة \\(R=\\{(1,2),(2,3),(1,3)\\}\\) تكون:",
+  "choices_en": [
+   "transitive only",
+   "reflexive and transitive",
+   "symmetric",
+   "an equivalence relation"
+  ],
+  "choices_ar": [
+   "متعدية فقط",
+   "انعكاسية ومتعدية",
+   "متماثلة",
+   "علاقة تكافؤ"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The chain \\((1,2),(2,3)\\) is closed by \\((1,3)\\), so it is transitive; no diagonal pairs means it is not reflexive, and no reversed pairs means it is not symmetric.",
+  "explanation_ar": "السلسلة \\((1,2),(2,3)\\) مقفولة بـ\\((1,3)\\) فهي متعدية؛ ومفيش أزواج قطرية فهي غير انعكاسية، ومفيش أزواج معكوسة فهي غير متماثلة.",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "On \\(A=\\{1,2,3\\}\\), how many pairs does the transitive closure of \\(R=\\{(1,2),(2,3)\\}\\) contain?",
+  "question_ar": "على \\(A=\\{1,2,3\\}\\)، كم زوج في الإغلاق التعدي (transitive closure) للعلاقة \\(R=\\{(1,2),(2,3)\\}\\)؟",
+  "choices_en": [
+   "\\(2\\)",
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(9\\)"
+  ],
+  "choices_ar": [
+   "\\(2\\)",
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(9\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "The path \\(1\\to2\\to3\\) forces the pair \\((1,3)\\), so the closure is \\(\\{(1,2),(2,3),(1,3)\\}\\) with three pairs.",
+  "explanation_ar": "المسار \\(1\\to2\\to3\\) بيفرض الزوج \\((1,3)\\)، فالإغلاق \\(\\{(1,2),(2,3),(1,3)\\}\\) بثلاثة أزواج.",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "If \\(M_R\\) is the matrix of a relation \\(R\\), what does \\(M_R^{T}\\) represent?",
+  "question_ar": "لو \\(M_R\\) هي مصفوفة العلاقة \\(R\\)، فماذا تمثل \\(M_R^{T}\\)؟",
+  "choices_en": [
+   "The same relation with rows sorted",
+   "The inverse relation, every arrow reversed",
+   "The square of the relation",
+   "The relation with the diagonal removed"
+  ],
+  "choices_ar": [
+   "نفس العلاقة مع ترتيب الصفوف",
+   "العلاقة العكسية، كل سهم معكوس",
+   "مربع العلاقة",
+   "العلاقة بعد حذف القطر"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Transposing swaps every row with its column, so \\((x,y)\\) becomes \\((y,x)\\): each arrow in the digraph is reversed.",
+  "explanation_ar": "التبديل بيعكس كل صف مع عموده، فـ\\((x,y)\\) تبقى \\((y,x)\\): كل سهم في الرسم بينعكس.",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A relation on \\(A\\) pairs some elements with themselves but not all of them. It is:",
+  "question_ar": "علاقة على \\(A\\) بتربط بعض العناصر بنفسها لكن مش كلها. فهي:",
+  "choices_en": [
+   "reflexive",
+   "irreflexive",
+   "neither reflexive nor irreflexive",
+   "both reflexive and irreflexive"
+  ],
+  "choices_ar": [
+   "انعكاسية",
+   "لا انعكاسية",
+   "لا انعكاسية ولا لا انعكاسية",
+   "انعكاسية ولا انعكاسية معًا"
+  ],
+  "correct_index": 2,
+  "explanation_en": "Reflexive needs every \\((a,a)\\) and irreflexive needs none, so a partial diagonal is neither; not reflexive does not mean irreflexive.",
+  "explanation_ar": "الانعكاسية عايزة كل \\((a,a)\\) واللا انعكاسية عايزة ولا واحد، فنصف قطر يعني لا هذه ولا تلك؛ وكونها غير انعكاسية لا يعني أنها لا انعكاسية.",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A relation is an equivalence relation when it is:",
+  "question_ar": "العلاقة تكون علاقة تكافؤ (equivalence) لما تكون:",
+  "choices_en": [
+   "reflexive, antisymmetric and transitive",
+   "reflexive, symmetric and transitive",
+   "symmetric and transitive only",
+   "irreflexive and symmetric"
+  ],
+  "choices_ar": [
+   "انعكاسية وغير متماثلة ومتعدية",
+   "انعكاسية ومتماثلة ومتعدية",
+   "متماثلة ومتعدية فقط",
+   "لا انعكاسية ومتماثلة"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Equivalence needs all three: reflexive, symmetric and transitive. Failing any one of them fails the relation.",
+  "explanation_ar": "التكافؤ عايز التلاتة مع بعض: انعكاسية ومتماثلة ومتعدية، وفشل أي واحدة بيفشّل العلاقة.",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In a Hasse diagram of a partial order, a maximal element is one that:",
+  "question_ar": "في رسم هاس (Hasse) لترتيب جزئي، العنصر الأقصى (maximal) هو اللي:",
+  "choices_en": [
+   "has nothing above it in the diagram",
+   "is drawn at the bottom",
+   "has the most elements below it",
+   "is not comparable with anything"
+  ],
+  "choices_ar": [
+   "مفيش حاجة فوقه في الرسم",
+   "مرسوم في الأسفل",
+   "عنده أكبر عدد تحته",
+   "مش قابل للمقارنة بأي حاجة"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Maximal elements sit at the top with no element above them; minimal elements are the ones at the bottom with nothing below.",
+  "explanation_ar": "العناصر العليا بتكون في القمة ومفيش فوقها حاجة؛ والعناصر الدنيا بتكون في الأسفل ومفيش تحتها حاجة.",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which test correctly decides whether \\(R\\) is transitive using its matrix?",
+  "question_ar": "أي اختبار يحدد بشكل صحيح إن \\(R\\) متعدية باستخدام مصفوفتها؟",
+  "choices_en": [
+   "\\(M_R=M_R^{2}\\)",
+   "No new 1 appears in \\(M_R^{2}\\), that is \\(R^{2}\\subseteq R\\)",
+   "The diagonal of \\(M_R\\) is all 1s",
+   "\\(M_R\\) is symmetric"
+  ],
+  "choices_ar": [
+   "\\(M_R=M_R^{2}\\)",
+   "مفيش 1 جديد يظهر في \\(M_R^{2}\\)، أي \\(R^{2}\\subseteq R\\)",
+   "قطر \\(M_R\\) كله 1",
+   "\\(M_R\\) متماثلة"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Transitivity means every chain of two steps is already a pair in \\(R\\), so \\(M_R^{2}\\) must add no new 1s; requiring equality is too strong.",
+  "explanation_ar": "التعدي معناه كل سلسلة بخطوتين موجودة أصلًا في \\(R\\)، فـ\\(M_R^{2}\\) ما تضيفش 1 جديد؛ وشرط التساوي أقوى من اللازم.",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "On \\(A=\\{-1,0,1,2\\}\\), the relation \\(R=\\{(a,b)\\mid a+b=0\\}\\) is:",
+  "question_ar": "على \\(A=\\{-1,0,1,2\\}\\)، العلاقة \\(R=\\{(a,b)\\mid a+b=0\\}\\) تكون:",
+  "choices_en": [
+   "symmetric only",
+   "reflexive and symmetric",
+   "an equivalence relation",
+   "a partial order"
+  ],
+  "choices_ar": [
+   "متماثلة فقط",
+   "انعكاسية ومتماثلة",
+   "علاقة تكافؤ",
+   "ترتيب جزئي"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(R=\\{(-1,1),(1,-1),(0,0)\\}\\): it is symmetric, but \\((-1,-1)\\) and \\((2,2)\\) are missing so it is not reflexive, and it is not transitive.",
+  "explanation_ar": "\\(R=\\{(-1,1),(1,-1),(0,0)\\}\\): متماثلة، لكن \\((-1,-1)\\) و \\((2,2)\\) ناقصين فهي غير انعكاسية، وغير متعدية.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

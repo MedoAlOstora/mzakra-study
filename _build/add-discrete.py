@@ -112,9 +112,7 @@ EXTRA = json.load(open(os.path.join(SITE, '_build/ds-quiz-extra.json'), encoding
 
 
 def conv_quiz(spec, n):
-    drop = set((EXTRA.get('drop') or {}).get(str(n)) or [])
-    questions = [q for q in (spec.get('questions') or []) if q.get('id') not in drop]
-    questions += (EXTRA.get('add') or {}).get(str(n)) or []
+    questions = list(spec.get('questions') or [])
     qs = []
     for i, q in enumerate(questions, 1):
         typ = q.get('type')
@@ -180,7 +178,9 @@ def main():
             sub['lectures'].append(L)
             by_n[n] = L
         spec = json.load(open(os.path.join(SRC, '%02d-summary.json' % n), encoding='utf-8'))
-        qspec = json.load(open(os.path.join(SRC, '%02d-quiz.json' % n), encoding='utf-8'))
+        # the quizzes are ours, written from Muse's summary; his old quiz files
+        # were dropped (and trashed in Drive) and are never read here.
+        qspec = {'questions': json.load(open(os.path.join(SITE, '_build/ds-quiz/%02d.json' % n), encoding='utf-8'))}
         L['summary'] = conv_summary(spec, n)
         L['hasSummary'] = True
         L['quiz'] = conv_quiz(qspec, n)

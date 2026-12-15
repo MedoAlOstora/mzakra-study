@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "Which of these relations from \\(A=\\{1,2,3\\}\\) to \\(B=\\{a,b,c,d\\}\\) is **not** a function?",
+  "question_ar": "أي علاقة من دول من \\(A=\\{1,2,3\\}\\) إلى \\(B=\\{a,b,c,d\\}\\) **ليست** دالة؟",
+  "choices_en": [
+   "\\(\\{(1,a),(2,b),(3,c)\\}\\)",
+   "\\(\\{(1,a),(2,a),(3,a)\\}\\)",
+   "\\(\\{(1,a),(1,b),(2,c),(3,d)\\}\\)",
+   "\\(\\{(1,d),(2,c),(3,b)\\}\\)"
+  ],
+  "choices_ar": [
+   "\\(\\{(1,a),(2,b),(3,c)\\}\\)",
+   "\\(\\{(1,a),(2,a),(3,a)\\}\\)",
+   "\\(\\{(1,a),(1,b),(2,c),(3,d)\\}\\)",
+   "\\(\\{(1,d),(2,c),(3,b)\\}\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "Every input must have exactly one output, and in the third relation \\(1\\) has two images; repeated outputs across different inputs are fine.",
+  "explanation_ar": "كل مدخل لازم له صورة واحدة بالضبط، وفي العلاقة التالتة \\(1\\) له صورتان؛ أما تكرار الصور لمدخلات مختلفة فمسموح.",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is \\(\\lfloor -2.3\\rfloor\\)?",
+  "question_ar": "ما قيمة \\(\\lfloor -2.3\\rfloor\\)؟",
+  "choices_en": [
+   "\\(-2\\)",
+   "\\(-3\\)",
+   "\\(-2.3\\)",
+   "\\(2\\)"
+  ],
+  "choices_ar": [
+   "\\(-2\\)",
+   "\\(-3\\)",
+   "\\(-2.3\\)",
+   "\\(2\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Floor goes down the number line to the largest integer not greater than the value, so \\(-2.3\\) becomes \\(-3\\), not \\(-2\\).",
+  "explanation_ar": "الـfloor بينزل على خط الأعداد لأكبر عدد صحيح لا يزيد عن القيمة، فـ\\(-2.3\\) تبقى \\(-3\\) مش \\(-2\\).",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "How many bytes are needed to store \\(100\\) bits?",
+  "question_ar": "كم بايت نحتاج لتخزين \\(100\\) بت؟",
+  "choices_en": [
+   "\\(12\\)",
+   "\\(13\\)",
+   "\\(100\\)",
+   "\\(800\\)"
+  ],
+  "choices_ar": [
+   "\\(12\\)",
+   "\\(13\\)",
+   "\\(100\\)",
+   "\\(800\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(\\lceil 100/8\\rceil=\\lceil 12.5\\rceil=13\\) bytes, since a partial byte still needs a whole byte.",
+  "explanation_ar": "\\(\\lceil 100/8\\rceil=\\lceil 12.5\\rceil=13\\) بايت، لأن البايت الناقص بياخد بايت كامل.",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In mathematics, what is \\(-17\\bmod 5\\)?",
+  "question_ar": "في الرياضيات، ما قيمة \\(-17\\bmod 5\\)؟",
+  "choices_en": [
+   "\\(-2\\)",
+   "\\(2\\)",
+   "\\(3\\)",
+   "\\(-3\\)"
+  ],
+  "choices_ar": [
+   "\\(-2\\)",
+   "\\(2\\)",
+   "\\(3\\)",
+   "\\(-3\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "\\(-17=5\\cdot(-4)+3\\) with remainder \\(0\\le r<5\\), so the quotient is \\(-4\\) and the remainder is \\(3\\).",
+  "explanation_ar": "\\(-17=5\\cdot(-4)+3\\) والباقي بين \\(0\\) و\\(5\\)، فالقسمة \\(-4\\) والباقي \\(3\\).",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "For \\(f(x)=3x+2\\), what is \\(f^{-1}(14)\\)?",
+  "question_ar": "لو \\(f(x)=3x+2\\)، ما \\(f^{-1}(14)\\)؟",
+  "choices_en": [
+   "\\(4\\)",
+   "\\(\\frac{14}{3}\\)",
+   "\\(44\\)",
+   "\\(12\\)"
+  ],
+  "choices_ar": [
+   "\\(4\\)",
+   "\\(\\frac{14}{3}\\)",
+   "\\(44\\)",
+   "\\(12\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(f^{-1}(y)=\\frac{y-2}{3}\\), so \\(f^{-1}(14)=\\frac{12}{3}=4\\), and \\(f(4)=14\\) checks it.",
+  "explanation_ar": "\\(f^{-1}(y)=\\frac{y-2}{3}\\)، فـ\\(f^{-1}(14)=\\frac{12}{3}=4\\)، و\\(f(4)=14\\) بتأكد.",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "With \\(f(x)=2x+3\\) and \\(g(x)=x^{2}\\), what is \\((g\\circ f)(1)\\)?",
+  "question_ar": "لو \\(f(x)=2x+3\\) و \\(g(x)=x^{2}\\)، ما \\((g\\circ f)(1)\\)؟",
+  "choices_en": [
+   "\\(5\\)",
+   "\\(16\\)",
+   "\\(25\\)",
+   "\\(49\\)"
+  ],
+  "choices_ar": [
+   "\\(5\\)",
+   "\\(16\\)",
+   "\\(25\\)",
+   "\\(49\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "\\(f(1)=5\\) first, then \\(g(5)=25\\); the other order gives \\((f\\circ g)(1)=5\\), so composition is not commutative.",
+  "explanation_ar": "\\(f(1)=5\\) الأول، وبعدين \\(g(5)=25\\)؛ والترتيب التاني بيدي \\((f\\circ g)(1)=5\\)، فالتركيب غير إبدالي.",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "How many functions are there from a set of \\(4\\) elements to a set of \\(3\\) elements?",
+  "question_ar": "كم دالة من مجموعة فيها \\(4\\) عناصر إلى مجموعة فيها \\(3\\) عناصر؟",
+  "choices_en": [
+   "\\(12\\)",
+   "\\(64\\)",
+   "\\(81\\)",
+   "\\(4^{3}\\)"
+  ],
+  "choices_ar": [
+   "\\(12\\)",
+   "\\(64\\)",
+   "\\(81\\)",
+   "\\(4^{3}\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "Each of the \\(4\\) inputs chooses one of \\(3\\) outputs, so there are \\(3^{4}=81\\) functions.",
+  "explanation_ar": "كل مدخل من الـ\\(4\\) بيختار صورة من \\(3\\)، فعدد الدوال \\(3^{4}=81\\).",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "How many **onto** (surjective) functions are there from a \\(4\\)-element set to a \\(3\\)-element set?",
+  "question_ar": "كم دالة **شاملة** (onto) من مجموعة فيها \\(4\\) عناصر إلى مجموعة فيها \\(3\\) عناصر؟",
+  "choices_en": [
+   "\\(36\\)",
+   "\\(45\\)",
+   "\\(81\\)",
+   "\\(24\\)"
+  ],
+  "choices_ar": [
+   "\\(36\\)",
+   "\\(45\\)",
+   "\\(81\\)",
+   "\\(24\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Inclusion–exclusion: \\(3^{4}-3\\cdot 2^{4}+3\\cdot 1^{4}=81-48+3=36\\).",
+  "explanation_ar": "بمبدأ الشمول والاستبعاد: \\(3^{4}-3\\cdot 2^{4}+3\\cdot 1^{4}=81-48+3=36\\).",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "\\(20\\) keys are stored in a hash table of \\(13\\) cells. By the pigeonhole principle, some cell holds at least:",
+  "question_ar": "\\(20\\) مفتاح في جدول هاش فيه \\(13\\) خلية. بمبدأ برج الحمام، فيه خلية فيها على الأقل:",
+  "choices_en": [
+   "\\(1\\) key",
+   "\\(2\\) keys",
+   "\\(3\\) keys",
+   "\\(20\\) keys"
+  ],
+  "choices_ar": [
+   "مفتاح واحد",
+   "مفتاحان",
+   "\\(3\\) مفاتيح",
+   "\\(20\\) مفتاحًا"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(\\lceil 20/13\\rceil=2\\), so at least two keys must share a cell, which is exactly a collision.",
+  "explanation_ar": "\\(\\lceil 20/13\\rceil=2\\)، فلازم مفتاحان على الأقل يتشاركوا خلية، وده بالظبط التصادم.",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "To prove \\(n^{2}+3n=O(n^{2})\\) by the lecture method, the constants are:",
+  "question_ar": "لإثبات \\(n^{2}+3n=O(n^{2})\\) بطريقة المحاضرة، الثوابت هي:",
+  "choices_en": [
+   "\\(C=3,\\ n_{0}=1\\)",
+   "\\(C=4,\\ n_{0}=1\\)",
+   "\\(C=1,\\ n_{0}=3\\)",
+   "\\(C=4,\\ n_{0}=3\\)"
+  ],
+  "choices_ar": [
+   "\\(C=3,\\ n_{0}=1\\)",
+   "\\(C=4,\\ n_{0}=1\\)",
+   "\\(C=1,\\ n_{0}=3\\)",
+   "\\(C=4,\\ n_{0}=3\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Add the coefficients of all terms: \\(C=1+3=4\\), and take \\(n_{0}=1\\), since each term is at most its coefficient times \\(n^{2}\\) for \\(n\\ge1\\).",
+  "explanation_ar": "اجمع معاملات كل الحدود: \\(C=1+3=4\\)، وخد \\(n_{0}=1\\)، لأن كل حد على الأكثر معامله في \\(n^{2}\\) لما \\(n\\ge1\\).",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

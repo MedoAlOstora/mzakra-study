@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "What is \\(\\gcd(15,10)\\)?",
+  "question_ar": "ما قيمة \\(\\gcd(15,10)\\)؟",
+  "choices_en": [
+   "\\(1\\)",
+   "\\(3\\)",
+   "\\(5\\)",
+   "\\(10\\)"
+  ],
+  "choices_ar": [
+   "\\(1\\)",
+   "\\(3\\)",
+   "\\(5\\)",
+   "\\(10\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "Repeated subtraction: \\(15-10=5\\), then \\(\\gcd(5,10)\\to\\gcd(5,5)=5\\).",
+  "explanation_ar": "بالطرح المتكرر: \\(15-10=5\\)، ثم \\(\\gcd(5,10)\\to\\gcd(5,5)=5\\).",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Using Euclid's algorithm, what is \\(\\gcd(252,105)\\)?",
+  "question_ar": "بخوارزم إقليدس، ما قيمة \\(\\gcd(252,105)\\)؟",
+  "choices_en": [
+   "\\(7\\)",
+   "\\(21\\)",
+   "\\(42\\)",
+   "\\(105\\)"
+  ],
+  "choices_ar": [
+   "\\(7\\)",
+   "\\(21\\)",
+   "\\(42\\)",
+   "\\(105\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(252=2\\cdot105+42\\), \\(105=2\\cdot42+21\\), \\(42=2\\cdot21+0\\), so the gcd is \\(21\\).",
+  "explanation_ar": "\\(252=2\\cdot105+42\\)، \\(105=2\\cdot42+21\\)، \\(42=2\\cdot21+0\\)، فالقاسم المشترك الأكبر \\(21\\).",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is \\(\\phi(10)\\)?",
+  "question_ar": "ما قيمة \\(\\phi(10)\\)؟",
+  "choices_en": [
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(9\\)"
+  ],
+  "choices_ar": [
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(9\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "The numbers below \\(10\\) coprime with it are \\(1,3,7,9\\), so \\(\\phi(10)=4\\).",
+  "explanation_ar": "الأعداد الأقل من \\(10\\) والأولية معها هي \\(1,3,7,9\\)، فـ\\(\\phi(10)=4\\).",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "For a prime \\(p\\), what is \\(\\phi(p)\\)?",
+  "question_ar": "لعدد أولي \\(p\\)، ما قيمة \\(\\phi(p)\\)؟",
+  "choices_en": [
+   "\\(p\\)",
+   "\\(p-1\\)",
+   "\\(p+1\\)",
+   "\\(\\frac{p}{2}\\)"
+  ],
+  "choices_ar": [
+   "\\(p\\)",
+   "\\(p-1\\)",
+   "\\(p+1\\)",
+   "\\(\\frac{p}{2}\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "A prime is divisible only by \\(1\\) and itself, so every smaller number is coprime with it and \\(\\phi(p)=p-1\\); for \\(p=13\\) that is \\(12\\).",
+  "explanation_ar": "العدد الأولي يقبل القسمة على \\(1\\) ونفسه فقط، فكل الأعداد الأصغر منه أولية معه، و\\(\\phi(p)=p-1\\)؛ وعند \\(p=13\\) تبقى \\(12\\).",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is \\(\\phi(21)\\)?",
+  "question_ar": "ما قيمة \\(\\phi(21)\\)؟",
+  "choices_en": [
+   "\\(6\\)",
+   "\\(12\\)",
+   "\\(14\\)",
+   "\\(20\\)"
+  ],
+  "choices_ar": [
+   "\\(6\\)",
+   "\\(12\\)",
+   "\\(14\\)",
+   "\\(20\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(21=7\\times3\\) with distinct primes, so \\(\\phi(21)=(7-1)(3-1)=12\\).",
+  "explanation_ar": "\\(21=7\\times3\\) بعدين أوليين مختلفين، فـ\\(\\phi(21)=(7-1)(3-1)=12\\).",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is \\(\\phi(125)\\)?",
+  "question_ar": "ما قيمة \\(\\phi(125)\\)؟",
+  "choices_en": [
+   "\\(25\\)",
+   "\\(75\\)",
+   "\\(100\\)",
+   "\\(124\\)"
+  ],
+  "choices_ar": [
+   "\\(25\\)",
+   "\\(75\\)",
+   "\\(100\\)",
+   "\\(124\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "\\(125=5^{3}\\) is a single prime power, so \\(\\phi(125)=125\\left(1-\\frac{1}{5}\\right)=100\\).",
+  "explanation_ar": "\\(125=5^{3}\\) قوة عدد أولي واحد، فـ\\(\\phi(125)=125\\left(1-\\frac{1}{5}\\right)=100\\).",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is \\(\\phi(1000)\\)?",
+  "question_ar": "ما قيمة \\(\\phi(1000)\\)؟",
+  "choices_en": [
+   "\\(200\\)",
+   "\\(400\\)",
+   "\\(500\\)",
+   "\\(800\\)"
+  ],
+  "choices_ar": [
+   "\\(200\\)",
+   "\\(400\\)",
+   "\\(500\\)",
+   "\\(800\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(1000=2^{3}\\cdot5^{3}\\), so \\(\\phi(1000)=1000\\left(1-\\frac12\\right)\\left(1-\\frac15\\right)=400\\).",
+  "explanation_ar": "\\(1000=2^{3}\\cdot5^{3}\\)، فـ\\(\\phi(1000)=1000\\left(1-\\frac12\\right)\\left(1-\\frac15\\right)=400\\).",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "RSA with \\(p=5\\), \\(q=11\\) gives \\(n=55\\) and \\(\\phi(n)=40\\). With \\(e=3\\), what is \\(d\\)?",
+  "question_ar": "RSA بـ\\(p=5\\) و \\(q=11\\) بيدي \\(n=55\\) و \\(\\phi(n)=40\\). ولو \\(e=3\\)، ما \\(d\\)؟",
+  "choices_en": [
+   "\\(13\\)",
+   "\\(27\\)",
+   "\\(37\\)",
+   "\\(39\\)"
+  ],
+  "choices_ar": [
+   "\\(13\\)",
+   "\\(27\\)",
+   "\\(37\\)",
+   "\\(39\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(d\\) is the inverse of \\(e\\) modulo \\(\\phi(n)\\), not modulo \\(n\\): \\(3\\cdot27=81\\equiv1\\pmod{40}\\), so \\(d=27\\).",
+  "explanation_ar": "\\(d\\) هو معكوس \\(e\\) بالنسبة لـ\\(\\phi(n)\\) مش \\(n\\): \\(3\\cdot27=81\\equiv1\\pmod{40}\\)، فـ\\(d=27\\).",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is the inverse of \\(7\\) modulo \\(26\\)?",
+  "question_ar": "ما معكوس \\(7\\) بالنسبة للباقي \\(26\\)؟",
+  "choices_en": [
+   "\\(11\\)",
+   "\\(15\\)",
+   "\\(17\\)",
+   "\\(7\\) has no inverse modulo \\(26\\)"
+  ],
+  "choices_ar": [
+   "\\(11\\)",
+   "\\(15\\)",
+   "\\(17\\)",
+   "\\(7\\) ليس له معكوس بالنسبة لـ\\(26\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(7\\cdot15=105=4\\cdot26+1\\), so \\(15\\) is the inverse; an inverse exists because \\(\\gcd(7,26)=1\\).",
+  "explanation_ar": "\\(7\\cdot15=105=4\\cdot26+1\\)، فـ\\(15\\) هو المعكوس؛ والمعكوس موجود لأن \\(\\gcd(7,26)=1\\).",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which statement about the number \\(391\\) is correct?",
+  "question_ar": "أي عبارة عن العدد \\(391\\) صحيحة؟",
+  "choices_en": [
+   "It is prime.",
+   "It is composite: \\(391=17\\times23\\).",
+   "It is a prime power.",
+   "It is divisible by \\(3\\)."
+  ],
+  "choices_ar": [
+   "أولي.",
+   "مركب: \\(391=17\\times23\\).",
+   "قوة عدد أولي.",
+   "يقبل القسمة على \\(3\\)."
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(\\sqrt{391}\\approx19.8\\), and testing the primes up to \\(19\\) finds \\(17\\times23=391\\), so it is composite.",
+  "explanation_ar": "\\(\\sqrt{391}\\approx19.8\\)، وباختبار الأعداد الأولية حتى \\(19\\) نلاقي \\(17\\times23=391\\)، فهو مركب.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

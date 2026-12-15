@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "What is \\(1+2+3+\\dots+10\\)?",
+  "question_ar": "ما قيمة \\(1+2+3+\\dots+10\\)؟",
+  "choices_en": [
+   "\\(45\\)",
+   "\\(55\\)",
+   "\\(100\\)",
+   "\\(110\\)"
+  ],
+  "choices_ar": [
+   "\\(45\\)",
+   "\\(55\\)",
+   "\\(100\\)",
+   "\\(110\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "The formula proved by induction is \\(\\frac{n(n+1)}{2}\\), so for \\(n=10\\) it is \\(\\frac{10\\cdot 11}{2}=55\\).",
+  "explanation_ar": "القانون اللي بيتثبت بالاستقراء هو \\(\\frac{n(n+1)}{2}\\)، فعند \\(n=10\\) يكون \\(\\frac{10\\cdot 11}{2}=55\\).",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is the sum of the first \\(12\\) odd numbers \\(1+3+5+\\dots+23\\)?",
+  "question_ar": "ما مجموع أول \\(12\\) عدد فردي \\(1+3+5+\\dots+23\\)؟",
+  "choices_en": [
+   "\\(132\\)",
+   "\\(144\\)",
+   "\\(156\\)",
+   "\\(169\\)"
+  ],
+  "choices_ar": [
+   "\\(132\\)",
+   "\\(144\\)",
+   "\\(156\\)",
+   "\\(169\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "The sum of the first \\(n\\) odd numbers is \\(n^{2}\\), so for \\(n=12\\) it is \\(144\\).",
+  "explanation_ar": "مجموع أول \\(n\\) عدد فردي هو \\(n^{2}\\)، فعند \\(n=12\\) يكون \\(144\\).",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is \\(1^{2}+2^{2}+3^{2}+4^{2}+5^{2}\\)?",
+  "question_ar": "ما قيمة \\(1^{2}+2^{2}+3^{2}+4^{2}+5^{2}\\)؟",
+  "choices_en": [
+   "\\(45\\)",
+   "\\(55\\)",
+   "\\(65\\)",
+   "\\(225\\)"
+  ],
+  "choices_ar": [
+   "\\(45\\)",
+   "\\(55\\)",
+   "\\(65\\)",
+   "\\(225\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(\\frac{n(n+1)(2n+1)}{6}\\) with \\(n=5\\) gives \\(\\frac{5\\cdot 6\\cdot 11}{6}=55\\).",
+  "explanation_ar": "\\(\\frac{n(n+1)(2n+1)}{6}\\) عند \\(n=5\\) تساوي \\(\\frac{5\\cdot 6\\cdot 11}{6}=55\\).",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is \\(1+2+4+8+16+32+64\\)?",
+  "question_ar": "ما قيمة \\(1+2+4+8+16+32+64\\)؟",
+  "choices_en": [
+   "\\(127\\)",
+   "\\(128\\)",
+   "\\(129\\)",
+   "\\(64\\)"
+  ],
+  "choices_ar": [
+   "\\(127\\)",
+   "\\(128\\)",
+   "\\(129\\)",
+   "\\(64\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(1+2+\\dots+2^{n}=2^{n+1}-1\\), and here \\(n=6\\), so the sum is \\(2^{7}-1=127\\).",
+  "explanation_ar": "\\(1+2+\\dots+2^{n}=2^{n+1}-1\\)، وهنا \\(n=6\\)، فالمجموع \\(2^{7}-1=127\\).",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which expression is divisible by \\(5\\) for every \\(n\\ge 1\\)?",
+  "question_ar": "أي تعبير يقبل القسمة على \\(5\\) لكل \\(n\\ge 1\\)؟",
+  "choices_en": [
+   "\\(6^{n}-1\\)",
+   "\\(6^{n}+1\\)",
+   "\\(5^{n}-1\\)",
+   "\\(4^{n}+1\\)"
+  ],
+  "choices_ar": [
+   "\\(6^{n}-1\\)",
+   "\\(6^{n}+1\\)",
+   "\\(5^{n}-1\\)",
+   "\\(4^{n}+1\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(6^{n}-1\\) gives \\(5,35,215,\\dots\\), all multiples of \\(5\\): the step writes \\(6^{k+1}-1=6(6^{k}-1)+5\\).",
+  "explanation_ar": "\\(6^{n}-1\\) بتدي \\(5,35,215,\\dots\\) كلها من مضاعفات \\(5\\)، والخطوة بتكتب \\(6^{k+1}-1=6(6^{k}-1)+5\\).",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which expression is divisible by \\(3\\) for every \\(n\\ge 1\\)?",
+  "question_ar": "أي تعبير يقبل القسمة على \\(3\\) لكل \\(n\\ge 1\\)؟",
+  "choices_en": [
+   "\\(n^{3}+2n\\)",
+   "\\(n^{3}+n\\)",
+   "\\(n^{2}+2n\\)",
+   "\\(2^{n}+1\\)"
+  ],
+  "choices_ar": [
+   "\\(n^{3}+2n\\)",
+   "\\(n^{3}+n\\)",
+   "\\(n^{2}+2n\\)",
+   "\\(2^{n}+1\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(n^{3}+2n\\) gives \\(3,12,33,\\dots\\), and the step factors \\((k+1)^{3}+2(k+1)=(k^{3}+2k)+3(k^{2}+k+1)\\).",
+  "explanation_ar": "\\(n^{3}+2n\\) بتدي \\(3,12,33,\\dots\\)، والخطوة بتفكك \\((k+1)^{3}+2(k+1)=(k^{3}+2k)+3(k^{2}+k+1)\\).",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is the smallest \\(n_{0}\\) for which \\(2^{n}>n^{2}\\) is true for all \\(n\\ge n_{0}\\)?",
+  "question_ar": "ما أصغر \\(n_{0}\\) تكون عنده \\(2^{n}>n^{2}\\) صحيحة لكل \\(n\\ge n_{0}\\)؟",
+  "choices_en": [
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(6\\)"
+  ],
+  "choices_ar": [
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(6\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "At \\(n=4\\) both sides are \\(16\\), so the inequality is false; at \\(n=5\\), \\(32>25\\), and the induction step carries it from there.",
+  "explanation_ar": "عند \\(n=4\\) الطرفان \\(16\\) فالمتباينة غير صحيحة؛ وعند \\(n=5\\)، \\(32>25\\)، والخطوة بتكملها بعد كده.",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Every amount of postage of \\(n\\) cents or more can be made from 4-cent and 5-cent stamps. What is the smallest such \\(n\\)?",
+  "question_ar": "كل مبلغ \\(n\\) قرش أو أكثر يمكن تكوينه بطوابع 4 و5 قروش. ما أصغر \\(n\\)؟",
+  "choices_en": [
+   "\\(8\\)",
+   "\\(9\\)",
+   "\\(12\\)",
+   "\\(15\\)"
+  ],
+  "choices_ar": [
+   "\\(8\\)",
+   "\\(9\\)",
+   "\\(12\\)",
+   "\\(15\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "\\(12,13,14,15\\) are the four basis cases and every larger amount is one of them plus a 4-cent stamp; \\(11\\) cannot be made.",
+  "explanation_ar": "\\(12,13,14,15\\) هي حالات الأساس الأربع، وأي مبلغ أكبر يساوي واحدة منها زائد طابع 4 قروش؛ أما \\(11\\) فمش ممكن.",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "The minimum number of moves for the Towers of Hanoi with \\(n\\) disks is \\(2^{n}-1\\). How many moves does \\(10\\) disks need?",
+  "question_ar": "أقل عدد نقلات لأبراج هانوي بـ\\(n\\) قرص هو \\(2^{n}-1\\). كم نقلة يحتاج \\(10\\) أقراص؟",
+  "choices_en": [
+   "\\(511\\)",
+   "\\(1023\\)",
+   "\\(1024\\)",
+   "\\(2047\\)"
+  ],
+  "choices_ar": [
+   "\\(511\\)",
+   "\\(1023\\)",
+   "\\(1024\\)",
+   "\\(2047\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(2^{10}-1=1023\\), which comes from the recurrence \\(H_{n}=2H_{n-1}+1\\).",
+  "explanation_ar": "\\(2^{10}-1=1023\\)، وجاية من العلاقة \\(H_{n}=2H_{n-1}+1\\).",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A sequence starts \\(a_{1}=2\\) and \\(a_{n+1}=2a_{n}+1\\). Which closed form is correct?",
+  "question_ar": "متتابعة تبدأ \\(a_{1}=2\\) و \\(a_{n+1}=2a_{n}+1\\). أي صيغة مغلقة صحيحة؟",
+  "choices_en": [
+   "\\(a_{n}=3\\cdot 2^{n-1}-1\\)",
+   "\\(a_{n}=2^{n}+1\\)",
+   "\\(a_{n}=3\\cdot 2^{n}-1\\)",
+   "\\(a_{n}=2^{n+1}-1\\)"
+  ],
+  "choices_ar": [
+   "\\(a_{n}=3\\cdot 2^{n-1}-1\\)",
+   "\\(a_{n}=2^{n}+1\\)",
+   "\\(a_{n}=3\\cdot 2^{n}-1\\)",
+   "\\(a_{n}=2^{n+1}-1\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The terms are \\(2,5,11,23,\\dots\\), and adding 1 gives \\(3,6,12,24=3\\cdot 2^{n-1}\\), so \\(a_{n}=3\\cdot 2^{n-1}-1\\).",
+  "explanation_ar": "الحدود \\(2,5,11,23,\\dots\\)، وبإضافة 1 تبقى \\(3,6,12,24=3\\cdot 2^{n-1}\\)، إذن \\(a_{n}=3\\cdot 2^{n-1}-1\\).",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

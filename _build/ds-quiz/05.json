@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "Which of these is **not** a proposition?",
+  "question_ar": "أي عبارة من دول **ليست** قضية (proposition)؟",
+  "choices_en": [
+   "\\(5>3\\)",
+   "\\(x+1=5\\)",
+   "It is raining.",
+   "\\(2+2=5\\)"
+  ],
+  "choices_ar": [
+   "\\(5>3\\)",
+   "\\(x+1=5\\)",
+   "الجو بتمطر.",
+   "\\(2+2=5\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "A proposition is either true or false; \\(x+1=5\\) has no fixed truth value until \\(x\\) is known, so it is not a proposition.",
+  "explanation_ar": "القضية إما صحيحة أو خاطئة؛ و\\(x+1=5\\) ملهاش قيمة حقيقية محددة قبل معرفة \\(x\\)، فهي ليست قضية.",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "The conditional \\(p\\rightarrow q\\) is false in exactly one case:",
+  "question_ar": "الشرطية \\(p\\rightarrow q\\) تكون خاطئة في حالة واحدة فقط:",
+  "choices_en": [
+   "\\(p=T, q=T\\)",
+   "\\(p=T, q=F\\)",
+   "\\(p=F, q=T\\)",
+   "\\(p=F, q=F\\)"
+  ],
+  "choices_ar": [
+   "\\(p=T, q=T\\)",
+   "\\(p=T, q=F\\)",
+   "\\(p=F, q=T\\)",
+   "\\(p=F, q=F\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "The promise is broken only when the hypothesis holds and the conclusion fails; with \\(p\\) false the conditional is true whatever \\(q\\) is.",
+  "explanation_ar": "الوعد بيتكسر بس لما الفرض يتحقق والنتيجة تفشل؛ ولو \\(p\\) خاطئة فالشرطية صحيحة مهما كانت \\(q\\).",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "How many rows does the truth table of a proposition with \\(4\\) variables need?",
+  "question_ar": "كم صف يحتاج جدول الصدق لقضية فيها \\(4\\) متغيرات؟",
+  "choices_en": [
+   "\\(8\\)",
+   "\\(12\\)",
+   "\\(16\\)",
+   "\\(32\\)"
+  ],
+  "choices_ar": [
+   "\\(8\\)",
+   "\\(12\\)",
+   "\\(16\\)",
+   "\\(32\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "With \\(n\\) variables the table has \\(2^{n}\\) rows, so \\(2^{4}=16\\).",
+  "explanation_ar": "مع \\(n\\) متغير الجدول فيه \\(2^{n}\\) صف، فـ\\(2^{4}=16\\).",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which proposition is logically equivalent to \\(\\neg(p\\wedge q)\\)?",
+  "question_ar": "أي قضية مكافئة منطقيًا لـ\\(\\neg(p\\wedge q)\\)؟",
+  "choices_en": [
+   "\\(\\neg p\\wedge \\neg q\\)",
+   "\\(\\neg p\\vee \\neg q\\)",
+   "\\(p\\vee q\\)",
+   "\\(p\\rightarrow q\\)"
+  ],
+  "choices_ar": [
+   "\\(\\neg p\\wedge \\neg q\\)",
+   "\\(\\neg p\\vee \\neg q\\)",
+   "\\(p\\vee q\\)",
+   "\\(p\\rightarrow q\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "De Morgan: the negation of an AND is the OR of the negations, \\(\\neg p\\vee \\neg q\\).",
+  "explanation_ar": "دي مورجان: نفي الـAND هو OR للنفيين، \\(\\neg p\\vee \\neg q\\).",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which proposition is logically equivalent to \\(p\\rightarrow q\\)?",
+  "question_ar": "أي قضية مكافئة منطقيًا لـ\\(p\\rightarrow q\\)؟",
+  "choices_en": [
+   "\\(p\\wedge \\neg q\\)",
+   "\\(\\neg p\\vee q\\)",
+   "\\(q\\rightarrow p\\)",
+   "\\(\\neg p\\wedge q\\)"
+  ],
+  "choices_ar": [
+   "\\(p\\wedge \\neg q\\)",
+   "\\(\\neg p\\vee q\\)",
+   "\\(q\\rightarrow p\\)",
+   "\\(\\neg p\\wedge q\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "The conditional law gives \\(p\\rightarrow q\\equiv \\neg p\\vee q\\); the converse \\(q\\rightarrow p\\) is a different proposition.",
+  "explanation_ar": "قانون الشرطية بيدي \\(p\\rightarrow q\\equiv \\neg p\\vee q\\)؛ أما العكس \\(q\\rightarrow p\\) فقضية تانية.",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is the contrapositive of \\(p\\rightarrow q\\)?",
+  "question_ar": "ما هو عكس النقيض (contrapositive) لـ\\(p\\rightarrow q\\)؟",
+  "choices_en": [
+   "\\(q\\rightarrow p\\)",
+   "\\(\\neg p\\rightarrow \\neg q\\)",
+   "\\(\\neg q\\rightarrow \\neg p\\)",
+   "\\(\\neg q\\rightarrow p\\)"
+  ],
+  "choices_ar": [
+   "\\(q\\rightarrow p\\)",
+   "\\(\\neg p\\rightarrow \\neg q\\)",
+   "\\(\\neg q\\rightarrow \\neg p\\)",
+   "\\(\\neg q\\rightarrow p\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "The contrapositive reverses and negates both parts, \\(\\neg q\\rightarrow \\neg p\\), and it is the only one of the three that is equivalent to the original.",
+  "explanation_ar": "عكس النقيض بيعكس وينفي الطرفين، \\(\\neg q\\rightarrow \\neg p\\)، وهو الوحيد من التلاتة المكافئ للأصل.",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "By precedence, \\(\\neg p\\wedge q\\rightarrow r\\vee s\\) means:",
+  "question_ar": "حسب الأولوية، \\(\\neg p\\wedge q\\rightarrow r\\vee s\\) معناها:",
+  "choices_en": [
+   "\\(\\neg(p\\wedge q)\\rightarrow (r\\vee s)\\)",
+   "\\(((\\neg p)\\wedge q)\\rightarrow (r\\vee s)\\)",
+   "\\(\\neg p\\wedge (q\\rightarrow (r\\vee s))\\)",
+   "\\(((\\neg p)\\wedge q\\rightarrow r)\\vee s\\)"
+  ],
+  "choices_ar": [
+   "\\(\\neg(p\\wedge q)\\rightarrow (r\\vee s)\\)",
+   "\\(((\\neg p)\\wedge q)\\rightarrow (r\\vee s)\\)",
+   "\\(\\neg p\\wedge (q\\rightarrow (r\\vee s))\\)",
+   "\\(((\\neg p)\\wedge q\\rightarrow r)\\vee s\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Precedence is \\(\\neg\\) first, then \\(\\wedge\\), then \\(\\vee\\), then \\(\\rightarrow\\), so the whole is \\(((\\neg p)\\wedge q)\\rightarrow (r\\vee s)\\).",
+  "explanation_ar": "الأولوية \\(\\neg\\) ثم \\(\\wedge\\) ثم \\(\\vee\\) ثم \\(\\rightarrow\\)، فالتعبير كله \\(((\\neg p)\\wedge q)\\rightarrow (r\\vee s)\\).",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which proposition is a tautology?",
+  "question_ar": "أي قضية تمثل تحصيل حاصل (tautology)؟",
+  "choices_en": [
+   "\\(p\\wedge \\neg p\\)",
+   "\\(p\\vee \\neg p\\)",
+   "\\(p\\rightarrow q\\)",
+   "\\(p\\leftrightarrow q\\)"
+  ],
+  "choices_ar": [
+   "\\(p\\wedge \\neg p\\)",
+   "\\(p\\vee \\neg p\\)",
+   "\\(p\\rightarrow q\\)",
+   "\\(p\\leftrightarrow q\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(p\\vee \\neg p\\) is true in every row, while \\(p\\wedge \\neg p\\) is a contradiction and the other two are contingencies.",
+  "explanation_ar": "\\(p\\vee \\neg p\\) صحيحة في كل صف، بينما \\(p\\wedge \\neg p\\) تناقض والاثنتان الأخريان احتميتان.",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "From the premises \\(p\\) and \\(p\\rightarrow q\\), which rule gives \\(q\\)?",
+  "question_ar": "من المقدمتين \\(p\\) و \\(p\\rightarrow q\\)، أي قاعدة تعطي \\(q\\)؟",
+  "choices_en": [
+   "Modus ponens",
+   "Affirming the consequent",
+   "Hypothetical syllogism",
+   "Resolution"
+  ],
+  "choices_ar": [
+   "Modus ponens",
+   "إثبات التالي (affirming the consequent)",
+   "القياس الشرطي",
+   "الاستنتاج بالحذف (resolution)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Modus ponens: \\(p\\) together with \\(p\\rightarrow q\\) yields \\(q\\). Concluding \\(p\\) from \\(q\\) and \\(p\\rightarrow q\\) is the invalid affirming the consequent.",
+  "explanation_ar": "Modus ponens: \\(p\\) مع \\(p\\rightarrow q\\) بتدي \\(q\\). أما استنتاج \\(p\\) من \\(q\\) و \\(p\\rightarrow q\\) فهو إثبات التالي وهو غير صحيح.",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A half adder adds bits \\(a=1\\) and \\(b=1\\), with sum \\(S=a\\oplus b\\) and carry \\(C=a\\wedge b\\). What is \\((S,C)\\)?",
+  "question_ar": "جامع نصفي بيجمع البتتين \\(a=1\\) و \\(b=1\\)، والمجموع \\(S=a\\oplus b\\) والحمل \\(C=a\\wedge b\\). ما \\((S,C)\\)؟",
+  "choices_en": [
+   "\\((0,1)\\)",
+   "\\((1,0)\\)",
+   "\\((1,1)\\)",
+   "\\((0,0)\\)"
+  ],
+  "choices_ar": [
+   "\\((0,1)\\)",
+   "\\((1,0)\\)",
+   "\\((1,1)\\)",
+   "\\((0,0)\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(1\\oplus 1=0\\) and \\(1\\wedge 1=1\\), which is \\(2\\) in binary: sum bit 0 and carry 1.",
+  "explanation_ar": "\\(1\\oplus 1=0\\) و \\(1\\wedge 1=1\\)، وده \\(2\\) في النظام الثنائي: بت المجموع 0 والحمل 1.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

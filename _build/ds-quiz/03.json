@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "A tree has \\(15\\) nodes. How many edges does it have?",
+  "question_ar": "شجرة فيها \\(15\\) عقدة. كم ضلع فيها؟",
+  "choices_en": [
+   "\\(14\\)",
+   "\\(15\\)",
+   "\\(16\\)",
+   "\\(30\\)"
+  ],
+  "choices_ar": [
+   "\\(14\\)",
+   "\\(15\\)",
+   "\\(16\\)",
+   "\\(30\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "In any tree the edges are one fewer than the nodes: \\(N-1=14\\).",
+  "explanation_ar": "في أي شجرة عدد الأضلاع أقل من عدد العقد بواحد: \\(N-1=14\\).",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which node breaks the condition for a binary tree?",
+  "question_ar": "أي عقدة تكسر شرط الشجرة الثنائية؟",
+  "choices_en": [
+   "A node with no children",
+   "A node with one child",
+   "A node with two children",
+   "A node with three children"
+  ],
+  "choices_ar": [
+   "عقدة مفيهاش أبناء",
+   "عقدة لها ابن واحد",
+   "عقدة لها ابنان",
+   "عقدة لها ثلاثة أبناء"
+  ],
+  "correct_index": 3,
+  "explanation_en": "A binary tree allows at most two children per node, so a node with three children means the tree is not binary.",
+  "explanation_ar": "الشجرة الثنائية بتسمح بابنين على الأكثر للعقدة، فعقدة بثلاثة أبناء تعني إن الشجرة مش ثنائية.",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In a full binary tree every node has:",
+  "question_ar": "في الشجرة الثنائية الكاملة (full) كل عقدة لها:",
+  "choices_en": [
+   "exactly two children",
+   "either zero or two children",
+   "at most one child",
+   "children only on the left"
+  ],
+  "choices_ar": [
+   "ابنان بالضبط",
+   "إما صفر أو ابنان",
+   "ابن واحد على الأكثر",
+   "أبناء على الشمال فقط"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Full allows only 0 or 2 children; a single child anywhere breaks the full condition.",
+  "explanation_ar": "الكاملة بتسمح بـ0 أو 2 ابن بس؛ وأي ابن وحيد بيكسر الشرط.",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In a complete binary tree:",
+  "question_ar": "في الشجرة الثنائية التامة (complete):",
+  "choices_en": [
+   "all leaves are on the same level",
+   "every level is full except possibly the last, filled from left to right",
+   "every node has two children",
+   "the root has exactly two subtrees of equal height"
+  ],
+  "choices_ar": [
+   "كل الأوراق على نفس المستوى",
+   "كل المستويات ممتلئة ما عدا الأخير، ويتكمل من الشمال لليمين",
+   "كل عقدة لها ابنان",
+   "الجذر له شجرتان متساويتان في الارتفاع"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Complete fills every level except possibly the last, and the last level fills left to right with no gaps.",
+  "explanation_ar": "التامة بتكمل كل المستويات ما عدا الأخير، والأخير بيتكمل من الشمال لليمين بدون فراغات.",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In a perfect binary tree:",
+  "question_ar": "في الشجرة الثنائية المثالية (perfect):",
+  "choices_en": [
+   "all leaves sit on the same level and every internal node has two children",
+   "only the root has two children",
+   "the last level is partly filled",
+   "nodes may have one child"
+  ],
+  "choices_ar": [
+   "كل الأوراق على نفس المستوى وكل عقدة داخلية لها ابنان",
+   "الجذر فقط له ابنان",
+   "المستوى الأخير ممتلئ جزئيًا",
+   "مسموح بعقدة لها ابن واحد"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Perfect means every level is completely filled, so every internal node has two children and all leaves are at the same depth.",
+  "explanation_ar": "المثالية معناها كل المستويات ممتلئة تمامًا، فكل عقدة داخلية لها ابنان وكل الأوراق على نفس العمق.",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In a binary search tree, the ordering rule applies:",
+  "question_ar": "في شجرة البحث الثنائية، قاعدة الترتيب بتنطبق:",
+  "choices_en": [
+   "to the direct children only",
+   "to the whole subtree",
+   "to the leaves only",
+   "to the root only"
+  ],
+  "choices_ar": [
+   "على الأبناء المباشرين فقط",
+   "على الشجرة الفرعية كلها",
+   "على الأوراق فقط",
+   "على الجذر فقط"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Every node must be compared with all its ancestors: everything in the left subtree is smaller and everything in the right is larger.",
+  "explanation_ar": "كل عقدة لازم تتقارن بكل أسلافها: كل اللي في الشجرة اليسرى أصغر وكل اللي في اليمنى أكبر.",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A BST is built by inserting \\(50,30,70,20,40,60,80,45\\). What is its inorder traversal?",
+  "question_ar": "اتبنيت شجرة بحث ثنائية بإدخال \\(50,30,70,20,40,60,80,45\\). ما ترتيب المرور الداخلي (inorder)؟",
+  "choices_en": [
+   "\\(50,30,20,40,45,70,60,80\\)",
+   "\\(20,30,40,45,50,60,70,80\\)",
+   "\\(20,45,40,30,60,80,70,50\\)",
+   "\\(45,40,20,30,50,80,70,60\\)"
+  ],
+  "choices_ar": [
+   "\\(50,30,20,40,45,70,60,80\\)",
+   "\\(20,30,40,45,50,60,70,80\\)",
+   "\\(20,45,40,30,60,80,70,50\\)",
+   "\\(45,40,20,30,50,80,70,60\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Inorder on a search tree gives the keys in ascending order: \\(20,30,40,45,50,60,70,80\\).",
+  "explanation_ar": "المرور الداخلي على شجرة بحث بيدي المفاتيح تصاعديًا: \\(20,30,40,45,50,60,70,80\\).",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which traversal always ends with the root?",
+  "question_ar": "أي مرور بينتهي دايمًا بالجذر؟",
+  "choices_en": [
+   "Pre-order",
+   "In-order",
+   "Post-order",
+   "Level-order"
+  ],
+  "choices_ar": [
+   "preorder",
+   "inorder",
+   "postorder",
+   "level order"
+  ],
+  "correct_index": 2,
+  "explanation_en": "Post-order visits the children before the parent, so the root comes last; pre-order starts with it instead.",
+  "explanation_ar": "المرور اللاحق بيزور الأبناء قبل الأب، فالجذر بييجي في الآخر؛ أما preorder فبيبدأ بيه.",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Breadth-first search finds a path with:",
+  "question_ar": "البحث بالعرض (BFS) بيلاقي مسار بـ:",
+  "choices_en": [
+   "the fewest edges, which is not always the cheapest",
+   "the lowest total cost",
+   "the fewest nodes expanded",
+   "the shortest depth-limited path"
+  ],
+  "choices_ar": [
+   "أقل عدد أضلاع، وده مش دايمًا الأرخص",
+   "أقل تكلفة كلية",
+   "أقل عدد عقد تم توسيعها",
+   "أقصر مسار ضمن حد عمق"
+  ],
+  "correct_index": 0,
+  "explanation_en": "BFS expands by depth, so it minimises the number of edges; when step costs differ, uniform-cost search is the one that minimises total cost.",
+  "explanation_ar": "BFS بيتوسع حسب العمق فبيقلل عدد الأضلاع؛ ولما التكاليف تختلف، البحث بالتكلفة الموحدة هو اللي بيقلل التكلفة الكلية.",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "With an admissible heuristic, which search is guaranteed to find the optimal path?",
+  "question_ar": "مع heuristic مقبول (admissible)، أي بحث مضمون يلاقي المسار الأمثل؟",
+  "choices_en": [
+   "Greedy best-first, \\(f(n)=h(n)\\)",
+   "A*, \\(f(n)=g(n)+h(n)\\)",
+   "Hill climbing",
+   "Depth-first search"
+  ],
+  "choices_ar": [
+   "greedy best-first، \\(f(n)=h(n)\\)",
+   "A*، \\(f(n)=g(n)+h(n)\\)",
+   "hill climbing",
+   "البحث بالعمق"
+  ],
+  "correct_index": 1,
+  "explanation_en": "A* orders by \\(g+h\\), so with an admissible heuristic it never commits to a costlier path; greedy uses \\(h\\) alone and can be misled.",
+  "explanation_ar": "A* بيرتب بـ\\(g+h\\)، فمع heuristic مقبول ما بيثبتش على مسار أغلى؛ أما greedy فبيستخدم \\(h\\) لوحده وممكن يتضلل.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

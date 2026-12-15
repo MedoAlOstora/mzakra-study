@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "What is the cardinality of \\(S=\\{\\emptyset,\\{1\\},1,1\\}\\)?",
+  "question_ar": "ما عدد عناصر المجموعة \\(S=\\{\\emptyset,\\{1\\},1,1\\}\\)؟",
+  "choices_en": [
+   "\\(2\\)",
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(5\\)"
+  ],
+  "choices_ar": [
+   "\\(2\\)",
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(5\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "The distinct elements are \\(\\emptyset\\), \\(\\{1\\}\\) and \\(1\\); the repeated \\(1\\) counts once, so the cardinality is \\(3\\).",
+  "explanation_ar": "العناصر المتميزة هي \\(\\emptyset\\) و \\(\\{1\\}\\) و \\(1\\)؛ والـ\\(1\\) المكرر يُحسب مرة واحدة، فعدد العناصر \\(3\\).",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which statement about \\(\\{\\emptyset\\}\\) is correct?",
+  "question_ar": "أي عبارة عن \\(\\{\\emptyset\\}\\) صحيحة؟",
+  "choices_en": [
+   "It is the empty set.",
+   "It has one element.",
+   "It has no subsets.",
+   "It is the same as \\(\\emptyset\\)."
+  ],
+  "choices_ar": [
+   "هي المجموعة الخالية.",
+   "فيها عنصر واحد.",
+   "مفيش ليها مجموعات جزئية.",
+   "هي نفس \\(\\emptyset\\)."
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(\\{\\emptyset\\}\\) is a singleton whose only element is the empty set, while \\(\\emptyset\\) has no elements at all, so the two differ.",
+  "explanation_ar": "\\(\\{\\emptyset\\}\\) مجموعة فيها عنصر واحد هو المجموعة الخالية، أما \\(\\emptyset\\) نفسها مفيهاش عناصر، فهما مختلفتان.",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A set \\(A\\) has \\(5\\) elements. How many subsets does it have?",
+  "question_ar": "مجموعة \\(A\\) فيها \\(5\\) عناصر. كم مجموعة جزئية لها؟",
+  "choices_en": [
+   "\\(10\\)",
+   "\\(25\\)",
+   "\\(32\\)",
+   "\\(31\\)"
+  ],
+  "choices_ar": [
+   "\\(10\\)",
+   "\\(25\\)",
+   "\\(32\\)",
+   "\\(31\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "Each element is either in or out, so the number is \\(2^{5}=32\\); \\(31\\) is the number of proper subsets.",
+  "explanation_ar": "كل عنصر إما يدخل أو ما يدخلش، فالعدد \\(2^{5}=32\\)، والـ\\(31\\) هي عدد المجموعات الجزئية الفعلية.",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "For \\(A=\\{1,2,3,4,5\\}\\), which statement is true?",
+  "question_ar": "للمجموعة \\(A=\\{1,2,3,4,5\\}\\)، أي عبارة صحيحة؟",
+  "choices_en": [
+   "\\(3\\subseteq A\\)",
+   "\\(\\{3\\}\\in A\\)",
+   "\\(A\\subset A\\)",
+   "\\(\\{3\\}\\subseteq A\\)"
+  ],
+  "choices_ar": [
+   "\\(3\\subseteq A\\)",
+   "\\(\\{3\\}\\in A\\)",
+   "\\(A\\subset A\\)",
+   "\\(\\{3\\}\\subseteq A\\)"
+  ],
+  "correct_index": 3,
+  "explanation_en": "\\(3\\) is an element so it takes \\(\\in\\), and \\(\\{3\\}\\) is a set so it takes \\(\\subseteq\\); no set is a proper subset of itself.",
+  "explanation_ar": "\\(3\\) عنصر فيأخذ \\(\\in\\)، و \\(\\{3\\}\\) مجموعة فتأخذ \\(\\subseteq\\)؛ ومفيش مجموعة جزئية فعلية من نفسها.",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is the power set \\(P(\\emptyset)\\)?",
+  "question_ar": "ما هي مجموعة القوى \\(P(\\emptyset)\\)؟",
+  "choices_en": [
+   "\\(\\emptyset\\)",
+   "\\(\\{\\emptyset\\}\\)",
+   "\\(\\{\\emptyset,\\{\\emptyset\\}\\}\\)",
+   "\\(\\{0\\}\\)"
+  ],
+  "choices_ar": [
+   "\\(\\emptyset\\)",
+   "\\(\\{\\emptyset\\}\\)",
+   "\\(\\{\\emptyset,\\{\\emptyset\\}\\}\\)",
+   "\\(\\{0\\}\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "The empty set has exactly one subset, itself, so \\(P(\\emptyset)=\\{\\emptyset\\}\\) and its size is \\(1\\), not \\(0\\).",
+  "explanation_ar": "المجموعة الخالية لها مجموعة جزئية واحدة هي نفسها، فـ\\(P(\\emptyset)=\\{\\emptyset\\}\\) وعددها \\(1\\) مش \\(0\\).",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In a class of \\(100\\) students, \\(45\\) study Mathematics, \\(38\\) study Computer Science and \\(15\\) study both. How many study at least one of the two?",
+  "question_ar": "في فصل فيه \\(100\\) طالب، \\(45\\) بيدرسوا رياضيات و \\(38\\) علوم حاسب و \\(15\\) الاتنين. كم طالب يدرس واحدة على الأقل؟",
+  "choices_en": [
+   "\\(83\\)",
+   "\\(68\\)",
+   "\\(98\\)",
+   "\\(53\\)"
+  ],
+  "choices_ar": [
+   "\\(83\\)",
+   "\\(68\\)",
+   "\\(98\\)",
+   "\\(53\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(|A\\cup B|=45+38-15=68\\); the \\(15\\) counted twice are subtracted once.",
+  "explanation_ar": "\\(|A\\cup B|=45+38-15=68\\)؛ الـ\\(15\\) اللي اتحسبوا مرتين بيتشالوا مرة.",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "With \\(U=\\{1,\\dots,10\\}\\), \\(A=\\{1,2,3,4,5\\}\\), \\(B=\\{4,5,6,7\\}\\) and \\(C=\\{2,4,6,8,10\\}\\), what is \\(A\\cap(B\\cup C)\\)?",
+  "question_ar": "لو \\(U=\\{1,\\dots,10\\}\\) و \\(A=\\{1,2,3,4,5\\}\\) و \\(B=\\{4,5,6,7\\}\\) و \\(C=\\{2,4,6,8,10\\\\}\\)، ما \\(A\\cap(B\\cup C)\\)؟",
+  "choices_en": [
+   "\\(\\{2,4,5\\}\\)",
+   "\\(\\{4,5\\}\\)",
+   "\\(\\{2,4\\}\\)",
+   "\\(\\{1,2,3,4,5\\}\\)"
+  ],
+  "choices_ar": [
+   "\\(\\{2,4,5\\}\\)",
+   "\\(\\{4,5\\}\\)",
+   "\\(\\{2,4\\}\\)",
+   "\\(\\{1,2,3,4,5\\}\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(B\\cup C=\\{2,4,5,6,7,8,10\\}\\), and its intersection with \\(A\\) is \\(\\{2,4,5\\}\\).",
+  "explanation_ar": "\\(B\\cup C=\\{2,4,5,6,7,8,10\\}\\)، وتقاطعها مع \\(A\\) هو \\(\\{2,4,5\\}\\).",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "If \\(|A|=3\\) and \\(|B|=4\\), what is \\(|A\\times B|\\)?",
+  "question_ar": "لو \\(|A|=3\\) و \\(|B|=4\\)، كم \\(|A\\times B|\\)؟",
+  "choices_en": [
+   "\\(7\\)",
+   "\\(12\\)",
+   "\\(64\\)",
+   "\\(81\\)"
+  ],
+  "choices_ar": [
+   "\\(7\\)",
+   "\\(12\\)",
+   "\\(64\\)",
+   "\\(81\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Every element of \\(A\\) is paired with every element of \\(B\\), so \\(|A\\times B|=|A|\\cdot|B|=12\\).",
+  "explanation_ar": "كل عنصر من \\(A\\) بيتجوز بكل عنصر من \\(B\\)، فـ\\(|A\\times B|=|A|\\cdot|B|=12\\).",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which of these is a partition of \\(A=\\{1,2,3,4,5,6\\}\\)?",
+  "question_ar": "أي مجموعة من دول تمثل تجزيء (partition) للمجموعة \\(A=\\{1,2,3,4,5,6\\}\\)؟",
+  "choices_en": [
+   "\\(\\{\\{1,2\\},\\{2,3\\},\\{4,5,6\\}\\}\\)",
+   "\\(\\{\\{1,3,5\\},\\{2,4\\}\\}\\)",
+   "\\(\\{\\{1,2\\},\\{3,4,5\\},\\{6\\}\\}\\)",
+   "\\(\\{\\{1,2,3\\},\\{4,5\\},\\emptyset\\}\\)"
+  ],
+  "choices_ar": [
+   "\\(\\{\\{1,2\\},\\{2,3\\},\\{4,5,6\\}\\}\\)",
+   "\\(\\{\\{1,3,5\\},\\{2,4\\}\\}\\)",
+   "\\(\\{\\{1,2\\},\\{3,4,5\\},\\{6\\}\\}\\)",
+   "\\(\\{\\{1,2,3\\},\\{4,5\\},\\emptyset\\}\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "The blocks must be non-empty, pairwise disjoint and cover all of \\(A\\); only the third satisfies all three.",
+  "explanation_ar": "الأجزاء لازم تكون غير خالية ومفيش عنصر مشترك بينها وتغطي \\(A\\) كلها، والتالتة هي الوحيدة اللي بتحقق التلاتة.",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "How many integers from \\(1\\) to \\(100\\) are divisible by \\(2\\), \\(3\\) or \\(5\\)?",
+  "question_ar": "كم عدد صحيح من \\(1\\) إلى \\(100\\) يقبل القسمة على \\(2\\) أو \\(3\\) أو \\(5\\)؟",
+  "choices_en": [
+   "\\(74\\)",
+   "\\(103\\)",
+   "\\(70\\)",
+   "\\(78\\)"
+  ],
+  "choices_ar": [
+   "\\(74\\)",
+   "\\(103\\)",
+   "\\(70\\)",
+   "\\(78\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(50+33+20-16-10-6+3=74\\): subtract the pairwise intersections and add back the triple intersection.",
+  "explanation_ar": "\\(50+33+20-16-10-6+3=74\\): بنطرح تقاطعات الاتنين وبنرجّع تقاطع التلاتة.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

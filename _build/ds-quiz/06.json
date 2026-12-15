@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "A minimum spanning tree of a weighted graph is:",
+  "question_ar": "الشجرة الشاملة الصغرى (MST) في جراف موزون هي:",
+  "choices_en": [
+   "any spanning tree",
+   "the spanning tree with the smallest total edge weight",
+   "the tree with the fewest vertices",
+   "a path that visits every vertex once"
+  ],
+  "choices_ar": [
+   "أي شجرة شاملة",
+   "الشجرة الشاملة اللي مجموع أوزان أضلاعها أصغر ما يمكن",
+   "الشجرة اللي فيها أقل عدد رؤوس",
+   "مسار بيزور كل رأس مرة واحدة"
+  ],
+  "correct_index": 1,
+  "explanation_en": "A spanning tree connects all vertices with no cycle; the minimum one is the one whose total cost is smallest.",
+  "explanation_ar": "الشجرة الشاملة بتربط كل الرؤوس بدون دورة؛ والصغرى هي اللي تكلفتها الكلية أقل.",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is the first step of Kruskal's algorithm?",
+  "question_ar": "ما أول خطوة في خوارزم كروسكال؟",
+  "choices_en": [
+   "Start from any vertex",
+   "Sort all edges in increasing order of weight",
+   "Remove the heaviest edge",
+   "Fix the shortest distance from the source"
+  ],
+  "choices_ar": [
+   "ابدأ من أي رأس",
+   "رتّب كل الأضلاع تصاعديًا حسب الوزن",
+   "شيل أثقل ضلع",
+   "ثبّت أقصر مسافة من المصدر"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Kruskal sorts the edges by weight, then takes them cheapest first and rejects any edge that would close a cycle.",
+  "explanation_ar": "كروسكال بيرتب الأضلاع بالوزن، وبعدين بياخدها من الأرخص ويرفض أي ضلع بيكوّن دورة.",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In Kruskal's algorithm, an edge is rejected when:",
+  "question_ar": "في كروسكال، الضلع بيترفض لما:",
+  "choices_en": [
+   "its weight is larger than the last one added",
+   "it would form a cycle with the edges already taken",
+   "it crosses another edge in the drawing",
+   "it joins two vertices that are both already in the tree"
+  ],
+  "choices_ar": [
+   "وزنه أكبر من آخر ضلع اتضاف",
+   "يكوّن دورة مع الأضلاع اللي اتاخدت قبل كده",
+   "يتقاطع مع ضلع تاني في الرسم",
+   "يوصل رأسين موجودين أصلًا في الشجرة"
+  ],
+  "correct_index": 1,
+  "explanation_en": "The only rejection rule is a cycle; two edges crossing in a drawing is not a vertex, so crossing alone forms no cycle.",
+  "explanation_ar": "قاعدة الرفض الوحيدة هي الدورة؛ وتقاطع ضلعين في الرسم مش رأس، فالتقاطع لوحده ما بيكوّنش دورة.",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Kruskal on a graph with edges \\(B\\text{-}C=1, A\\text{-}C=2, D\\text{-}E=2, E\\text{-}F=3, A\\text{-}B=4, B\\text{-}D=5\\). What is the MST cost?",
+  "question_ar": "كروسكال على جراف أضلاعه \\(B\\text{-}C=1, A\\text{-}C=2, D\\text{-}E=2, E\\text{-}F=3, A\\text{-}B=4, B\\text{-}D=5\\). ما تكلفة الشجرة الصغرى؟",
+  "choices_en": [
+   "\\(12\\)",
+   "\\(13\\)",
+   "\\(14\\)",
+   "\\(15\\)"
+  ],
+  "choices_ar": [
+   "\\(12\\)",
+   "\\(13\\)",
+   "\\(14\\)",
+   "\\(15\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Take \\(B\\text{-}C=1, A\\text{-}C=2, D\\text{-}E=2, E\\text{-}F=3, B\\text{-}D=5\\); \\(A\\text{-}B=4\\) would close a cycle, so the cost is \\(1+2+2+3+5=13\\).",
+  "explanation_ar": "خد \\(B\\text{-}C=1, A\\text{-}C=2, D\\text{-}E=2, E\\text{-}F=3, B\\text{-}D=5\\)؛ و\\(A\\text{-}B=4\\) بيكوّن دورة، فالتكلفة \\(1+2+2+3+5=13\\).",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Prim's algorithm grows the tree by:",
+  "question_ar": "خوارزم بريم بيكبّر الشجرة بـ:",
+  "choices_en": [
+   "adding the cheapest edge that leaves the current tree",
+   "sorting all edges once at the start",
+   "adding any edge that does not repeat a vertex",
+   "removing the most expensive edge of each cycle"
+  ],
+  "choices_ar": [
+   "إضافة أرخص ضلع خارج الشجرة الحالية",
+   "ترتيب كل الأضلاع مرة واحدة في البداية",
+   "إضافة أي ضلع لا يكرر رأسًا",
+   "حذف أغلى ضلع في كل دورة"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Prim keeps one growing tree and each step adds the cheapest edge from inside it to a vertex outside.",
+  "explanation_ar": "بريم بيحافظ على شجرة واحدة بتكبر، وكل خطوة بتضيف أرخص ضلع من جواها لرأس برّا.",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A connected graph has \\(7\\) vertices. How many edges does its minimum spanning tree have?",
+  "question_ar": "جراف متصل فيه \\(7\\) رؤوس. كم ضلع في شجرته الشاملة الصغرى؟",
+  "choices_en": [
+   "\\(6\\)",
+   "\\(7\\)",
+   "\\(8\\)",
+   "\\(21\\)"
+  ],
+  "choices_ar": [
+   "\\(6\\)",
+   "\\(7\\)",
+   "\\(8\\)",
+   "\\(21\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Any spanning tree on \\(n\\) vertices has \\(n-1\\) edges, so \\(6\\).",
+  "explanation_ar": "أي شجرة شاملة على \\(n\\) رأس فيها \\(n-1\\) ضلع، يعني \\(6\\).",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "At each step, Dijkstra's algorithm expands:",
+  "question_ar": "في كل خطوة، خوارزم دايكسترا بتوسّع:",
+  "choices_en": [
+   "the vertex with the smallest tentative distance among the unfixed ones",
+   "the vertex with the largest number of neighbours",
+   "the most recently added vertex",
+   "the vertex with the smallest edge to the source"
+  ],
+  "choices_ar": [
+   "الرأس اللي عنده أصغر مسافة مؤقتة بين غير المثبّتين",
+   "الرأس اللي عنده أكبر عدد جيران",
+   "آخر رأس اتضاف",
+   "الرأس اللي ضلعه للمصدر أصغر"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Dijkstra fixes the unfixed vertex with the smallest tentative distance, then relaxes its neighbours.",
+  "explanation_ar": "دايكسترا بتثبّت الرأس غير المثبّت اللي مسافته المؤقتة أصغر، وبعدين بتحدّث جيرانه.",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "From the source \\(s\\), Dijkstra gives the distances \\(a=1,\\ b=3,\\ c=3,\\ d=2,\\ e=4\\). Which update happened during the run?",
+  "question_ar": "من المصدر \\(s\\)، دايكسترا بتدي المسافات \\(a=1,\\ b=3,\\ c=3,\\ d=2,\\ e=4\\). أي تحديث حصل أثناء التنفيذ؟",
+  "choices_en": [
+   "\\(b\\) dropped from \\(5\\) to \\(1+2=3\\) via \\(a\\)",
+   "\\(e\\) dropped from \\(6\\) to \\(4\\) via \\(d\\)",
+   "\\(d\\) dropped from \\(4\\) to \\(2\\) via \\(a\\)",
+   "no distance was ever updated"
+  ],
+  "choices_ar": [
+   "\\(b\\) نزلت من \\(5\\) لـ\\(1+2=3\\) عن طريق \\(a\\)",
+   "\\(e\\) نزلت من \\(6\\) لـ\\(4\\) عن طريق \\(d\\)",
+   "\\(d\\) نزلت من \\(4\\) لـ\\(2\\) عن طريق \\(a\\)",
+   "مفيش مسافة اتحدّثت خالص"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The two key updates in the lecture trace are \\(b\\) going from \\(5\\) to \\(3\\) via \\(a\\), and \\(e\\) improving once \\(d\\) is fixed.",
+  "explanation_ar": "التحديثان الأساسيان في مثال المحاضرة هما \\(b\\) من \\(5\\) لـ\\(3\\) عن طريق \\(a\\)، و\\(e\\) بيتحسن بعد تثبيت \\(d\\).",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In A* search, a node is expanded by smallest:",
+  "question_ar": "في بحث A*، العقدة اللي بتتوسّع هي صاحبة أصغر:",
+  "choices_en": [
+   "\\(g(n)\\), the cost so far",
+   "\\(h(n)\\), the estimate to the goal",
+   "\\(f(n)=g(n)+h(n)\\)",
+   "\\(h(n)-g(n)\\)"
+  ],
+  "choices_ar": [
+   "\\(g(n)\\)، التكلفة حتى الآن",
+   "\\(h(n)\\)، التقدير للهدف",
+   "\\(f(n)=g(n)+h(n)\\)",
+   "\\(h(n)-g(n)\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "A* orders by \\(f=g+h\\); with \\(h=0\\) everywhere it becomes Dijkstra, which orders by \\(g\\) alone.",
+  "explanation_ar": "A* بيرتب بـ\\(f=g+h\\)؛ ولو \\(h=0\\) في كل مكان يبقى دايكسترا اللي بيرتب بـ\\(g\\) لوحده.",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Dijkstra's algorithm can return a wrong shortest path when the graph contains:",
+  "question_ar": "دايكسترا ممكن ترجع أقصر مسار غلط لو الجراف فيه:",
+  "choices_en": [
+   "negative edge weights",
+   "more than one component",
+   "cycles of positive weight",
+   "parallel edges"
+  ],
+  "choices_ar": [
+   "أوزان أضلاع سالبة",
+   "أكثر من مكوّن متصل",
+   "دورات كل أوزانها موجبة",
+   "أضلاع متوازية"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Dijkstra fixes a vertex assuming no later path can be shorter, and a negative edge breaks that assumption.",
+  "explanation_ar": "دايكسترا بتثبّت الرأس بافتراض إن مفيش مسار أقصر هيظهر، والضلع السالب بيكسر الافتراض ده.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

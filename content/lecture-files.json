@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "note": "The lecture files, taken from the Drive folder 'the lectures' inside each subject folder of '2 year frist term final'. Information Systems, Technical Writing and Mathematics 3 are the original PDFs, byte for byte. Discrete Structure arrived as Word chapters, so each chapter is served as a PDF generated from that exact .docx: original_name keeps the Word file name, drive_id points at the Word original, and the Word files themselves are untouched in Drive. The build checks that each file exists and that its size matches, so a missing or replaced file is reported instead of silently shipped.",
+  "files": [
+    {
+      "subject": "information-systems",
+      "lecture": 1,
+      "path": "assets/lectures/is-01.pdf",
+      "original_name": "IS lec1.pdf",
+      "drive_id": "1WInP3TQeJ_nOjonaMRcYrPDa6rRNoVvy",
+      "bytes": 2161048,
+      "pages": 32
+    },
+    {
+      "subject": "information-systems",
+      "lecture": 2,
+      "path": "assets/lectures/is-02.pdf",
+      "original_name": "IS lec2.pdf",
+      "drive_id": "1fu27BxeaO0fCY7V8B0nwGeB1DRylsJHC",
+      "bytes": 1858701,
+      "pages": 30
+    },
+    {
+      "subject": "information-systems",
+      "lecture": 3,
+      "path": "assets/lectures/is-03.pdf",
+      "original_name": "IS lec3.pdf",
+      "drive_id": "1w-Zb4f4KfkHHaayeKyBz4T-l6A6fE-Ut",
+      "bytes": 1749668,
+      "pages": 30
+    },
+    {
+      "subject": "information-systems",
+      "lecture": 4,
+      "path": "assets/lectures/is-04.pdf",
+      "original_name": "Lecture4.pdf",
+      "drive_id": "10vVuICrkN-sg58nQuEaW0iMbTa03JrY4",
+      "bytes": 1993541,
+      "pages": 30
+    },
+    {
+      "subject": "information-systems",
+      "lecture": 5,
+      "path": "assets/lectures/is-05.pdf",
+      "original_name": "Lecture5.pdf",
+      "drive_id": "1lkx7PwrkaddIqUrwong-QX1P8YU8ZpSm",
+      "bytes": 1863804,
+      "pages": 30
+    },
+    {
+      "subject": "information-systems",
+      "lecture": 6,
+      "path": "assets/lectures/is-06.pdf",
+      "original_name": "FIS_Lab06_E_Business_E_Government.pdf",
+      "drive_id": "1YSeYUXcmw6OV1qQLN9j9IBFNNfemCv-O",
+      "bytes": 616879,
+      "pages": 10
+    },
+    {
+      "subject": "information-systems",
+      "lecture": 8,
+      "path": "assets/lectures/is-08.pdf",
+      "original_name": "Lecture8.pdf",
+      "drive_id": "1TatXMrHJBH0aRKOMI62vkvnlZQdBICzM",
+      "bytes": 771476,
+      "pages": 30
+    },
+    {
+      "subject": "technical-writing",
+      "lecture": 1,
+      "path": "assets/lectures/tw-01.pdf",
+      "original_name": "Lec 1.pdf",
+      "drive_id": "13B-jRFZ6v1reNPQte5IlqJ7WoiDSrSp-",
+      "bytes": 509268,
+      "pages": 32
+    },
+    {
+      "subject": "technical-writing",
+      "lecture": 2,
+      "path": "assets/lectures/tw-02.pdf",
+      "original_name": "Lec 2.pdf",
+      "drive_id": "1u_8GO2FB4TQKGeM3adOiorCP4sbPLvGR",
+      "bytes": 349094,
+      "pages": 36
+    },
+    {
+      "subject": "technical-writing",
+      "lecture": 3,
+      "path": "assets/lectures/tw-03.pdf",
+      "original_name": "Lec 3.pdf",
+      "drive_id": "1UnqXL5i7m6m7xiqckInn10mosDgfXXcZ",
+      "bytes": 230472,
+      "pages": 20
+    },
+    {
+      "subject": "technical-writing",
+      "lecture": 4,
+      "path": "assets/lectures/tw-04.pdf",
+      "original_name": "Lec 4.pdf",
+      "drive_id": "15l94qkxsNOyhJvi0AHu9cciEl_ZA-P1p",
+      "bytes": 486163,
+      "pages": 60
+    },
+    {
+      "subject": "technical-writing",
+      "lecture": 5,
+      "path": "assets/lectures/tw-05.pdf",
+      "original_name": "Lec 5.pdf",
+      "drive_id": "1MEsprOP4ABZd7uQkcHyxI9kffi11sbSp",
+      "bytes": 861597,
+      "pages": 54
+    },
+    {
+      "subject": "discrete-structure",
+      "lecture": 1,
+      "path": "assets/lectures/ds-01.pdf",
+      "original_name": "chapter 1.docx",
+      "drive_id": "1FTEUCRaovQ3Xq2hlw-NV4o_FXxmhzDt9",
+      "source_format": "docx",
+      "bytes": 110646,
+      "pages": 9
+    },
+    {
+      "subject": "discrete-structure",
+      "lecture": 2,
+      "path": "assets/lectures/ds-02.pdf",
+      "original_name": "chapter 2.docx",
+      "drive_id": "1d8B1FIoq4s96OjJQ7RJ1h3lS8eSmIkAY",
+      "source_format": "docx",
+      "bytes": 124077,
+      "pages": 11
+    },
+    {
+      "subject": "discrete-structure",
+      "lecture": 3,
+      "path": "assets/lectures/ds-03.pdf",
+      "original_name": "chapter 3.docx",
+      "drive_id": "1FKY5tK0kfVBm5UoRRCAVQQ7XrAWxWwGe",
+      "source_format": "docx",
+      "bytes": 123989,
+      "pages": 13
+    },
+    {
+      "subject": "discrete-structure",
+      "lecture": 4,
+      "path": "assets/lectures/ds-04.pdf",
+      "original_name": "chapter 4.docx",
+      "drive_id": "19tiQ2r8jfSGyggRLgUtBlH6PGNDW3jbe",
+      "source_format": "docx",
+      "bytes": 93619,
+      "pages": 8
+    },
+    {
+      "subject": "discrete-structure",
+      "lecture": 5,
+      "path": "assets/lectures/ds-05.pdf",
+      "original_name": "chapter 5.docx",
+      "drive_id": "1T5pmqRVNeF0YbKhUEvMSXUkgMCZbatKk",
+      "source_format": "docx",
+      "bytes": 111043,
+      "pages": 10
+    },
+    {
+      "subject": "discrete-structure",
+      "lecture": 6,
+      "path": "assets/lectures/ds-06.pdf",
+      "original_name": "chapter 6.docx",
+      "drive_id": "1e0d03XB3ae9qqSElllH4S3w-fqP-U4rW",
+      "source_format": "docx",
+      "bytes": 95904,
+      "pages": 9
+    },
+    {
+      "subject": "discrete-structure",
+      "lecture": 7,
+      "path": "assets/lectures/ds-07.pdf",
+      "original_name": "chapter 7.docx",
+      "drive_id": "1QVda4dVB0u4xf_y5jypOA_j_mUnxmViN",
+      "source_format": "docx",
+      "bytes": 125031,
+      "pages": 9
+    },
+    {
+      "subject": "math-3",
+      "lecture": null,
+      "kind": "book",
+      "path": "assets/lectures/math-book.pdf",
+      "original_name": "Math3-Book.pdf",
+      "drive_id": "1X5H43ZSatOS4kHzsME0mud9ArOOnp6m1",
+      "bytes": 20647595,
+      "pages": 140
+    }
+  ]
+}

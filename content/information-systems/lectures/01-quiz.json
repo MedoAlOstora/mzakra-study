@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "subject": "information-systems",
+  "lecture": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "information-systems/1/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is a system?",
+      "question_ar": "ما هو النظام؟",
+      "image": null,
+      "choices_en": [
+        "A set of interrelated components that work together toward a common purpose",
+        "A single computer program that stores data",
+        "A collection of hardware devices with no common purpose",
+        "A database used only for storing records"
+      ],
+      "choices_ar": [
+        "مجموعة من المكونات المترابطة التي تعمل معًا نحو هدف مشترك",
+        "برنامج حاسوب واحد يخزن البيانات",
+        "مجموعة من الأجهزة دون هدف مشترك",
+        "قاعدة بيانات تُستخدم فقط لتخزين السجلات"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The lecture defines a system as a set of interrelated components that work together toward a common purpose, following input, process, output and feedback.",
+      "explanation_ar": "تعرّف المحاضرة النظام بأنه مجموعة من المكونات المترابطة التي تعمل معًا نحو هدف مشترك، وفق مدخلات ومعالجة ومخرجات وتغذية راجعة."
+    },
+    {
+      "id": "q2",
+      "key": "information-systems/1/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In the lecture's example, the numbers 42, 78, 91, 55 and 63 are an example of what?",
+      "question_ar": "في مثال المحاضرة، ما الذي تمثله الأرقام 42 و78 و91 و55 و63؟",
+      "image": null,
+      "choices_en": [
+        "Knowledge",
+        "Wisdom",
+        "Data",
+        "Information"
+      ],
+      "choices_ar": [
+        "المعرفة",
+        "الحكمة",
+        "البيانات",
+        "المعلومات"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The numbers are raw, unorganised facts with no context and no meaning on their own, which is the lecture's definition of data. The class average of 65.8 with two students at risk is the information example.",
+      "explanation_ar": "الأرقام حقائق خام غير منظمة بلا سياق ولا معنى بمفردها، وهذا هو تعريف البيانات في المحاضرة. أما متوسط الفصل 65.8 مع طالبين معرضين للخطر فهو مثال المعلومات."
+    },
+    {
+      "id": "q3",
+      "key": "information-systems/1/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In the DIKW hierarchy, which level comes directly above information?",
+      "question_ar": "في هرم DIKW، ما المستوى الذي يأتي مباشرة فوق المعلومات؟",
+      "image": null,
+      "choices_en": [
+        "Data",
+        "Knowledge",
+        "Wisdom",
+        "Feedback"
+      ],
+      "choices_ar": [
+        "البيانات",
+        "المعرفة",
+        "الحكمة",
+        "التغذية الراجعة"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "The hierarchy runs data, information, knowledge, wisdom, so knowledge sits directly above information; it is patterns and experience, how does it work?",
+      "explanation_ar": "يمتد الهرم من البيانات إلى المعلومات إلى المعرفة إلى الحكمة، فالمعرفة تأتي مباشرة فوق المعلومات؛ وهي الأنماط والخبرة، أي كيف يعمل الأمر؟"
+    },
+    {
+      "id": "q4",
+      "key": "information-systems/1/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following is NOT one of the four functions of an information system given in the lecture?",
+      "question_ar": "أي مما يلي ليس من الوظائف الأربع لنظام المعلومات كما وردت في المحاضرة؟",
+      "image": null,
+      "choices_en": [
+        "Collect information",
+        "Process information",
+        "Manufacture hardware",
+        "Distribute information"
+      ],
+      "choices_ar": [
+        "جمع المعلومات",
+        "معالجة المعلومات",
+        "تصنيع العتاد",
+        "توزيع المعلومات"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "An information system collects, processes, stores and distributes information. Manufacturing hardware is not one of its functions.",
+      "explanation_ar": "نظام المعلومات يجمع المعلومات ويعالجها ويخزنها ويوزعها. أما تصنيع العتاد فليس من وظائفه."
+    },
+    {
+      "id": "q5",
+      "key": "information-systems/1/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "According to the lecture, what is the key difference between information technology (IT) and an information system (IS)?",
+      "question_ar": "وفقًا للمحاضرة، ما الفرق الرئيسي بين IT وIS؟",
+      "image": null,
+      "choices_en": [
+        "IT is more expensive than an IS",
+        "You can buy IT, but you cannot buy an IS because people and process are always part of it",
+        "An IS contains no technology at all",
+        "IT is used only by large organisations"
+      ],
+      "choices_ar": [
+        "IT أغلى من IS",
+        "يمكنك شراء IT، لكن لا يمكنك شراء IS لأن الأفراد والعمليات جزء منه دائمًا",
+        "IS لا يحتوي على أي تكنولوجيا إطلاقًا",
+        "IT تُستخدم فقط في المنظمات الكبيرة"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "IT is the technology itself, products you can buy from a vendor, while an IS is technology plus people, process and data, built and operated inside an organisation.",
+      "explanation_ar": "IT هي التكنولوجيا نفسها، منتجات يمكن شراؤها من مورّد، بينما IS هو التكنولوجيا مضافًا إليها الأفراد والعمليات والبيانات، ويُبنى ويُشغَّل داخل المنظمة."
+    },
+    {
+      "id": "q6",
+      "key": "information-systems/1/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which component of an information system is the hardest to change, according to the lecture?",
+      "question_ar": "أي مكون من مكونات نظام المعلومات هو الأصعب في التغيير وفقًا للمحاضرة؟",
+      "image": null,
+      "choices_en": [
+        "Hardware",
+        "Software",
+        "Data",
+        "People"
+      ],
+      "choices_ar": [
+        "العتاد",
+        "البرمجيات",
+        "البيانات",
+        "الأفراد"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Reading left to right, the components become harder, slower and more expensive to change; hardware is the easiest and people are the hardest, which is why most system failures are human, not technical.",
+      "explanation_ar": "كلما قرأنا المكونات من اليسار إلى اليمين تصبح أصعب وأبطأ وأغلى في التغيير؛ فالعتاد هو الأسهل والأفراد هم الأصعب، ولهذا فإن معظم إخفاقات الأنظمة بشرية وليست تقنية."
+    },
+    {
+      "id": "q7",
+      "key": "information-systems/1/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Why is data described in the lecture as the only component that is unique to the organisation?",
+      "question_ar": "لماذا توصف البيانات في المحاضرة بأنها المكون الوحيد الفريد في المنظمة؟",
+      "image": null,
+      "choices_en": [
+        "Because data is the most expensive component",
+        "Because everything else can be bought by a competitor",
+        "Because data never needs to be stored",
+        "Because only managers can see the data"
+      ],
+      "choices_ar": [
+        "لأن البيانات هي أغلى مكون",
+        "لأن كل شيء آخر يمكن أن يشتريه منافس",
+        "لأن البيانات لا تحتاج إلى التخزين أبدًا",
+        "لأن المديرين فقط هم من يمكنهم رؤية البيانات"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "The lecture states that data is the only component unique to the organisation because everything else can be bought by a competitor.",
+      "explanation_ar": "تذكر المحاضرة أن البيانات هي المكون الوحيد الفريد في المنظمة لأن كل شيء آخر يمكن أن يشتريه منافس."
+    },
+    {
+      "id": "q8",
+      "key": "information-systems/1/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A university student information system that serves the whole organisation is an example of which scope?",
+      "question_ar": "نظام معلومات الطلاب في جامعة يخدم المنظمة كلها، فهو مثال على أي نطاق؟",
+      "image": null,
+      "choices_en": [
+        "Personal scope",
+        "Workgroup scope",
+        "Enterprise scope",
+        "Inter-enterprise scope"
+      ],
+      "choices_ar": [
+        "النطاق الشخصي",
+        "نطاق مجموعة العمل",
+        "النطاق المؤسسي",
+        "نطاق بين المؤسسات"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Enterprise scope covers the whole organisation, and the lecture gives the ERP and the student information system as its examples.",
+      "explanation_ar": "النطاق المؤسسي يغطي المنظمة كلها، وتذكر المحاضرة نظام ERP ونظام معلومات الطلاب كمثالين عليه."
+    },
+    {
+      "id": "q9",
+      "key": "information-systems/1/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A university scans its paper student files into PDFs. According to the lecture, what is this an example of?",
+      "question_ar": "جامعة تمسح ملفات الطلاب الورقية إلى ملفات PDF. وفقًا للمحاضرة، ما الذي يمثله هذا؟",
+      "image": null,
+      "choices_en": [
+        "Digital transformation",
+        "Digitalisation",
+        "Digitisation",
+        "Automation"
+      ],
+      "choices_ar": [
+        "Digital Transformation",
+        "Digitalisation",
+        "Digitisation",
+        "Automation"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Scanning paper files into PDFs is the lecture's example of digitisation: converting analogue records into digital form. It only becomes digital transformation when the business model itself is rethought.",
+      "explanation_ar": "مسح الملفات الورقية إلى ملفات PDF هو مثال المحاضرة على Digitisation: تحويل السجلات التناظرية إلى صيغة رقمية. ولا يصبح Digital Transformation إلا عند إعادة التفكير في نموذج العمل نفسه."
+    },
+    {
+      "id": "q10",
+      "key": "information-systems/1/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A company takes orders by phone and WhatsApp, sometimes loses them or enters them twice, and its reports take three days to prepare. Which of the following is a symptom of its current situation?",
+      "question_ar": "شركة تأتيها الطلبات عبر الهاتف وWhatsApp فتضيع أحيانًا أو تُدخل مرتين، وتستغرق تقاريرها ثلاثة أيام لإعدادها. أي مما يلي يُعد عرضًا من أعراض الوضع الحالي؟",
+      "image": null,
+      "choices_en": [
+        "Orders arrive by phone and WhatsApp and are sometimes lost or entered twice",
+        "All branches share one price list",
+        "Reports are prepared in less than an hour",
+        "Every customer has a single unified view"
+      ],
+      "choices_ar": [
+        "الطلبات تصل عبر الهاتف وWhatsApp وتضيع أحيانًا أو تُدخل مرتين",
+        "كل الفروع تشترك في قائمة أسعار واحدة",
+        "التقارير تُعد في أقل من ساعة",
+        "كل عميل له رؤية موحدة واحدة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The symptoms are orders lost or entered twice, stock-outs, no single view of a customer, and reports that take three days to prepare. Each branch keeps its own price list, the opposite of sharing one.",
+      "explanation_ar": "الأعراض هي: طلبات تضيع أو تُدخل مرتين، ونفاد مخزون، ولا توجد رؤية موحدة للعميل، والتقارير تستغرق ثلاثة أيام لإعدادها. ولكل فرع قائمة أسعار خاصة به، أي عكس مشاركة قائمة واحدة."
+    }
+  ]
+}

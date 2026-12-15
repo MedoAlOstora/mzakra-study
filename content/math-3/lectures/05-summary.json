@@ -1,0 +1,130 @@
+{
+  "schema_version": 4,
+  "subject": "math-3",
+  "lecture": 5,
+  "title_en": "Fourier Series: Full, Cosine and Sine Series — Worked Examples",
+  "title_ar": "متسلسلات فورييه: المتسلسلة الكاملة ومتسلسلتا جيب التمام والجيب — أمثلة محلولة",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_en": "Example 1: Fourier series of a step function",
+      "text_ar": "المثال الأول: متسلسلة فورييه لدالة درجية"
+    },
+    {
+      "type": "text",
+      "text_en": "Find the Fourier series of \\(f(x)=0\\) for \\(-\\pi\\leq x\\leq 0\\) and \\(f(x)=\\pi\\) for \\(0\\leq x\\leq\\pi\\). The series is written as \\[f(x)=a_{0}+\\sum_{n=1}^{\\infty}\\left(a_{n}\\cos nx+b_{n}\\sin nx\\right).\\]",
+      "text_ar": "أوجد متسلسلة فورييه للدالة \\(f(x)=0\\) عندما \\(-\\pi\\leq x\\leq 0\\)، و\\(f(x)=\\pi\\) عندما \\(0\\leq x\\leq\\pi\\). وتُكتب المتسلسلة على الصورة \\[f(x)=a_{0}+\\sum_{n=1}^{\\infty}\\left(a_{n}\\cos nx+b_{n}\\sin nx\\right).\\]"
+    },
+    {
+      "type": "steps",
+      "title_en": "Solution",
+      "title_ar": "الحل",
+      "steps_en": [
+        "Constant term: \\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx=\\frac{1}{2\\pi}\\left[\\int_{-\\pi}^{0}0\\,dx+\\int_{0}^{\\pi}\\pi\\,dx\\right]=\\frac{1}{2\\pi}\\left[\\pi x\\right]_{0}^{\\pi}=\\frac{\\pi}{2}\\).",
+        "Cosine coefficients: \\(a_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\cos nx\\,dx=\\frac{1}{\\pi}\\int_{0}^{\\pi}\\pi\\cos nx\\,dx=\\left[\\frac{\\sin nx}{n}\\right]_{0}^{\\pi}=\\frac{\\sin n\\pi}{n}=0\\).",
+        "Sine coefficients: \\(b_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\sin nx\\,dx=\\frac{1}{\\pi}\\int_{0}^{\\pi}\\pi\\sin nx\\,dx=\\left[-\\frac{\\cos nx}{n}\\right]_{0}^{\\pi}=\\frac{1-\\cos n\\pi}{n}=\\frac{1-(-1)^{n}}{n}\\).",
+        "Substitute \\(a_{0}\\), \\(a_{n}\\) and \\(b_{n}\\) in the general series. For \\(n=1\\), \\(b_{1}=2\\); for \\(n=2\\), \\(b_{2}=0\\); for \\(n=3\\), \\(b_{3}=\\frac{2}{3}\\).",
+        "Hence \\[f(x)=\\frac{\\pi}{2}+2\\sin x+\\frac{2}{3}\\sin 3x+\\frac{2}{5}\\sin 5x+\\cdots.\\]"
+      ],
+      "steps_ar": [
+        "الحد الثابت: \\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx=\\frac{1}{2\\pi}\\left[\\int_{-\\pi}^{0}0\\,dx+\\int_{0}^{\\pi}\\pi\\,dx\\right]=\\frac{1}{2\\pi}\\left[\\pi x\\right]_{0}^{\\pi}=\\frac{\\pi}{2}\\).",
+        "معاملات جيب التمام: \\(a_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\cos nx\\,dx=\\frac{1}{\\pi}\\int_{0}^{\\pi}\\pi\\cos nx\\,dx=\\left[\\frac{\\sin nx}{n}\\right]_{0}^{\\pi}=\\frac{\\sin n\\pi}{n}=0\\).",
+        "معاملات الجيب: \\(b_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\sin nx\\,dx=\\frac{1}{\\pi}\\int_{0}^{\\pi}\\pi\\sin nx\\,dx=\\left[-\\frac{\\cos nx}{n}\\right]_{0}^{\\pi}=\\frac{1-\\cos n\\pi}{n}=\\frac{1-(-1)^{n}}{n}\\).",
+        "عوّض بـ\\(a_{0}\\) و\\(a_{n}\\) و\\(b_{n}\\) في المتسلسلة العامة. فعند \\(n=1\\) يكون \\(b_{1}=2\\)، وعند \\(n=2\\) يكون \\(b_{2}=0\\)، وعند \\(n=3\\) يكون \\(b_{3}=\\frac{2}{3}\\).",
+        "ومن ثم \\[f(x)=\\frac{\\pi}{2}+2\\sin x+\\frac{2}{3}\\sin 3x+\\frac{2}{5}\\sin 5x+\\cdots.\\]"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Example 2: Fourier cosine series of \\(f(x)=x\\)",
+      "text_ar": "المثال الثاني: متسلسلة فورييه لجيب التمام للدالة \\(f(x)=x\\)"
+    },
+    {
+      "type": "text",
+      "text_en": "Find the Fourier cosine series of \\(f(x)=x\\) for \\(x\\in[0,\\pi]\\). In a cosine series, \\(b_{n}=0\\).",
+      "text_ar": "أوجد متسلسلة فورييه لجيب التمام للدالة \\(f(x)=x\\) عندما \\(x\\in[0,\\pi]\\). وفي متسلسلة جيب التمام يكون \\(b_{n}=0\\)."
+    },
+    {
+      "type": "steps",
+      "title_en": "Solution",
+      "title_ar": "الحل",
+      "steps_en": [
+        "Constant term: \\(a_{0}=\\frac{1}{\\pi}\\int_{0}^{\\pi}f(x)\\,dx=\\frac{1}{\\pi}\\int_{0}^{\\pi}x\\,dx=\\frac{1}{\\pi}\\left[\\frac{x^{2}}{2}\\right]_{0}^{\\pi}=\\frac{\\pi}{2}\\).",
+        "Cosine coefficients: \\(a_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}f(x)\\cos nx\\,dx=\\frac{2}{\\pi}\\int_{0}^{\\pi}x\\cos nx\\,dx\\).",
+        "Integrate by parts with \\(u=x\\) and \\(dv=\\cos nx\\,dx\\), so \\(du=dx\\) and \\(v=\\frac{\\sin nx}{n}\\), using \\(\\int u\\,dv=uv-\\int v\\,du\\).",
+        "This gives \\(a_{n}=\\frac{2}{\\pi}\\left[\\frac{x\\sin nx}{n}-\\int_{0}^{\\pi}\\frac{\\sin nx}{n}\\,dx\\right]=\\frac{2}{\\pi}\\left[\\frac{x\\sin nx}{n}+\\frac{\\cos nx}{n^{2}}\\right]_{0}^{\\pi}=\\frac{2}{\\pi}\\left[\\frac{\\cos n\\pi}{n^{2}}-\\frac{\\cos 0}{n^{2}}\\right]\\).",
+        "Therefore \\(a_{n}=\\frac{2}{\\pi n^{2}}\\left((-1)^{n}-1\\right)\\).",
+        "Substitute \\(b_{n}=0\\), \\(a_{0}\\) and \\(a_{n}\\) in \\(f(x)=a_{0}+\\sum_{n=1}^{\\infty}\\left(a_{n}\\cos nx+b_{n}\\sin nx\\right)\\): \\[f(x)=\\frac{\\pi}{2}-\\frac{4}{\\pi}\\left(\\cos x+\\frac{\\cos 3x}{9}+\\frac{\\cos 5x}{25}+\\cdots\\right).\\]"
+      ],
+      "steps_ar": [
+        "الحد الثابت: \\(a_{0}=\\frac{1}{\\pi}\\int_{0}^{\\pi}f(x)\\,dx=\\frac{1}{\\pi}\\int_{0}^{\\pi}x\\,dx=\\frac{1}{\\pi}\\left[\\frac{x^{2}}{2}\\right]_{0}^{\\pi}=\\frac{\\pi}{2}\\).",
+        "معاملات جيب التمام: \\(a_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}f(x)\\cos nx\\,dx=\\frac{2}{\\pi}\\int_{0}^{\\pi}x\\cos nx\\,dx\\).",
+        "كامِل بالتجزئة بوضع \\(u=x\\) و\\(dv=\\cos nx\\,dx\\)، فيكون \\(du=dx\\) و\\(v=\\frac{\\sin nx}{n}\\)، باستخدام \\(\\int u\\,dv=uv-\\int v\\,du\\).",
+        "ينتج \\(a_{n}=\\frac{2}{\\pi}\\left[\\frac{x\\sin nx}{n}-\\int_{0}^{\\pi}\\frac{\\sin nx}{n}\\,dx\\right]=\\frac{2}{\\pi}\\left[\\frac{x\\sin nx}{n}+\\frac{\\cos nx}{n^{2}}\\right]_{0}^{\\pi}=\\frac{2}{\\pi}\\left[\\frac{\\cos n\\pi}{n^{2}}-\\frac{\\cos 0}{n^{2}}\\right]\\).",
+        "ومن ثم \\(a_{n}=\\frac{2}{\\pi n^{2}}\\left((-1)^{n}-1\\right)\\).",
+        "عوّض بـ\\(b_{n}=0\\) و\\(a_{0}\\) و\\(a_{n}\\) في \\(f(x)=a_{0}+\\sum_{n=1}^{\\infty}\\left(a_{n}\\cos nx+b_{n}\\sin nx\\right)\\): \\[f(x)=\\frac{\\pi}{2}-\\frac{4}{\\pi}\\left(\\cos x+\\frac{\\cos 3x}{9}+\\frac{\\cos 5x}{25}+\\cdots\\right).\\]"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Example 3: Fourier sine series of \\(f(x)=1\\)",
+      "text_ar": "المثال الثالث: متسلسلة فورييه للجيب للدالة \\(f(x)=1\\)"
+    },
+    {
+      "type": "text",
+      "text_en": "Find the Fourier sine series of \\(f(x)=1\\) for \\(x\\in[0,\\pi]\\). In a sine series, \\(a_{0}=0\\) and \\(a_{n}=0\\).",
+      "text_ar": "أوجد متسلسلة فورييه للجيب للدالة \\(f(x)=1\\) عندما \\(x\\in[0,\\pi]\\). وفي متسلسلة الجيب يكون \\(a_{0}=0\\) و\\(a_{n}=0\\)."
+    },
+    {
+      "type": "steps",
+      "title_en": "Solution",
+      "title_ar": "الحل",
+      "steps_en": [
+        "Sine coefficients: \\(b_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}f(x)\\sin nx\\,dx=\\frac{2}{\\pi}\\int_{0}^{\\pi}\\sin nx\\,dx\\).",
+        "Integrate: \\(b_{n}=\\frac{2}{\\pi}\\left[-\\frac{\\cos nx}{n}\\right]_{0}^{\\pi}=\\frac{2}{\\pi}\\left[-\\frac{\\cos n\\pi}{n}+\\frac{\\cos 0}{n}\\right]=\\frac{2}{\\pi n}\\left(1-(-1)^{n}\\right)\\).",
+        "Substitute \\(a_{0}=0\\), \\(a_{n}=0\\) and \\(b_{n}\\) in the general series: \\[f(x)\\sim\\frac{4}{\\pi}\\left(\\sin x+\\frac{\\sin 3x}{3}+\\frac{\\sin 5x}{5}+\\cdots\\right).\\]"
+      ],
+      "steps_ar": [
+        "معاملات الجيب: \\(b_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}f(x)\\sin nx\\,dx=\\frac{2}{\\pi}\\int_{0}^{\\pi}\\sin nx\\,dx\\).",
+        "بالتكامل: \\(b_{n}=\\frac{2}{\\pi}\\left[-\\frac{\\cos nx}{n}\\right]_{0}^{\\pi}=\\frac{2}{\\pi}\\left[-\\frac{\\cos n\\pi}{n}+\\frac{\\cos 0}{n}\\right]=\\frac{2}{\\pi n}\\left(1-(-1)^{n}\\right)\\).",
+        "عوّض بـ\\(a_{0}=0\\) و\\(a_{n}=0\\) و\\(b_{n}\\) في المتسلسلة العامة: \\[f(x)\\sim\\frac{4}{\\pi}\\left(\\sin x+\\frac{\\sin 3x}{3}+\\frac{\\sin 5x}{5}+\\cdots\\right).\\]"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Example 4: Fourier sine series of \\(f(x)=\\cos x\\)",
+      "text_ar": "المثال الرابع: متسلسلة فورييه للجيب للدالة \\(f(x)=\\cos x\\)"
+    },
+    {
+      "type": "text",
+      "text_en": "Find the Fourier sine series of \\(f(x)=\\cos x\\) for \\(x\\in[0,\\pi]\\). In a sine series, \\(a_{0}=0\\) and \\(a_{n}=0\\).",
+      "text_ar": "أوجد متسلسلة فورييه للجيب للدالة \\(f(x)=\\cos x\\) عندما \\(x\\in[0,\\pi]\\). وفي متسلسلة الجيب يكون \\(a_{0}=0\\) و\\(a_{n}=0\\)."
+    },
+    {
+      "type": "steps",
+      "title_en": "Solution",
+      "title_ar": "الحل",
+      "steps_en": [
+        "Sine coefficients: \\(b_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}f(x)\\sin nx\\,dx=\\frac{2}{\\pi}\\int_{0}^{\\pi}\\cos x\\sin nx\\,dx\\).",
+        "Use \\(\\sin nx\\cos mx=\\frac{1}{2}\\left[\\sin(n+m)x+\\sin(n-m)x\\right]\\) with \\(m=1\\), so \\(\\sin nx\\cos x=\\frac{1}{2}\\left[\\sin(n+1)x+\\sin(n-1)x\\right]\\).",
+        "Then \\(b_{n}=\\frac{1}{\\pi}\\int_{0}^{\\pi}\\left[\\sin(n+1)x+\\sin(n-1)x\\right]dx=\\frac{1}{\\pi}\\left[-\\frac{\\cos(n+1)x}{n+1}-\\frac{\\cos(n-1)x}{n-1}\\right]_{0}^{\\pi}\\).",
+        "Substituting the limits and simplifying gives \\(b_{n}=\\frac{2n}{\\pi}\\left[\\frac{(-1)^{n}+1}{n^{2}-1}\\right]\\).",
+        "Substitute \\(a_{0}=0\\), \\(a_{n}=0\\) and \\(b_{n}\\) in the general series: \\[f(x)\\sim\\frac{8}{\\pi}\\left(\\frac{\\sin 2x}{3}+\\frac{2\\sin 4x}{15}+\\frac{3\\sin 6x}{35}+\\cdots\\right).\\]"
+      ],
+      "steps_ar": [
+        "معاملات الجيب: \\(b_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}f(x)\\sin nx\\,dx=\\frac{2}{\\pi}\\int_{0}^{\\pi}\\cos x\\sin nx\\,dx\\).",
+        "استخدم \\(\\sin nx\\cos mx=\\frac{1}{2}\\left[\\sin(n+m)x+\\sin(n-m)x\\right]\\) مع \\(m=1\\)، فيكون \\(\\sin nx\\cos x=\\frac{1}{2}\\left[\\sin(n+1)x+\\sin(n-1)x\\right]\\).",
+        "عندئذ \\(b_{n}=\\frac{1}{\\pi}\\int_{0}^{\\pi}\\left[\\sin(n+1)x+\\sin(n-1)x\\right]dx=\\frac{1}{\\pi}\\left[-\\frac{\\cos(n+1)x}{n+1}-\\frac{\\cos(n-1)x}{n-1}\\right]_{0}^{\\pi}\\).",
+        "بالتعويض بحدَّي التكامل والتبسيط نحصل على \\(b_{n}=\\frac{2n}{\\pi}\\left[\\frac{(-1)^{n}+1}{n^{2}-1}\\right]\\).",
+        "عوّض بـ\\(a_{0}=0\\) و\\(a_{n}=0\\) و\\(b_{n}\\) في المتسلسلة العامة: \\[f(x)\\sim\\frac{8}{\\pi}\\left(\\frac{\\sin 2x}{3}+\\frac{2\\sin 4x}{15}+\\frac{3\\sin 6x}{35}+\\cdots\\right).\\]"
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text_en": "The formula for \\(b_{n}\\) in Example 4 has denominator \\(n^{2}-1\\), so it does not apply at \\(n=1\\); the written expansion begins with the \\(n=2\\) term.",
+      "text_ar": "قانون \\(b_{n}\\) في المثال الرابع مقامه \\(n^{2}-1\\)، لذا لا ينطبق عند \\(n=1\\)؛ ويبدأ المفكوك المكتوب بحد \\(n=2\\)."
+    }
+  ],
+  "image": null
+}

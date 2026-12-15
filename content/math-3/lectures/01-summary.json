@@ -1,0 +1,289 @@
+{
+  "schema_version": 4,
+  "subject": "math-3",
+  "lecture": 1,
+  "title_en": "Laplace Transform: Definition and Basic Rules",
+  "title_ar": "تحويل لابلاس: التعريف والقواعد الأساسية",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_en": "Laplace transform and the general rule",
+      "text_ar": "تحويل لابلاس والقاعدة العامة"
+    },
+    {
+      "type": "text",
+      "text_en": "The lecture is about the Laplace transform. The idea is to memorise a set of rules, then split any given function into parts that match those rules. First, we see where the rules come from.",
+      "text_ar": "المحاضرة عن تحويل لابلاس. والفكرة هي حفظ مجموعة من القواعد، ثم تقسيم أي دالة معطاة إلى أجزاء تطابق تلك القواعد. ونرى أولًا من أين جاءت القواعد."
+    },
+    {
+      "type": "text",
+      "text_en": "The general rule is: \\[\\mathcal{L}\\{f(x)\\}=\\int_{0}^{\\infty} e^{-sx}\\cdot f(x)\\,dx\\]",
+      "text_ar": "القاعدة العامة هي: \\[\\mathcal{L}\\{f(x)\\}=\\int_{0}^{\\infty} e^{-sx}\\cdot f(x)\\,dx\\]"
+    },
+    {
+      "type": "heading",
+      "text_en": "Example 1: transform of 1",
+      "text_ar": "مثال 1: تحويل العدد 1"
+    },
+    {
+      "type": "steps",
+      "steps_en": [
+        "Apply the general rule with the constant \\(1\\): \\(\\mathcal{L}\\{1\\}=\\int_{0}^{\\infty} e^{-sx}\\cdot 1\\,dx=\\int_{0}^{\\infty} e^{-sx}\\,dx\\).",
+        "Integrate: \\(\\left[\\frac{e^{-sx}}{-s}\\right]_{0}^{\\infty}=\\frac{e^{-\\infty}}{-s}-\\frac{e^{0}}{-s}\\).",
+        "Simplify: \\(=0-\\frac{1}{-s}=\\frac{1}{s}\\). This is the first rule: \\(\\mathcal{L}\\{1\\}=\\frac{1}{s}\\)."
+      ],
+      "steps_ar": [
+        "طبّق القاعدة العامة مع الثابت \\(1\\): \\(\\mathcal{L}\\{1\\}=\\int_{0}^{\\infty} e^{-sx}\\cdot 1\\,dx=\\int_{0}^{\\infty} e^{-sx}\\,dx\\).",
+        "كامِل: \\(\\left[\\frac{e^{-sx}}{-s}\\right]_{0}^{\\infty}=\\frac{e^{-\\infty}}{-s}-\\frac{e^{0}}{-s}\\).",
+        "بسّط: \\(=0-\\frac{1}{-s}=\\frac{1}{s}\\). وهذه هي القاعدة الأولى: \\(\\mathcal{L}\\{1\\}=\\frac{1}{s}\\)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Example 2: transform of a constant \\(c\\)",
+      "text_ar": "مثال 2: تحويل ثابت \\(c\\)"
+    },
+    {
+      "type": "text",
+      "text_en": "For a constant number, we do not need to repeat all these steps each time once the rule is known: the transform is the number itself over \\(s\\).",
+      "text_ar": "لأي عدد ثابت، لا نحتاج إلى تكرار كل هذه الخطوات في كل مرة بعد معرفة القاعدة: فالتحويل هو العدد نفسه على \\(s\\)."
+    },
+    {
+      "type": "steps",
+      "steps_en": [
+        "Apply the general rule: \\(\\mathcal{L}\\{c\\}=\\int_{0}^{\\infty} e^{-sx}\\cdot c\\,dx=c\\int_{0}^{\\infty} e^{-sx}\\,dx\\).",
+        "Integrate: \\(=c\\left[\\frac{e^{-sx}}{-s}\\right]_{0}^{\\infty}=c\\left\\{\\frac{e^{-\\infty}}{-s}-\\frac{e^{0}}{-s}\\right\\}\\).",
+        "Simplify: \\(=c\\left\\{0-\\frac{1}{-s}\\right\\}=\\frac{c}{s}\\)."
+      ],
+      "steps_ar": [
+        "طبّق القاعدة العامة: \\(\\mathcal{L}\\{c\\}=\\int_{0}^{\\infty} e^{-sx}\\cdot c\\,dx=c\\int_{0}^{\\infty} e^{-sx}\\,dx\\).",
+        "كامِل: \\(=c\\left[\\frac{e^{-sx}}{-s}\\right]_{0}^{\\infty}=c\\left\\{\\frac{e^{-\\infty}}{-s}-\\frac{e^{0}}{-s}\\right\\}\\).",
+        "بسّط: \\(=c\\left\\{0-\\frac{1}{-s}\\right\\}=\\frac{c}{s}\\)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Example 3: transform of \\(e^{at}\\)",
+      "text_ar": "مثال 3: تحويل \\(e^{at}\\)"
+    },
+    {
+      "type": "text",
+      "text_en": "The next type is \\(e^{at}\\), where \\(a\\) is a number multiplying \\(t\\) in the exponent. We prove its rule first, then memorise it.",
+      "text_ar": "النوع التالي هو \\(e^{at}\\)، حيث \\(a\\) عدد مضروب في \\(t\\) في الأس. ونثبت قاعدته أولًا، ثم نحفظها."
+    },
+    {
+      "type": "steps",
+      "steps_en": [
+        "Apply the general rule: \\(\\mathcal{L}\\{e^{at}\\}=\\int_{0}^{\\infty} e^{-st}\\cdot e^{at}\\,dt\\).",
+        "Combine the exponents: \\(=\\int_{0}^{\\infty} e^{-st+at}\\,dt=\\int_{0}^{\\infty} e^{(a-s)t}\\,dt=\\left[\\frac{e^{(a-s)t}}{a-s}\\right]_{0}^{\\infty}\\).",
+        "Substitute the limits: \\(=0-\\frac{1}{a-s}=\\frac{1}{s-a}\\). This is the second rule: \\(\\mathcal{L}\\{e^{at}\\}=\\frac{1}{s-a}\\)."
+      ],
+      "steps_ar": [
+        "طبّق القاعدة العامة: \\(\\mathcal{L}\\{e^{at}\\}=\\int_{0}^{\\infty} e^{-st}\\cdot e^{at}\\,dt\\).",
+        "اجمع الأسس: \\(=\\int_{0}^{\\infty} e^{-st+at}\\,dt=\\int_{0}^{\\infty} e^{(a-s)t}\\,dt=\\left[\\frac{e^{(a-s)t}}{a-s}\\right]_{0}^{\\infty}\\).",
+        "عوّض بالحدين: \\(=0-\\frac{1}{a-s}=\\frac{1}{s-a}\\). وهذه هي القاعدة الثانية: \\(\\mathcal{L}\\{e^{at}\\}=\\frac{1}{s-a}\\)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Table of rules",
+      "text_ar": "جدول القواعد"
+    },
+    {
+      "type": "text",
+      "text_en": "There are more rules whose proofs are not explained; their table must be memorised. When you see one of these functions and are asked for its Laplace transform, apply its rule directly. If the function is not exactly in one of these forms, it must be put into one of them, or into a sum of them.",
+      "text_ar": "هناك قواعد أخرى لا يُشرح إثباتها، ويجب حفظ جدولها. وعندما ترى دالة من هذه الدوال ويُطلب تحويل لابلاس لها، طبّق قاعدتها مباشرة. وإذا لم تكن الدالة على صورة من هذه الصور تمامًا، فيجب تحويلها إلى صورة منها أو إلى مجموع منها."
+    },
+    {
+      "type": "table",
+      "title_en": "Laplace transform rules",
+      "title_ar": "قواعد تحويل لابلاس",
+      "columns_en": [
+        "No.",
+        "\\(f(t)\\)",
+        "\\(\\mathcal{L}\\{f(t)\\}\\)"
+      ],
+      "columns_ar": [
+        "الرقم",
+        "\\(f(t)\\)",
+        "\\(\\mathcal{L}\\{f(t)\\}\\)"
+      ],
+      "rows_en": [
+        [
+          "1",
+          "\\(1\\)",
+          "\\(\\frac{1}{s}\\)"
+        ],
+        [
+          "2",
+          "\\(e^{at}\\)",
+          "\\(\\frac{1}{s-a}\\)"
+        ],
+        [
+          "3",
+          "\\(t^{n}\\)",
+          "\\(\\frac{n!}{s^{n+1}}\\)"
+        ],
+        [
+          "4",
+          "\\(\\sin at\\)",
+          "\\(\\frac{a}{s^{2}+a^{2}}\\)"
+        ],
+        [
+          "5",
+          "\\(\\cos at\\)",
+          "\\(\\frac{s}{s^{2}+a^{2}}\\)"
+        ],
+        [
+          "6",
+          "\\(\\sinh at\\)",
+          "\\(\\frac{a}{s^{2}-a^{2}}\\)"
+        ],
+        [
+          "7",
+          "\\(\\cosh at\\)",
+          "\\(\\frac{s}{s^{2}-a^{2}}\\)"
+        ],
+        [
+          "8",
+          "\\(e^{at}t^{n}\\)",
+          "\\(\\frac{n!}{(s-a)^{n+1}}\\)"
+        ],
+        [
+          "9",
+          "\\(e^{at}\\cos bt\\)",
+          "\\(\\frac{s-a}{(s-a)^{2}+b^{2}}\\)"
+        ],
+        [
+          "10",
+          "\\(e^{at}\\sin bt\\)",
+          "\\(\\frac{b}{(s-a)^{2}+b^{2}}\\)"
+        ]
+      ],
+      "rows_ar": [
+        [
+          "1",
+          "\\(1\\)",
+          "\\(\\frac{1}{s}\\)"
+        ],
+        [
+          "2",
+          "\\(e^{at}\\)",
+          "\\(\\frac{1}{s-a}\\)"
+        ],
+        [
+          "3",
+          "\\(t^{n}\\)",
+          "\\(\\frac{n!}{s^{n+1}}\\)"
+        ],
+        [
+          "4",
+          "\\(\\sin at\\)",
+          "\\(\\frac{a}{s^{2}+a^{2}}\\)"
+        ],
+        [
+          "5",
+          "\\(\\cos at\\)",
+          "\\(\\frac{s}{s^{2}+a^{2}}\\)"
+        ],
+        [
+          "6",
+          "\\(\\sinh at\\)",
+          "\\(\\frac{a}{s^{2}-a^{2}}\\)"
+        ],
+        [
+          "7",
+          "\\(\\cosh at\\)",
+          "\\(\\frac{s}{s^{2}-a^{2}}\\)"
+        ],
+        [
+          "8",
+          "\\(e^{at}t^{n}\\)",
+          "\\(\\frac{n!}{(s-a)^{n+1}}\\)"
+        ],
+        [
+          "9",
+          "\\(e^{at}\\cos bt\\)",
+          "\\(\\frac{s-a}{(s-a)^{2}+b^{2}}\\)"
+        ],
+        [
+          "10",
+          "\\(e^{at}\\sin bt\\)",
+          "\\(\\frac{b}{(s-a)^{2}+b^{2}}\\)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "exam",
+      "text_en": "The first five rules are very important: memorise them like your name.",
+      "text_ar": "القواعد الخمس الأولى مهمة جدًا: احفظها مثل اسمك."
+    },
+    {
+      "type": "heading",
+      "text_en": "Transform of a sum and of a constant multiple",
+      "text_ar": "تحويل المجموع وتحويل المضاعف الثابت"
+    },
+    {
+      "type": "text",
+      "text_en": "The Laplace transform of a sum of two functions equals the Laplace transform of the first function plus the Laplace transform of the second function: \\[\\mathcal{L}\\{f(x)+g(x)\\}=\\mathcal{L}\\{f(x)\\}+\\mathcal{L}\\{g(x)\\}\\]",
+      "text_ar": "تحويل لابلاس لمجموع دالتين يساوي تحويل لابلاس للدالة الأولى زائد تحويل لابلاس للدالة الثانية: \\[\\mathcal{L}\\{f(x)+g(x)\\}=\\mathcal{L}\\{f(x)\\}+\\mathcal{L}\\{g(x)\\}\\]"
+    },
+    {
+      "type": "text",
+      "text_en": "If a constant is multiplied by a function, the transform equals that constant multiplied by the Laplace transform of the function itself: \\[\\mathcal{L}\\{c\\cdot f(x)\\}=c\\cdot\\mathcal{L}\\{f(x)\\}\\]",
+      "text_ar": "إذا ضُرب ثابت في دالة، فإن التحويل يساوي ذلك الثابت مضروبًا في تحويل لابلاس للدالة نفسها: \\[\\mathcal{L}\\{c\\cdot f(x)\\}=c\\cdot\\mathcal{L}\\{f(x)\\}\\]"
+    },
+    {
+      "type": "heading",
+      "text_en": "Example 4: \\(f(t)=6e^{-5t}+5t^{3}-9\\)",
+      "text_ar": "مثال 4: \\(f(t)=6e^{-5t}+5t^{3}-9\\)"
+    },
+    {
+      "type": "text",
+      "text_en": "Find the Laplace transform. The function splits into three parts: \\(6e^{-5t}\\) uses rule 2, \\(5t^{3}\\) uses rule 3, and \\(9\\) uses rule 1. Apply the matching rule to each part and substitute directly.",
+      "text_ar": "أوجد تحويل لابلاس. تنقسم الدالة إلى ثلاثة أجزاء: \\(6e^{-5t}\\) يستخدم القاعدة 2، و\\(5t^{3}\\) يستخدم القاعدة 3، و\\(9\\) يستخدم القاعدة 1. طبّق القاعدة المناسبة على كل جزء وعوّض مباشرة."
+    },
+    {
+      "type": "steps",
+      "steps_en": [
+        "Split the transform: \\(\\mathcal{L}\\{f(t)\\}=\\mathcal{L}\\{6e^{-5t}\\}+\\mathcal{L}\\{5t^{3}\\}-\\mathcal{L}\\{9\\}\\).",
+        "Apply rules 2, 3 and 1: \\(=6\\cdot\\frac{1}{s+5}+5\\cdot\\frac{3!}{s^{4}}-\\frac{9}{s}\\).",
+        "Simplify: \\(=\\frac{6}{s+5}+\\frac{30}{s^{4}}-\\frac{9}{s}\\)."
+      ],
+      "steps_ar": [
+        "قسّم التحويل: \\(\\mathcal{L}\\{f(t)\\}=\\mathcal{L}\\{6e^{-5t}\\}+\\mathcal{L}\\{5t^{3}\\}-\\mathcal{L}\\{9\\}\\).",
+        "طبّق القواعد 2 و3 و1: \\(=6\\cdot\\frac{1}{s+5}+5\\cdot\\frac{3!}{s^{4}}-\\frac{9}{s}\\).",
+        "بسّط: \\(=\\frac{6}{s+5}+\\frac{30}{s^{4}}-\\frac{9}{s}\\)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Example 5: \\(f(t)=e^{iat}\\)",
+      "text_ar": "مثال 5: \\(f(t)=e^{iat}\\)"
+    },
+    {
+      "type": "text",
+      "text_en": "Find the Laplace transform using rule 2, by direct substitution.",
+      "text_ar": "أوجد تحويل لابلاس باستخدام القاعدة 2، بالتعويض المباشر."
+    },
+    {
+      "type": "steps",
+      "steps_en": [
+        "Apply rule 2: \\(\\mathcal{L}\\{f(t)\\}=\\mathcal{L}\\{e^{iat}\\}=\\frac{1}{s-ia}\\).",
+        "Multiply numerator and denominator by \\(s+ia\\): \\(=\\frac{1}{s-ia}\\cdot\\frac{s+ia}{s+ia}=\\frac{s+ia}{s^{2}+a^{2}}\\)."
+      ],
+      "steps_ar": [
+        "طبّق القاعدة 2: \\(\\mathcal{L}\\{f(t)\\}=\\mathcal{L}\\{e^{iat}\\}=\\frac{1}{s-ia}\\).",
+        "اضرب البسط والمقام في \\(s+ia\\): \\(=\\frac{1}{s-ia}\\cdot\\frac{s+ia}{s+ia}=\\frac{s+ia}{s^{2}+a^{2}}\\)."
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text_en": "Note: \\(i^{2}=-1\\), that is, \\(i=\\sqrt{-1}\\).",
+      "text_ar": "ملحوظة: \\(i^{2}=-1\\)، أي \\(i=\\sqrt{-1}\\)."
+    }
+  ],
+  "image": null
+}

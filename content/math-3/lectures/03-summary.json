@@ -1,0 +1,171 @@
+{
+  "schema_version": 4,
+  "subject": "math-3",
+  "lecture": 3,
+  "title_en": "Inverse Laplace Transform by Partial Fractions and the First Shifting Law",
+  "title_ar": "تحويل لابلاس العكسي بالكسور الجزئية وقانون الإزاحة الأولى",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "قانون الإزاحة الأولى",
+      "text_en": "The first shifting law"
+    },
+    {
+      "type": "text",
+      "text_ar": "إذا أُزيح المتغير في التحويل فاستُبدل \\(s\\) بـ\\(s-a\\)، ضُربت الدالة الناتجة في الزمن في \\(e^{at}\\): \\[ \\mathcal{L}^{-1}\\{F(s-a)\\}=e^{at}\\,\\mathcal{L}^{-1}\\{F(s)\\}. \\] وسيُستخدم هذا القانون في المثال الثالث، حيث الإزاحة سالبة فيظهر العامل \\(e^{-4t}\\).",
+      "text_en": "If the transform variable is shifted, replacing \\(s\\) by \\(s-a\\), the resulting time function is multiplied by \\(e^{at}\\): \\[ \\mathcal{L}^{-1}\\{F(s-a)\\}=e^{at}\\,\\mathcal{L}^{-1}\\{F(s)\\}. \\] This law is used in the third example, where the shift is negative and the factor \\(e^{-4t}\\) appears."
+    },
+    {
+      "type": "table",
+      "title_ar": "الأجزاء القياسية المستخدمة في أمثلة المحاضرة",
+      "title_en": "Standard pieces used in the lecture examples",
+      "columns_ar": [
+        "الجزء في التحويل",
+        "التحويل العكسي"
+      ],
+      "columns_en": [
+        "Piece in the transform",
+        "Inverse transform"
+      ],
+      "rows_ar": [
+        [
+          "\\(\\frac{1}{s-a}\\)",
+          "\\(e^{at}\\)"
+        ],
+        [
+          "\\(\\frac{s}{s^{2}+a^{2}}\\)",
+          "\\(\\cos(at)\\)"
+        ],
+        [
+          "\\(\\frac{a}{s^{2}+a^{2}}\\)",
+          "\\(\\sin(at)\\)"
+        ]
+      ],
+      "rows_en": [
+        [
+          "\\(\\frac{1}{s-a}\\)",
+          "\\(e^{at}\\)"
+        ],
+        [
+          "\\(\\frac{s}{s^{2}+a^{2}}\\)",
+          "\\(\\cos(at)\\)"
+        ],
+        [
+          "\\(\\frac{a}{s^{2}+a^{2}}\\)",
+          "\\(\\sin(at)\\)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "لاحظ أن جزء الجيب يحتاج العدد \\(a\\) نفسه في البسط؛ فإذا كان البسط \\(1\\) فقط، أُخرج العامل \\(\\frac{1}{a}\\) وضُرب البسط في \\(a\\)، كما يحدث مع \\(\\frac{1}{s^{2}+11}\\) و\\(\\frac{1}{(s+4)^{2}+5}\\) في المثالين الثاني والثالث.",
+      "text_en": "Note that the sine piece needs the number \\(a\\) itself in the numerator; if the numerator is only \\(1\\), factor out \\(\\frac{1}{a}\\) and multiply the numerator by \\(a\\), as happens with \\(\\frac{1}{s^{2}+11}\\) and \\(\\frac{1}{(s+4)^{2}+5}\\) in the second and third examples."
+    },
+    {
+      "type": "heading",
+      "text_ar": "المثال الأول: عاملان خطيان مختلفان والكسور الجزئية",
+      "text_en": "Example 1: two distinct linear factors and partial fractions"
+    },
+    {
+      "type": "text",
+      "text_ar": "المطلوب التحويل العكسي لـ\\(H(s)=\\frac{s+7}{s^{2}+3s-10}\\) كما هو مكتوب، وقد حُلل المقام في المحاضرة إلى \\((s-5)(s+2)\\) وكُتب الكسر على صورة كسرين جزئيين بسط كل منهما ثابت: \\[ H(s)=\\frac{s+7}{(s-5)(s+2)}=\\frac{A}{s-5}+\\frac{B}{s+2}. \\]",
+      "text_en": "The inverse transform of \\(H(s)=\\frac{s+7}{s^{2}+3s-10}\\) is required as written, and in the lecture the denominator is factored as \\((s-5)(s+2)\\) and the fraction is written as two partial fractions, each with a constant numerator: \\[ H(s)=\\frac{s+7}{(s-5)(s+2)}=\\frac{A}{s-5}+\\frac{B}{s+2}. \\]"
+    },
+    {
+      "type": "steps",
+      "steps_ar": [
+        "اضرب الطرفين في \\((s-5)(s+2)\\) للتخلص من المقامات: \\(s+7=A(s+2)+B(s-5)\\).",
+        "عوّض بـ\\(s=-2\\) فيختفي حد \\(A\\): \\(5=-7B\\)، إذن \\(B=-\\frac{5}{7}\\).",
+        "عوّض بـ\\(s=5\\) فيختفي حد \\(B\\): \\(12=7A\\)، إذن \\(A=\\frac{12}{7}\\).",
+        "عوّض بقيمتي \\(A\\) و\\(B\\): \\(H(s)=\\frac{\\frac{12}{7}}{s-5}-\\frac{\\frac{5}{7}}{s+2}\\).",
+        "اعكس كل جزء على حدة: \\(\\mathcal{L}^{-1}\\{H(s)\\}=\\frac{12}{7}\\mathcal{L}^{-1}\\left\\{\\frac{1}{s-5}\\right\\}-\\frac{5}{7}\\mathcal{L}^{-1}\\left\\{\\frac{1}{s+2}\\right\\}=\\frac{12}{7}e^{5t}-\\frac{5}{7}e^{-2t}\\)."
+      ],
+      "steps_en": [
+        "Multiply both sides by \\((s-5)(s+2)\\) to clear the denominators: \\(s+7=A(s+2)+B(s-5)\\).",
+        "Substitute \\(s=-2\\) so the \\(A\\) term vanishes: \\(5=-7B\\), so \\(B=-\\frac{5}{7}\\).",
+        "Substitute \\(s=5\\) so the \\(B\\) term vanishes: \\(12=7A\\), so \\(A=\\frac{12}{7}\\).",
+        "Substitute the values of \\(A\\) and \\(B\\): \\(H(s)=\\frac{\\frac{12}{7}}{s-5}-\\frac{\\frac{5}{7}}{s+2}\\).",
+        "Invert each piece separately: \\(\\mathcal{L}^{-1}\\{H(s)\\}=\\frac{12}{7}\\mathcal{L}^{-1}\\left\\{\\frac{1}{s-5}\\right\\}-\\frac{5}{7}\\mathcal{L}^{-1}\\left\\{\\frac{1}{s+2}\\right\\}=\\frac{12}{7}e^{5t}-\\frac{5}{7}e^{-2t}\\)."
+      ],
+      "title_ar": "خطوات الحل",
+      "title_en": "Solution steps"
+    },
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text_ar": "انتبه لتعارض إشارة في هذا المثال: المقام مكتوب \\(s^{2}+3s-10\\) لكن تحليله المستخدم \\((s-5)(s+2)\\) يساوي \\(s^{2}-3s-10\\)، بينما \\(s^{2}+3s-10=(s+5)(s-2)\\). النتيجة أعلاه تتبع التحليل المستخدم في المحاضرة؛ أما إذا كان المقام المكتوب هو المقصود فالنتيجة \\(-\\frac{2}{7}e^{-5t}+\\frac{9}{7}e^{2t}\\) بالطريقة نفسها. تحقق دائمًا من التحليل بفكه قبل الحل.",
+      "text_en": "Watch for a sign inconsistency in this example: the denominator is written \\(s^{2}+3s-10\\), but the factorisation used, \\((s-5)(s+2)\\), equals \\(s^{2}-3s-10\\), whereas \\(s^{2}+3s-10=(s+5)(s-2)\\). The result above follows the factorisation used in the lecture; if the written denominator is the intended one, the result is \\(-\\frac{2}{7}e^{-5t}+\\frac{9}{7}e^{2t}\\) by the same method. Always check a factorisation by expanding it before solving."
+    },
+    {
+      "type": "heading",
+      "text_ar": "المثال الثاني: عامل خطي وعامل تربيعي",
+      "text_en": "Example 2: a linear factor and a quadratic factor"
+    },
+    {
+      "type": "text",
+      "text_ar": "المطلوب التحويل العكسي لـ\\(f(s)=\\frac{2-5s}{(s-6)(s^{2}+11)}\\). العامل التربيعي \\(s^{2}+11\\) لا يتحلل إلى عاملين خطيين حقيقيين، لذلك بسط كسره الجزئي على الصورة \\(Bs+C\\) لا ثابت وحده: \\[ \\frac{2-5s}{(s-6)(s^{2}+11)}=\\frac{A}{s-6}+\\frac{Bs+C}{s^{2}+11}. \\]",
+      "text_en": "The inverse transform of \\(f(s)=\\frac{2-5s}{(s-6)(s^{2}+11)}\\) is required. The quadratic factor \\(s^{2}+11\\) does not split into real linear factors, so its partial-fraction numerator has the form \\(Bs+C\\), not a constant alone: \\[ \\frac{2-5s}{(s-6)(s^{2}+11)}=\\frac{A}{s-6}+\\frac{Bs+C}{s^{2}+11}. \\]"
+    },
+    {
+      "type": "steps",
+      "steps_ar": [
+        "اضرب الطرفين في \\((s-6)(s^{2}+11)\\): \\(2-5s=A(s^{2}+11)+(Bs+C)(s-6)\\).",
+        "عوّض بـ\\(s=6\\) فيختفي حد \\((Bs+C)\\): \\(-28=47A\\)، إذن \\(A=-\\frac{28}{47}\\).",
+        "عوّض بـ\\(s=0\\): \\(2=11A-6C\\)، وبالتعويض عن \\(A\\) ينتج \\(6C=-\\frac{402}{47}\\)، إذن \\(C=-\\frac{67}{47}\\).",
+        "عوّض بـ\\(s=1\\): \\(-3=12A-5B-5C\\)، أي \\(5B=12A-5C+3=\\frac{140}{47}\\)، إذن \\(B=\\frac{28}{47}\\).",
+        "عوّض بالمعاملات وقسّم جزء التربيعية إلى جزء جيب تمام وجزء جيب: \\(h(s)=\\frac{-\\frac{28}{47}}{s-6}+\\frac{\\frac{28}{47}s-\\frac{67}{47}}{s^{2}+11}\\).",
+        "اعكس حدًا حدًا، مع إخراج \\(\\frac{1}{\\sqrt{11}}\\) لاستكمال بسط الجيب: \\(h(t)=-\\frac{28}{47}e^{6t}+\\frac{28}{47}\\cos(\\sqrt{11}\\,t)-\\frac{67}{47\\sqrt{11}}\\sin(\\sqrt{11}\\,t)\\)."
+      ],
+      "steps_en": [
+        "Multiply both sides by \\((s-6)(s^{2}+11)\\): \\(2-5s=A(s^{2}+11)+(Bs+C)(s-6)\\).",
+        "Substitute \\(s=6\\) so the \\((Bs+C)\\) term vanishes: \\(-28=47A\\), so \\(A=-\\frac{28}{47}\\).",
+        "Substitute \\(s=0\\): \\(2=11A-6C\\), and substituting for \\(A\\) gives \\(6C=-\\frac{402}{47}\\), so \\(C=-\\frac{67}{47}\\).",
+        "Substitute \\(s=1\\): \\(-3=12A-5B-5C\\), that is \\(5B=12A-5C+3=\\frac{140}{47}\\), so \\(B=\\frac{28}{47}\\).",
+        "Substitute the coefficients and split the quadratic piece into a cosine part and a sine part: \\(h(s)=\\frac{-\\frac{28}{47}}{s-6}+\\frac{\\frac{28}{47}s-\\frac{67}{47}}{s^{2}+11}\\).",
+        "Invert term by term, factoring out \\(\\frac{1}{\\sqrt{11}}\\) to complete the sine numerator: \\(h(t)=-\\frac{28}{47}e^{6t}+\\frac{28}{47}\\cos(\\sqrt{11}\\,t)-\\frac{67}{47\\sqrt{11}}\\sin(\\sqrt{11}\\,t)\\)."
+      ],
+      "title_ar": "خطوات الحل",
+      "title_en": "Solution steps"
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "بعد التعويض بجذر العامل الخطي \\(s=6\\)، تُستخدم قيم سهلة أخرى مثل \\(s=0\\) و\\(s=1\\) لإيجاد المعاملين الباقيين \\(B\\) و\\(C\\)، مع التعويض بما وُجد قبلها.",
+      "text_en": "After substituting the root of the linear factor, \\(s=6\\), other easy values such as \\(s=0\\) and \\(s=1\\) are used to find the remaining coefficients \\(B\\) and \\(C\\), substituting what has already been found."
+    },
+    {
+      "type": "heading",
+      "text_ar": "المثال الثالث: إكمال المربع وتطبيق قانون الإزاحة",
+      "text_en": "Example 3: completing the square and applying the shifting law"
+    },
+    {
+      "type": "text",
+      "text_ar": "المطلوب التحويل العكسي لـ\\(f(s)=\\frac{1-3s}{s^{2}+8s+21}\\). يُكمل المربع في المقام فيصبح \\((s+4)^{2}+5\\)، ويُعاد كتابة البسط بدلالة \\((s+4)\\) نفسه: \\(1-3s=-3(s+4)+13\\). وبذلك: \\[ \\frac{1-3s}{s^{2}+8s+21}=\\frac{-3(s+4)}{(s+4)^{2}+5}+\\frac{13}{(s+4)^{2}+5}. \\]",
+      "text_en": "The inverse transform of \\(f(s)=\\frac{1-3s}{s^{2}+8s+21}\\) is required. Completing the square in the denominator gives \\((s+4)^{2}+5\\), and the numerator is rewritten in terms of \\((s+4)\\) itself: \\(1-3s=-3(s+4)+13\\). Hence: \\[ \\frac{1-3s}{s^{2}+8s+21}=\\frac{-3(s+4)}{(s+4)^{2}+5}+\\frac{13}{(s+4)^{2}+5}. \\]"
+    },
+    {
+      "type": "steps",
+      "steps_ar": [
+        "الجزء الأول صورة جيب التمام مزاحة: \\((s+4)\\) في البسط و\\((s+4)^{2}+5\\) في المقام، فإزاحته \\(a=-4\\).",
+        "الجزء الثاني صورة الجيب مزاحة بالإزاحة نفسها، ويُخرج العامل \\(\\frac{1}{\\sqrt{5}}\\) لاستكمال البسط \\(\\sqrt{5}\\).",
+        "طبّق قانون الإزاحة الأولى فيضرب كل حد في \\(e^{-4t}\\): \\(\\mathcal{L}^{-1}\\{H(s)\\}=-3e^{-4t}\\mathcal{L}^{-1}\\left\\{\\frac{s}{s^{2}+5}\\right\\}+13e^{-4t}\\cdot\\frac{1}{\\sqrt{5}}\\mathcal{L}^{-1}\\left\\{\\frac{\\sqrt{5}}{s^{2}+5}\\right\\}\\).",
+        "النتيجة: \\(\\mathcal{L}^{-1}\\{H(s)\\}=-3e^{-4t}\\cos(\\sqrt{5}\\,t)+\\frac{13e^{-4t}}{\\sqrt{5}}\\sin(\\sqrt{5}\\,t)\\)."
+      ],
+      "steps_en": [
+        "The first piece is the cosine form shifted: \\((s+4)\\) in the numerator and \\((s+4)^{2}+5\\) in the denominator, so its shift is \\(a=-4\\).",
+        "The second piece is the sine form shifted by the same amount, and the factor \\(\\frac{1}{\\sqrt{5}}\\) is taken out to complete the numerator \\(\\sqrt{5}\\).",
+        "Apply the first shifting law, multiplying each term by \\(e^{-4t}\\): \\(\\mathcal{L}^{-1}\\{H(s)\\}=-3e^{-4t}\\mathcal{L}^{-1}\\left\\{\\frac{s}{s^{2}+5}\\right\\}+13e^{-4t}\\cdot\\frac{1}{\\sqrt{5}}\\mathcal{L}^{-1}\\left\\{\\frac{\\sqrt{5}}{s^{2}+5}\\right\\}\\).",
+        "The result is \\(\\mathcal{L}^{-1}\\{H(s)\\}=-3e^{-4t}\\cos(\\sqrt{5}\\,t)+\\frac{13e^{-4t}}{\\sqrt{5}}\\sin(\\sqrt{5}\\,t)\\)."
+      ],
+      "title_ar": "خطوات الحل",
+      "title_en": "Solution steps"
+    },
+    {
+      "type": "callout",
+      "kind": "exam",
+      "text_ar": "المقام الذي فيه \\((s+4)\\) إزاحته \\(a=-4\\) لا \\(4\\)، لذلك عامل الإزاحة \\(e^{-4t}\\) ويظهر في حدي النتيجة معًا.",
+      "text_en": "A denominator containing \\((s+4)\\) has shift \\(a=-4\\), not \\(4\\), so the shifting factor is \\(e^{-4t}\\) and it appears in both terms of the result."
+    }
+  ],
+  "image": null
+}

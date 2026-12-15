@@ -1,0 +1,297 @@
+{
+  "schema_version": 4,
+  "subject": "information-systems",
+  "lecture": 6,
+  "title_en": "E-Business & E-Government",
+  "title_ar": "E-Business و E-Government",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "نظرة عامة",
+      "text_en": "Overview"
+    },
+    {
+      "type": "text",
+      "text_ar": "المحاضرة السادسة عن e-business و e-government: من يتعامل مع من عبر الشبكات، ومن المسموح له بالدخول إلى الشبكات الخاصة، وكيف تُقدَّم الخدمات الحكومية عبر الإنترنت.",
+      "text_en": "Lecture 6 is about e-business and e-government: who trades with whom over networks, who is allowed into private networks, and how government services are delivered online."
+    },
+    {
+      "type": "heading",
+      "text_ar": "e-business: من يتعامل مع من",
+      "text_en": "E-business: who trades with whom"
+    },
+    {
+      "type": "text",
+      "text_ar": "e-business يعني تنفيذ عمليات الأعمال عبر الشبكات، بما فيها البيع والشراء وخدمة العملاء. وتصنَّف نماذجه بسؤال واحد: من يتعامل مع من؟",
+      "text_en": "E-business means carrying out business processes over networks, including buying, selling and customer service. Its models are classified by one question: who trades with whom?"
+    },
+    {
+      "type": "table",
+      "title_ar": "نماذج e-business: من يتعامل مع من",
+      "title_en": "E-business models: who trades with whom",
+      "columns_ar": [
+        "النموذج",
+        "من يتعامل مع من",
+        "مثال"
+      ],
+      "columns_en": [
+        "Model",
+        "Who trades with whom",
+        "Example"
+      ],
+      "rows_ar": [
+        [
+          "B2C (شركة إلى مستهلك)",
+          "شركة تبيع للمستهلكين",
+          "عيادة تستقبل الحجوزات من المرضى عبر الإنترنت"
+        ],
+        [
+          "B2B (شركة إلى شركة)",
+          "شركات تتعامل مع شركات أخرى",
+          "مستشفى يطلب من موردي الأدوية عبر بوابة إلكترونية"
+        ],
+        [
+          "B2G (شركة إلى حكومة)",
+          "شركة تتعامل مع الحكومة",
+          "مستشفى يبلّغ إحصاءات العدوى إلى وزارة الصحة"
+        ],
+        [
+          "G2C (حكومة إلى مواطن)",
+          "حكومة تخدم المواطنين",
+          "المواطنون يستخدمون منصة مصر الرقمية لخدمات التأمين الصحي"
+        ]
+      ],
+      "rows_en": [
+        [
+          "B2C (Business to Consumer)",
+          "A business sells to consumers",
+          "A clinic takes online bookings from patients"
+        ],
+        [
+          "B2B (Business to Business)",
+          "Businesses trade with other businesses",
+          "A hospital orders from pharmaceutical suppliers through a portal"
+        ],
+        [
+          "B2G (Business to Government)",
+          "A business deals with government",
+          "A hospital reports infection statistics to the Ministry of Health"
+        ],
+        [
+          "G2C (Government to Citizen)",
+          "Government serves citizens",
+          "Citizens use Digital Egypt for health-insurance services"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "والمنظمة الواحدة تلعب عدة أدوار من هذه الأدوار في نفس الوقت.",
+      "text_en": "The same organisation plays several of these roles at once."
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "افتكرها كده: اقرأ الحروف من اليسار إلى اليمين — البائع أولًا، والمتلقي ثانيًا.",
+      "text_en": "Remember it like this: read the letters left to right — seller first, receiver second."
+    },
+    {
+      "type": "heading",
+      "text_ar": "intranet مقابل extranet",
+      "text_en": "Intranet vs extranet"
+    },
+    {
+      "type": "text",
+      "text_ar": "كلاهما شبكة خاصة. والفرق هو من المسموح له بالدخول.",
+      "text_en": "Both are private networks. The difference is who is allowed in."
+    },
+    {
+      "type": "table",
+      "title_ar": "intranet مقابل extranet",
+      "title_en": "Intranet vs extranet",
+      "columns_ar": [
+        "الشبكة",
+        "من المسموح له بالدخول",
+        "مثال"
+      ],
+      "columns_en": [
+        "Network",
+        "Who is allowed in",
+        "Example"
+      ],
+      "rows_ar": [
+        [
+          "intranet",
+          "للموظفين فقط",
+          "بوابة موظفي مستشفى، التي تضم جداول الورديات والسياسات والأخبار الداخلية"
+        ],
+        [
+          "extranet",
+          "أنظمة مختارة مفتوحة لشركاء خارجيين",
+          "شركات التأمين التي تتحقق من حالة المطالبات عبر الإنترنت"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Intranet",
+          "Employees only",
+          "A hospital's staff portal, with shift schedules, policies and internal news"
+        ],
+        [
+          "Extranet",
+          "Selected systems opened to outside partners",
+          "Insurance companies checking claim status online"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "e-government",
+      "text_en": "E-government"
+    },
+    {
+      "type": "text",
+      "text_ar": "e-government يعني تقديم الخدمات الحكومية عبر الإنترنت للمواطنين والشركات.",
+      "text_en": "E-government means government services delivered online to citizens and businesses."
+    },
+    {
+      "type": "table",
+      "title_ar": "فوائد e-government: المواطنون مقابل الدولة",
+      "title_en": "E-government benefits: citizens vs the state",
+      "columns_ar": [
+        "لمن",
+        "الفوائد"
+      ],
+      "columns_en": [
+        "For whom",
+        "Benefits"
+      ],
+      "rows_ar": [
+        [
+          "المواطنون",
+          "أسرع ومتاحة من أي مكان، بلا طوابير ولا زيارات متكررة"
+        ],
+        [
+          "الدولة",
+          "أرخص وأكثر شفافية وأقل عرضة للخطأ، لأن نفس القواعد تنطبق على الجميع وكل معاملة تترك سجلًا"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Citizens",
+          "Faster and available from anywhere, with no queues and no repeated visits"
+        ],
+        [
+          "The state",
+          "Cheaper, more transparent and less error-prone, because the same rules apply to everyone and every transaction leaves a record"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "تقييم بوابة حكومية",
+      "text_en": "Evaluating a government portal"
+    },
+    {
+      "type": "text",
+      "text_ar": "البوابة يجب تقييمها، لا مدحها أو ذمها فقط. ويمكن تقييمها وفق ستة معايير صريحة:",
+      "text_en": "A portal must be judged, not just praised or blamed. It can be evaluated on six explicit criteria:"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "معايير التقييم الستة",
+      "title_en": "The six evaluation criteria",
+      "items_ar": [
+        "سهولة الوصول",
+        "الوضوح",
+        "استخدام الهاتف",
+        "اللغة",
+        "مؤشرات الأمان",
+        "إتمام الخدمة"
+      ],
+      "items_en": [
+        "findability",
+        "clarity",
+        "mobile use",
+        "language",
+        "security indicators",
+        "completing a service"
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "exam",
+      "text_ar": "قول «الموقع سيئ» رأي، وليس تقييمًا.",
+      "text_en": "Saying \"the site is bad\" is an opinion, not an evaluation."
+    },
+    {
+      "type": "heading",
+      "text_ar": "التحقق من الإدخال",
+      "text_en": "Validating input"
+    },
+    {
+      "type": "text",
+      "text_ar": "input validation يتحقق من أن الحقل يطابق نمطًا متوقعًا قبل حفظ البيانات. فمثلًا، يمكن التحقق من رقم هاتف مصري باستخدام regular expression ‎^01[0125][0-9]{8}$‎. اقرأه في ثلاثة أجزاء:",
+      "text_en": "Input validation checks that a field matches an expected pattern before the data is stored. For example, an Egyptian mobile number can be checked with the regular expression ^01[0125][0-9]{8}$. Read it in three parts:"
+    },
+    {
+      "type": "steps",
+      "title_ar": "قراءة نمط رقم الهاتف",
+      "title_en": "Reading the mobile-number pattern",
+      "steps_ar": [
+        "01 — رقم الهاتف المصري يبدأ بـ 01",
+        "[0125] — ثم 0 أو 1 أو 2 أو 5",
+        "[0-9]{8} — ثم ثمانية أرقام"
+      ],
+      "steps_en": [
+        "01 — an Egyptian mobile number starts with 01",
+        "[0125] — followed by 0, 1, 2 or 5",
+        "[0-9]{8} — followed by eight digits"
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وبدون هذا التحقق، تمتلئ السجلات المحفوظة بأرقام هواتف خاطئة.",
+      "text_en": "Without that validation, the stored records fill with bad phone numbers."
+    },
+    {
+      "type": "heading",
+      "text_ar": "business model canvas",
+      "text_en": "Business model canvas"
+    },
+    {
+      "type": "text",
+      "text_ar": "يغطي business model canvas value proposition (القيمة المقترحة)، وcustomer segments (شرائح العملاء)، وchannels (القنوات)، وrevenue streams (مصادر الإيراد)، وkey costs (التكاليف الرئيسية).",
+      "text_en": "The business model canvas covers the value proposition, customer segments, channels, revenue streams and key costs."
+    },
+    {
+      "type": "heading",
+      "text_ar": "الأخطاء الشائعة",
+      "text_en": "Common mistakes"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "لا call to action — فالموقع الذي لا يخبر زواره بما يفعلونه بعد ذلك لا يصنع عملًا.",
+        "لا input validation — فالنموذج بلا تحقق يسمح بدخول بيانات خاطئة.",
+        "الخلط بين intranet وextranet — الموظفون فقط، أم شركاء خارجيون أيضًا؟"
+      ],
+      "items_en": [
+        "No call to action — a site that never tells visitors what to do next does not create business.",
+        "No input validation — a form with no validation lets bad data in.",
+        "Mixing up intranet and extranet — employees only, or outside partners too?"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "ما يأتي بعده",
+      "text_en": "What comes next"
+    },
+    {
+      "type": "text",
+      "text_ar": "والتالي هو المحاضرة الثامنة، عن أمن نظم المعلومات.",
+      "text_en": "Next is Lecture 8, on the security of information systems."
+    }
+  ],
+  "image": null
+}

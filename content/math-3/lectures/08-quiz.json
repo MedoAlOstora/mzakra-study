@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "subject": "math-3",
+  "lecture": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "math-3/8/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the Z-transform \\(Z[x(nT)]\\) by definition?",
+      "question_ar": "ما تعريف تحويل Z للمتتابعة \\(x(nT)\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\sum_{n=0}^{\\infty}x(nT)z^{n}\\)",
+        "\\(\\sum_{n=0}^{\\infty}x(nT)z^{-n}\\)",
+        "\\(\\sum_{n=1}^{\\infty}x(nT)z^{-n}\\)",
+        "\\(\\sum_{n=0}^{\\infty}x(nT)e^{-nz}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\sum_{n=0}^{\\infty}x(nT)z^{n}\\)",
+        "\\(\\sum_{n=0}^{\\infty}x(nT)z^{-n}\\)",
+        "\\(\\sum_{n=1}^{\\infty}x(nT)z^{-n}\\)",
+        "\\(\\sum_{n=0}^{\\infty}x(nT)e^{-nz}\\)"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "By definition \\(Z[x(nT)]=\\sum_{n=0}^{\\infty}x(nT)z^{-n}\\), starting at \\(n=0\\) with the negative power \\(z^{-n}\\).",
+      "explanation_ar": "بالتعريف \\(Z[x(nT)]=\\sum_{n=0}^{\\infty}x(nT)z^{-n}\\)، بدءًا من \\(n=0\\) وبالأس السالب \\(z^{-n}\\)."
+    },
+    {
+      "id": "q2",
+      "key": "math-3/8/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which relation between the Laplace transform and the Z-transform does the lecture state?",
+      "question_ar": "ما العلاقة التي تذكرها المحاضرة بين تحويل Laplace وتحويل Z؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\mathcal{L}\\{x(nT)\\}=\\left.Z[x(nT)]\\right|_{z=e^{sT}}\\)",
+        "\\(\\mathcal{L}\\{x(nT)\\}=\\left.TZ[x(nT)]\\right|_{z=e^{-sT}}\\)",
+        "\\(\\mathcal{L}\\{x(nT)\\}=\\left.TZ[x(nT)]\\right|_{z=e^{sT}}\\)",
+        "\\(\\mathcal{L}\\{x(nT)\\}=\\left.TZ[x(nT)]\\right|_{z=e^{s}}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\mathcal{L}\\{x(nT)\\}=\\left.Z[x(nT)]\\right|_{z=e^{sT}}\\)",
+        "\\(\\mathcal{L}\\{x(nT)\\}=\\left.TZ[x(nT)]\\right|_{z=e^{-sT}}\\)",
+        "\\(\\mathcal{L}\\{x(nT)\\}=\\left.TZ[x(nT)]\\right|_{z=e^{sT}}\\)",
+        "\\(\\mathcal{L}\\{x(nT)\\}=\\left.TZ[x(nT)]\\right|_{z=e^{s}}\\)"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The lecture states \\(\\mathcal{L}\\{x(nT)\\}=\\left.TZ[x(nT)]\\right|_{z=e^{sT}}\\): multiply by \\(T\\) and substitute \\(z=e^{sT}\\).",
+      "explanation_ar": "تذكر المحاضرة أن \\(\\mathcal{L}\\{x(nT)\\}=\\left.TZ[x(nT)]\\right|_{z=e^{sT}}\\)، أي الضرب في \\(T\\) ثم التعويض \\(z=e^{sT}\\)."
+    },
+    {
+      "id": "q3",
+      "key": "math-3/8/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Sampling \\(x(t)=e^{-at}\\) at \\(t=nT\\) and writing \\(x(nT)=k^{n}\\), what is \\(k\\)?",
+      "question_ar": "عند أخذ عينات \\(x(t)=e^{-at}\\) عند \\(t=nT\\) وكتابة \\(x(nT)=k^{n}\\)، ما قيمة \\(k\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(k=e^{-aT}\\)",
+        "\\(k=e^{aT}\\)",
+        "\\(k=e^{-a}\\)",
+        "\\(k=aT\\)"
+      ],
+      "choices_ar": [
+        "\\(k=e^{-aT}\\)",
+        "\\(k=e^{aT}\\)",
+        "\\(k=e^{-a}\\)",
+        "\\(k=aT\\)"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "\\(x(nT)=e^{-anT}=\\left(e^{-aT}\\right)^{n}\\), so \\(k=e^{-aT}\\).",
+      "explanation_ar": "\\(x(nT)=e^{-anT}=\\left(e^{-aT}\\right)^{n}\\)، لذا \\(k=e^{-aT}\\)."
+    },
+    {
+      "id": "q4",
+      "key": "math-3/8/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(Z[k^{n}]=\\sum_{n=0}^{\\infty}k^{n}z^{-n}\\)?",
+      "question_ar": "ما قيمة \\(Z[k^{n}]=\\sum_{n=0}^{\\infty}k^{n}z^{-n}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\dfrac{1}{1+kz^{-1}}\\)",
+        "\\(\\dfrac{1}{1-kz}\\)",
+        "\\(\\dfrac{k}{1-kz^{-1}}\\)",
+        "\\(\\dfrac{1}{1-kz^{-1}}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\dfrac{1}{1+kz^{-1}}\\)",
+        "\\(\\dfrac{1}{1-kz}\\)",
+        "\\(\\dfrac{k}{1-kz^{-1}}\\)",
+        "\\(\\dfrac{1}{1-kz^{-1}}\\)"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Expanding gives \\(1+kz^{-1}+k^{2}z^{-2}+\\cdots\\), a geometric series with ratio \\(kz^{-1}\\) and sum \\(\\dfrac{1}{1-kz^{-1}}\\).",
+      "explanation_ar": "الفرد يعطي \\(1+kz^{-1}+k^{2}z^{-2}+\\cdots\\)، وهي متسلسلة هندسية نسبتها \\(kz^{-1}\\) ومجموعها \\(\\dfrac{1}{1-kz^{-1}}\\)."
+    },
+    {
+      "id": "q5",
+      "key": "math-3/8/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the Z-transform of the sampled exponential \\(x(nT)=e^{-anT}\\)?",
+      "question_ar": "ما تحويل Z للدالة الأسية المأخوذة عيناتها \\(x(nT)=e^{-anT}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\dfrac{1}{1+e^{-aT}z^{-1}}\\)",
+        "\\(\\dfrac{1}{1-e^{-aT}z^{-1}}\\)",
+        "\\(\\dfrac{1}{1-e^{-aT}z}\\)",
+        "\\(\\dfrac{e^{-aT}}{1-e^{-aT}z^{-1}}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\dfrac{1}{1+e^{-aT}z^{-1}}\\)",
+        "\\(\\dfrac{1}{1-e^{-aT}z^{-1}}\\)",
+        "\\(\\dfrac{1}{1-e^{-aT}z}\\)",
+        "\\(\\dfrac{e^{-aT}}{1-e^{-aT}z^{-1}}\\)"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "With \\(k=e^{-aT}\\), result (1) of the lecture is \\(Z[x(nT)]=\\dfrac{1}{1-e^{-aT}z^{-1}}\\).",
+      "explanation_ar": "بوضع \\(k=e^{-aT}\\) تكون النتيجة (1) في المحاضرة \\(Z[x(nT)]=\\dfrac{1}{1-e^{-aT}z^{-1}}\\)."
+    },
+    {
+      "id": "q6",
+      "key": "math-3/8/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(\\mathcal{L}\\{e^{-at}\\}\\)?",
+      "question_ar": "ما قيمة \\(\\mathcal{L}\\{e^{-at}\\}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\dfrac{1}{s-a}\\)",
+        "\\(\\dfrac{a}{s+a}\\)",
+        "\\(\\dfrac{1}{s+a}\\)",
+        "\\(\\dfrac{1}{a-s}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\dfrac{1}{s-a}\\)",
+        "\\(\\dfrac{a}{s+a}\\)",
+        "\\(\\dfrac{1}{s+a}\\)",
+        "\\(\\dfrac{1}{a-s}\\)"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Relation (2) of the lecture is \\(\\mathcal{L}\\{e^{-at}\\}=\\dfrac{1}{s+a}\\).",
+      "explanation_ar": "العلاقة (2) في المحاضرة هي \\(\\mathcal{L}\\{e^{-at}\\}=\\dfrac{1}{s+a}\\)."
+    },
+    {
+      "id": "q7",
+      "key": "math-3/8/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Substituting \\(z=e^{sT}\\) into \\(T\\) times result (1), \\(\\dfrac{T}{1-e^{-aT}z^{-1}}\\), gives what?",
+      "question_ar": "التعويض \\(z=e^{sT}\\) في \\(T\\) مضروبًا في النتيجة (1)، أي \\(\\dfrac{T}{1-e^{-aT}z^{-1}}\\)، يعطي ماذا؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\dfrac{T}{1-e^{-(s-a)T}}\\)",
+        "\\(\\dfrac{T}{1-e^{(s+a)T}}\\)",
+        "\\(\\dfrac{1}{1-e^{-(s+a)T}}\\)",
+        "\\(\\dfrac{T}{1-e^{-(s+a)T}}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\dfrac{T}{1-e^{-(s-a)T}}\\)",
+        "\\(\\dfrac{T}{1-e^{(s+a)T}}\\)",
+        "\\(\\dfrac{1}{1-e^{-(s+a)T}}\\)",
+        "\\(\\dfrac{T}{1-e^{-(s+a)T}}\\)"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Since \\(z^{-1}=e^{-sT}\\), the denominator is \\(1-e^{-aT}e^{-sT}=1-e^{-(s+a)T}\\), giving \\(\\dfrac{T}{1-e^{-(s+a)T}}\\).",
+      "explanation_ar": "بما أن \\(z^{-1}=e^{-sT}\\)، فالمقام هو \\(1-e^{-aT}e^{-sT}=1-e^{-(s+a)T}\\)، فنحصل على \\(\\dfrac{T}{1-e^{-(s+a)T}}\\)."
+    },
+    {
+      "id": "q8",
+      "key": "math-3/8/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(\\lim_{T\\to0}\\dfrac{T}{1-e^{-(s+a)T}}\\)?",
+      "question_ar": "ما قيمة \\(\\lim_{T\\to0}\\dfrac{T}{1-e^{-(s+a)T}}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\dfrac{1}{s+a}\\)",
+        "\\(s+a\\)",
+        "\\(0\\)",
+        "\\(\\dfrac{1}{s-a}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\dfrac{1}{s+a}\\)",
+        "\\(s+a\\)",
+        "\\(0\\)",
+        "\\(\\dfrac{1}{s-a}\\)"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Dividing numerator and denominator by \\(T\\), the denominator tends to \\(s+a\\), so the limit is \\(\\dfrac{1}{s+a}\\), matching \\(\\mathcal{L}\\{e^{-at}\\}\\).",
+      "explanation_ar": "بقسمة البسط والمقام على \\(T\\) يؤول المقام إلى \\(s+a\\)، فتكون النهاية \\(\\dfrac{1}{s+a}\\)، مطابقةً لـ\\(\\mathcal{L}\\{e^{-at}\\}\\)."
+    },
+    {
+      "id": "q9",
+      "key": "math-3/8/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "For \\(x(nT)=a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\), which terms survive in the Z-transform sum, and with what sign factor?",
+      "question_ar": "للدالة \\(x(nT)=a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\)، ما الحدود الباقية في مجموع تحويل Z، وبأي عامل إشارة؟",
+      "image": null,
+      "choices_en": [
+        "Only \\(n=2k+1\\), with \\(\\cos\\left(k\\pi+\\dfrac{\\pi}{2}\\right)=(-1)^{k}\\)",
+        "Only \\(n=2k\\), with \\(\\cos(k\\pi)=(-1)^{k}\\)",
+        "All \\(n\\), with \\(\\cos\\left(\\dfrac{n\\pi}{2}\\right)=1\\)",
+        "Only \\(n=2k\\), with \\(\\cos(k\\pi)=1\\) for every \\(k\\)"
+      ],
+      "choices_ar": [
+        "فقط \\(n=2k+1\\)، مع \\(\\cos\\left(k\\pi+\\dfrac{\\pi}{2}\\right)=(-1)^{k}\\)",
+        "فقط \\(n=2k\\)، مع \\(\\cos(k\\pi)=(-1)^{k}\\)",
+        "كل قيم \\(n\\)، مع \\(\\cos\\left(\\dfrac{n\\pi}{2}\\right)=1\\)",
+        "فقط \\(n=2k\\)، مع \\(\\cos(k\\pi)=1\\) لكل \\(k\\)"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "For odd \\(n=2k+1\\), \\(\\cos\\left(k\\pi+\\dfrac{\\pi}{2}\\right)=0\\), so those terms vanish. For even \\(n=2k\\), \\(\\cos(k\\pi)=(-1)^{k}\\): \\(1\\) for even \\(k\\) and \\(-1\\) for odd \\(k\\).",
+      "explanation_ar": "عند \\(n=2k+1\\) الفردي يكون \\(\\cos\\left(k\\pi+\\dfrac{\\pi}{2}\\right)=0\\) فتنعدم تلك الحدود. وعند \\(n=2k\\) الزوجي يكون \\(\\cos(k\\pi)=(-1)^{k}\\)، أي \\(1\\) عند \\(k\\) الزوجي و\\(-1\\) عند \\(k\\) الفردي."
+    },
+    {
+      "id": "q10",
+      "key": "math-3/8/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(Z\\left[a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\right]\\)?",
+      "question_ar": "ما قيمة \\(Z\\left[a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\right]\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\dfrac{1}{1-a^{2}z^{-2}}\\)",
+        "\\(\\dfrac{1}{1+a^{2}z^{-1}}\\)",
+        "\\(\\dfrac{1}{1+a^{2}z^{-2}}\\)",
+        "\\(\\dfrac{a^{2}}{1+a^{2}z^{-2}}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\dfrac{1}{1-a^{2}z^{-2}}\\)",
+        "\\(\\dfrac{1}{1+a^{2}z^{-1}}\\)",
+        "\\(\\dfrac{1}{1+a^{2}z^{-2}}\\)",
+        "\\(\\dfrac{a^{2}}{1+a^{2}z^{-2}}\\)"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Summing the two geometric series gives \\(\\dfrac{1-a^{2}z^{-2}}{1-a^{4}z^{-4}}=\\dfrac{1-a^{2}z^{-2}}{\\left(1-a^{2}z^{-2}\\right)\\left(1+a^{2}z^{-2}\\right)}=\\dfrac{1}{1+a^{2}z^{-2}}\\).",
+      "explanation_ar": "جمع المتسلسلتين الهندسيتين يعطي \\(\\dfrac{1-a^{2}z^{-2}}{1-a^{4}z^{-4}}=\\dfrac{1-a^{2}z^{-2}}{\\left(1-a^{2}z^{-2}\\right)\\left(1+a^{2}z^{-2}\\right)}=\\dfrac{1}{1+a^{2}z^{-2}}\\)."
+    }
+  ]
+}

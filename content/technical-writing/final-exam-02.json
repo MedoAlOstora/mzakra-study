@@ -1,0 +1,2510 @@
+{
+  "schema_version": 2,
+  "subject": "technical-writing",
+  "exam": "final-02",
+  "title_en": "Technical Writing — Question Bank",
+  "title_ar": "الكتابة التقنية — بنك الأسئلة",
+  "total_marks": 100,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "technical-writing/final-02/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Technical writing is best defined as:",
+      "question_ar": "تُعرَّف الكتابة التقنية على أفضل وجه بأنها:",
+      "image": null,
+      "choices_en": [
+        "Any written form of drafting technical communication used in technical fields such as engineering, chemistry, and biotechnology",
+        "Writing personal diaries and memoirs",
+        "Writing poems and literary essays",
+        "Any form of fiction or creative storytelling"
+      ],
+      "choices_ar": [
+        "أي شكل مكتوب لصياغة التواصل التقني المستخدم في المجالات التقنية مثل الهندسة والكيمياء والتكنولوجيا الحيوية",
+        "كتابة اليوميات الشخصية والمذكرات",
+        "كتابة القصائد والمقالات الأدبية",
+        "أي شكل من الخيال أو سرد القصص الإبداعي"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Technical writing is written technical communication used in technical fields such as engineering, chemistry, and biotechnology, not personal or literary writing.",
+      "explanation_ar": "الكتابة التقنية هي تواصل تقني مكتوب يُستخدم في مجالات تقنية مثل الهندسة والكيمياء والتكنولوجيا الحيوية، وليست كتابة شخصية أو أدبية."
+    },
+    {
+      "id": "q2",
+      "key": "technical-writing/final-02/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "According to the society definition, which is a characteristic of technical writing?",
+      "question_ar": "وفقًا لتعريف الجمعية، ما إحدى خصائص الكتابة التقنية؟",
+      "image": null,
+      "choices_en": [
+        "Communicating about technical or specialized topics",
+        "Writing novels for entertainment",
+        "Using as many complex words as possible",
+        "Expressing personal emotions"
+      ],
+      "choices_ar": [
+        "التواصل حول موضوعات تقنية أو متخصصة",
+        "كتابة الروايات للترفيه",
+        "استخدام أكبر عدد ممكن من الكلمات المعقدة",
+        "التعبير عن المشاعر الشخصية"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "One characteristic in the society definition is communicating about technical or specialized topics.",
+      "explanation_ar": "إحدى الخصائص في تعريف الجمعية هي التواصل حول موضوعات تقنية أو متخصصة."
+    },
+    {
+      "id": "q3",
+      "key": "technical-writing/final-02/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Writing a help file or a web page counts as technical writing because it:",
+      "question_ar": "تُعد كتابة ملف مساعدة أو صفحة ويب كتابة تقنية لأنها:",
+      "image": null,
+      "choices_en": [
+        "Communicates through technology",
+        "Uses literary language",
+        "Entertains the reader",
+        "Is always very long"
+      ],
+      "choices_ar": [
+        "تتواصل من خلال التكنولوجيا",
+        "تستخدم لغة أدبية",
+        "تُسلّي القارئ",
+        "دائمًا طويلة جدًا"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Writing that communicates through technology, such as a help file or web page, counts as technical writing under the society definition.",
+      "explanation_ar": "الكتابة التي تتواصل من خلال التكنولوجيا، مثل ملف المساعدة أو صفحة الويب، تُعد كتابة تقنية وفقًا لتعريف الجمعية."
+    },
+    {
+      "id": "q4",
+      "key": "technical-writing/final-02/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A document explaining how to bake a cake counts as technical writing because it:",
+      "question_ar": "يُعد مستند يشرح كيفية خبز كعكة كتابة تقنية لأنه:",
+      "image": null,
+      "choices_en": [
+        "Is written for experts only",
+        "Provides instructions about how to do something, regardless of the task's technical nature",
+        "Is about a highly technical topic",
+        "Uses specialized technology"
+      ],
+      "choices_ar": [
+        "مكتوب للخبراء فقط",
+        "يقدّم تعليمات حول كيفية القيام بشيء ما، بغض النظر عن الطبيعة التقنية للمهمة",
+        "يدور حول موضوع تقني للغاية",
+        "يستخدم تكنولوجيا متخصصة"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Providing instructions about how to do something counts as technical writing regardless of whether the task itself is technical.",
+      "explanation_ar": "تقديم تعليمات حول كيفية القيام بشيء ما يُعد كتابة تقنية بغض النظر عمّا إذا كانت المهمة نفسها تقنية أم لا."
+    },
+    {
+      "id": "q5",
+      "key": "technical-writing/final-02/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "How many characteristics are included in the society definition of technical writing?",
+      "question_ar": "كم عدد الخصائص المُدرجة في تعريف الجمعية للكتابة التقنية؟",
+      "image": null,
+      "choices_en": [
+        "Four",
+        "Five",
+        "Two",
+        "Three"
+      ],
+      "choices_ar": [
+        "أربع",
+        "خمس",
+        "اثنتان",
+        "ثلاث"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "The society definition includes three characteristics: specialized topics, communicating through technology, and providing instructions.",
+      "explanation_ar": "يشمل تعريف الجمعية ثلاث خصائص: الموضوعات المتخصصة، والتواصل من خلال التكنولوجيا، وتقديم التعليمات."
+    },
+    {
+      "id": "q6",
+      "key": "technical-writing/final-02/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A technical writer's main task is to:",
+      "question_ar": "المهمة الرئيسية للكاتب التقني هي:",
+      "image": null,
+      "choices_en": [
+        "Make information as complex as possible",
+        "Write fiction for publishers",
+        "Translate documents into other languages only",
+        "Transfer information in the most clear and effective manner possible"
+      ],
+      "choices_ar": [
+        "جعل المعلومات معقدة قدر الإمكان",
+        "كتابة الخيال للناشرين",
+        "ترجمة المستندات إلى لغات أخرى فقط",
+        "نقل المعلومات بأوضح طريقة وأكثرها فاعلية ممكنة"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "A technical writer's main task is to transfer information as clearly and effectively as possible.",
+      "explanation_ar": "المهمة الرئيسية للكاتب التقني هي نقل المعلومات بأوضح طريقة وأكثرها فاعلية ممكنة."
+    },
+    {
+      "id": "q7",
+      "key": "technical-writing/final-02/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "The information that technical writers convey is often:",
+      "question_ar": "المعلومات التي ينقلها الكتّاب التقنيون غالبًا ما تكون:",
+      "image": null,
+      "choices_en": [
+        "Complex",
+        "Fictional",
+        "Irrelevant",
+        "Trivial"
+      ],
+      "choices_ar": [
+        "معقدة",
+        "خيالية",
+        "غير ذات صلة",
+        "تافهة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Technical writers often convey complex information that needs to be made understandable.",
+      "explanation_ar": "غالبًا ما ينقل الكتّاب التقنيون معلومات معقدة تحتاج إلى أن تُجعَل مفهومة."
+    },
+    {
+      "id": "q8",
+      "key": "technical-writing/final-02/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A technical writer analyzes complex information and presents it in a format that is:",
+      "question_ar": "يحلّل الكاتب التقني المعلومات المعقدة ويقدّمها في صيغة:",
+      "image": null,
+      "choices_en": [
+        "Written only for the writer",
+        "Hard to follow",
+        "Full of unexplained jargon",
+        "Easy to read and understand"
+      ],
+      "choices_ar": [
+        "مكتوبة للكاتب فقط",
+        "يصعب تتبّعها",
+        "مليئة بالمصطلحات غير المفسّرة",
+        "سهلة القراءة والفهم"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "The writer analyzes complex information and presents it in a format that is easy to read and understand.",
+      "explanation_ar": "يحلّل الكاتب المعلومات المعقدة ويقدّمها في صيغة سهلة القراءة والفهم."
+    },
+    {
+      "id": "q9",
+      "key": "technical-writing/final-02/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Besides strong writing and communication skills, a technical writer must:",
+      "question_ar": "إلى جانب مهارات الكتابة والتواصل القوية، يجب على الكاتب التقني أن:",
+      "image": null,
+      "choices_en": [
+        "Avoid using any software",
+        "Be a professional artist",
+        "Be a lawyer",
+        "Be proficient with computers"
+      ],
+      "choices_ar": [
+        "يتجنّب استخدام أي برمجيات",
+        "يكون فنانًا محترفًا",
+        "يكون محاميًا",
+        "يكون متمكنًا من استخدام الحواسيب"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Besides writing and communication skills, a technical writer must be proficient with computers.",
+      "explanation_ar": "إلى جانب مهارات الكتابة والتواصل، يجب على الكاتب التقني أن يكون متمكنًا من استخدام الحواسيب."
+    },
+    {
+      "id": "q10",
+      "key": "technical-writing/final-02/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A technical writer does the process of writing and sharing information in:",
+      "question_ar": "يقوم الكاتب التقني بعملية كتابة المعلومات ومشاركتها في:",
+      "image": null,
+      "choices_en": [
+        "A professional setting",
+        "Fictional stories",
+        "Social gatherings only",
+        "A personal diary"
+      ],
+      "choices_ar": [
+        "بيئة مهنية",
+        "قصص خيالية",
+        "تجمعات اجتماعية فقط",
+        "يوميات شخصية"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Technical writing is the process of writing and sharing information in a professional setting.",
+      "explanation_ar": "الكتابة التقنية هي عملية كتابة المعلومات ومشاركتها في بيئة مهنية."
+    },
+    {
+      "id": "q11",
+      "key": "technical-writing/final-02/q11",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "The goal of technical writing is to provide:",
+      "question_ar": "هدف الكتابة التقنية هو تقديم:",
+      "image": null,
+      "choices_en": [
+        "Relevant, useful, and accurate information geared to specifically targeted audiences",
+        "Personal opinions about technology",
+        "As much information as possible regardless of the audience",
+        "Entertaining stories for the general public"
+      ],
+      "choices_ar": [
+        "معلومات ذات صلة ومفيدة ودقيقة موجّهة إلى جماهير مستهدفة على وجه التحديد",
+        "آراء شخصية حول التكنولوجيا",
+        "أكبر قدر ممكن من المعلومات بغض النظر عن الجمهور",
+        "قصص مسلية لعامة الجمهور"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Technical writing aims to provide relevant, useful, and accurate information geared to specifically targeted audiences.",
+      "explanation_ar": "تهدف الكتابة التقنية إلى تقديم معلومات ذات صلة ومفيدة ودقيقة موجّهة إلى جماهير مستهدفة على وجه التحديد."
+    },
+    {
+      "id": "q12",
+      "key": "technical-writing/final-02/q12",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Technical writing aims to enable the audience to:",
+      "question_ar": "تهدف الكتابة التقنية إلى تمكين الجمهور من:",
+      "image": null,
+      "choices_en": [
+        "Ignore the instructions",
+        "Enjoy a story",
+        "Perform a set of actions in pursuit of a defined goal",
+        "Memorize the document word by word"
+      ],
+      "choices_ar": [
+        "تجاهل التعليمات",
+        "الاستمتاع بقصة",
+        "تنفيذ مجموعة من الإجراءات سعيًا لتحقيق هدف محدد",
+        "حفظ المستند كلمة بكلمة"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Technical writing enables the audience to perform a set of actions in pursuit of a defined goal.",
+      "explanation_ar": "تمكّن الكتابة التقنية الجمهور من تنفيذ مجموعة من الإجراءات سعيًا لتحقيق هدف محدد."
+    },
+    {
+      "id": "q13",
+      "key": "technical-writing/final-02/q13",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following is an example of a goal of technical writing?",
+      "question_ar": "أي مما يلي مثال على هدف للكتابة التقنية؟",
+      "image": null,
+      "choices_en": [
+        "Painting a portrait",
+        "Writing a romantic novel",
+        "Operating industrial equipment",
+        "Composing a song"
+      ],
+      "choices_ar": [
+        "رسم لوحة شخصية",
+        "كتابة رواية رومانسية",
+        "تشغيل المعدات الصناعية",
+        "تأليف أغنية"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Operating industrial equipment is a practical goal that technical writing can help the audience achieve.",
+      "explanation_ar": "تشغيل المعدات الصناعية هدف عملي يمكن للكتابة التقنية مساعدة الجمهور على تحقيقه."
+    },
+    {
+      "id": "q14",
+      "key": "technical-writing/final-02/q14",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Businesses deliver technical writing to:",
+      "question_ar": "تقدّم الشركات الكتابة التقنية من أجل:",
+      "image": null,
+      "choices_en": [
+        "Replace all meetings",
+        "Write novels for employees",
+        "Explain internal instructions, implement processes, and define policies",
+        "Avoid documenting products"
+      ],
+      "choices_ar": [
+        "استبدال جميع الاجتماعات",
+        "كتابة روايات للموظفين",
+        "شرح التعليمات الداخلية وتنفيذ العمليات وتحديد السياسات",
+        "تجنّب توثيق المنتجات"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Businesses use technical writing to explain internal instructions, implement processes, and define policies.",
+      "explanation_ar": "تستخدم الشركات الكتابة التقنية لشرح التعليمات الداخلية وتنفيذ العمليات وتحديد السياسات."
+    },
+    {
+      "id": "q15",
+      "key": "technical-writing/final-02/q15",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Instruction documents help developers or end users to:",
+      "question_ar": "تساعد مستندات التعليمات المطوّرين أو المستخدمين النهائيين على:",
+      "image": null,
+      "choices_en": [
+        "Announce a new product to the public",
+        "Describe a research budget",
+        "Apply for a job",
+        "Operate or configure a device or program"
+      ],
+      "choices_ar": [
+        "الإعلان عن منتج جديد للجمهور",
+        "وصف ميزانية بحث",
+        "التقدّم لوظيفة",
+        "تشغيل جهاز أو برنامج أو ضبط إعداداته"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Instruction documents help developers or end users operate or configure a device or program.",
+      "explanation_ar": "تساعد مستندات التعليمات المطوّرين أو المستخدمين النهائيين على تشغيل جهاز أو برنامج أو ضبط إعداداته."
+    },
+    {
+      "id": "q16",
+      "key": "technical-writing/final-02/q16",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "User manuals and troubleshooting guides are examples of:",
+      "question_ar": "أدلة المستخدم وأدلة استكشاف الأخطاء وإصلاحها أمثلة على:",
+      "image": null,
+      "choices_en": [
+        "White papers",
+        "Press releases",
+        "Instructions",
+        "Proposals"
+      ],
+      "choices_ar": [
+        "white papers",
+        "البيانات الصحفية",
+        "التعليمات",
+        "المقترحات"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "User manuals and troubleshooting guides are instruction documents that tell users how to do something.",
+      "explanation_ar": "أدلة المستخدم وأدلة استكشاف الأخطاء وإصلاحها مستندات تعليمات تخبر المستخدمين بكيفية القيام بشيء ما."
+    },
+    {
+      "id": "q17",
+      "key": "technical-writing/final-02/q17",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A proposal is a document that describes:",
+      "question_ar": "المقترح مستند يصف:",
+      "image": null,
+      "choices_en": [
+        "The structure of an object so it can be rebuilt",
+        "A new product for the public",
+        "The purpose of a project, its tasks, its methods, and its cost",
+        "A person's background and skills"
+      ],
+      "choices_ar": [
+        "بنية شيء ما بحيث يمكن إعادة بنائه",
+        "منتجًا جديدًا للجمهور",
+        "الغرض من مشروع ومهامه وأساليبه وتكلفته",
+        "خلفية شخص ومهاراته"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "A proposal describes a project's purpose, tasks, methods, and cost.",
+      "explanation_ar": "يصف المقترح الغرض من المشروع ومهامه وأساليبه وتكلفته."
+    },
+    {
+      "id": "q18",
+      "key": "technical-writing/final-02/q18",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Applying to a research project usually requires writing a:",
+      "question_ar": "يتطلّب التقدّم لمشروع بحثي عادةً كتابة:",
+      "image": null,
+      "choices_en": [
+        "Proposal",
+        "Resume",
+        "Press release",
+        "Case study"
+      ],
+      "choices_ar": [
+        "مقترح",
+        "سيرة ذاتية",
+        "بيان صحفي",
+        "دراسة حالة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Applying to a research project usually requires a proposal describing the project.",
+      "explanation_ar": "يتطلّب التقدّم لمشروع بحثي عادةً مقترحًا يصف المشروع."
+    },
+    {
+      "id": "q19",
+      "key": "technical-writing/final-02/q19",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the difference between letters and memoranda (memos)?",
+      "question_ar": "ما الفرق بين الرسائل والمذكرات (memos)؟",
+      "image": null,
+      "choices_en": [
+        "There is no difference between them",
+        "Letters are always emails; memos are always printed",
+        "Letters are written to employees; memos are written to people outside the company",
+        "Letters are written to people outside the company; memos are written to employees within the business"
+      ],
+      "choices_ar": [
+        "لا يوجد فرق بينهما",
+        "الرسائل دائمًا رسائل بريد إلكتروني؛ والمذكرات دائمًا مطبوعة",
+        "تُكتب الرسائل للموظفين؛ وتُكتب المذكرات لأشخاص خارج الشركة",
+        "تُكتب الرسائل لأشخاص خارج الشركة؛ وتُكتب المذكرات للموظفين داخل العمل"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Letters go to people outside the company, while memos go to employees within the business.",
+      "explanation_ar": "تذهب الرسائل إلى أشخاص خارج الشركة، بينما تذهب المذكرات إلى الموظفين داخل العمل."
+    },
+    {
+      "id": "q20",
+      "key": "technical-writing/final-02/q20",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Emails, letters, and memoranda are written to:",
+      "question_ar": "تُكتب رسائل البريد الإلكتروني والرسائل والمذكرات من أجل:",
+      "image": null,
+      "choices_en": [
+        "Only entertain the reader",
+        "Communicate information or persuade the recipient to accomplish a task",
+        "Only store data",
+        "Only advertise products to the public"
+      ],
+      "choices_ar": [
+        "تسلية القارئ فقط",
+        "توصيل المعلومات أو إقناع المستلم بإنجاز مهمة",
+        "تخزين البيانات فقط",
+        "الإعلان عن المنتجات للجمهور فقط"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Emails, letters, and memoranda communicate information or persuade the recipient to accomplish a task.",
+      "explanation_ar": "توصّل رسائل البريد الإلكتروني والرسائل والمذكرات المعلومات أو تقنع المستلم بإنجاز مهمة."
+    },
+    {
+      "id": "q21",
+      "key": "technical-writing/final-02/q21",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "When a company wants to publicly reveal a new product or service, a technical writer authors a:",
+      "question_ar": "عندما تريد شركة الكشف علنًا عن منتج أو خدمة جديدة، يكتب الكاتب التقني:",
+      "image": null,
+      "choices_en": [
+        "Press release",
+        "Memo",
+        "Case study",
+        "Specification"
+      ],
+      "choices_ar": [
+        "بيانًا صحفيًا",
+        "مذكرة",
+        "دراسة حالة",
+        "مواصفة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "A press release is used to publicly reveal a new product or service.",
+      "explanation_ar": "يُستخدم البيان الصحفي للكشف علنًا عن منتج أو خدمة جديدة."
+    },
+    {
+      "id": "q22",
+      "key": "technical-writing/final-02/q22",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Specifications describe:",
+      "question_ar": "تصف المواصفات:",
+      "image": null,
+      "choices_en": [
+        "A new product's value to the public",
+        "The structure, parts, packaging, and delivery of an object in enough detail that another party can reconstruct it",
+        "A person's credentials and qualifications",
+        "A study of a group over time"
+      ],
+      "choices_ar": [
+        "قيمة منتج جديد للجمهور",
+        "بنية شيء ما وأجزاءه وتغليفه وتسليمه بتفصيل كافٍ بحيث يستطيع طرف آخر إعادة بنائه",
+        "مؤهلات شخص واعتماداته",
+        "دراسة لمجموعة على مدار الوقت"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Specifications describe an object's structure, parts, packaging, and delivery in enough detail for another party to reconstruct it.",
+      "explanation_ar": "تصف المواصفات بنية الشيء وأجزاءه وتغليفه وتسليمه بتفصيل كافٍ بحيث يستطيع طرف آخر إعادة بنائه."
+    },
+    {
+      "id": "q23",
+      "key": "technical-writing/final-02/q23",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A technical writer diagrams a smartphone so that a manufacturer can produce it. This document is a:",
+      "question_ar": "يرسم كاتب تقني مخططًا لهاتف ذكي بحيث يستطيع مُصنّع إنتاجه. هذا المستند هو:",
+      "image": null,
+      "choices_en": [
+        "Press release",
+        "Description",
+        "Specification",
+        "Proposal"
+      ],
+      "choices_ar": [
+        "بيان صحفي",
+        "وصف",
+        "مواصفة",
+        "مقترح"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "A document detailing a smartphone so a manufacturer can produce it is a specification.",
+      "explanation_ar": "المستند الذي يفصّل هاتفًا ذكيًا بحيث يستطيع مُصنّع إنتاجه هو مواصفة."
+    },
+    {
+      "id": "q24",
+      "key": "technical-writing/final-02/q24",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Descriptions are:",
+      "question_ar": "الأوصاف هي:",
+      "image": null,
+      "choices_en": [
+        "Documents presenting a person's skills",
+        "Shorter explanations of instructions and processes that help readers understand how something works",
+        "Documents announcing new products",
+        "Long documents written only for experts"
+      ],
+      "choices_ar": [
+        "مستندات تقدّم مهارات شخص",
+        "شروحات أقصر للتعليمات والعمليات تساعد القرّاء على فهم كيفية عمل شيء ما",
+        "مستندات تعلن عن منتجات جديدة",
+        "مستندات طويلة مكتوبة للخبراء فقط"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Descriptions are shorter explanations of instructions and processes that help readers understand how something works.",
+      "explanation_ar": "الأوصاف شروحات أقصر للتعليمات والعمليات تساعد القرّاء على فهم كيفية عمل شيء ما."
+    },
+    {
+      "id": "q25",
+      "key": "technical-writing/final-02/q25",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A document that shows the effects of greenhouse gases is an example of a:",
+      "question_ar": "مستند يُظهر آثار الغازات الدفيئة مثال على:",
+      "image": null,
+      "choices_en": [
+        "Specification",
+        "Description",
+        "Memo",
+        "Resume"
+      ],
+      "choices_ar": [
+        "مواصفة",
+        "وصف",
+        "مذكرة",
+        "سيرة ذاتية"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "A document showing the effects of greenhouse gases explains how something works or what happens, so it is a description.",
+      "explanation_ar": "المستند الذي يُظهر آثار الغازات الدفيئة يشرح كيفية عمل شيء ما أو ما يحدث، لذا فهو وصف."
+    },
+    {
+      "id": "q26",
+      "key": "technical-writing/final-02/q26",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which document informs readers of the author's credentials and qualifications?",
+      "question_ar": "أي مستند يُعرّف القراء بمؤهلات الكاتب وخبراته؟",
+      "image": null,
+      "choices_en": [
+        "Press release",
+        "Technical report",
+        "Resume and job application",
+        "White paper"
+      ],
+      "choices_ar": [
+        "بيان صحفي",
+        "تقرير تقني",
+        "السيرة الذاتية وطلب التوظيف",
+        "white paper"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "A resume and job application present the author's credentials and qualifications to an employer. The other documents announce news, report information, or propose solutions.",
+      "explanation_ar": "السيرة الذاتية وطلب التوظيف يعرضان مؤهلات الكاتب وخبراته على صاحب العمل. أما المستندات الأخرى فتُعلن الأخبار أو تعرض المعلومات أو تقترح الحلول."
+    },
+    {
+      "id": "q27",
+      "key": "technical-writing/final-02/q27",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Technical reports are written to:",
+      "question_ar": "تُكتب التقارير التقنية من أجل:",
+      "image": null,
+      "choices_en": [
+        "Present a person's skills",
+        "Entertain readers",
+        "Announce products to the public",
+        "Provide readers with information, instructions, and analysis on tasks"
+      ],
+      "choices_ar": [
+        "عرض مهارات شخص ما",
+        "ترفيه القراء",
+        "الإعلان عن المنتجات للجمهور",
+        "تزويد القراء بالمعلومات والتعليمات والتحليل حول المهام"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Technical reports provide readers with information, instructions, and analysis related to tasks. They are not written for entertainment or product announcements.",
+      "explanation_ar": "التقارير التقنية تزوّد القراء بالمعلومات والتعليمات والتحليل المتعلق بالمهام. وهي لا تُكتب للترفيه أو للإعلان عن المنتجات."
+    },
+    {
+      "id": "q28",
+      "key": "technical-writing/final-02/q28",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which options are used when creating a report?",
+      "question_ar": "ما الخيارات المستخدمة عند إنشاء تقرير؟",
+      "image": null,
+      "choices_en": [
+        "Deleting and hiding the data",
+        "Encrypting and compressing the data",
+        "Translating and dubbing the data",
+        "Sorting, grouping, and summarizing the data"
+      ],
+      "choices_ar": [
+        "حذف البيانات وإخفاؤها",
+        "تشفير البيانات وضغطها",
+        "ترجمة البيانات ودبلجتها",
+        "فرز البيانات وتجميعها وتلخيصها"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Creating a report involves sorting, grouping, and summarizing the data so it can be presented clearly. Deleting, encrypting, or dubbing data does not produce a report.",
+      "explanation_ar": "إنشاء التقرير يتضمن فرز البيانات وتجميعها وتلخيصها حتى يمكن عرضها بوضوح. أما حذف البيانات أو تشفيرها أو دبلجتها فلا يُنتج تقريرًا."
+    },
+    {
+      "id": "q29",
+      "key": "technical-writing/final-02/q29",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A case study is:",
+      "question_ar": "دراسة الحالة هي:",
+      "image": null,
+      "choices_en": [
+        "A short announcement of a new product",
+        "A list of job qualifications",
+        "A published report about a person, group, or situation that has been studied over time",
+        "A document describing a project's cost"
+      ],
+      "choices_ar": [
+        "إعلان قصير عن منتج جديد",
+        "قائمة بالمؤهلات الوظيفية",
+        "تقرير منشور عن شخص أو مجموعة أو موقف تمت دراسته على مدار فترة من الزمن",
+        "مستند يصف تكلفة مشروع"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "A case study is a published report about a person, group, or situation studied over time. It is not a product announcement or a list of qualifications.",
+      "explanation_ar": "دراسة الحالة هي تقرير منشور عن شخص أو مجموعة أو موقف تمت دراسته على مدار فترة من الزمن. وهي ليست إعلانًا عن منتج ولا قائمة بالمؤهلات."
+    },
+    {
+      "id": "q30",
+      "key": "technical-writing/final-02/q30",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "White papers are written for:",
+      "question_ar": "تُكتب أوراق white paper من أجل:",
+      "image": null,
+      "choices_en": [
+        "Children and general readers",
+        "Job recruiters only",
+        "Internal employees only as memos",
+        "Experts in a field and typically describe a solution to a technological or business problem"
+      ],
+      "choices_ar": [
+        "الأطفال والقراء العاديين",
+        "مسؤولي التوظيف فقط",
+        "الموظفين الداخليين فقط كمذكرات",
+        "الخبراء في مجال ما، وتصف عادةً حلًا لمشكلة تقنية أو مشكلة في الأعمال"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "White papers are written for experts in a field and typically describe a solution to a technological or business problem. They are not aimed at children or recruiters.",
+      "explanation_ar": "أوراق white paper تُكتب للخبراء في مجال ما وتصف عادةً حلًا لمشكلة تقنية أو مشكلة في الأعمال. وهي ليست موجهة للأطفال أو لمسؤولي التوظيف."
+    },
+    {
+      "id": "q31",
+      "key": "technical-writing/final-02/q31",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A document explaining how to prevent cyber-attacks on businesses is an example of a:",
+      "question_ar": "مستند يشرح كيفية منع الهجمات السيبرانية على الشركات هو مثال على:",
+      "image": null,
+      "choices_en": [
+        "Resume",
+        "Memo",
+        "Press release",
+        "White paper"
+      ],
+      "choices_ar": [
+        "سيرة ذاتية",
+        "مذكرة",
+        "بيان صحفي",
+        "white paper"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "A document explaining how to prevent cyber-attacks on businesses describes a solution to a technological problem for experts, which is a white paper. It is not a resume, memo, or press release.",
+      "explanation_ar": "المستند الذي يشرح كيفية منع الهجمات السيبرانية على الشركات يصف حلًا لمشكلة تقنية موجهًا للخبراء، وهذا هو white paper. وهو ليس سيرة ذاتية ولا مذكرة ولا بيانًا صحفيًا."
+    },
+    {
+      "id": "q32",
+      "key": "technical-writing/final-02/q32",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Hypertext is:",
+      "question_ar": "hypertext هو:",
+      "image": null,
+      "choices_en": [
+        "A type of spreadsheet formula",
+        "A document that leads the user to another site or another part of the same document when clicked",
+        "A very large font style",
+        "A printed document with no links"
+      ],
+      "choices_ar": [
+        "نوع من صيغ جداول البيانات",
+        "مستند يقود المستخدم إلى موقع آخر أو إلى جزء آخر من نفس المستند عند النقر عليه",
+        "أسلوب خط كبير جدًا",
+        "مستند مطبوع بدون روابط"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Hypertext leads the user to another site or another part of the same document when clicked. It is about links, not font size or spreadsheet formulas.",
+      "explanation_ar": "hypertext يقود المستخدم إلى موقع آخر أو إلى جزء آخر من نفس المستند عند النقر عليه. فهو يتعلق بالروابط، وليس بحجم الخط أو صيغ جداول البيانات."
+    },
+    {
+      "id": "q33",
+      "key": "technical-writing/final-02/q33",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "The way web site documents are read, organized, and accessed was changed by:",
+      "question_ar": "الطريقة التي تُقرأ بها مستندات مواقع الويب وتُنظَّم ويُوصَل إليها تغيّرت بسبب:",
+      "image": null,
+      "choices_en": [
+        "The invention of the typewriter",
+        "Handwritten memos",
+        "The advent of hypertext",
+        "Printed newspapers"
+      ],
+      "choices_ar": [
+        "اختراع الآلة الكاتبة",
+        "المذكرات المكتوبة بخط اليد",
+        "ظهور hypertext",
+        "الصحف المطبوعة"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The advent of hypertext changed how website documents are read, organized, and accessed through links. Typewriters and printed newspapers belong to the print era.",
+      "explanation_ar": "ظهور hypertext غيّر الطريقة التي تُقرأ بها مستندات مواقع الويب وتُنظَّم ويُوصَل إليها عبر الروابط. أما الآلات الكاتبة والصحف المطبوعة فتنتمي إلى عصر الطباعة."
+    },
+    {
+      "id": "q34",
+      "key": "technical-writing/final-02/q34",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following is a word processor listed in the slides?",
+      "question_ar": "أي مما يلي هو معالج نصوص مذكور في الشرائح؟",
+      "image": null,
+      "choices_en": [
+        "Snagit",
+        "Atlassian Confluence",
+        "Apple Pages",
+        "Adobe RoboHelp"
+      ],
+      "choices_ar": [
+        "Snagit",
+        "Atlassian Confluence",
+        "Apple Pages",
+        "Adobe RoboHelp"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Apple Pages is a word processor listed in the slides. Snagit captures screens, Confluence is collaborative software, and RoboHelp is a Help Authoring Tool.",
+      "explanation_ar": "Apple Pages هو معالج نصوص مذكور في الشرائح. أما Snagit فيلتقط الشاشة، وConfluence برنامج للتعاون، وRoboHelp من أدوات Help Authoring Tools."
+    },
+    {
+      "id": "q35",
+      "key": "technical-writing/final-02/q35",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Desktop publishing (DTP) is:",
+      "question_ar": "النشر المكتبي (DTP) هو:",
+      "image": null,
+      "choices_en": [
+        "Building websites with JavaScript",
+        "Recording videos of the desktop",
+        "The creation of documents using page layout skills on a personal computer",
+        "Publishing documents only on paper"
+      ],
+      "choices_ar": [
+        "بناء مواقع الويب باستخدام JavaScript",
+        "تسجيل مقاطع فيديو لسطح المكتب",
+        "إنشاء المستندات باستخدام مهارات تخطيط الصفحة على جهاز كمبيوتر شخصي",
+        "نشر المستندات على الورق فقط"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Desktop publishing (DTP) is the creation of documents using page layout skills on a personal computer. It is not about building websites or recording videos.",
+      "explanation_ar": "النشر المكتبي (DTP) هو إنشاء المستندات باستخدام مهارات تخطيط الصفحة على جهاز كمبيوتر شخصي. وهو لا يتعلق ببناء مواقع الويب أو تسجيل مقاطع الفيديو."
+    },
+    {
+      "id": "q36",
+      "key": "technical-writing/final-02/q36",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Compared to word processors, desktop publishing tools:",
+      "question_ar": "مقارنة بمعالجات النصوص، أدوات النشر المكتبي:",
+      "image": null,
+      "choices_en": [
+        "Cannot print documents",
+        "Provide more options for document design and automate much of the formatting",
+        "Cannot edit text",
+        "Only capture screenshots"
+      ],
+      "choices_ar": [
+        "لا تستطيع طباعة المستندات",
+        "توفر خيارات أكثر لتصميم المستندات وتؤتمت الكثير من التنسيق",
+        "لا تستطيع تحرير النصوص",
+        "تلتقط لقطات الشاشة فقط"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Compared to word processors, desktop publishing tools provide more options for document design and automate much of the formatting. They can still edit text and print.",
+      "explanation_ar": "مقارنة بمعالجات النصوص، توفر أدوات النشر المكتبي خيارات أكثر لتصميم المستندات وتؤتمت الكثير من التنسيق. وهي ما تزال قادرة على تحرير النصوص والطباعة."
+    },
+    {
+      "id": "q37",
+      "key": "technical-writing/final-02/q37",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Help Authoring Tools (HAT) are used to:",
+      "question_ar": "تُستخدم أدوات Help Authoring Tools (HAT) من أجل:",
+      "image": null,
+      "choices_en": [
+        "Create help systems packaged with software products",
+        "Build corporate websites",
+        "Edit photos",
+        "Record screen videos"
+      ],
+      "choices_ar": [
+        "إنشاء أنظمة المساعدة المرفقة مع منتجات البرمجيات",
+        "بناء مواقع الشركات",
+        "تحرير الصور",
+        "تسجيل مقاطع فيديو للشاشة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Help Authoring Tools (HAT) are used to create help systems packaged with software products. They are not for building websites or editing photos.",
+      "explanation_ar": "تُستخدم أدوات Help Authoring Tools (HAT) لإنشاء أنظمة المساعدة المرفقة مع منتجات البرمجيات. وهي ليست لبناء مواقع الويب أو تحرير الصور."
+    },
+    {
+      "id": "q38",
+      "key": "technical-writing/final-02/q38",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Adobe RoboHelp, MadCap Flare, and HelpNDoc are examples of:",
+      "question_ar": "Adobe RoboHelp وMadCap Flare وHelpNDoc هي أمثلة على:",
+      "image": null,
+      "choices_en": [
+        "Help Authoring Tools",
+        "Collaborative software",
+        "Screen capture tools",
+        "Graphing software"
+      ],
+      "choices_ar": [
+        "Help Authoring Tools",
+        "برامج التعاون",
+        "أدوات التقاط الشاشة",
+        "برامج الرسوم البيانية"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Adobe RoboHelp, MadCap Flare, and HelpNDoc are examples of Help Authoring Tools used to create software help systems. They are not screen capture or graphing tools.",
+      "explanation_ar": "Adobe RoboHelp وMadCap Flare وHelpNDoc هي أمثلة على Help Authoring Tools المستخدمة لإنشاء أنظمة مساعدة البرمجيات. وهي ليست أدوات التقاط شاشة أو رسوم بيانية."
+    },
+    {
+      "id": "q39",
+      "key": "technical-writing/final-02/q39",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Technical writers use collaborative software because:",
+      "question_ar": "يستخدم الكتّاب التقنيون برامج التعاون لأن:",
+      "image": null,
+      "choices_en": [
+        "Technical writers always work alone",
+        "Technical writing involves communication between multiple individuals who may work for different companies",
+        "It is required for printing",
+        "It replaces the need for writing"
+      ],
+      "choices_ar": [
+        "الكتّاب التقنيين يعملون دائمًا بمفردهم",
+        "الكتابة التقنية تتضمن التواصل بين أفراد متعددين قد يعملون في شركات مختلفة",
+        "هذا مطلوب للطباعة",
+        "هذا يحل محل الحاجة إلى الكتابة"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Technical writing involves communication between multiple individuals who may work for different companies, so collaborative software is needed. Technical writers do not always work alone.",
+      "explanation_ar": "الكتابة التقنية تتضمن التواصل بين أفراد متعددين قد يعملون في شركات مختلفة، لذلك تكون برامج التعاون ضرورية. والكتّاب التقنيون لا يعملون دائمًا بمفردهم."
+    },
+    {
+      "id": "q40",
+      "key": "technical-writing/final-02/q40",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Microsoft SharePoint and Google Docs are examples of:",
+      "question_ar": "Microsoft SharePoint وGoogle Docs هما مثالان على:",
+      "image": null,
+      "choices_en": [
+        "Help Authoring Tools",
+        "Shared document workspaces (collaborative software)",
+        "Web development tools",
+        "Screen capture tools"
+      ],
+      "choices_ar": [
+        "Help Authoring Tools",
+        "مساحات عمل المستندات المشتركة (برامج التعاون)",
+        "أدوات تطوير الويب",
+        "أدوات التقاط الشاشة"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Microsoft SharePoint and Google Docs are shared document workspaces, a form of collaborative software. They are not Help Authoring Tools or screen capture tools.",
+      "explanation_ar": "Microsoft SharePoint وGoogle Docs هما مساحتا عمل للمستندات المشتركة، وهما شكل من أشكال برامج التعاون. وهما ليستا من Help Authoring Tools ولا من أدوات التقاط الشاشة."
+    },
+    {
+      "id": "q41",
+      "key": "technical-writing/final-02/q41",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "MediaWiki and Atlassian Confluence are examples of:",
+      "question_ar": "MediaWiki وAtlassian Confluence هما مثالان على:",
+      "image": null,
+      "choices_en": [
+        "Word processors",
+        "Screen capture tools",
+        "Wiki systems used for collaboration",
+        "Graphing software"
+      ],
+      "choices_ar": [
+        "معالجات النصوص",
+        "أدوات التقاط الشاشة",
+        "أنظمة wiki المستخدمة للتعاون",
+        "برامج الرسوم البيانية"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "MediaWiki and Atlassian Confluence are wiki systems used for collaboration. They are not word processors, screen capture tools, or graphing software.",
+      "explanation_ar": "MediaWiki وAtlassian Confluence هما نظاما wiki يُستخدمان للتعاون. وهما ليسا معالجي نصوص ولا أدوات التقاط شاشة ولا برامج رسوم بيانية."
+    },
+    {
+      "id": "q42",
+      "key": "technical-writing/final-02/q42",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Technical writers use web development tools to:",
+      "question_ar": "يستخدم الكتّاب التقنيون أدوات تطوير الويب من أجل:",
+      "image": null,
+      "choices_en": [
+        "Capture screenshots of programs",
+        "Create help systems only",
+        "Draw statistical graphs only",
+        "Produce content for the company's corporate and professional websites"
+      ],
+      "choices_ar": [
+        "التقاط لقطات شاشة للبرامج",
+        "إنشاء أنظمة المساعدة فقط",
+        "رسم الرسوم البيانية الإحصائية فقط",
+        "إنتاج المحتوى لمواقع الشركة المؤسسية والمهنية"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Technical writers use web development tools to produce content for the company's corporate and professional websites. Screenshots and graphs use other tools.",
+      "explanation_ar": "يستخدم الكتّاب التقنيون أدوات تطوير الويب لإنتاج المحتوى لمواقع الشركة المؤسسية والمهنية. أما لقطات الشاشة والرسوم البيانية فتستخدم أدوات أخرى."
+    },
+    {
+      "id": "q43",
+      "key": "technical-writing/final-02/q43",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Graphing software is used to:",
+      "question_ar": "تُستخدم برامج الرسوم البيانية من أجل:",
+      "image": null,
+      "choices_en": [
+        "Record software tasks",
+        "Write memos",
+        "Portray statistical information",
+        "Create help files"
+      ],
+      "choices_ar": [
+        "تسجيل مهام البرمجيات",
+        "كتابة المذكرات",
+        "عرض المعلومات الإحصائية",
+        "إنشاء ملفات المساعدة"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Graphing software is used to portray statistical information visually. It is not for writing memos or creating help files.",
+      "explanation_ar": "تُستخدم برامج الرسوم البيانية لعرض المعلومات الإحصائية بصريًا. وهي ليست لكتابة المذكرات أو إنشاء ملفات المساعدة."
+    },
+    {
+      "id": "q44",
+      "key": "technical-writing/final-02/q44",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "According to the slides, graphs and flowcharts can be produced using:",
+      "question_ar": "وفقًا للشرائح، يمكن إنتاج الرسوم البيانية والمخططات الانسيابية باستخدام:",
+      "image": null,
+      "choices_en": [
+        "MediaWiki",
+        "HelpNDoc",
+        "Camtasia Studio",
+        "Microsoft Excel and Word"
+      ],
+      "choices_ar": [
+        "MediaWiki",
+        "HelpNDoc",
+        "Camtasia Studio",
+        "Microsoft Excel وWord"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "According to the slides, graphs and flowcharts can be produced using Microsoft Excel and Word. The other options are wiki, help authoring, and screen capture tools.",
+      "explanation_ar": "وفقًا للشرائح، يمكن إنتاج الرسوم البيانية والمخططات الانسيابية باستخدام Microsoft Excel وWord. أما الخيارات الأخرى فهي أدوات wiki وHelp Authoring Tools والتقاط الشاشة."
+    },
+    {
+      "id": "q45",
+      "key": "technical-writing/final-02/q45",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Screen capture tools are used for:",
+      "question_ar": "تُستخدم أدوات التقاط الشاشة من أجل:",
+      "image": null,
+      "choices_en": [
+        "Managing wiki pages",
+        "Calculating budgets",
+        "Creating instructions for computer software and taking screenshots",
+        "Writing proposals"
+      ],
+      "choices_ar": [
+        "إدارة صفحات wiki",
+        "حساب الميزانيات",
+        "إنشاء تعليمات لبرامج الكمبيوتر والتقاط لقطات الشاشة",
+        "كتابة المقترحات"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Screen capture tools are used for creating instructions for computer software and taking screenshots. They do not manage wiki pages or calculate budgets.",
+      "explanation_ar": "تُستخدم أدوات التقاط الشاشة لإنشاء تعليمات لبرامج الكمبيوتر والتقاط لقطات الشاشة. وهي لا تدير صفحات wiki ولا تحسب الميزانيات."
+    },
+    {
+      "id": "q46",
+      "key": "technical-writing/final-02/q46",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Camtasia Studio and Snagit are:",
+      "question_ar": "Camtasia Studio وSnagit هما:",
+      "image": null,
+      "choices_en": [
+        "Wiki systems",
+        "Word processors",
+        "Help Authoring Tools",
+        "Screen capture tools"
+      ],
+      "choices_ar": [
+        "أنظمة wiki",
+        "معالجا نصوص",
+        "Help Authoring Tools",
+        "أدوات التقاط الشاشة"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Camtasia Studio and Snagit are screen capture tools. They are not wiki systems, word processors, or Help Authoring Tools.",
+      "explanation_ar": "Camtasia Studio وSnagit هما أداتا التقاط شاشة. وهما ليسا نظامي wiki ولا معالجي نصوص ولا من Help Authoring Tools."
+    },
+    {
+      "id": "q47",
+      "key": "technical-writing/final-02/q47",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Why are screen capture tools useful for software instructions?",
+      "question_ar": "لماذا تُعد أدوات التقاط الشاشة مفيدة لتعليمات البرمجيات؟",
+      "image": null,
+      "choices_en": [
+        "It is easier to record completing a task than to write a lengthy series of instructions",
+        "They replace the software itself",
+        "They automatically fix software bugs",
+        "They translate the instructions into many languages"
+      ],
+      "choices_ar": [
+        "من الأسهل تسجيل إتمام مهمة من كتابة سلسلة طويلة من التعليمات",
+        "هي تحل محل البرنامج نفسه",
+        "هي تُصلح أخطاء البرمجيات تلقائيًا",
+        "هي تترجم التعليمات إلى لغات كثيرة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "It is easier to record completing a task than to write a lengthy series of instructions, which makes screen capture tools useful. They do not fix bugs or translate instructions.",
+      "explanation_ar": "من الأسهل تسجيل إتمام مهمة من كتابة سلسلة طويلة من التعليمات، وهذا ما يجعل أدوات التقاط الشاشة مفيدة. وهي لا تُصلح الأخطاء ولا تترجم التعليمات."
+    },
+    {
+      "id": "q48",
+      "key": "technical-writing/final-02/q48",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following is NOT expected from a technical writer?",
+      "question_ar": "أي مما يلي لا يُتوقع من الكاتب التقني؟",
+      "image": null,
+      "choices_en": [
+        "Organizing the structure of technical documents",
+        "Determining the needs of the audience",
+        "Ignoring the needs of the audience",
+        "Editing and proofreading documents"
+      ],
+      "choices_ar": [
+        "تنظيم بنية المستندات التقنية",
+        "تحديد احتياجات الجمهور",
+        "تجاهل احتياجات الجمهور",
+        "تحرير المستندات وتدقيقها"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "A technical writer is expected to determine the audience's needs, not ignore them. Organizing structure and editing are also expected duties.",
+      "explanation_ar": "يُتوقع من الكاتب التقني أن يحدد احتياجات الجمهور، لا أن يتجاهلها. كما أن تنظيم البنية والتحرير من مهامه المتوقعة أيضًا."
+    },
+    {
+      "id": "q49",
+      "key": "technical-writing/final-02/q49",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A technical writer is expected to use which page elements appropriately?",
+      "question_ar": "يُتوقع من الكاتب التقني استخدام أي عناصر صفحة بشكل مناسب؟",
+      "image": null,
+      "choices_en": [
+        "Decorative fonts only",
+        "Animated images only",
+        "Tables, lists, and headings",
+        "Only long paragraphs"
+      ],
+      "choices_ar": [
+        "الخطوط المزخرفة فقط",
+        "الصور المتحركة فقط",
+        "الجداول والقوائم والعناوين",
+        "الفقرات الطويلة فقط"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "A technical writer is expected to use tables, lists, and headings appropriately to organize information. Decorative fonts or only long paragraphs do not serve clarity.",
+      "explanation_ar": "يُتوقع من الكاتب التقني استخدام الجداول والقوائم والعناوين بشكل مناسب لتنظيم المعلومات. أما الخطوط المزخرفة أو الفقرات الطويلة فقط فلا تخدم الوضوح."
+    },
+    {
+      "id": "q50",
+      "key": "technical-writing/final-02/q50",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Technical writers edit and proofread in order to:",
+      "question_ar": "يحرّر الكتّاب التقنيون ويدقّقون من أجل:",
+      "image": null,
+      "choices_en": [
+        "Produce documents without grammar or typographical errors",
+        "Add personal opinions",
+        "Remove all headings",
+        "Make documents longer"
+      ],
+      "choices_ar": [
+        "إنتاج مستندات بدون أخطاء نحوية أو مطبعية",
+        "إضافة آراء شخصية",
+        "إزالة كل العناوين",
+        "جعل المستندات أطول"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Technical writers edit and proofread to produce documents without grammar or typographical errors. The goal is accuracy, not adding opinions or length.",
+      "explanation_ar": "يحرّر الكتّاب التقنيون ويدقّقون لإنتاج مستندات بدون أخطاء نحوية أو مطبعية. والهدف هو الدقة، لا إضافة الآراء أو الإطالة."
+    },
+    {
+      "id": "q51",
+      "key": "technical-writing/final-02/q51",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Why must a technical writer as an \"interpreter\" be accurate?",
+      "question_ar": "لماذا يجب أن يكون الكاتب التقني، بصفته «مفسّرًا»، دقيقًا؟",
+      "image": null,
+      "choices_en": [
+        "Because mistakes can be costly or even dangerous",
+        "Because readers prefer complex words",
+        "Because accuracy is optional in technical documents",
+        "Because accuracy makes documents longer"
+      ],
+      "choices_ar": [
+        "لأن الأخطاء قد تكون مكلفة أو حتى خطيرة",
+        "لأن القرّاء يفضّلون الكلمات المعقدة",
+        "لأن الدقة اختيارية في المستندات التقنية",
+        "لأن الدقة تجعل المستندات أطول"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Technical documents guide real actions, so an inaccuracy can cause financial loss or physical harm. That is why accuracy is essential for the writer as interpreter.",
+      "explanation_ar": "توجّه المستندات التقنية أفعالًا حقيقية، لذا قد يسبّب عدم الدقة خسارة مالية أو أذى جسديًا. ولهذا تكون الدقة أساسية للكاتب بصفته مفسّرًا."
+    },
+    {
+      "id": "q52",
+      "key": "technical-writing/final-02/q52",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following is NOT a type of technical document listed in the slides?",
+      "question_ar": "أيّ مما يلي ليس نوعًا من المستندات التقنية المذكورة في الشرائح؟",
+      "image": null,
+      "choices_en": [
+        "Novel",
+        "White paper",
+        "Case study",
+        "Press release"
+      ],
+      "choices_ar": [
+        "رواية",
+        "ورقة بيضاء",
+        "دراسة حالة",
+        "بيان صحفي"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "White papers, case studies, and press releases are listed types of technical documents, whereas a novel is a work of fiction.",
+      "explanation_ar": "الأوراق البيضاء ودراسات الحالة والبيانات الصحفية أنواع مذكورة من المستندات التقنية، أما الرواية فهي عمل خيالي."
+    },
+    {
+      "id": "q53",
+      "key": "technical-writing/final-02/q53",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A document written to persuade experts by describing a solution to a business challenge is a:",
+      "question_ar": "المستند المكتوب لإقناع الخبراء عن طريق وصف حل لتحدٍّ في مجال الأعمال هو:",
+      "image": null,
+      "choices_en": [
+        "Resume",
+        "Memo",
+        "White paper",
+        "Description"
+      ],
+      "choices_ar": [
+        "سيرة ذاتية",
+        "مذكرة",
+        "ورقة بيضاء",
+        "وصف"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "A white paper is written to persuade experts by presenting a solution to a business challenge.",
+      "explanation_ar": "تُكتب الورقة البيضاء لإقناع الخبراء عن طريق تقديم حل لتحدٍّ في مجال الأعمال."
+    },
+    {
+      "id": "q54",
+      "key": "technical-writing/final-02/q54",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which tool category would a technical writer use to write and design a printed brochure layout?",
+      "question_ar": "ما فئة الأدوات التي يستخدمها الكاتب التقني لكتابة وتصميم تخطيط كتيّب مطبوع؟",
+      "image": null,
+      "choices_en": [
+        "Help Authoring Tools",
+        "Desktop publishing tools",
+        "Web development tools",
+        "Screen capture tools"
+      ],
+      "choices_ar": [
+        "أدوات تأليف المساعدة (Help Authoring Tools)",
+        "أدوات النشر المكتبي",
+        "أدوات تطوير الويب",
+        "أدوات التقاط الشاشة"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Desktop publishing tools are designed for laying out printed material such as brochures.",
+      "explanation_ar": "أدوات النشر المكتبي مصممة لتخطيط المواد المطبوعة مثل الكتيّبات."
+    },
+    {
+      "id": "q55",
+      "key": "technical-writing/final-02/q55",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "The technical writing development lifecycle often parallels:",
+      "question_ar": "غالبًا ما توازي دورة حياة تطوير الكتابة التقنية:",
+      "image": null,
+      "choices_en": [
+        "The software testing cycle only",
+        "The academic semester",
+        "The product development lifecycle of an organization",
+        "The marketing budget cycle"
+      ],
+      "choices_ar": [
+        "دورة اختبار البرمجيات فقط",
+        "الفصل الدراسي الأكاديمي",
+        "دورة حياة تطوير المنتج في المنظمة",
+        "دورة ميزانية التسويق"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Documentation is developed alongside the product, so its lifecycle often parallels the organization's product development lifecycle.",
+      "explanation_ar": "تُطوَّر الوثائق جنبًا إلى جنب مع المنتج، لذا غالبًا ما توازي دورة حياتها دورة حياة تطوير المنتج في المنظمة."
+    },
+    {
+      "id": "q56",
+      "key": "technical-writing/final-02/q56",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the first step of the technical writing development lifecycle?",
+      "question_ar": "ما الخطوة الأولى في دورة حياة تطوير الكتابة التقنية؟",
+      "image": null,
+      "choices_en": [
+        "Identification of audience needs and scope",
+        "Delivery / production",
+        "Planning",
+        "Evaluation and feedback"
+      ],
+      "choices_ar": [
+        "تحديد احتياجات الجمهور والنطاق",
+        "التسليم / الإنتاج",
+        "التخطيط",
+        "التقييم والملاحظات"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The lifecycle begins by identifying the audience's needs and the scope before any planning or writing.",
+      "explanation_ar": "تبدأ دورة الحياة بتحديد احتياجات الجمهور والنطاق قبل أي تخطيط أو كتابة."
+    },
+    {
+      "id": "q57",
+      "key": "technical-writing/final-02/q57",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In the technical writing lifecycle, which step comes directly after planning?",
+      "question_ar": "في دورة حياة الكتابة التقنية، ما الخطوة التي تأتي مباشرة بعد التخطيط؟",
+      "image": null,
+      "choices_en": [
+        "Research and content development",
+        "Evaluation and feedback",
+        "Delivery / production",
+        "Disposition"
+      ],
+      "choices_ar": [
+        "البحث وتطوير المحتوى",
+        "التقييم والملاحظات",
+        "التسليم / الإنتاج",
+        "التصرّف في المستند"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Once planning is done, the writer moves to research and content development.",
+      "explanation_ar": "بعد الانتهاء من التخطيط، ينتقل الكاتب إلى البحث وتطوير المحتوى."
+    },
+    {
+      "id": "q58",
+      "key": "technical-writing/final-02/q58",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which step comes directly before delivery / production?",
+      "question_ar": "ما الخطوة التي تأتي مباشرة قبل التسليم / الإنتاج؟",
+      "image": null,
+      "choices_en": [
+        "Testing / review and revision",
+        "Evaluation and feedback",
+        "Planning",
+        "Identification of audience needs"
+      ],
+      "choices_ar": [
+        "الاختبار / المراجعة والتنقيح",
+        "التقييم والملاحظات",
+        "التخطيط",
+        "تحديد احتياجات الجمهور"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The document is tested, reviewed, and revised immediately before it is delivered or produced.",
+      "explanation_ar": "يُختبر المستند ويُراجَع ويُنقَّح مباشرة قبل تسليمه أو إنتاجه."
+    },
+    {
+      "id": "q59",
+      "key": "technical-writing/final-02/q59",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the last step of the technical writing development lifecycle?",
+      "question_ar": "ما الخطوة الأخيرة في دورة حياة تطوير الكتابة التقنية؟",
+      "image": null,
+      "choices_en": [
+        "Planning",
+        "Disposition (revision, archiving, or destruction)",
+        "Testing / review and revision",
+        "Delivery / production"
+      ],
+      "choices_ar": [
+        "التخطيط",
+        "التصرّف في المستند (التنقيح أو الأرشفة أو الإتلاف)",
+        "الاختبار / المراجعة والتنقيح",
+        "التسليم / الإنتاج"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "The lifecycle ends with disposition, when the document is revised, archived, or destroyed.",
+      "explanation_ar": "تنتهي دورة الحياة بالتصرّف في المستند، عندما يُنقَّح أو يُؤرشَف أو يُتلَف."
+    },
+    {
+      "id": "q60",
+      "key": "technical-writing/final-02/q60",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "How many steps are in the technical writing development lifecycle?",
+      "question_ar": "كم عدد الخطوات في دورة حياة تطوير الكتابة التقنية؟",
+      "image": null,
+      "choices_en": [
+        "Five",
+        "Ten",
+        "Seven",
+        "Four"
+      ],
+      "choices_ar": [
+        "خمس",
+        "عشر",
+        "سبع",
+        "أربع"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The technical writing development lifecycle consists of seven steps, from identifying audience needs to disposition.",
+      "explanation_ar": "تتكون دورة حياة تطوير الكتابة التقنية من سبع خطوات، من تحديد احتياجات الجمهور إلى التصرّف في المستند."
+    },
+    {
+      "id": "q61",
+      "key": "technical-writing/final-02/q61",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Evaluation and feedback comes directly after:",
+      "question_ar": "يأتي التقييم والملاحظات مباشرة بعد:",
+      "image": null,
+      "choices_en": [
+        "Identification of scope",
+        "Research and content development",
+        "Planning",
+        "Delivery / production"
+      ],
+      "choices_ar": [
+        "تحديد النطاق",
+        "البحث وتطوير المحتوى",
+        "التخطيط",
+        "التسليم / الإنتاج"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Evaluation and feedback can only happen after the document has been delivered or produced and used.",
+      "explanation_ar": "لا يمكن أن يحدث التقييم والملاحظات إلا بعد تسليم المستند أو إنتاجه واستخدامه."
+    },
+    {
+      "id": "q62",
+      "key": "technical-writing/final-02/q62",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following software is part of a technical writer's computer skills?",
+      "question_ar": "أيّ من البرامج التالية جزء من مهارات الحاسوب لدى الكاتب التقني؟",
+      "image": null,
+      "choices_en": [
+        "The Linux kernel",
+        "Oracle Database Server",
+        "Cisco IOS",
+        "Adobe Photoshop"
+      ],
+      "choices_ar": [
+        "نواة Linux",
+        "Oracle Database Server",
+        "Cisco IOS",
+        "Adobe Photoshop"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Adobe Photoshop is a graphics tool technical writers use, while the others are system or network software, not writer's tools.",
+      "explanation_ar": "Adobe Photoshop أداة رسوميات يستخدمها الكتّاب التقنيون، أما البقية فهي برامج أنظمة أو شبكات وليست أدوات للكاتب."
+    },
+    {
+      "id": "q63",
+      "key": "technical-writing/final-02/q63",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Careful planning before beginning to write:",
+      "question_ar": "التخطيط الدقيق قبل البدء في الكتابة:",
+      "image": null,
+      "choices_en": [
+        "Wastes time and should be avoided",
+        "Pays off during and after the writing process",
+        "Is only needed for fiction",
+        "Is done after the document is delivered"
+      ],
+      "choices_ar": [
+        "يضيّع الوقت ويجب تجنّبه",
+        "يؤتي ثماره أثناء عملية الكتابة وبعدها",
+        "مطلوب فقط للكتابة الخيالية",
+        "يُنجَز بعد تسليم المستند"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Careful planning before writing pays off both during and after the writing process by preventing problems and rework.",
+      "explanation_ar": "التخطيط الدقيق قبل الكتابة يؤتي ثماره أثناء عملية الكتابة وبعدها، لأنه يمنع المشكلات وإعادة العمل."
+    },
+    {
+      "id": "q64",
+      "key": "technical-writing/final-02/q64",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Outlining the manuscript:",
+      "question_ar": "وضع مخطط تفصيلي للمخطوطة:",
+      "image": null,
+      "choices_en": [
+        "Adds superfluous material",
+        "Sets the tone for the entire writing project",
+        "Is only needed for short emails",
+        "Is done after publishing"
+      ],
+      "choices_ar": [
+        "يضيف مواد زائدة",
+        "يحدّد نبرة مشروع الكتابة بأكمله",
+        "مطلوب فقط لرسائل البريد الإلكتروني القصيرة",
+        "يُنجَز بعد النشر"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Outlining the manuscript sets the tone for the entire writing project.",
+      "explanation_ar": "وضع مخطط تفصيلي للمخطوطة يحدّد نبرة مشروع الكتابة بأكمله."
+    },
+    {
+      "id": "q65",
+      "key": "technical-writing/final-02/q65",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Regarding the content of the work, the manuscript should:",
+      "question_ar": "فيما يتعلق بمحتوى العمل، يجب أن تحتوي المخطوطة على:",
+      "image": null,
+      "choices_en": [
+        "Contain only the title",
+        "Contain all of the material that you wish to communicate",
+        "Contain as much unrelated material as possible",
+        "Leave out the main results"
+      ],
+      "choices_ar": [
+        "العنوان فقط",
+        "كل المواد التي ترغب في إيصالها",
+        "أكبر قدر ممكن من المواد غير ذات الصلة",
+        "استبعاد النتائج الرئيسية"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "The manuscript should contain all of the material the writer wishes to communicate, no more and no less.",
+      "explanation_ar": "يجب أن تحتوي المخطوطة على كل المواد التي يرغب الكاتب في إيصالها، لا أكثر ولا أقل."
+    },
+    {
+      "id": "q66",
+      "key": "technical-writing/final-02/q66",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "The most common form of superfluous material is:",
+      "question_ar": "أكثر أشكال المواد الزائدة شيوعًا هو:",
+      "image": null,
+      "choices_en": [
+        "Tables",
+        "Simple wordiness",
+        "Headings",
+        "Examples"
+      ],
+      "choices_ar": [
+        "الجداول",
+        "الإطناب البسيط",
+        "العناوين",
+        "الأمثلة"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Simple wordiness — using more words than needed — is the most common form of superfluous material.",
+      "explanation_ar": "الإطناب البسيط — أي استخدام كلمات أكثر من اللازم — هو أكثر أشكال المواد الزائدة شيوعًا."
+    },
+    {
+      "id": "q67",
+      "key": "technical-writing/final-02/q67",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "\"The manuscript should not contain any superfluous material\" means you must:",
+      "question_ar": "عبارة «يجب ألا تحتوي المخطوطة على أي مواد زائدة» تعني أنه يجب عليك:",
+      "image": null,
+      "choices_en": [
+        "Repeat key information several times",
+        "Use longer sentences",
+        "Eliminate all irrelevant or duplicated material",
+        "Add more background stories"
+      ],
+      "choices_ar": [
+        "تكرار المعلومات الأساسية عدة مرات",
+        "استخدام جمل أطول",
+        "إزالة كل المواد غير ذات الصلة أو المكررة",
+        "إضافة المزيد من القصص الخلفية"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Superfluous material is anything irrelevant or duplicated, so it must all be eliminated.",
+      "explanation_ar": "المواد الزائدة هي كل ما هو غير ذي صلة أو مكرر، لذا يجب إزالتها كلها."
+    },
+    {
+      "id": "q68",
+      "key": "technical-writing/final-02/q68",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Consistency as a fundamental of good technical writing means:",
+      "question_ar": "الاتساق، بوصفه أساسًا من أساسيات الكتابة التقنية الجيدة، يعني:",
+      "image": null,
+      "choices_en": [
+        "The text uses many different interpretations",
+        "The same word is repeated in every sentence",
+        "No part of the text contradicts any other part",
+        "Every paragraph has the same length"
+      ],
+      "choices_ar": [
+        "أن النص يستخدم تفسيرات مختلفة كثيرة",
+        "أن الكلمة نفسها تتكرر في كل جملة",
+        "ألا يتعارض أي جزء من النص مع أي جزء آخر",
+        "أن كل فقرة لها الطول نفسه"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Consistency means no part of the text contradicts any other part.",
+      "explanation_ar": "الاتساق يعني ألا يتعارض أي جزء من النص مع أي جزء آخر."
+    },
+    {
+      "id": "q69",
+      "key": "technical-writing/final-02/q69",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Proper grammar in technical writing recommends:",
+      "question_ar": "توصي القواعد السليمة في الكتابة التقنية بـ:",
+      "image": null,
+      "choices_en": [
+        "Passive verbs only",
+        "Long and heavy words",
+        "Simple words, descriptive nouns, and active verbs",
+        "Vague and abstract nouns"
+      ],
+      "choices_ar": [
+        "الأفعال المبنية للمجهول فقط",
+        "الكلمات الطويلة والثقيلة",
+        "الكلمات البسيطة والأسماء الوصفية والأفعال المبنية للمعلوم",
+        "الأسماء الغامضة والمجردة"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Proper grammar in technical writing recommends simple words, descriptive nouns, and active verbs for clarity.",
+      "explanation_ar": "توصي القواعد السليمة في الكتابة التقنية بالكلمات البسيطة والأسماء الوصفية والأفعال المبنية للمعلوم من أجل الوضوح."
+    },
+    {
+      "id": "q70",
+      "key": "technical-writing/final-02/q70",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Long and heavy words in a sentence:",
+      "question_ar": "الكلمات الطويلة والثقيلة في الجملة:",
+      "image": null,
+      "choices_en": [
+        "Are always preferred in technical documents",
+        "Reduce the length of the text",
+        "Burden the sentence with semantic noise and bore the reader",
+        "Make the meaning clearer"
+      ],
+      "choices_ar": [
+        "مفضّلة دائمًا في المستندات التقنية",
+        "تقلّل من طول النص",
+        "تُثقل الجملة بضوضاء دلالية وتُملّ القارئ",
+        "تجعل المعنى أوضح"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Long and heavy words burden the sentence with semantic noise and bore the reader instead of clarifying the meaning.",
+      "explanation_ar": "الكلمات الطويلة والثقيلة تُثقل الجملة بضوضاء دلالية وتُملّ القارئ بدلًا من توضيح المعنى."
+    },
+    {
+      "id": "q71",
+      "key": "technical-writing/final-02/q71",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which type of verbs should technical writers stick to?",
+      "question_ar": "ما نوع الأفعال الذي يجب أن يلتزم به الكتّاب التقنيون؟",
+      "image": null,
+      "choices_en": [
+        "Passive verbs",
+        "Active verbs",
+        "Complex verb phrases",
+        "Vague verbs"
+      ],
+      "choices_ar": [
+        "الأفعال المبنية للمجهول",
+        "الأفعال المبنية للمعلوم",
+        "العبارات الفعلية المعقدة",
+        "الأفعال الغامضة"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Technical writers should stick to active verbs because they make sentences clearer and more direct.",
+      "explanation_ar": "يجب أن يلتزم الكتّاب التقنيون بالأفعال المبنية للمعلوم لأنها تجعل الجمل أوضح وأكثر مباشرة."
+    },
+    {
+      "id": "q72",
+      "key": "technical-writing/final-02/q72",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Uniformity of presentation means a technical manuscript should:",
+      "question_ar": "توحيد العرض يعني أن المخطوطة التقنية يجب أن:",
+      "image": null,
+      "choices_en": [
+        "Use a different format on every page",
+        "Present only one interpretation of the facts",
+        "Present many different interpretations of the facts",
+        "Avoid presenting facts"
+      ],
+      "choices_ar": [
+        "تستخدم تنسيقًا مختلفًا في كل صفحة",
+        "تقدّم تفسيرًا واحدًا فقط للحقائق",
+        "تقدّم تفسيرات مختلفة كثيرة للحقائق",
+        "تتجنّب تقديم الحقائق"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Uniformity of presentation means the manuscript presents only one interpretation of the facts.",
+      "explanation_ar": "توحيد العرض يعني أن المخطوطة تقدّم تفسيرًا واحدًا فقط للحقائق."
+    },
+    {
+      "id": "q73",
+      "key": "technical-writing/final-02/q73",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A diversity of perspective is considered valuable in:",
+      "question_ar": "يُعدّ تنوّع وجهات النظر قيّمًا في:",
+      "image": null,
+      "choices_en": [
+        "Technical specifications",
+        "Technical reports",
+        "User manuals",
+        "Non-technical writing"
+      ],
+      "choices_ar": [
+        "المواصفات التقنية",
+        "التقارير التقنية",
+        "أدلة المستخدم",
+        "الكتابة غير التقنية"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "A diversity of perspective is valued in non-technical writing, while technical writing requires a single, uniform interpretation.",
+      "explanation_ar": "يُقدَّر تنوّع وجهات النظر في الكتابة غير التقنية، بينما تتطلب الكتابة التقنية تفسيرًا واحدًا موحّدًا."
+    },
+    {
+      "id": "q74",
+      "key": "technical-writing/final-02/q74",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Choosing the best words helps to:",
+      "question_ar": "اختيار أفضل الكلمات يساعد على:",
+      "image": null,
+      "choices_en": [
+        "Confuse the reader",
+        "Communicate the idea efficiently and clearly",
+        "Hide the main idea",
+        "Make the document longer"
+      ],
+      "choices_ar": [
+        "إرباك القارئ",
+        "إيصال الفكرة بكفاءة ووضوح",
+        "إخفاء الفكرة الرئيسية",
+        "جعل المستند أطول"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Choosing the best words helps communicate the idea efficiently and clearly.",
+      "explanation_ar": "اختيار أفضل الكلمات يساعد على إيصال الفكرة بكفاءة ووضوح."
+    },
+    {
+      "id": "q75",
+      "key": "technical-writing/final-02/q75",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "One purpose of technical writing is to help organizations:",
+      "question_ar": "أحد أغراض الكتابة التقنية هو مساعدة المنظمات على:",
+      "image": null,
+      "choices_en": [
+        "Create helpful documents for employees and customers",
+        "Avoid documenting their products",
+        "Write advertisements only",
+        "Produce entertainment content"
+      ],
+      "choices_ar": [
+        "إنشاء مستندات مفيدة للموظفين والعملاء",
+        "تجنّب توثيق منتجاتها",
+        "كتابة الإعلانات فقط",
+        "إنتاج محتوى ترفيهي"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "One purpose of technical writing is to help organizations create helpful documents for employees and customers.",
+      "explanation_ar": "أحد أغراض الكتابة التقنية هو مساعدة المنظمات على إنشاء مستندات مفيدة للموظفين والعملاء."
+    },
+    {
+      "id": "q76",
+      "key": "technical-writing/final-02/q76",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Technical writers specialize in:",
+      "question_ar": "يتخصص الكتّاب التقنيون في:",
+      "image": null,
+      "choices_en": [
+        "Precise, unambiguous writing",
+        "Poetic and emotional writing",
+        "Fictional storytelling",
+        "Ambiguous writing"
+      ],
+      "choices_ar": [
+        "كتابة دقيقة وغير غامضة",
+        "كتابة شعرية وعاطفية",
+        "سرد قصصي خيالي",
+        "كتابة غامضة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Technical writing aims to convey information precisely and without ambiguity, so technical writers specialize in precise, unambiguous writing.",
+      "explanation_ar": "تهدف الكتابة التقنية إلى نقل المعلومات بدقة ودون غموض، لذلك يتخصص الكتّاب التقنيون في الكتابة الدقيقة وغير الغامضة."
+    },
+    {
+      "id": "q77",
+      "key": "technical-writing/final-02/q77",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Product manuals and guides are generally written by:",
+      "question_ar": "أدلة المنتجات وكتيبات الإرشاد يكتبها عموماً:",
+      "image": null,
+      "choices_en": [
+        "Poets",
+        "Technical writers",
+        "Novelists",
+        "Journalists"
+      ],
+      "choices_ar": [
+        "الشعراء",
+        "الكتّاب التقنيون",
+        "الروائيون",
+        "الصحفيون"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Product manuals and guides are technical documents, so they are generally written by technical writers.",
+      "explanation_ar": "أدلة المنتجات وكتيبات الإرشاد مستندات تقنية، لذلك يكتبها عموماً الكتّاب التقنيون."
+    },
+    {
+      "id": "q78",
+      "key": "technical-writing/final-02/q78",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "The four C's of technical writing are:",
+      "question_ar": "الـ four C's في الكتابة التقنية هي:",
+      "image": null,
+      "choices_en": [
+        "Content, Cost, Cover, and Correctness",
+        "Creativity, Complexity, Color, and Clarity",
+        "Clarity, Creativity, Comedy, and Consistency",
+        "Clarity, Conciseness, Consistency, and Correctness"
+      ],
+      "choices_ar": [
+        "Content, Cost, Cover, and Correctness",
+        "Creativity, Complexity, Color, and Clarity",
+        "Clarity, Creativity, Comedy, and Consistency",
+        "Clarity, Conciseness, Consistency, and Correctness"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "The four C's of technical writing are Clarity, Conciseness, Consistency, and Correctness.",
+      "explanation_ar": "الـ four C's في الكتابة التقنية هي Clarity وConciseness وConsistency وCorrectness."
+    },
+    {
+      "id": "q79",
+      "key": "technical-writing/final-02/q79",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following is NOT one of the four C's of technical writing?",
+      "question_ar": "أي مما يلي ليس واحداً من الـ four C's في الكتابة التقنية؟",
+      "image": null,
+      "choices_en": [
+        "Creativity",
+        "Correctness",
+        "Clarity",
+        "Conciseness"
+      ],
+      "choices_ar": [
+        "Creativity",
+        "Correctness",
+        "Clarity",
+        "Conciseness"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Creativity is not one of the four C's, while Correctness, Clarity, and Conciseness are.",
+      "explanation_ar": "Creativity ليست واحدة من الـ four C's، بينما Correctness وClarity وConciseness منها."
+    },
+    {
+      "id": "q80",
+      "key": "technical-writing/final-02/q80",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Inserting headings as signposts and breaking up long paragraphs mainly support:",
+      "question_ar": "إدخال العناوين كعلامات إرشادية وتقسيم الفقرات الطويلة يدعمان بشكل أساسي:",
+      "image": null,
+      "choices_en": [
+        "Conciseness",
+        "Consistency",
+        "Clarity",
+        "Correctness"
+      ],
+      "choices_ar": [
+        "Conciseness",
+        "Consistency",
+        "Clarity",
+        "Correctness"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Headings as signposts and shorter paragraphs make the text easier to follow and understand, which supports Clarity.",
+      "explanation_ar": "العناوين كعلامات إرشادية والفقرات الأقصر تجعل النص أسهل في المتابعة والفهم، وهذا يدعم Clarity."
+    },
+    {
+      "id": "q81",
+      "key": "technical-writing/final-02/q81",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "The first step in achieving clarity is to:",
+      "question_ar": "الخطوة الأولى لتحقيق Clarity هي:",
+      "image": null,
+      "choices_en": [
+        "Know your audience",
+        "Avoid examples",
+        "Write long paragraphs",
+        "Use big words"
+      ],
+      "choices_ar": [
+        "معرفة جمهورك",
+        "تجنب الأمثلة",
+        "كتابة فقرات طويلة",
+        "استخدام كلمات كبيرة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Clarity starts with knowing your audience, so you can adapt the writing to what they understand and need.",
+      "explanation_ar": "تبدأ Clarity بمعرفة جمهورك، حتى تستطيع تكييف الكتابة مع ما يفهمونه ويحتاجونه."
+    },
+    {
+      "id": "q82",
+      "key": "technical-writing/final-02/q82",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "\"Be concrete\" means:",
+      "question_ar": "\"Be concrete\" تعني:",
+      "image": null,
+      "choices_en": [
+        "Use words that give clear, direct images to the reader",
+        "Use abstract and general words",
+        "Write about construction only",
+        "Avoid giving details"
+      ],
+      "choices_ar": [
+        "استخدام كلمات تعطي صوراً واضحة ومباشرة للقارئ",
+        "استخدام كلمات مجردة وعامة",
+        "الكتابة عن الإنشاءات فقط",
+        "تجنب تقديم التفاصيل"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Being concrete means using words that give the reader clear, direct images instead of abstract, general words.",
+      "explanation_ar": "أن تكون concrete يعني استخدام كلمات تعطي القارئ صوراً واضحة ومباشرة بدلاً من الكلمات المجردة والعامة."
+    },
+    {
+      "id": "q83",
+      "key": "technical-writing/final-02/q83",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "\"Never use a big word when a small one will do\" is advice for:",
+      "question_ar": "\"Never use a big word when a small one will do\" هي نصيحة من أجل:",
+      "image": null,
+      "choices_en": [
+        "Adding superfluous detail",
+        "Making documents longer",
+        "Using passive voice",
+        "Avoiding vague and ambiguous terms"
+      ],
+      "choices_ar": [
+        "إضافة تفاصيل زائدة",
+        "جعل المستندات أطول",
+        "استخدام الـ passive voice",
+        "تجنب المصطلحات الغامضة والمبهمة"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Using a small, simple word instead of a big one helps avoid vague and ambiguous terms.",
+      "explanation_ar": "استخدام كلمة صغيرة وبسيطة بدلاً من كلمة كبيرة يساعد على تجنب المصطلحات الغامضة والمبهمة."
+    },
+    {
+      "id": "q84",
+      "key": "technical-writing/final-02/q84",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following helps achieve clarity?",
+      "question_ar": "أي مما يلي يساعد على تحقيق Clarity؟",
+      "image": null,
+      "choices_en": [
+        "Providing examples and analogies",
+        "Removing all headings",
+        "Adding superfluous detail",
+        "Using long and heavy words"
+      ],
+      "choices_ar": [
+        "تقديم الأمثلة والتشبيهات",
+        "إزالة جميع العناوين",
+        "إضافة تفاصيل زائدة",
+        "استخدام كلمات طويلة وثقيلة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Examples and analogies make ideas easier to understand, which helps achieve Clarity.",
+      "explanation_ar": "الأمثلة والتشبيهات تجعل الأفكار أسهل في الفهم، وهذا يساعد على تحقيق Clarity."
+    },
+    {
+      "id": "q85",
+      "key": "technical-writing/final-02/q85",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following is NOT one of the mechanical rules listed in the slides?",
+      "question_ar": "أي مما يلي ليس واحداً من القواعد الميكانيكية المذكورة في الشرائح؟",
+      "image": null,
+      "choices_en": [
+        "Comma splice",
+        "Subject-verb agreement",
+        "Fragment",
+        "Using bullet lists"
+      ],
+      "choices_ar": [
+        "comma splice",
+        "subject-verb agreement",
+        "fragment",
+        "استخدام bullet lists"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Using bullet lists is not one of the listed mechanical rules, while comma splice, subject-verb agreement, and fragment are.",
+      "explanation_ar": "استخدام bullet lists ليس واحداً من القواعد الميكانيكية المذكورة، بينما comma splice وsubject-verb agreement وfragment منها."
+    },
+    {
+      "id": "q86",
+      "key": "technical-writing/final-02/q86",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "\"Running down the street, the house was on fire.\" This sentence is an example of:",
+      "question_ar": "\"Running down the street, the house was on fire.\" هذه الجملة مثال على:",
+      "image": null,
+      "choices_en": [
+        "A run-on sentence",
+        "A faulty modifier",
+        "A spelling error",
+        "A comma splice"
+      ],
+      "choices_ar": [
+        "a run-on sentence",
+        "a faulty modifier",
+        "a spelling error",
+        "a comma splice"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "The modifier \"Running down the street\" grammatically attaches to \"the house\", which cannot run, so it is a faulty modifier.",
+      "explanation_ar": "الـ modifier وهو \"Running down the street\" يرتبط نحوياً بـ \"the house\" الذي لا يستطيع الجري، لذلك هو faulty modifier."
+    },
+    {
+      "id": "q87",
+      "key": "technical-writing/final-02/q87",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which is the correct version of \"Running down the street, the house was on fire\"?",
+      "question_ar": "ما هي الصيغة الصحيحة لـ \"Running down the street, the house was on fire\"؟",
+      "image": null,
+      "choices_en": [
+        "Running, the house down the street was on fire.",
+        "The house running down the street was on fire.",
+        "Running down the street the house, was on fire.",
+        "When the man ran down the street, the house was on fire."
+      ],
+      "choices_ar": [
+        "Running, the house down the street was on fire.",
+        "The house running down the street was on fire.",
+        "Running down the street the house, was on fire.",
+        "When the man ran down the street, the house was on fire."
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "The correct version gives the running action to the man, so the modifier no longer wrongly attaches to the house.",
+      "explanation_ar": "الصيغة الصحيحة تنسب فعل الجري إلى الرجل، فلا يعود الـ modifier مرتبطاً خطأً بالبيت."
+    },
+    {
+      "id": "q88",
+      "key": "technical-writing/final-02/q88",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A comma splice is:",
+      "question_ar": "الـ comma splice هو:",
+      "image": null,
+      "choices_en": [
+        "A sentence with no verb",
+        "A sentence with a spelling mistake",
+        "A paragraph with one idea",
+        "Two independent clauses joined only by a comma"
+      ],
+      "choices_ar": [
+        "جملة بلا فعل",
+        "جملة بها خطأ إملائي",
+        "فقرة ذات فكرة واحدة",
+        "جملتان مستقلتان (independent clauses) تربطهما فاصلة فقط"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "A comma splice occurs when two independent clauses are joined only by a comma.",
+      "explanation_ar": "يحدث الـ comma splice عندما ترتبط جملتان مستقلتان (independent clauses) بفاصلة فقط."
+    },
+    {
+      "id": "q89",
+      "key": "technical-writing/final-02/q89",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Conciseness means:",
+      "question_ar": "Conciseness تعني:",
+      "image": null,
+      "choices_en": [
+        "Repeating information for emphasis",
+        "Using many synonyms",
+        "Making documents as long as possible",
+        "Arranging information in the smallest possible space"
+      ],
+      "choices_ar": [
+        "تكرار المعلومات للتأكيد",
+        "استخدام مرادفات كثيرة",
+        "جعل المستندات طويلة قدر الإمكان",
+        "ترتيب المعلومات في أصغر مساحة ممكنة"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Conciseness means arranging information in the smallest possible space, without unnecessary words.",
+      "explanation_ar": "Conciseness تعني ترتيب المعلومات في أصغر مساحة ممكنة، دون كلمات غير ضرورية."
+    },
+    {
+      "id": "q90",
+      "key": "technical-writing/final-02/q90",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "\"One idea to each paragraph, one thought to each sentence\" is related to:",
+      "question_ar": "\"One idea to each paragraph, one thought to each sentence\" ترتبط بـ:",
+      "image": null,
+      "choices_en": [
+        "Consistency",
+        "Conciseness (stay simple)",
+        "Correctness",
+        "Disposition"
+      ],
+      "choices_ar": [
+        "Consistency",
+        "Conciseness (stay simple)",
+        "Correctness",
+        "Disposition"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Keeping one idea per paragraph and one thought per sentence keeps the writing simple, which is part of Conciseness.",
+      "explanation_ar": "الالتزام بفكرة واحدة لكل فقرة وفكرة واحدة لكل جملة يُبقي الكتابة بسيطة، وهذا جزء من Conciseness."
+    },
+    {
+      "id": "q91",
+      "key": "technical-writing/final-02/q91",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following helps achieve conciseness?",
+      "question_ar": "أي مما يلي يساعد على تحقيق Conciseness؟",
+      "image": null,
+      "choices_en": [
+        "Writing several ideas in each sentence",
+        "Using false starts",
+        "Avoiding wordy expressions",
+        "Adding superfluous detail"
+      ],
+      "choices_ar": [
+        "كتابة عدة أفكار في كل جملة",
+        "استخدام false starts",
+        "تجنب التعبيرات المطوّلة",
+        "إضافة تفاصيل زائدة"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Avoiding wordy expressions removes unnecessary words, which helps achieve Conciseness.",
+      "explanation_ar": "تجنب التعبيرات المطوّلة يزيل الكلمات غير الضرورية، وهذا يساعد على تحقيق Conciseness."
+    },
+    {
+      "id": "q92",
+      "key": "technical-writing/final-02/q92",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following is a step to achieve conciseness?",
+      "question_ar": "أي مما يلي خطوة لتحقيق Conciseness؟",
+      "image": null,
+      "choices_en": [
+        "Do not include superfluous detail",
+        "Use long introductions",
+        "Add many examples to every sentence",
+        "Use sufficient detail even if repeated"
+      ],
+      "choices_ar": [
+        "لا تُدرج تفاصيل زائدة",
+        "استخدم مقدمات طويلة",
+        "أضف أمثلة كثيرة إلى كل جملة",
+        "استخدم تفاصيل كافية حتى لو تكررت"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Superfluous detail adds length without needed information, so not including it is a step toward Conciseness.",
+      "explanation_ar": "التفاصيل الزائدة تضيف طولاً دون معلومات لازمة، لذلك عدم إدراجها خطوة نحو Conciseness."
+    },
+    {
+      "id": "q93",
+      "key": "technical-writing/final-02/q93",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Consistency in technical writing demands that which elements be consistent throughout the document?",
+      "question_ar": "Consistency في الكتابة التقنية تتطلب أن تكون أي عناصر متسقة في جميع أنحاء المستند؟",
+      "image": null,
+      "choices_en": [
+        "Only the font color",
+        "Only the page numbers",
+        "Only the title page",
+        "Format, word use, abbreviations, numbers, headings, and data"
+      ],
+      "choices_ar": [
+        "لون الخط فقط",
+        "أرقام الصفحات فقط",
+        "صفحة العنوان فقط",
+        "التنسيق واستخدام الكلمات والاختصارات والأرقام والعناوين والبيانات"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Consistency applies throughout the document to format, word use, abbreviations, numbers, headings, and data, not just one element.",
+      "explanation_ar": "تنطبق Consistency في جميع أنحاء المستند على التنسيق واستخدام الكلمات والاختصارات والأرقام والعناوين والبيانات، وليس على عنصر واحد فقط."
+    },
+    {
+      "id": "q94",
+      "key": "technical-writing/final-02/q94",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Writing \"kg\" in one section and \"kilograms\" in another section violates:",
+      "question_ar": "كتابة \"kg\" في قسم و\"kilograms\" في قسم آخر تنتهك:",
+      "image": null,
+      "choices_en": [
+        "Disposition",
+        "Clarity of audience",
+        "Conciseness",
+        "Consistency"
+      ],
+      "choices_ar": [
+        "Disposition",
+        "Clarity of audience",
+        "Conciseness",
+        "Consistency"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Using the abbreviation \"kg\" in one section and the full word \"kilograms\" in another is inconsistent use of abbreviations, violating Consistency.",
+      "explanation_ar": "استخدام الاختصار \"kg\" في قسم والكلمة الكاملة \"kilograms\" في قسم آخر استخدام غير متسق للاختصارات، وينتهك Consistency."
+    },
+    {
+      "id": "q95",
+      "key": "technical-writing/final-02/q95",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Correctness in technical writing means:",
+      "question_ar": "Correctness في الكتابة التقنية تعني:",
+      "image": null,
+      "choices_en": [
+        "Using as many words as possible",
+        "Adhering to appropriate grammatical rules",
+        "Writing only for experts",
+        "Avoiding all numbers"
+      ],
+      "choices_ar": [
+        "استخدام أكبر عدد ممكن من الكلمات",
+        "الالتزام بالقواعد النحوية المناسبة",
+        "الكتابة للخبراء فقط",
+        "تجنب جميع الأرقام"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Correctness means adhering to appropriate grammatical rules in technical writing.",
+      "explanation_ar": "Correctness تعني الالتزام بالقواعد النحوية المناسبة في الكتابة التقنية."
+    },
+    {
+      "id": "q96",
+      "key": "technical-writing/final-02/q96",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "\"Effective technical communication, in writing or verbally, cannot be achieved unless you adhere to grammatical rules.\" This describes:",
+      "question_ar": "\"Effective technical communication, in writing or verbally, cannot be achieved unless you adhere to grammatical rules.\" هذا يصف:",
+      "image": null,
+      "choices_en": [
+        "Consistency",
+        "Clarity",
+        "Conciseness",
+        "Correctness"
+      ],
+      "choices_ar": [
+        "Consistency",
+        "Clarity",
+        "Conciseness",
+        "Correctness"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "The statement stresses adhering to grammatical rules, which is what Correctness describes.",
+      "explanation_ar": "تؤكد العبارة على الالتزام بالقواعد النحوية، وهذا ما تصفه Correctness."
+    },
+    {
+      "id": "q97",
+      "key": "technical-writing/final-02/q97",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "The three basic types of audiences are:",
+      "question_ar": "الأنواع الأساسية الثلاثة للجمهور هي:",
+      "image": null,
+      "choices_en": [
+        "Local, national, and international",
+        "Highly technical, semi-technical, and non-technical",
+        "Managers, employees, and customers only",
+        "Young, middle-aged, and old"
+      ],
+      "choices_ar": [
+        "محلي ووطني ودولي",
+        "عالي التقنية وشبه تقني وغير تقني",
+        "المديرون والموظفون والعملاء فقط",
+        "صغار ومتوسطو العمر وكبار السن"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Audiences are classified by technical knowledge into highly technical, semi-technical, and non-technical.",
+      "explanation_ar": "يُصنَّف الجمهور حسب المعرفة التقنية إلى عالي التقنية وشبه تقني وغير تقني."
+    },
+    {
+      "id": "q98",
+      "key": "technical-writing/final-02/q98",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Technical experts belong to which type of audience?",
+      "question_ar": "الخبراء التقنيون ينتمون إلى أي نوع من الجمهور؟",
+      "image": null,
+      "choices_en": [
+        "Highly technical",
+        "Semi-technical",
+        "Non-technical",
+        "General public"
+      ],
+      "choices_ar": [
+        "عالي التقنية",
+        "شبه تقني",
+        "غير تقني",
+        "الجمهور العام"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Technical experts have a high level of technical knowledge, so they are a highly technical audience.",
+      "explanation_ar": "لدى الخبراء التقنيين مستوى عالٍ من المعرفة التقنية، لذلك هم جمهور عالي التقنية."
+    },
+    {
+      "id": "q99",
+      "key": "technical-writing/final-02/q99",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Other technicians and equipment operators belong to which type of audience?",
+      "question_ar": "الفنيون الآخرون ومشغّلو المعدات ينتمون إلى أي نوع من الجمهور؟",
+      "image": null,
+      "choices_en": [
+        "Children",
+        "Semi-technical",
+        "Non-technical",
+        "Highly technical"
+      ],
+      "choices_ar": [
+        "الأطفال",
+        "شبه تقني",
+        "غير تقني",
+        "عالي التقنية"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Other technicians and equipment operators have some technical knowledge but are not experts, so they are a semi-technical audience.",
+      "explanation_ar": "لدى الفنيين الآخرين ومشغّلي المعدات بعض المعرفة التقنية لكنهم ليسوا خبراء، لذلك هم جمهور شبه تقني."
+    },
+    {
+      "id": "q100",
+      "key": "technical-writing/final-02/q100",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "General readers (laypersons), students, and children belong to which type of audience?",
+      "question_ar": "القراء العامون (laypersons) والطلاب والأطفال ينتمون إلى أي نوع من الجمهور؟",
+      "image": null,
+      "choices_en": [
+        "Semi-technical",
+        "Non-technical",
+        "Highly technical",
+        "Technical experts"
+      ],
+      "choices_ar": [
+        "شبه تقني",
+        "غير تقني",
+        "عالي التقنية",
+        "الخبراء التقنيون"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "General readers, students, and children lack specialized technical knowledge, so they are a non-technical audience.",
+      "explanation_ar": "يفتقر القراء العامون والطلاب والأطفال إلى المعرفة التقنية المتخصصة، لذلك هم جمهور غير تقني."
+    }
+  ]
+}

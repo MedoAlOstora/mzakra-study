@@ -1,0 +1,641 @@
+{
+  "schema_version": 4,
+  "subject": "information-systems",
+  "lecture": 3,
+  "title_en": "The Value and Quality of Information",
+  "title_ar": "قيمة المعلومات وجودتها",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "1. الفكرة الأساسية: المعلومات مورد",
+      "text_en": "1. The big idea: information is a resource"
+    },
+    {
+      "type": "text",
+      "text_ar": "تعود المحاضرة الثالثة إلى موضوع من المحاضرة الأولى: **المعلومات ليست مجانية**، وجودتها تحدد جودة كل قرار يُبنى عليها.",
+      "text_en": "Lecture 3 returns to a theme from Lecture 1: **information is not free**, and its quality decides the quality of every decision built on it."
+    },
+    {
+      "type": "text",
+      "text_ar": "المعلومات مورد تنظيمي، مثل المال والأفراد والمعدات. ويجب الحصول عليها وصيانتها وحمايتها واستخدامها جيدًا. وهي تخلق قيمة فقط عندما تحسّن القرارات أو العمليات. فلها تكلفة، ولها قيمة، ويجب إدارتها — بمالكين وقواعد وفحوصات جودة.",
+      "text_en": "Information is an organisational resource, like money, people and equipment. It must be acquired, maintained, protected and used well. It creates value only when it improves decisions or operations. So it has a cost, it has a value, and it must be managed — with owners, rules and quality checks."
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "**افتكرها كده:** المعلومات غير المستخدمة تكلفة؛ والمعلومات التي تغيّر قرارًا قيمة.",
+      "text_en": "**Remember it like this:** information sitting unused is a cost; information that changes a decision is value."
+    },
+    {
+      "type": "heading",
+      "text_ar": "2. ما تكلفة المعلومات؟ ست مجموعات",
+      "text_en": "2. What information costs: six groups"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**الحصول عليها** — شراء البيانات والاستبيانات والحساسات ووقت الموظفين.",
+        "**المعالجة** — البرمجيات وقوة الحوسبة والأفراد اللازمون لتحويلها.",
+        "**التخزين** — قواعد البيانات والنسخ الاحتياطية والأرشيف، وينمو كل عام.",
+        "**التوزيع** — الشبكات والتقارير ولوحات المعلومات والتدريب.",
+        "**الحماية** — ضوابط الأمن والتدقيق والامتثال.",
+        "**التخلص** — حذف البيانات التي لم تعد مطلوبة بأمان."
+      ],
+      "items_en": [
+        "**Acquisition** — buying data, surveys, sensors and staff time.",
+        "**Processing** — the software, computing power and people needed to transform it.",
+        "**Storage** — databases, backups and archives, growing every year.",
+        "**Distribution** — networks, reports, dashboards and training.",
+        "**Protection** — security controls, audits and compliance.",
+        "**Disposal** — securely deleting data that is no longer needed."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "3. دورة حياة المعلومات: خمس مراحل",
+      "text_en": "3. The information lifecycle: five stages"
+    },
+    {
+      "type": "steps",
+      "steps_ar": [
+        "**الإنشاء** — تُلتقط من المعاملات والحساسات والنماذج.",
+        "**التخزين** — تُحفظ في قواعد البيانات والملفات.",
+        "**الاستخدام** — تُعالج إلى تقارير وقرارات.",
+        "**المشاركة** — تُوزَّع على الأفراد والأنظمة.",
+        "**الأرشفة أو الإتلاف** — تُحتفظ بها كما هو مطلوب، ثم تُحذف بأمان."
+      ],
+      "steps_en": [
+        "**Create** — captured from transactions, sensors and forms.",
+        "**Store** — kept in databases and files.",
+        "**Use** — processed into reports and decisions.",
+        "**Share** — distributed to people and systems.",
+        "**Archive or destroy** — retained as required, then deleted securely."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "لكل مرحلة تكلفة، وخطر على الجودة والأمن. لذلك تقرر الإدارة الجيدة منذ البداية مدة الاحتفاظ بالبيانات.",
+      "text_en": "Every stage has a cost, and a risk to quality and security. Good management therefore decides at the start how long data should be kept."
+    },
+    {
+      "type": "heading",
+      "text_ar": "4. كيف تخلق المعلومات قيمة؟ أربع طرق",
+      "text_en": "4. How information creates value: four ways"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**قرارات أفضل** — تخمين أقل، وأخطاء مكلفة أقل، وخطط مبنية على الأدلة، وإنذار مبكر بالمشكلات.",
+        "**الكفاءة** — هدر أقل وعمليات أسرع.",
+        "**منتجات جديدة** — المعلومات نفسها يمكن بيعها أو استخدامها كخدمة.",
+        "**تقليل عدم اليقين.**"
+      ],
+      "items_en": [
+        "**Better decisions** — less guesswork, fewer costly mistakes, plans based on evidence, and earlier warning of problems.",
+        "**Efficiency** — less waste and faster processes.",
+        "**New products** — information itself can be sold or used as a service.",
+        "**Reduced uncertainty.**"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "5. قياس القيمة: القيمة وصافي المنفعة",
+      "text_en": "5. Measuring value: value and net benefit"
+    },
+    {
+      "type": "text",
+      "text_ar": "قارن قرارًا يُتخذ **بالمعلومات** مع القرار نفسه **دونها**:",
+      "text_en": "Compare a decision made **with** the information against the same decision made **without** it:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "\\(\\text{Value of information} = \\text{Outcome with information} - \\text{Outcome without information}\\)",
+        "\\(\\text{Net benefit} = \\text{Value of information} - \\text{Cost of information}\\)"
+      ],
+      "items_en": [
+        "\\(\\text{Value of information} = \\text{Outcome with information} - \\text{Outcome without information}\\)",
+        "\\(\\text{Net benefit} = \\text{Value of information} - \\text{Cost of information}\\)"
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "إذا كان المكسب أقل من تكلفة المعلومات، فلا يستحق الحصول عليها.",
+      "text_en": "If the gain is smaller than the cost of the information, it is not worth acquiring."
+    },
+    {
+      "type": "heading",
+      "text_ar": "6. مثال تطبيقي: هل يستحق demand forecast الشراء؟",
+      "text_en": "6. Worked example: is a demand forecast worth buying?"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "الربح **دون** demand forecast: **100,000 جنيه** — تطلب شركة مخزونها الموسمي المعتاد.",
+        "الربح **مع** demand forecast: **130,000 جنيه** — تُطابَق الطلبات مع الطلب المتوقع.",
+        "قيمة المعلومات: **30,000 جنيه** (130,000 ناقص 100,000).",
+        "تكلفة forecasting system: **20,000 جنيه** في الموسم.",
+        "صافي المنفعة: **10,000 جنيه** — فالـ demand forecast يستحق الشراء."
+      ],
+      "items_en": [
+        "Profit **without** the forecast: **100,000 EGP** — a company orders its usual seasonal stock.",
+        "Profit **with** the forecast: **130,000 EGP** — orders are matched to predicted demand.",
+        "Value of the information: **30,000 EGP** (130,000 minus 100,000).",
+        "Cost of the forecasting system: **20,000 EGP** per season.",
+        "Net benefit: **10,000 EGP** — so the forecast is worth buying."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "الحالة المعاكسة: لو كلّف forecasting system **35,000 جنيه**، فإن المعلومات نفسها ستدمر القيمة، لأن صافي المنفعة سيكون سالبًا.",
+      "text_en": "The counter-case: if the system cost **35,000 EGP**, the same information would destroy value, because the net benefit would be negative."
+    },
+    {
+      "type": "heading",
+      "text_ar": "7. جودة المعلومات: الأبعاد الستة الرئيسية",
+      "text_en": "7. Information quality: the six main dimensions"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**Accuracy** — المعلومات تمثل الواقع بشكل صحيح.",
+        "**Completeness** — لا ينقصها شيء مهم.",
+        "**Timeliness** — متاحة عند الحاجة، وحديثة.",
+        "**Consistency** — الحقيقة نفسها تتفق عبر الأنظمة.",
+        "**Relevance** — مفيدة للقرار المطلوب.",
+        "**Accessibility** — يستطيع المستخدمون المصرّح لهم الحصول عليها بسهولة."
+      ],
+      "items_en": [
+        "**Accuracy** — the information correctly represents reality.",
+        "**Completeness** — nothing important is missing.",
+        "**Timeliness** — it is available when needed, and current.",
+        "**Consistency** — the same fact agrees across systems.",
+        "**Relevance** — it is useful for the decision at hand.",
+        "**Accessibility** — authorised users can get it easily."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وتضيف قوائم أخرى validity وuniqueness — أن يظهر كل سجل أو حقيقة مرة واحدة فقط، بلا تكرار — وreliability وverifiability، لكن الفكرة هي نفسها.",
+      "text_en": "Other lists add validity, uniqueness — each fact or record appearing only once, with no duplicates — reliability and verifiability, but the idea is the same."
+    },
+    {
+      "type": "heading",
+      "text_ar": "8. إخفاقات الجودة في الممارسة العملية",
+      "text_en": "8. Quality failures in practice"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**Accuracy** يفشل — يُكتب تاريخ انتهاء خاطئ لدفعة ما، فيُسلَّم منتج منتهي الصلاحية.",
+        "**Completeness** يفشل — تفتقد سجلات العملاء أرقام الهواتف، فلا يمكن تأكيد التوصيلات.",
+        "**Timeliness** يفشل — يُحدَّث جدول المخزون مرة في الأسبوع، فتُقبل طلبات لأصناف غير موجودة.",
+        "**Consistency** يفشل — تحتفظ عدة فروع بقوائم أسعار منفصلة، فيُحاسَب العملاء بأسعار مختلفة.",
+        "**Uniqueness** يفشل — يُدخل الطلب نفسه مرتين، فيحدث توصيل مزدوج ونزاعات في الفوترة."
+      ],
+      "items_en": [
+        "**Accuracy fails** — a wrong expiry date is typed for a batch, and an expired product is delivered.",
+        "**Completeness fails** — customer records have no phone numbers, and deliveries cannot be confirmed.",
+        "**Timeliness fails** — the stock sheet is updated once a week, and orders are accepted for items out of stock.",
+        "**Consistency fails** — several branches keep separate price lists, and customers are charged different prices.",
+        "**Uniqueness fails** — the same order is entered twice, causing double delivery and billing disputes."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "9. لماذا تسوء جودة البيانات؟ ستة أسباب",
+      "text_en": "9. Why data quality goes wrong: six reasons"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**Manual entry** — أخطاء كتابة وصيغ غير متسقة.",
+        "**No validation** — تقبل الأنظمة قيمًا مستحيلة، مثل الكميات السالبة.",
+        "**Duplicate systems** — الاحتفاظ بالبيانات نفسها في عدة أماكن وتباعدها.",
+        "**No ownership** — لا أحد مسؤول عن تصحيح البيانات.",
+        "**Outdated records** — تتغير العناوين والأسعار دون تحديث السجلات.",
+        "**Integration errors** — تفقد البيانات معناها عند نقلها بين الأنظمة."
+      ],
+      "items_en": [
+        "**Manual entry** — typing errors and inconsistent formats.",
+        "**No validation** — systems accept impossible values, such as negative quantities.",
+        "**Duplicate systems** — the same data kept in several places, drifting apart.",
+        "**No ownership** — nobody responsible for correcting data.",
+        "**Outdated records** — addresses and prices change while records do not.",
+        "**Integration errors** — data transferred between systems loses meaning."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "10. ما تكلفة ضعف الجودة؟ أربع تكاليف",
+      "text_en": "10. What poor quality costs: four costs"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**قرارات خاطئة** — يتصرف المديرون بناءً على تقارير غير صحيحة.",
+        "**عمل مهدر** — يقضي الموظفون ساعات في فحص البيانات وإصلاحها.",
+        "**فقدان الثقة** — يتلقى العملاء فواتير خاطئة ويتوقف المديرون عن الثقة في التقارير.",
+        "**Compliance risk** — تنتهي بيانات خاطئة في تقارير الجهات التنظيمية."
+      ],
+      "items_en": [
+        "**Wrong decisions** — managers act on incorrect reports.",
+        "**Wasted work** — staff spend hours checking and fixing data.",
+        "**Lost trust** — customers receive wrong bills and managers stop trusting reports.",
+        "**Compliance risk** — wrong data ends up in regulatory reports."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وقدّرت Gartner متوسط التكلفة السنوية لضعف جودة البيانات بـ **12.9 مليون دولار** لكل منظمة.",
+      "text_en": "Gartner has estimated the average annual cost of poor data quality at **12.9 million dollars** per organisation."
+    },
+    {
+      "type": "heading",
+      "text_ar": "11. Garbage in, garbage out (GIGO)",
+      "text_en": "11. Garbage in, garbage out (GIGO)"
+    },
+    {
+      "type": "text",
+      "text_ar": "القاعدة الكلاسيكية: **لا يمكن أن تكون مخرجات النظام أفضل من مدخلاته.**",
+      "text_en": "The classic rule: **a system's output cannot be better than its input.**"
+    },
+    {
+      "type": "text",
+      "text_ar": "وهي تهم الآن أكثر من قبل، لأن القرارات المؤتمتة تكرر الأخطاء على نطاق واسع، ونماذج AI تتعلم كل ما في البيانات، بما فيها أخطاؤها وتحيزاتها.",
+      "text_en": "It matters more now than before, because automated decisions repeat errors at scale, and AI models learn whatever is in the data, including its errors and biases."
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "**افتكرها كده:** أصلح الجودة من المصدر — فالتنظيف لاحقًا أغلى دائمًا.",
+      "text_en": "**Remember it like this:** fix quality at the source — cleaning later is always more expensive."
+    },
+    {
+      "type": "heading",
+      "text_ar": "12. إدارة الجودة: دورة التحسين ذات الخطوات الخمس",
+      "text_en": "12. Managing quality: the five-step improvement cycle"
+    },
+    {
+      "type": "steps",
+      "steps_ar": [
+        "**Define** — تقرير أي بيانات مهمة والقواعد التي يجب أن تستوفيها.",
+        "**Measure** — فحص البيانات للكشف عن السجلات الناقصة والخاطئة والمكررة.",
+        "**Analyse** — إيجاد الأسباب الجذرية للأخطاء.",
+        "**Improve** — إصلاح العمليات وتنظيف البيانات.",
+        "**Control** — المراقبة المستمرة."
+      ],
+      "steps_en": [
+        "**Define** — decide which data matters and the rules it must meet.",
+        "**Measure** — profile the data for missing, wrong and duplicate records.",
+        "**Analyse** — find the root causes of errors.",
+        "**Improve** — fix processes and clean data.",
+        "**Control** — monitor continuously."
+      ]
+    },
+    {
+      "type": "text",
+      "text_en": "It is a cycle, not a one-off clean-up: after Control, monitoring feeds back into Define, and the loop starts again.",
+      "text_ar": "هي دورة مش تنظيف مرة واحدة: بعد Control، المراقبة بترجع تغذي Define، والدورة تبدأ من جديد."
+    },
+    {
+      "type": "text",
+      "text_ar": "تنظيف البيانات مرة واحدة، دون إصلاح العملية التي أنتجت الأخطاء، يؤجل المشكلة فقط.",
+      "text_en": "Cleaning data once, without fixing the process that created the errors, only postpones the problem."
+    },
+    {
+      "type": "heading",
+      "text_ar": "13. ست تقنيات عملية للجودة",
+      "text_en": "13. Six practical quality techniques"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**Validation rules** — رفض القيم المستحيلة عند الإدخال.",
+        "**Drop-down lists** — قيم موحدة بدلًا من النص الحر.",
+        "**Automated capture** — barcode والماسحات الضوئية بدلًا من الكتابة.",
+        "**Deduplication** — إيجاد السجلات المكررة ودمجها.",
+        "**A single source of record** — نظام واحد مرجعي لكل حقيقة.",
+        "**Regular audits** — أخذ عينات للفحص مقابل الواقع."
+      ],
+      "items_en": [
+        "**Validation rules** — reject impossible values at entry.",
+        "**Drop-down lists** — standard values instead of free text.",
+        "**Automated capture** — barcodes and scanners instead of typing.",
+        "**Deduplication** — find and merge repeated records.",
+        "**A single source of record** — one system of record for each fact.",
+        "**Regular audits** — sample checks against reality."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "14. Master data وmaster data management (MDM)",
+      "text_en": "14. Master data and master data management (MDM)"
+    },
+    {
+      "type": "text",
+      "text_ar": "**Master data** هي البيانات المشتركة الأساسية عن العملاء والمنتجات والموردين والمواقع.",
+      "text_en": "**Master data** is the core shared data about customers, products, suppliers and locations."
+    },
+    {
+      "type": "text",
+      "text_ar": "و**master data management (MDM)** تُبقي نسخة واحدة موثوقة ومتسقة منها عبر كل الأنظمة.",
+      "text_en": "**Master data management (MDM)** keeps one authoritative, consistent version of it across every system."
+    },
+    {
+      "type": "table",
+      "title_ar": "Without MDM مقابل With MDM",
+      "title_en": "Without MDM vs with MDM",
+      "columns_ar": [
+        "الجانب",
+        "Without MDM",
+        "With MDM"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Without MDM",
+        "With MDM"
+      ],
+      "rows_ar": [
+        [
+          "سجلات العملاء والمنتجات والأسعار",
+          "لكل قسم قائمة عملاء خاصة به",
+          "عميل واحد ومنتج واحد وسعر واحد"
+        ],
+        [
+          "النتيجة",
+          "تتعارض التقارير",
+          "تُجرى التغييرات مرة واحدة"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Customer, product and price records",
+          "Each department has its own customer list",
+          "One customer, one product and one price"
+        ],
+        [
+          "Result",
+          "Reports conflict",
+          "Changes are made once"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وبالنسبة إلى شركة لديها عدة مستودعات، تعني MDM وجود دليل منتجات واحد وقائمة أسعار واحدة تتشاركها كلها.",
+      "text_en": "For a company with several warehouses, MDM means one product catalogue and one price list shared by all of them."
+    },
+    {
+      "type": "heading",
+      "text_ar": "15. Governance: من المسؤول عن البيانات؟",
+      "text_en": "15. Governance: who is responsible for data?"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**Data owner** — مدير أعمال مسؤول عن أصل بيانات واستخدامه.",
+        "**Data steward** — يحدد القواعد ويراقب الجودة يومًا بيوم.",
+        "**Data custodian** — موظفو IT الذين يخزنون البيانات وينسخونها احتياطيًا ويؤمنونها.",
+        "**Data users** — يدخلون البيانات ويستخدمونها بشكل صحيح، ويبلغون عن المشكلات."
+      ],
+      "items_en": [
+        "**Data owner** — a business manager accountable for a data asset and its use.",
+        "**Data steward** — defines rules and monitors quality day to day.",
+        "**Data custodian** — IT staff who store, back up and secure the data.",
+        "**Data users** — enter and use data correctly, and report problems."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "جودة البيانات مسؤولية أعمال تدعمها IT، وليست مشكلة IT وحدها.",
+      "text_en": "Data quality is a business responsibility supported by IT, not an IT problem alone."
+    },
+    {
+      "type": "heading",
+      "text_ar": "16. المعلومات تفقد قيمتها مع مرور الوقت",
+      "text_en": "16. Information loses value over time"
+    },
+    {
+      "type": "text",
+      "text_ar": "هذه هي **information perishability**: تختلف سرعة فقدان القيمة حسب النوع:",
+      "text_en": "This is **information perishability**: the speed at which value is lost differs by type:"
+    },
+    {
+      "type": "table",
+      "title_ar": "مدة بقاء المعلومات مفيدة حسب النوع",
+      "title_en": "How long information stays useful, by type",
+      "columns_ar": [
+        "النوع",
+        "مفيدة لمدة",
+        "القرار"
+      ],
+      "columns_en": [
+        "Type",
+        "Useful for",
+        "Decision"
+      ],
+      "rows_ar": [
+        [
+          "أسعار الأسهم",
+          "ثوانٍ",
+          "قرار شراء سهم أو بيعه"
+        ],
+        [
+          "ظروف المرور",
+          "دقائق",
+          "اختيار مسار توصيل"
+        ],
+        [
+          "مستويات مخزون المستودعات",
+          "ساعات إلى أيام",
+          "قبول طلب أو رفضه"
+        ],
+        [
+          "أرقام المبيعات الشهرية",
+          "أشهر",
+          "تحديد أهداف الربع التالي"
+        ],
+        [
+          "التعداد السكاني",
+          "سنوات",
+          "تقرير مكان فتح فرع جديد"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Stock market prices",
+          "Seconds",
+          "The decision to buy or sell a share"
+        ],
+        [
+          "Traffic conditions",
+          "Minutes",
+          "Choosing a delivery route"
+        ],
+        [
+          "Warehouse stock levels",
+          "Hours to days",
+          "Accepting or rejecting an order"
+        ],
+        [
+          "Monthly sales figures",
+          "Months",
+          "Setting next quarter's targets"
+        ],
+        [
+          "A population census",
+          "Years",
+          "Deciding where to open a new branch"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "متطلبات Timeliness تقود تصميم النظام: فالأنظمة الفورية أغلى من الأنظمة الشهرية.",
+      "text_en": "Timeliness requirements drive system design: real-time systems cost more than monthly ones."
+    },
+    {
+      "type": "heading",
+      "text_ar": "17. قلة المعلومات مقابل كثرتها",
+      "text_en": "17. Too little vs too much information"
+    },
+    {
+      "type": "table",
+      "title_ar": "قلة المعلومات مقابل كثرتها",
+      "title_en": "Too little vs too much information",
+      "columns_ar": [
+        "الجانب",
+        "قلة المعلومات",
+        "كثرة المعلومات"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Too little information",
+        "Too much information"
+      ],
+      "rows_ar": [
+        [
+          "المشكلة",
+          "قرارات مبنية على التخمين، ومخاطر تُلاحظ متأخرة",
+          "إشارات مهمة تضيع في الضجيج، ومديرون يتجاهلون التقارير الطويلة"
+        ],
+        [
+          "شائع أين",
+          "المنظمات الورقية",
+          "المنظمات الغنية بالبيانات"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Problem",
+          "Decisions based on guesses, and risks noticed too late",
+          "Important signals buried in noise, and managers ignore long reports"
+        ],
+        [
+          "Common where",
+          "Paper-based organisations",
+          "Data-rich organisations"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "الهدف ليس معلومات أكثر — فكثرتها هي **information overload** — بل المعلومات الصحيحة لكل قرار. وهذا ما يقدمه تصميم الأنظمة الجيد.",
+      "text_en": "The goal is not more information — too much of it is **information overload** — but the right information for each decision. That is what good system design delivers."
+    },
+    {
+      "type": "heading",
+      "text_ar": "18. أربع خصائص للمعلومات القيمة",
+      "text_en": "18. Four marks of valuable information"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**Economical** — قيمتها أكبر من تكلفة إنتاجها.",
+        "**Verifiable** — يمكن فحصها مقابل المصادر.",
+        "**Secure** — محمية من الوصول غير المصرّح به.",
+        "**Simple** — واضحة بما يكفي للتصرف بناءً عليها دون ارتباك."
+      ],
+      "items_en": [
+        "**Economical** — worth more than it costs to produce.",
+        "**Verifiable** — can be checked against sources.",
+        "**Secure** — protected from unauthorised access.",
+        "**Simple** — clear enough to act on without confusion."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "19. لماذا تزداد أهمية الجودة مع AI؟",
+      "text_en": "19. Why quality matters even more for AI"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**Learning from data** — تنسخ النماذج الأنماط في بيانات تدريبها، بما فيها الأخطاء والتحيزات.",
+        "**Scale** — قاعدة واحدة سيئة تتكرر ملايين المرات.",
+        "**Invisible errors** — تبدو التنبؤات الخاطئة واثقة، ويصعب اكتشافها أكثر من تقرير خاطئ."
+      ],
+      "items_en": [
+        "**Learning from data** — models copy the patterns in their training data, including errors and biases.",
+        "**Scale** — one bad rule is repeated millions of times.",
+        "**Invisible errors** — wrong predictions look confident, and are harder to spot than a wrong report."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "20. قياس الجودة: خمسة مقاييس",
+      "text_en": "20. Measuring quality: five measures"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**Completeness rate** — نسبة السجلات التي تحتوي على كل الحقول المطلوبة.",
+        "**Duplicate rate** — نسبة السجلات التي تكرر سجلًا آخر.",
+        "**Error rate** — نسبة السجلات المعاينة التي لا تطابق الواقع.",
+        "**Timeliness lag** — الوقت بين وقوع حدث وظهوره في النظام.",
+        "**Consistency rate** — نسبة الحقائق التي تتفق عبر الأنظمة."
+      ],
+      "items_en": [
+        "**Completeness rate** — percentage of records with all required fields filled.",
+        "**Duplicate rate** — percentage of records that repeat another.",
+        "**Error rate** — percentage of sampled records that do not match reality.",
+        "**Timeliness lag** — time between an event and its appearance in the system.",
+        "**Consistency rate** — percentage of facts that agree across systems."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "21. خطة لجودة البيانات",
+      "text_en": "21. A data quality plan"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**Master data** — دليل منتجات واحد وقائمة أسعار واحدة لكل المستودعات.",
+        "**Entry controls** — مسح barcode للمخزون، وdrop-down lists لأسماء العملاء.",
+        "**Validation** — يجب أن تكون تواريخ الانتهاء في المستقبل، وأن تكون الكميات موجبة.",
+        "**Ownership** — مدير المبيعات يملك بيانات العملاء؛ ورئيس المستودع يملك بيانات المخزون.",
+        "**Monitoring** — تقرير أسبوعي عن التكرارات وأرقام الهواتف المفقودة وعدم تطابق المخزون مع الواقع."
+      ],
+      "items_en": [
+        "**Master data** — one product catalogue and one price list for all warehouses.",
+        "**Entry controls** — barcode scanning for stock, drop-down lists for customer names.",
+        "**Validation** — expiry dates must be in the future, quantities must be positive.",
+        "**Ownership** — the sales manager owns customer data; the warehouse head owns stock data.",
+        "**Monitoring** — a weekly report of duplicates, missing phone numbers and stock-to-actual mismatches."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "22. المعلومات كأصل تنافسي",
+      "text_en": "22. Information as a competitive asset"
+    },
+    {
+      "type": "text",
+      "text_ar": "المعلومات أصل تنافسي. فالبيانات عن عملائك لا يستطيع المنافسون شراءها: يستطيع المنافسون شراء البرمجيات نفسها، لكن ليس تاريخك.",
+      "text_en": "Information is a competitive asset. Data about your customers cannot be bought by competitors: competitors can buy the same software, but not your history."
+    }
+  ],
+  "image": null
+}

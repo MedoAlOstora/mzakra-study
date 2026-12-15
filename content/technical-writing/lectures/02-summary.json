@@ -1,0 +1,317 @@
+{
+  "schema_version": 4,
+  "subject": "technical-writing",
+  "lecture": 2,
+  "title_en": "General Principles of Good Writing",
+  "title_ar": "المبادئ العامة للكتابة الجيدة",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "دورة حياة تطوير الكتابة التقنية",
+      "text_en": "Technical Writing Development Lifecycle"
+    },
+    {
+      "type": "text",
+      "text_ar": "تتبع الكتابة التقنية **دورة حياة تطوير** غالبًا ما توازي دورة حياة تطوير المنتج في المنظمة:",
+      "text_en": "Technical writing follows a **development lifecycle** that often parallels an organization's product development lifecycle:"
+    },
+    {
+      "type": "steps",
+      "steps_ar": [
+        "تحديد احتياجات الجمهور والنطاق",
+        "التخطيط",
+        "البحث وتطوير المحتوى",
+        "الاختبار / المراجعة والتنقيح",
+        "التسليم / الإنتاج",
+        "التقييم والتغذية الراجعة",
+        "التصرف النهائي: التنقيح أو الأرشفة أو الإتلاف"
+      ],
+      "steps_en": [
+        "Identification of audience needs and scope",
+        "Planning",
+        "Research and content development",
+        "Testing / review and revision",
+        "Delivery / production",
+        "Evaluation and feedback",
+        "Disposition: revision, archiving, or destruction"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "مهارات الكمبيوتر",
+      "text_en": "Computer Skills"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "إلى جانب مهارات الكتابة، ينبغي أن يمتلك الكتّاب التقنيون مهارات كمبيوتر قوية.",
+        "ينبغي أن تكون لديهم قدرة أساسية على استخدام تطبيقات البرمجيات لكتابة المحتوى التقني.",
+        "تشمل الأدوات: Microsoft Office وRoboHelp وMadCap Flare وAdobe Photoshop وCamtasia Studio وSnagit ومحررات HTML ومحررات XML."
+      ],
+      "items_en": [
+        "In addition to writing skills, technical writers should have solid computer skills.",
+        "They should have a basic ability to use software applications to write technical content.",
+        "Tools include Microsoft Office, RoboHelp, MadCap Flare, Adobe Photoshop, Camtasia Studio, Snagit, HTML editors, and XML editors."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "أهمية الكتابة التقنية الجيدة وأسسها",
+      "text_en": "Significance and Fundamentals of Good Technical Writing"
+    },
+    {
+      "type": "terms",
+      "items": [
+        {
+          "term_ar": "التخطيط الدقيق",
+          "term_en": "Careful planning",
+          "definition_ar": "التخطيط قبل البدء يؤتي ثماره بوضوح أثناء عملية الكتابة وبعدها.",
+          "definition_en": "Planning before beginning pays off handsomely both during and after the writing process."
+        },
+        {
+          "term_ar": "بنية العرض وأسلوبه",
+          "term_en": "Structure and style of presentation",
+          "definition_ar": "وضع مخطط للمخطوطة يحدد نبرة مشروع الكتابة بأكمله.",
+          "definition_en": "Outlining the manuscript sets the tone for the entire writing project."
+        },
+        {
+          "term_ar": "محتوى العمل",
+          "term_en": "Content of the work",
+          "definition_ar": "ينبغي أن تحتوي المخطوطة على كل المادة التي تريد توصيلها.",
+          "definition_en": "The manuscript should contain all of the material that you wish to communicate."
+        },
+        {
+          "term_ar": "لا مادة زائدة",
+          "term_en": "No superfluous material",
+          "definition_ar": "احذف كل مادة غير ذات صلة أو مكررة؛ ومن الصور الشائعة للمادة الزائدة الإطالة البسيطة في الكلام.",
+          "definition_en": "Eliminate all irrelevant or duplicated material; one common form of superfluous material is simple wordiness."
+        },
+        {
+          "term_ar": "الاتساق",
+          "term_en": "Consistency",
+          "definition_ar": "يجب أن تكون المادة متسقة داخليًا، أي لا ينبغي أن يناقض أي جزء من النص أي جزء آخر.",
+          "definition_en": "The material must be internally consistent: no part of the text should contradict any other part."
+        },
+        {
+          "term_ar": "القواعد السليمة",
+          "term_en": "Proper grammar",
+          "definition_ar": "ابحث عن كلمات بسيطة تمثل الفكرة المعينة، فالكلمات الطويلة والثقيلة تثقل الجملة بـ semantic noise وتُملّ القارئ؛ واختر أسماء وصفية ومباشرة، والتزم بالأفعال في صيغة المعلوم.",
+          "definition_en": "Seek simple words that represent the particular idea; long and heavy words burden the sentence with semantic noise and bore the reader. Choose descriptive and straightforward nouns, and stick to active verbs."
+        },
+        {
+          "term_ar": "اختيار أفضل الكلمات",
+          "term_en": "Choosing the best words",
+          "definition_ar": "اختيار أفضل الكلمات يساعد على توصيل الفكرة بكفاءة ووضوح.",
+          "definition_en": "Choosing the best words helps communicate the idea efficiently and clearly."
+        },
+        {
+          "term_ar": "توحيد العرض",
+          "term_en": "Uniformity of presentation",
+          "definition_ar": "ينبغي أن تقدم المخطوطة التقنية تفسيرًا واحدًا فقط للحقائق، رغم أن تنوع وجهات النظر قد يكون قيّمًا في الكتابة غير التقنية.",
+          "definition_en": "A technical manuscript should present only one interpretation of the facts, although a diversity of perspective can be valuable in non-technical writing."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "أغراض الكتابة التقنية",
+      "text_en": "The Purposes of Technical Writing"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "تساعد الكتابة التقنية المنظمات على إنشاء مستندات مفيدة للموظفين والعملاء.",
+        "يتخصص الكتّاب التقنيون في الكتابة الدقيقة غير الغامضة.",
+        "عادةً ما يكتب الكتّاب التقنيون أدلة المنتجات وكتيباتها الإرشادية."
+      ],
+      "items_en": [
+        "Technical writing helps organizations create helpful documents for employees and customers.",
+        "Technical writers specialize in precise, unambiguous writing.",
+        "Product manuals and guides are generally written by technical writers."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الـ Four C's في الكتابة التقنية",
+      "text_en": "The Four C's of Technical Writing"
+    },
+    {
+      "type": "text",
+      "text_ar": "الصفات الأربع هي **Clarity** و**Conciseness** و**Consistency** و**Correctness**.",
+      "text_en": "The four qualities are **Clarity**, **Conciseness**, **Consistency**, and **Correctness**."
+    },
+    {
+      "type": "heading",
+      "text_ar": "1. الوضوح (Clarity)",
+      "text_en": "1. Clarity"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "للحصول على معلومات بسيطة وفعالة: اصنع انطباعًا بصريًا جيدًا.",
+        "أدرج عناوين بوصفها علامات إرشادية، بتنسيق سليم.",
+        "طوّر الموضوع بعناية.",
+        "استخدم لغة مناسبة للجمهور.",
+        "قسّم الفقرات الطويلة."
+      ],
+      "items_en": [
+        "For simple and effective information, create a good visual impression.",
+        "Insert headings as signposts, with proper formatting.",
+        "Develop the subject carefully.",
+        "Use language appropriate for the audience.",
+        "Break up long paragraphs."
+      ]
+    },
+    {
+      "type": "steps",
+      "title_ar": "تحقيق الوضوح",
+      "title_en": "Achieving Clarity",
+      "steps_ar": [
+        "اعرف جمهورك.",
+        "كن محددًا: استخدم الكلمات التي تعطي القارئ صورًا واضحة ومباشرة.",
+        "تجنب المصطلحات الغامضة والمبهمة، ولا تستخدم أبدًا كلمة كبيرة عندما تفي كلمة صغيرة بالغرض.",
+        "قدّم تفاصيل كافية.",
+        "تجنب الأخطاء الميكانيكية الشائعة.",
+        "قدّم أمثلة وتشبيهات."
+      ],
+      "steps_en": [
+        "Know your audience.",
+        "Be concrete: use words that give clear, direct images to the reader.",
+        "Avoid vague and ambiguous terms; never use a big word when a small one will do.",
+        "Use sufficient detail.",
+        "Avoid common mechanical errors.",
+        "Provide examples and analogies."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title_ar": "القواعد الميكانيكية: أخطاء يجب تجنبها",
+      "title_en": "Mechanical Rules: Errors to Avoid",
+      "items_ar": [
+        "Run-on sentence (جملة ممتدة بلا فصل سليم).",
+        "Comma splice (ربط جملتين مستقلتين بفاصلة فقط).",
+        "Fragment (جزء جملة غير مكتمل).",
+        "Subject-verb agreement (مطابقة الفاعل والفعل).",
+        "Pronoun-mismatching numbers (عدم تطابق الضمير في العدد).",
+        "Faulty modifiers (معدِّلات في غير موضعها) — مثال خاطئ: «Running down the street, the house was on fire.» والصواب: «When the man ran down the street, the house was on fire.»",
+        "Spelling (الإملاء)."
+      ],
+      "items_en": [
+        "Run-on sentence.",
+        "Comma splice.",
+        "Fragment.",
+        "Subject-verb agreement.",
+        "Pronoun-mismatching numbers.",
+        "Faulty modifiers — faulty: “Running down the street, the house was on fire.” Corrected: “When the man ran down the street, the house was on fire.”",
+        "Spelling."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "2. الإيجاز (Conciseness)",
+      "text_en": "2. Conciseness"
+    },
+    {
+      "type": "text",
+      "text_ar": "الإيجاز هو ترتيب المعلومات في أصغر مساحة ممكنة:",
+      "text_en": "Conciseness is arranging information in the smallest possible space:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "حدّد الرسالة.",
+        "ركّز الرسالة.",
+        "تجنب البدايات الخاطئة.",
+        "ابقَ بسيطًا: فكرة واحدة لكل فقرة، وخاطرة واحدة لكل جملة."
+      ],
+      "items_en": [
+        "Identify the message.",
+        "Focus the message.",
+        "Avoid false starts.",
+        "Stay simple: one idea to each paragraph, one thought to each sentence."
+      ]
+    },
+    {
+      "type": "steps",
+      "title_ar": "تحقيق الإيجاز",
+      "title_en": "Achieving Conciseness",
+      "steps_ar": [
+        "لا تُدرج تفاصيل زائدة.",
+        "تجنب التعبيرات المطوّلة.",
+        "فكّر في استخدام بدائل للكلمات."
+      ],
+      "steps_en": [
+        "Do not include superfluous detail.",
+        "Avoid wordy expressions.",
+        "Consider using alternatives to words."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "3. الاتساق (Consistency)",
+      "text_en": "3. Consistency"
+    },
+    {
+      "type": "text",
+      "text_ar": "تتطلب القواعد الميكانيكية للكتابة التقنية أن يكون التنسيق والنمط واستخدام الكلمات والاختصارات واستخدام الأرقام والعناوين، وخاصة المعلومات / البيانات، متسقة في جميع أنحاء التواصل.",
+      "text_en": "The mechanical rules of technical writing demand that format, pattern, word use, abbreviations, use of numbers, headings, and especially information/data be consistent throughout a communication."
+    },
+    {
+      "type": "heading",
+      "text_ar": "4. الصحة (Correctness)",
+      "text_en": "4. Correctness"
+    },
+    {
+      "type": "text",
+      "text_ar": "لا يمكن تحقيق تواصل تقني فعال، كتابةً أو شفهيًا، بنجاح ما لم تلتزم بقواعد القواعد النحوية المناسبة.",
+      "text_en": "Effective technical communication, in writing or verbally, cannot be achieved successfully unless you adhere to appropriate grammatical rules."
+    },
+    {
+      "type": "heading",
+      "text_ar": "الأنواع الأساسية للجمهور",
+      "text_en": "Basic Types of Audiences"
+    },
+    {
+      "type": "table",
+      "title_ar": "أنواع الجمهور",
+      "title_en": "Audience Types",
+      "columns_ar": [
+        "النوع",
+        "من هم"
+      ],
+      "columns_en": [
+        "Type",
+        "Who they are"
+      ],
+      "rows_ar": [
+        [
+          "تقني بدرجة عالية (Highly Technical)",
+          "خبراء تقنيون"
+        ],
+        [
+          "شبه تقني (Semi-Technical)",
+          "تقنيون آخرون، أو مشغّلو معدات"
+        ],
+        [
+          "غير تقني (Non-Technical)",
+          "قراء عامون (layperson)، أو طلاب، أو أطفال"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Highly Technical",
+          "Technical experts"
+        ],
+        [
+          "Semi-Technical",
+          "Other technicians, or equipment operators"
+        ],
+        [
+          "Non-Technical",
+          "General readers (layperson), students, or children"
+        ]
+      ]
+    }
+  ],
+  "image": null
+}

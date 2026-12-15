@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "subject": "information-systems",
+  "lecture": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "information-systems/3/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "According to the lecture, how is the value of information defined?",
+      "question_ar": "وفقًا للمحاضرة، كيف تُعرَّف قيمة المعلومات؟",
+      "image": null,
+      "choices_en": [
+        "The cost of storing the information",
+        "The number of records in the database",
+        "The speed at which the information is delivered",
+        "The outcome of a decision made with the information minus the outcome of the same decision made without it"
+      ],
+      "choices_ar": [
+        "تكلفة تخزين المعلومات",
+        "عدد السجلات في قاعدة البيانات",
+        "سرعة تسليم المعلومات",
+        "نتيجة قرار اتُّخذ باستخدام المعلومات مطروحًا منها نتيجة القرار نفسه دون استخدامها"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "The lecture defines the value of information as the outcome of a decision made with the information minus the outcome of the same decision made without it. Information has no value on its own, only through the decisions and actions it changes.",
+      "explanation_ar": "تعرّف المحاضرة قيمة المعلومات بأنها نتيجة قرار اتُّخذ باستخدام المعلومات مطروحًا منها نتيجة القرار نفسه دون استخدامها. فالمعلومات لا قيمة لها في حد ذاتها، بل تكتسب قيمتها فقط من القرارات والإجراءات التي تغيّرها."
+    },
+    {
+      "id": "q2",
+      "key": "information-systems/3/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A company is considering a forecasting system. Profit without the forecast is 100,000 EGP, profit with the forecast is 130,000 EGP, and the forecasting system costs 20,000 EGP per season. What is the net benefit?",
+      "question_ar": "تفكّر شركة في شراء نظام للتنبؤ. الربح دون التنبؤ 100,000 جنيه، والربح مع التنبؤ 130,000 جنيه، وتكلفة نظام التنبؤ 20,000 جنيه في الموسم. ما صافي المنفعة؟",
+      "image": null,
+      "choices_en": [
+        "30,000 EGP",
+        "20,000 EGP",
+        "10,000 EGP",
+        "50,000 EGP"
+      ],
+      "choices_ar": [
+        "30,000 جنيه",
+        "20,000 جنيه",
+        "10,000 جنيه",
+        "50,000 جنيه"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The value of the information is 130,000 minus 100,000, which is 30,000 EGP. Subtracting the cost of 20,000 EGP gives a net benefit of 10,000 EGP, so the forecast is worth buying.",
+      "explanation_ar": "قيمة المعلومات هي 130,000 ناقص 100,000، أي 30,000 جنيه. وبطرح التكلفة البالغة 20,000 جنيه يكون صافي المنفعة 10,000 جنيه، وبالتالي يكون شراء نظام التنبؤ مجديًا."
+    },
+    {
+      "id": "q3",
+      "key": "information-systems/3/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In the same worked example, what would happen if the forecasting system cost 35,000 EGP per season instead?",
+      "question_ar": "في المثال نفسه، ماذا سيحدث لو كلّف نظام التنبؤ 35,000 جنيه في الموسم بدلًا من ذلك؟",
+      "image": null,
+      "choices_en": [
+        "The net benefit would rise to 15,000 EGP",
+        "The same information would destroy value, because the net benefit would be negative",
+        "The value of the information would become 35,000 EGP",
+        "The profit with the forecast would rise to 165,000 EGP"
+      ],
+      "choices_ar": [
+        "سيرتفع صافي المنفعة إلى 15,000 جنيه",
+        "المعلومات نفسها ستؤدي إلى خسارة في القيمة، لأن صافي المنفعة سيكون سالبًا",
+        "ستصبح قيمة المعلومات 35,000 جنيه",
+        "سيرتفع الربح مع التنبؤ إلى 165,000 جنيه"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "The value of the information stays at 30,000 EGP, so with a cost of 35,000 EGP the net benefit would be 30,000 minus 35,000, which is negative 5,000 EGP: the same information would destroy value.",
+      "explanation_ar": "تبقى قيمة المعلومات 30,000 جنيه، فإذا بلغت التكلفة 35,000 جنيه كان صافي المنفعة 30,000 ناقص 35,000، أي سالب 5,000 جنيه، وبالتالي تؤدي المعلومات نفسها إلى خسارة في القيمة."
+    },
+    {
+      "id": "q4",
+      "key": "information-systems/3/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A distributor's customer records have no phone numbers, so drivers cannot confirm deliveries. Which quality dimension has failed?",
+      "question_ar": "سجلات عملاء أحد الموزّعين لا تحتوي على أرقام هواتف، فلا يستطيع السائقون تأكيد مواعيد التوصيل. أي بُعد من أبعاد جودة البيانات فشل هنا؟",
+      "image": null,
+      "choices_en": [
+        "Completeness",
+        "Accuracy",
+        "Consistency",
+        "Accessibility"
+      ],
+      "choices_ar": [
+        "الاكتمال",
+        "الدقة",
+        "الاتساق",
+        "سهولة الوصول"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Completeness means nothing important is missing. Missing phone numbers are the lecture's example of a completeness failure. Accuracy would be a wrong value, and consistency would be the same fact disagreeing across systems.",
+      "explanation_ar": "الاكتمال يعني ألا ينقص المعلومات أي عنصر مهم، وغياب أرقام الهواتف هو مثال المحاضرة على فشل الاكتمال. أما الدقة فتعني صحة القيمة، والاتساق يعني اتفاق الحقيقة نفسها عبر الأنظمة المختلفة."
+    },
+    {
+      "id": "q5",
+      "key": "information-systems/3/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Three warehouses keep three different price lists, so customers are charged different prices. Which quality dimension has failed?",
+      "question_ar": "تحتفظ ثلاثة مستودعات بثلاث قوائم أسعار مختلفة، فتُفرض على العملاء أسعار مختلفة. أي بُعد من أبعاد جودة البيانات فشل هنا؟",
+      "image": null,
+      "choices_en": [
+        "Timeliness",
+        "Relevance",
+        "Consistency",
+        "Uniqueness"
+      ],
+      "choices_ar": [
+        "التوقيت المناسب",
+        "الملاءمة",
+        "الاتساق",
+        "عدم التكرار"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Consistency means the same fact agrees across systems. Three different price lists for the same products are the lecture's example of a consistency failure.",
+      "explanation_ar": "الاتساق يعني أن الحقيقة نفسها تكون متفقة عبر الأنظمة المختلفة، ووجود ثلاث قوائم أسعار مختلفة للمنتجات نفسها هو مثال المحاضرة على فشل الاتساق."
+    },
+    {
+      "id": "q6",
+      "key": "information-systems/3/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A system accepts a negative quantity for an order. Which cause of poor data quality is this?",
+      "question_ar": "يقبل نظام ما كمية سالبة في أحد الطلبات. ما سبب ضعف جودة البيانات هنا؟",
+      "image": null,
+      "choices_en": [
+        "Manual entry",
+        "No validation",
+        "Duplicate systems",
+        "Integration errors"
+      ],
+      "choices_ar": [
+        "الإدخال اليدوي",
+        "غياب التحقق",
+        "الأنظمة المكررة",
+        "أخطاء التكامل"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "No validation means systems accept impossible values, and the lecture's example is exactly negative quantities. Validation rules should reject impossible values at entry.",
+      "explanation_ar": "غياب التحقق يعني أن الأنظمة تقبل قيمًا مستحيلة، ومثال المحاضرة على ذلك هو الكميات السالبة تحديدًا. ويجب أن ترفض قواعد التحقق القيم المستحيلة عند إدخالها."
+    },
+    {
+      "id": "q7",
+      "key": "information-systems/3/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "According to the lecture, what did Gartner estimate as the average annual cost of poor data quality per organisation?",
+      "question_ar": "وفقًا للمحاضرة، ما تقدير Gartner لمتوسط التكلفة السنوية لضعف جودة البيانات لكل منظمة؟",
+      "image": null,
+      "choices_en": [
+        "1.29 million dollars",
+        "129 million dollars",
+        "2.9 million dollars",
+        "12.9 million dollars"
+      ],
+      "choices_ar": [
+        "1.29 مليون دولار",
+        "129 مليون دولار",
+        "2.9 مليون دولار",
+        "12.9 مليون دولار"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "The lecture states that Gartner estimated the average annual cost of poor data quality at 12.9 million dollars per organisation.",
+      "explanation_ar": "تذكر المحاضرة أن Gartner قدّرت متوسط التكلفة السنوية لضعف جودة البيانات بمبلغ 12.9 مليون دولار لكل منظمة."
+    },
+    {
+      "id": "q8",
+      "key": "information-systems/3/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the first step of the data quality improvement cycle?",
+      "question_ar": "ما الخطوة الأولى في دورة تحسين جودة البيانات؟",
+      "image": null,
+      "choices_en": [
+        "Measure",
+        "Analyse",
+        "Define",
+        "Control"
+      ],
+      "choices_ar": [
+        "القياس",
+        "التحليل",
+        "التحديد",
+        "التحكم"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The cycle is define, measure, analyse, improve and control. Define comes first: deciding which data matters and the rules it must meet, before profiling the data in the measure step.",
+      "explanation_ar": "الدورة هي: التحديد، ثم القياس، ثم التحليل، ثم التحسين، ثم التحكم. ويأتي التحديد أولًا، أي تحديد البيانات المهمة والقواعد التي يجب أن تستوفيها، قبل فحص البيانات في خطوة القياس."
+    },
+    {
+      "id": "q9",
+      "key": "information-systems/3/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Who is responsible for defining data rules and monitoring quality day to day?",
+      "question_ar": "من المسؤول عن تحديد قواعد البيانات ومراقبة الجودة يومًا بيوم؟",
+      "image": null,
+      "choices_en": [
+        "The data steward",
+        "The data owner",
+        "The data custodian",
+        "The data user"
+      ],
+      "choices_ar": [
+        "data steward",
+        "data owner",
+        "data custodian",
+        "data user"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The data steward defines rules and monitors quality day to day. The data owner is the business manager accountable for the data asset, the data custodian is IT staff who store, back up and secure the data, and data users enter and use data correctly and report problems.",
+      "explanation_ar": "الـ data steward هو من يحدد القواعد ويراقب الجودة يومًا بيوم. أما الـ data owner فهو مدير الأعمال المسؤول عن أصل البيانات، والـ data custodian هم موظفو تكنولوجيا المعلومات المسؤولون عن تخزين البيانات والنسخ الاحتياطي لها وتأمينها، بينما يُدخل الـ data user البيانات ويستخدمها بشكل صحيح ويُبلّغ عن المشكلات."
+    },
+    {
+      "id": "q10",
+      "key": "information-systems/3/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Stock market prices are useful for seconds, while a population census is useful for years. What does this illustrate?",
+      "question_ar": "تظل أسعار الأسهم مفيدة لثوانٍ فقط، بينما يظل التعداد السكاني مفيدًا لسنوات. ماذا يوضح هذا؟",
+      "image": null,
+      "choices_en": [
+        "Information overload",
+        "Garbage in, garbage out",
+        "Master data management",
+        "Information perishability: information loses value over time at different speeds"
+      ],
+      "choices_ar": [
+        "information overload",
+        "Garbage in, garbage out",
+        "Master data management (MDM)",
+        "information perishability: تفقد المعلومات قيمتها بمرور الوقت وبسرعات مختلفة"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "This is the lecture's perishability table: information loses value over time, and the useful life differs by type, from seconds for stock prices to years for a census. Timeliness requirements drive system design.",
+      "explanation_ar": "هذا هو جدول information perishability في المحاضرة: تفقد المعلومات قيمتها بمرور الوقت، وتختلف مدة صلاحيتها باختلاف نوعها، من ثوانٍ لأسعار الأسهم إلى سنوات للتعداد السكاني. ومتطلبات timeliness هي التي تقود تصميم النظام."
+    }
+  ]
+}

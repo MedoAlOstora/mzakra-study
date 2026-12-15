@@ -1,0 +1,214 @@
+{
+  "schema_version": 4,
+  "subject": "math-3",
+  "lecture": 7,
+  "title_en": "Discrete Systems: Sampling and the Z-Transform",
+  "title_ar": "الأنظمة المتقطعة: أخذ العينات وتحويل Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_en": "Discrete system and sampling",
+      "text_ar": "النظام المتقطع وأخذ العينات"
+    },
+    {
+      "type": "text",
+      "text_en": "A discrete system is a system for obtaining samples of a signal in discrete form. The signal is multiplied by a sampling function, and the result is the sampled signal.",
+      "text_ar": "النظام المتقطع هو نظام للحصول على عينات samples من إشارة بشكل متقطع. تُضرب الإشارة في دالة أخذ العينات sampling function، والناتج هو الإشارة المأخوذة عيناتها sampled signal."
+    },
+    {
+      "type": "terms",
+      "title_en": "Symbols of the lecture",
+      "title_ar": "رموز المحاضرة",
+      "items": [
+        {
+          "term_en": "Sampling period",
+          "term_ar": "فترة أخذ العينات sampling period",
+          "definition_en": "\\(T\\), the time between two successive samples.",
+          "definition_ar": "\\(T\\)، وهو الزمن بين عينتين متتاليتين."
+        },
+        {
+          "term_en": "Sampling frequency",
+          "term_ar": "تردد أخذ العينات sampling frequency",
+          "definition_en": "\\(f_s=\\frac{1}{T}\\).",
+          "definition_ar": "\\(f_s=\\frac{1}{T}\\)."
+        },
+        {
+          "term_en": "Sampling function",
+          "term_ar": "دالة أخذ العينات sampling function",
+          "definition_en": "\\(p(t)\\), the periodic function multiplied by the signal.",
+          "definition_ar": "\\(p(t)\\)، وهي الدالة الدورية التي تُضرب في الإشارة."
+        },
+        {
+          "term_en": "Sampled signal",
+          "term_ar": "الإشارة المأخوذة عيناتها sampled signal",
+          "definition_en": "\\(x_s(t)\\), the result of sampling \\(x(t)\\).",
+          "definition_ar": "\\(x_s(t)\\)، وهي ناتج أخذ عينات الإشارة \\(x(t)\\)."
+        },
+        {
+          "term_en": "Fourier series coefficient",
+          "term_ar": "معامل متسلسلة Fourier",
+          "definition_en": "\\(C_n\\), the coefficient of the \\(n\\)-th term in the Fourier series of \\(p(t)\\); here \\(j=i=\\sqrt{-1}\\).",
+          "definition_ar": "\\(C_n\\)، وهو معامل الحد رقم \\(n\\) في متسلسلة Fourier للدالة \\(p(t)\\)؛ وهنا \\(j=i=\\sqrt{-1}\\)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text_en": "The sampled signal and the Fourier series of the sampling function are \\[x_s(t)=x(t)\\,p(t),\\qquad p(t)=\\sum_{n=-\\infty}^{\\infty}C_n e^{2jn\\pi f_s t}.\\]",
+      "text_ar": "الإشارة المأخوذة عيناتها ومتسلسلة Fourier لدالة أخذ العينات هما \\[x_s(t)=x(t)\\,p(t),\\qquad p(t)=\\sum_{n=-\\infty}^{\\infty}C_n e^{2jn\\pi f_s t}.\\]"
+    },
+    {
+      "type": "heading",
+      "text_en": "The Fourier coefficient \\(C_n\\)",
+      "text_ar": "معامل Fourier وهو \\(C_n\\)"
+    },
+    {
+      "type": "steps",
+      "title_en": "Proof that \\(C_n=\\frac{1}{T}\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\)",
+      "title_ar": "إثبات أن \\(C_n=\\frac{1}{T}\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\)",
+      "steps_en": [
+        "Start from the integral over one period: \\(\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\).",
+        "Substitute the Fourier series of \\(p(t)\\) into this integral. In the term with the same index \\(n\\), the two exponentials cancel, and the other terms give zero over one full period, leaving only \\(C_n\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}dt\\).",
+        "Evaluate: \\(C_n\\left[t\\right]_{-\\frac{T}{2}}^{\\frac{T}{2}}=C_n\\left(\\frac{T}{2}-\\left(-\\frac{T}{2}\\right)\\right)=C_nT\\).",
+        "Therefore \\(C_nT=\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\), and dividing by \\(T\\) gives \\(C_n=\\frac{1}{T}\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\)."
+      ],
+      "steps_ar": [
+        "ابدأ من التكامل على فترة واحدة: \\(\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\).",
+        "عوّض بمتسلسلة Fourier للدالة \\(p(t)\\) في هذا التكامل. في الحد الذي له نفس الدليل \\(n\\) تلغي الدالتان الأسيتان إحداهما الأخرى، وباقي الحدود تعطي صفرًا على فترة كاملة، فيتبقى فقط \\(C_n\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}dt\\).",
+        "احسب: \\(C_n\\left[t\\right]_{-\\frac{T}{2}}^{\\frac{T}{2}}=C_n\\left(\\frac{T}{2}-\\left(-\\frac{T}{2}\\right)\\right)=C_nT\\).",
+        "إذن \\(C_nT=\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\)، وبالقسمة على \\(T\\) نحصل على \\(C_n=\\frac{1}{T}\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Spectrum of the sampled signal",
+      "text_ar": "طيف الإشارة المأخوذة عيناتها"
+    },
+    {
+      "type": "steps",
+      "title_en": "Deriving \\(X_s(f)\\)",
+      "title_ar": "اشتقاق \\(X_s(f)\\)",
+      "steps_en": [
+        "Substitute the series for \\(p(t)\\) into \\(x_s(t)=x(t)p(t)\\): \\(x_s(t)=x(t)\\sum_{n=-\\infty}^{\\infty}C_n e^{2jn\\pi f_s t}=\\sum_{n=-\\infty}^{\\infty}C_n x(t)e^{2jn\\pi f_s t}\\).",
+        "Take the Fourier transform, defined in the lecture by \\(F(k)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\), so \\(X_s(f)=\\int_{-\\infty}^{\\infty}x_s(t)e^{-2\\pi jft}\\,dt\\).",
+        "Substitute the series for \\(x_s(t)\\) and combine the exponentials: \\(X_s(f)=\\sum_{n=-\\infty}^{\\infty}C_n\\int_{-\\infty}^{\\infty}x(t)e^{-2\\pi j(f-nf_s)t}\\,dt\\).",
+        "The integral is the transform of \\(x(t)\\) evaluated at \\(f-nf_s\\), so \\(X_s(f)=\\sum_{n=-\\infty}^{\\infty}C_n X(f-nf_s)\\), where \\(X(f-nf_s)=\\int_{-\\infty}^{\\infty}x(t)e^{-2\\pi j(f-nf_s)t}\\,dt\\)."
+      ],
+      "steps_ar": [
+        "عوّض بمتسلسلة \\(p(t)\\) في \\(x_s(t)=x(t)p(t)\\): فيكون \\(x_s(t)=x(t)\\sum_{n=-\\infty}^{\\infty}C_n e^{2jn\\pi f_s t}=\\sum_{n=-\\infty}^{\\infty}C_n x(t)e^{2jn\\pi f_s t}\\).",
+        "خذ تحويل Fourier، المعرّف في المحاضرة بالصورة \\(F(k)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\)، فيكون \\(X_s(f)=\\int_{-\\infty}^{\\infty}x_s(t)e^{-2\\pi jft}\\,dt\\).",
+        "عوّض بمتسلسلة \\(x_s(t)\\) واجمع الدوال الأسية: \\(X_s(f)=\\sum_{n=-\\infty}^{\\infty}C_n\\int_{-\\infty}^{\\infty}x(t)e^{-2\\pi j(f-nf_s)t}\\,dt\\).",
+        "التكامل هو تحويل \\(x(t)\\) محسوبًا عند \\(f-nf_s\\)، إذن \\(X_s(f)=\\sum_{n=-\\infty}^{\\infty}C_n X(f-nf_s)\\)، حيث \\(X(f-nf_s)=\\int_{-\\infty}^{\\infty}x(t)e^{-2\\pi j(f-nf_s)t}\\,dt\\)."
+      ]
+    },
+    {
+      "type": "text",
+      "text_en": "Reading the last formula: the spectrum of the sampled signal is a sum of copies of \\(X(f)\\), each copy shifted by a multiple \\(nf_s\\) of the sampling frequency and weighted by the coefficient \\(C_n\\).",
+      "text_ar": "بقراءة الصيغة الأخيرة: طيف الإشارة المأخوذة عيناتها هو مجموع نسخ من \\(X(f)\\)، كل نسخة مزاحة بمضاعف \\(nf_s\\) من تردد أخذ العينات وموزونة بالمعامل \\(C_n\\)."
+    },
+    {
+      "type": "heading",
+      "text_en": "Z-Transform",
+      "text_ar": "تحويل Z"
+    },
+    {
+      "type": "text",
+      "text_en": "The lecture builds the Z-transform from the Laplace transform \\(\\mathcal{L}\\{f(x)\\}=\\int_{0}^{\\infty}f(x)e^{-sx}\\,dx\\): replace \\(\\mathcal{L}\\) by \\(Z\\), replace \\(x\\) by the sample instants \\(nT\\), and replace the integral by a sum.",
+      "text_ar": "تبني المحاضرة تحويل Z من تحويل Laplace وهو \\(\\mathcal{L}\\{f(x)\\}=\\int_{0}^{\\infty}f(x)e^{-sx}\\,dx\\): نبدّل \\(\\mathcal{L}\\) بـ \\(Z\\)، ونبدّل \\(x\\) بلحظات العينات \\(nT\\)، ونبدّل التكامل بمجموع."
+    },
+    {
+      "type": "text",
+      "text_en": "The Z-transform of the samples \\(x(nT)\\) is \\[Z\\left[x(nT)\\right]=\\sum_{n=0}^{\\infty}x(nT)Z^{-n}=x(0)+x(T)Z^{-1}+x(2T)Z^{-2}+\\cdots,\\qquad\\text{where } Z=e^{sT}.\\]",
+      "text_ar": "تحويل Z للعينات \\(x(nT)\\) هو \\[Z\\left[x(nT)\\right]=\\sum_{n=0}^{\\infty}x(nT)Z^{-n}=x(0)+x(T)Z^{-1}+x(2T)Z^{-2}+\\cdots,\\qquad\\text{حيث } Z=e^{sT}.\\]"
+    },
+    {
+      "type": "heading",
+      "text_en": "Relation between the Laplace transform and the Z-transform",
+      "text_ar": "العلاقة بين تحويل Laplace وتحويل Z"
+    },
+    {
+      "type": "steps",
+      "title_en": "Deriving the relation",
+      "title_ar": "اشتقاق العلاقة",
+      "steps_en": [
+        "Write the Laplace transform as a sum over the samples: \\(\\mathcal{L}\\{x(t)\\}=\\int_{0}^{\\infty}x(t)e^{-st}\\,dt=\\sum_{n=0}^{\\infty}x(nT)e^{-snT}T=T\\sum_{n=0}^{\\infty}x(nT)e^{-snT}\\).",
+        "Put \\(Z=e^{sT}\\) in the Z-transform: \\(Z\\left[x(nT)\\right]=\\sum_{n=0}^{\\infty}x(nT)Z^{-n}=\\sum_{n=0}^{\\infty}x(nT)e^{-snT}\\).",
+        "Comparing the two sums gives \\(\\mathcal{L}\\{x(t)\\}=T\\,Z\\left[x(nT)\\right]\\) evaluated at \\(Z=e^{sT}\\)."
+      ],
+      "steps_ar": [
+        "اكتب تحويل Laplace كمجموع على العينات: \\(\\mathcal{L}\\{x(t)\\}=\\int_{0}^{\\infty}x(t)e^{-st}\\,dt=\\sum_{n=0}^{\\infty}x(nT)e^{-snT}T=T\\sum_{n=0}^{\\infty}x(nT)e^{-snT}\\).",
+        "ضع \\(Z=e^{sT}\\) في تحويل Z: فيكون \\(Z\\left[x(nT)\\right]=\\sum_{n=0}^{\\infty}x(nT)Z^{-n}=\\sum_{n=0}^{\\infty}x(nT)e^{-snT}\\).",
+        "بمقارنة المجموعين نحصل على \\(\\mathcal{L}\\{x(t)\\}=T\\,Z\\left[x(nT)\\right]\\) محسوبًا عند \\(Z=e^{sT}\\)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Example: Z-transform of the unit pulse",
+      "text_ar": "مثال: تحويل Z لنبضة الوحدة unit pulse"
+    },
+    {
+      "type": "steps",
+      "title_en": "Unit pulse",
+      "title_ar": "نبضة الوحدة unit pulse",
+      "steps_en": [
+        "The unit pulse is \\(x(nT)=1\\) when \\(n=0\\) and \\(x(nT)=0\\) when \\(n\\neq 0\\).",
+        "Then \\(Z\\left[x(nT)\\right]=\\sum_{n=0}^{\\infty}x(nT)Z^{-n}=x(0)+x(T)Z^{-1}+x(2T)Z^{-2}+\\cdots=1+0=1\\)."
+      ],
+      "steps_ar": [
+        "نبضة الوحدة هي \\(x(nT)=1\\) عندما \\(n=0\\) و\\(x(nT)=0\\) عندما \\(n\\neq 0\\).",
+        "إذن \\(Z\\left[x(nT)\\right]=\\sum_{n=0}^{\\infty}x(nT)Z^{-n}=x(0)+x(T)Z^{-1}+x(2T)Z^{-2}+\\cdots=1+0=1\\)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Example: Z-transform of the unit step sequence",
+      "text_ar": "مثال: تحويل Z لمتتابعة خطوة الوحدة unit step"
+    },
+    {
+      "type": "steps",
+      "title_en": "Unit step sequence",
+      "title_ar": "متتابعة خطوة الوحدة unit step",
+      "steps_en": [
+        "The unit step sequence is \\(x(nT)=1\\) for \\(n\\geq 0\\) and \\(x(nT)=0\\) for \\(n<0\\).",
+        "Then \\(Z\\left[x(nT)\\right]=x(0)+x(T)Z^{-1}+x(2T)Z^{-2}+\\cdots=1+Z^{-1}+Z^{-2}+Z^{-3}+\\cdots\\).",
+        "Summing this geometric series gives \\(Z\\left[x(nT)\\right]=\\frac{1}{1-Z^{-1}}\\)."
+      ],
+      "steps_ar": [
+        "متتابعة خطوة الوحدة هي \\(x(nT)=1\\) عندما \\(n\\geq 0\\) و\\(x(nT)=0\\) عندما \\(n<0\\).",
+        "إذن \\(Z\\left[x(nT)\\right]=x(0)+x(T)Z^{-1}+x(2T)Z^{-2}+\\cdots=1+Z^{-1}+Z^{-2}+Z^{-3}+\\cdots\\).",
+        "بجمع هذه المتسلسلة الهندسية نحصل على \\(Z\\left[x(nT)\\right]=\\frac{1}{1-Z^{-1}}\\)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Checking the relation on the unit step",
+      "text_ar": "التحقق من العلاقة على خطوة الوحدة"
+    },
+    {
+      "type": "steps",
+      "title_en": "The limit as \\(T\\) tends to zero",
+      "title_ar": "النهاية عندما تؤول \\(T\\) إلى الصفر",
+      "steps_en": [
+        "From Laplace, \\(\\mathcal{L}\\{1\\}=\\int_{0}^{\\infty}1\\cdot e^{-st}\\,dt=\\frac{1}{s}\\).",
+        "From the Z side, \\(T\\,Z\\left[x(nT)\\right]\\) at \\(Z=e^{sT}\\) is \\(T\\cdot\\frac{1}{1-Z^{-1}}\\) at \\(Z=e^{sT}\\), which equals \\(\\frac{T}{1-e^{-sT}}\\).",
+        "Put \\(s=j\\omega\\) and use \\(e^{\\pm j\\theta}=\\cos\\theta\\pm j\\sin\\theta\\): the expression becomes \\(\\frac{T}{1-e^{-j\\omega T}}=\\frac{T}{1-\\cos\\omega T+j\\sin\\omega T}\\).",
+        "Let \\(T\\to 0\\) and apply the limit rule for the resulting fraction: \\(\\lim_{T\\to 0}\\frac{T}{1-\\cos\\omega T+j\\sin\\omega T}=\\lim_{T\\to 0}\\frac{1}{\\omega\\sin\\omega T+j\\omega\\cos\\omega T}=\\frac{1}{0+j\\omega}=\\frac{1}{j\\omega}=\\frac{1}{s}\\).",
+        "This agrees with \\(\\mathcal{L}\\{1\\}=\\frac{1}{s}\\), confirming \\(\\mathcal{L}\\{x(t)\\}=T\\,Z\\left[x(nT)\\right]\\) evaluated at \\(Z=e^{sT}\\) in the limit \\(T\\to 0\\)."
+      ],
+      "steps_ar": [
+        "من Laplace: \\(\\mathcal{L}\\{1\\}=\\int_{0}^{\\infty}1\\cdot e^{-st}\\,dt=\\frac{1}{s}\\).",
+        "من جهة Z: قيمة \\(T\\,Z\\left[x(nT)\\right]\\) عند \\(Z=e^{sT}\\) هي \\(T\\cdot\\frac{1}{1-Z^{-1}}\\) عند \\(Z=e^{sT}\\)، وتساوي \\(\\frac{T}{1-e^{-sT}}\\).",
+        "ضع \\(s=j\\omega\\) واستخدم \\(e^{\\pm j\\theta}=\\cos\\theta\\pm j\\sin\\theta\\): فيصبح التعبير \\(\\frac{T}{1-e^{-j\\omega T}}=\\frac{T}{1-\\cos\\omega T+j\\sin\\omega T}\\).",
+        "اجعل \\(T\\to 0\\) وطبّق قاعدة النهاية على الكسر الناتج: \\(\\lim_{T\\to 0}\\frac{T}{1-\\cos\\omega T+j\\sin\\omega T}=\\lim_{T\\to 0}\\frac{1}{\\omega\\sin\\omega T+j\\omega\\cos\\omega T}=\\frac{1}{0+j\\omega}=\\frac{1}{j\\omega}=\\frac{1}{s}\\).",
+        "هذا يتفق مع \\(\\mathcal{L}\\{1\\}=\\frac{1}{s}\\)، فيؤكد أن \\(\\mathcal{L}\\{x(t)\\}=T\\,Z\\left[x(nT)\\right]\\) محسوبًا عند \\(Z=e^{sT}\\) في النهاية \\(T\\to 0\\)."
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text_en": "**Do not drop the details:** the relation carries the factor \\(T\\) in front and is evaluated at \\(Z=e^{sT}\\) with capital \\(T\\), the sampling period; the check in the lecture is completed by taking the limit \\(T\\to 0\\).",
+      "text_ar": "**لا تُسقط التفاصيل:** العلاقة تحمل العامل \\(T\\) في المقدمة وتُحسب عند \\(Z=e^{sT}\\) بحرف \\(T\\) الكبير، وهو فترة أخذ العينات؛ والتحقق في المحاضرة يكتمل بأخذ النهاية \\(T\\to 0\\)."
+    }
+  ],
+  "image": null
+}

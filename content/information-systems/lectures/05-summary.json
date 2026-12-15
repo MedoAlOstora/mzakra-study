@@ -1,0 +1,740 @@
+{
+  "schema_version": 4,
+  "subject": "information-systems",
+  "lecture": 5,
+  "title_en": "Valuing and Evaluating IS Investments",
+  "title_ar": "تقييم الاستثمارات في نظم المعلومات",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "1. نظم المعلومات كاستثمارات: لماذا نقيّم؟",
+      "text_en": "1. Information systems as investments: why evaluate?"
+    },
+    {
+      "type": "text",
+      "text_ar": "يجب تقييم مشروع نظم المعلومات لأنه يتنافس على موارد محدودة. فالتقييم يسأل: هل سيعيد النظام قيمة أكبر مما كلفه، وهل هو أفضل خيار متاح؟",
+      "text_en": "An IS project must be evaluated because it competes for limited resources. Evaluation asks: will the system return more value than it costs, and is it the best available option?"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "وللتقييم ثلاثة أغراض:",
+      "title_en": "Evaluation has three purposes:",
+      "items_ar": [
+        "التبرير — إقناع الإدارة بتمويل المشروع.",
+        "الاختيار — مقارنة البدائل بعدالة.",
+        "التحكم — قياس ما إذا كانت الفوائد قد تحققت فعلًا بعد ذلك."
+      ],
+      "items_en": [
+        "Justify — convince management to fund the project.",
+        "Choose — compare alternatives fairly.",
+        "Control — measure afterwards whether the benefits actually arrived."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "2. التكلفة الكاملة: ست فئات للتكاليف",
+      "text_en": "2. The full cost: six cost categories"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "التكاليف الكاملة لنظام المعلومات تتجاوز سعر الشراء بكثير:",
+      "title_en": "The full costs of an information system go far beyond the purchase price:",
+      "items_ar": [
+        "العتاد — خوادم وأجهزة ومعدات شبكات.",
+        "البرمجيات — تراخيص واشتراكات وتطوير.",
+        "التنفيذ — استشاريون وتخصيص وتحويل بيانات.",
+        "التدريب — وقت الموظفين بعيدًا عن العمل العادي.",
+        "التشغيل — دعم واستضافة وكهرباء وترقيات.",
+        "التغيير — انخفاض الإنتاجية بينما يتكيف الناس."
+      ],
+      "items_en": [
+        "Hardware — servers, devices, network equipment.",
+        "Software — licences, subscriptions, development.",
+        "Implementation — consultants, configuration, data conversion.",
+        "Training — staff time away from normal work.",
+        "Operation — support, hosting, electricity, upgrades.",
+        "Change — the productivity dip while people adapt."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "3. total cost of ownership (TCO)",
+      "text_en": "3. Total cost of ownership (TCO)"
+    },
+    {
+      "type": "text",
+      "text_ar": "total cost of ownership (TCO) هي التكلفة الكاملة لاقتناء النظام وتشغيله واستبداله في النهاية على مدى حياته كلها — وليس سعر الشراء فقط. وغالبًا ما يكون سعر الشراء أقل من ثلث TCO. فالتكاليف الخفية هي الدعم والتدريب والتوقف والترقيات.",
+      "text_en": "Total cost of ownership (TCO) is the full cost of acquiring, running and eventually replacing a system over its whole life — not only the purchase price. The purchase price is often less than a third of TCO. The hidden costs are support, training, downtime and upgrades."
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "افتكرها كده: قارن الخيارات على أساس TCO على مدى 3 إلى 5 سنوات، وليس على السعر وحده.",
+      "text_en": "Remember it like this: compare options on TCO over 3 to 5 years, not on price alone."
+    },
+    {
+      "type": "heading",
+      "text_ar": "4. tangible benefits مقابل intangible benefits",
+      "text_en": "4. Benefits: tangible vs intangible"
+    },
+    {
+      "type": "table",
+      "title_ar": "tangible benefits مقابل intangible benefits",
+      "title_en": "Benefits: tangible vs intangible",
+      "columns_ar": [
+        "نوع الفائدة",
+        "هل يمكن قياسها بالمال؟",
+        "أمثلة"
+      ],
+      "columns_en": [
+        "Benefit type",
+        "Can it be measured in money?",
+        "Examples"
+      ],
+      "rows_ar": [
+        [
+          "tangible benefits",
+          "نعم — يمكن قياسها بالمال",
+          "تكاليف مخزون أقل، وساعات عمل أقل، وأخطاء توصيل أقل"
+        ],
+        [
+          "intangible benefits",
+          "لا — حقيقية لكن يصعب قياسها",
+          "قرارات أفضل، ورضا عملاء أعلى، وسمعة محسنة"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Tangible benefits",
+          "Yes — can be measured in money",
+          "Lower inventory costs, fewer staff hours, fewer delivery errors"
+        ],
+        [
+          "Intangible benefits",
+          "No — real but hard to measure",
+          "Better decisions, higher customer satisfaction, improved reputation"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "ولا يجب تجاهل intangible benefits. بل يجب وصفها بوضوح وتقديرها حيثما أمكن.",
+      "text_en": "Intangible benefits should not be ignored. Describe them clearly and, where possible, estimate them."
+    },
+    {
+      "type": "heading",
+      "text_ar": "5. أربع طرق مالية للتقييم في لمحة",
+      "text_en": "5. Four financial evaluation methods at a glance"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "payback period",
+        "return on investment (ROI)",
+        "net present value (NPV)",
+        "internal rate of return (IRR)"
+      ],
+      "items_en": [
+        "Payback period",
+        "Return on investment (ROI)",
+        "Net present value (NPV)",
+        "Internal rate of return (IRR)"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "6. مثال عملي: التدفقات النقدية لمشروع",
+      "text_en": "6. Worked example: cash flows for a project"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "السنة صفر — التكلفة 600,000 جنيه؛ والتدفق النقدي التراكمي -600,000 جنيه.",
+        "في كل سنة من السنوات 1 إلى 4 — صافي الفائدة 250,000 جنيه.",
+        "التدفق النقدي التراكمي: -350,000 جنيه في السنة الأولى، و-100,000 جنيه في السنة الثانية، و+150,000 جنيه في السنة الثالثة، و+400,000 جنيه في السنة الرابعة."
+      ],
+      "items_en": [
+        "Year 0 — cost 600,000 EGP; cumulative cash flow -600,000 EGP.",
+        "Each of years 1 to 4 — net benefit 250,000 EGP.",
+        "Cumulative cash flow: -350,000 EGP in year 1, -100,000 EGP in year 2, +150,000 EGP in year 3, +400,000 EGP in year 4."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "7. الطريقة الأولى: payback period",
+      "text_en": "7. Method 1: payback period"
+    },
+    {
+      "type": "text",
+      "text_ar": "payback period — ما المدة حتى استرداد الاستثمار؟ عندما تكون الفوائد متساوية كل سنة: \\[Payback = \\frac{\\text{initial investment}}{\\text{annual net benefit}}\\] وفي هذا المشروع: \\[Payback = \\frac{600,000}{250,000} = 2.4 \\text{ years}\\]",
+      "text_en": "Payback period — how long until the investment is recovered? When benefits are equal each year: \\[Payback = \\frac{\\text{initial investment}}{\\text{annual net benefit}}\\] For this project: \\[Payback = \\frac{600,000}{250,000} = 2.4 \\text{ years}\\]"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "نقطة القوة — البساطة؛ وأنها تُظهر سرعة عودة المال، وهو أمر مهم عندما يكون النقد شحيحًا.",
+        "نقطة الضعف — تتجاهل الفوائد بعد payback point، وتتجاهل القيمة الزمنية للمال."
+      ],
+      "items_en": [
+        "Strength — simplicity; it shows how quickly money comes back, which matters when cash is tight.",
+        "Weakness — it ignores benefits after the payback point, and ignores the time value of money."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وهي جيدة كمرشح أول: فكثير من الشركات ترفض مشاريع نظم المعلومات التي يتجاوز payback period الخاص بها ثلاث سنوات.",
+      "text_en": "It is good as a first filter: many firms reject IS projects with payback over three years."
+    },
+    {
+      "type": "heading",
+      "text_ar": "8. الطريقة الثانية: return on investment (ROI)",
+      "text_en": "8. Method 2: return on investment (ROI)"
+    },
+    {
+      "type": "text",
+      "text_ar": "return on investment (ROI) — ما صافي الربح لكل جنيه مستثمر؟ \\[ROI = \\frac{\\text{total benefits} - \\text{total cost}}{\\text{total cost}} \\times 100\\%\\] وفي هذا المشروع تبلغ الفوائد الإجمالية على مدى أربع سنوات 1,000,000 جنيه، فيكون: \\[ROI = \\frac{1,000,000 - 600,000}{600,000} \\times 100\\% = 66.7\\%\\] على مدى أربع سنوات.",
+      "text_en": "Return on investment (ROI) — how much net gain per pound invested? \\[ROI = \\frac{\\text{total benefits} - \\text{total cost}}{\\text{total cost}} \\times 100\\%\\] For this project, total benefits over four years are 1,000,000 EGP, so: \\[ROI = \\frac{1,000,000 - 600,000}{600,000} \\times 100\\% = 66.7\\%\\] over four years."
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "نقطة القوة — سهل الفهم وسهل المقارنة بين المشاريع.",
+        "نقطة الضعف — يتجاهل توقيت وصول المال: ففوائد السنة الرابعة تُحسب مثل فوائد السنة الأولى."
+      ],
+      "items_en": [
+        "Strength — easy to understand and to compare between projects.",
+        "Weakness — it ignores when the money arrives: benefits in year 4 count the same as benefits in year 1."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "9. الطريقة الثالثة: net present value (NPV)",
+      "text_en": "9. Method 3: net present value (NPV)"
+    },
+    {
+      "type": "text",
+      "text_ar": "المال الذي يُستلم في المستقبل أقل قيمة من مال اليوم، لأن مال اليوم يمكن استثماره. ويحوّل NPV كل تدفق نقدي مستقبلي إلى قيمة اليوم باستخدام معدل خصم، ثم يطرح الاستثمار: \\[NPV = \\sum_{t=1}^{4} \\frac{CF_t}{(1+r)^t} - \\text{initial cost}\\] حيث \\(CF_t\\) هو التدفق النقدي في السنة \\(t\\) و\\(r\\) هو معدل الخصم.",
+      "text_en": "Money received in the future is worth less than money today, because today's money could be invested. NPV converts every future cash flow into today's value using a discount rate, then subtracts the investment: \\[NPV = \\sum_{t=1}^{4} \\frac{CF_t}{(1+r)^t} - \\text{initial cost}\\] \\(CF_t\\) is the cash flow in year \\(t\\), and \\(r\\) is the discount rate."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "قاعدة القرار:",
+      "title_en": "The decision rule:",
+      "items_ar": [
+        "إذا كان \\(NPV > 0\\) فإن المشروع يخلق قيمة ويجب قبوله.",
+        "وإذا كان \\(NPV < 0\\) فإنه يدمر القيمة ويجب رفضه."
+      ],
+      "items_en": [
+        "If \\(NPV > 0\\), the project creates value and should be accepted.",
+        "If \\(NPV < 0\\), it destroys value and should be rejected."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "ومعدل الخصم هو العائد الذي يمكن للشركة تحقيقه في مكان آخر، ويكون مرتفعًا حيث تكون أسعار الفائدة مرتفعة.",
+      "text_en": "The discount rate is the return the firm could earn elsewhere, and it is high where interest rates are high."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "وفي هذا المشروع عند معدل خصم 20%، يكون معامل الخصم \\(\\frac{1}{(1.2)^t}\\):",
+      "title_en": "For this project at a 20% discount rate, the discount factor is \\(\\frac{1}{(1.2)^t}\\):",
+      "items_ar": [
+        "السنة الأولى: 0.8333 ← present value 208,333 جنيه",
+        "السنة الثانية: 0.6944 ← present value 173,611 جنيه",
+        "السنة الثالثة: 0.5787 ← present value 144,676 جنيه",
+        "السنة الرابعة: 0.4823 ← present value 120,563 جنيه"
+      ],
+      "items_en": [
+        "Year 1: 0.8333 → present value 208,333 EGP",
+        "Year 2: 0.6944 → present value 173,611 EGP",
+        "Year 3: 0.5787 → present value 144,676 EGP",
+        "Year 4: 0.4823 → present value 120,563 EGP"
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "ومجموع present values هو 647,184 جنيه (مقرَّبة)، فيكون \\(NPV = 647,184 - 600,000 = 47,184\\) جنيه. وNPV موجب حتى عند 20%، أي أن المشروع يخلق قيمة. وعند معدل أعلى، سينكمش NPV.",
+      "text_en": "The present values total 647,184 EGP (rounded), so \\(NPV = 647,184 - 600,000 = 47,184\\) EGP. The NPV is positive even at 20%, so the project creates value. At a higher rate, NPV would shrink."
+    },
+    {
+      "type": "heading",
+      "text_ar": "10. الطريقة الرابعة: internal rate of return (IRR)",
+      "text_en": "10. Method 4: internal rate of return (IRR)"
+    },
+    {
+      "type": "text",
+      "text_ar": "IRR هو معدل الخصم الذي عنده يساوي NPV صفرًا. ويُوجد بالتجربة أو بدالة IRR في Excel.",
+      "text_en": "The IRR is the discount rate at which NPV equals zero. It is found by trial, or with Excel's IRR function."
+    },
+    {
+      "type": "text",
+      "text_ar": "وفي هذا المشروع يبلغ IRR حوالي 24%. واستخدامه هو مقارنته بـ required return للشركة: فـ 24% أعلى من hurdle rate البالغ 20%، فيُقبل المشروع.",
+      "text_en": "For this project the IRR is about 24%. Its use is to compare IRR with the firm's required return: 24% is above the 20% hurdle rate, so the project is accepted."
+    },
+    {
+      "type": "heading",
+      "text_ar": "11. مقارنة الطرق الأربع في هذا المثال",
+      "text_en": "11. Comparing the four methods for this example"
+    },
+    {
+      "type": "table",
+      "title_ar": "مقارنة الطرق المالية الأربع في هذا المثال",
+      "title_en": "Comparing the four financial methods for this example",
+      "columns_ar": [
+        "الطريقة",
+        "نتيجة المثال",
+        "هل تأخذ القيمة الزمنية للمال في الحسبان؟",
+        "أفضل استخدام"
+      ],
+      "columns_en": [
+        "Method",
+        "Result in the example",
+        "Accounts for the time value of money?",
+        "Best for"
+      ],
+      "rows_ar": [
+        [
+          "payback period",
+          "2.4 سنة",
+          "لا — تتجاهل القيمة الزمنية للمال",
+          "الفرز السريع والشركات الشحيحة النقد"
+        ],
+        [
+          "return on investment (ROI)",
+          "66.7%",
+          "لا — يتجاهل القيمة الزمنية للمال",
+          "المقارنة البسيطة بين المشاريع"
+        ],
+        [
+          "net present value (NPV)",
+          "+47,184 جنيه",
+          "نعم — يأخذ القيمة الزمنية للمال في الحسبان",
+          "القرار الرئيسي بالقبول أو الرفض"
+        ],
+        [
+          "internal rate of return (IRR)",
+          "حوالي 24%",
+          "نعم — يأخذ القيمة الزمنية للمال في الحسبان",
+          "المقارنة مع required return"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Payback",
+          "2.4 years",
+          "No — ignores the time value of money",
+          "Quick screening and cash-tight firms"
+        ],
+        [
+          "ROI",
+          "66.7%",
+          "No — ignores the time value of money",
+          "Simple comparison of projects"
+        ],
+        [
+          "NPV",
+          "+47,184 EGP",
+          "Yes — accounts for the time value of money",
+          "The main accept-or-reject decision"
+        ],
+        [
+          "IRR",
+          "About 24%",
+          "Yes — accounts for the time value of money",
+          "Comparing with a required return"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "افتكرها كده: payback period وROI يتجاهلان توقيت وصول المال؛ أما NPV وIRR فلا.",
+      "text_en": "Remember it like this: payback and ROI ignore when money arrives; NPV and IRR do not."
+    },
+    {
+      "type": "text",
+      "text_ar": "والنصيحة: استخدم عدة طرق معًا، واذكر الافتراضات دائمًا.",
+      "text_en": "The advice: use several methods together, and always state your assumptions."
+    },
+    {
+      "type": "heading",
+      "text_ar": "12. cost-benefit analysis و sensitivity analysis",
+      "text_en": "12. Cost-benefit analysis and sensitivity analysis"
+    },
+    {
+      "type": "text",
+      "text_ar": "cost-benefit analysis هو العملية التي تجمع هذه الطرق معًا، في خمس خطوات:",
+      "text_en": "Cost-benefit analysis is the process that wraps these methods together, in five steps:"
+    },
+    {
+      "type": "steps",
+      "title_ar": "cost-benefit analysis: خمس خطوات",
+      "title_en": "Cost-benefit analysis: five steps",
+      "steps_ar": [
+        "التحديد — تحديد كل التكاليف والفوائد على مدى حياة النظام.",
+        "التقدير — وضع قيم مالية لها حيثما أمكن.",
+        "التوقيت — وضعها في السنوات التي تحدث فيها.",
+        "التقييم — تطبيق payback period وROI وNPV وIRR.",
+        "الاختبار — فحص الحساسية للافتراضات الرئيسية."
+      ],
+      "steps_en": [
+        "Identify all costs and benefits over the system's life.",
+        "Quantify them — put money values on them where possible.",
+        "Time them — place them in the years they occur.",
+        "Evaluate them — apply payback, ROI, NPV and IRR.",
+        "Test them — check sensitivity to key assumptions."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "ويسأل sensitivity analysis: ماذا لو كانت الفوائد أقل بنسبة 30% أو التكاليف أعلى بنسبة 30%؟ هل يتغير القرار؟",
+      "text_en": "Sensitivity analysis asks: what if benefits are 30% lower, or costs 30% higher? Does the decision change?"
+    },
+    {
+      "type": "heading",
+      "text_ar": "13. لماذا لا تكفي الطرق المالية وحدها؟",
+      "text_en": "13. Why financial methods alone are not enough"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "لثلاثة أسباب:",
+      "title_en": "Three reasons:",
+      "items_ar": [
+        "intangible benefits — القرارات الأفضل والسمعة يصعب تسعيرها.",
+        "عدم اليقين — تقديرات الفوائد غالبًا ما تكون متفائلة.",
+        "القيمة الاستراتيجية — بعض الأنظمة ضرورية للبقاء في السوق أصلًا."
+      ],
+      "items_en": [
+        "Intangibles — better decisions and reputation are hard to price.",
+        "Uncertainty — benefit estimates are often optimistic.",
+        "Strategic value — some systems are necessary to stay in the market at all."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "ولهذا تضيف المنظمات multi-criteria analysis إلى الأرقام المالية.",
+      "text_en": "This is why organisations add multi-criteria analysis to the financial numbers."
+    },
+    {
+      "type": "heading",
+      "text_ar": "14. multi-criteria analysis: كيف يعمل؟",
+      "text_en": "14. Multi-criteria analysis: how it works"
+    },
+    {
+      "type": "text",
+      "text_ar": "يقارن multi-criteria analysis البدائل على عدة معايير — التكلفة وbusiness fit وسهولة الاستخدام وvendor support وscalability — لكل منها وزن يُظهر أهميته. وأفضل خيار هو صاحب أعلى weighted score.",
+      "text_en": "Multi-criteria analysis compares alternatives on several criteria — cost, fit, ease of use, support, scalability — each with a weight showing its importance. The best option has the highest weighted score."
+    },
+    {
+      "type": "steps",
+      "title_ar": "multi-criteria analysis: ثلاث خطوات",
+      "title_en": "Multi-criteria analysis: three steps",
+      "steps_ar": [
+        "اختيار المعايير والاتفاق على الأوزان.",
+        "تقييم كل خيار على كل معيار.",
+        "الضرب والجمع والمقارنة — والمناقشة."
+      ],
+      "steps_en": [
+        "Choose criteria and agree weights.",
+        "Score each option on each criterion.",
+        "Multiply, add up, compare — and discuss."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "15. مثال عملي: weighted scoring لنظام شركة",
+      "text_en": "15. Worked example: weighted scoring for a company's system"
+    },
+    {
+      "type": "table",
+      "title_ar": "weighted scoring لنظام شركة",
+      "title_en": "Weighted scoring for a company's system",
+      "columns_ar": [
+        "الخيار",
+        "التكلفة (الوزن 30)",
+        "business fit (الوزن 25)",
+        "سهولة الاستخدام (الوزن 20)",
+        "vendor support (الوزن 15)",
+        "scalability (الوزن 10)",
+        "المجموع (من 500)"
+      ],
+      "columns_en": [
+        "Option",
+        "Cost (weight 30)",
+        "Business fit (weight 25)",
+        "Ease of use (weight 20)",
+        "Vendor support (weight 15)",
+        "Scalability (weight 10)",
+        "Total (out of 500)"
+      ],
+      "rows_ar": [
+        [
+          "off-the-shelf",
+          "5 (150)",
+          "2 (50)",
+          "4 (80)",
+          "3 (45)",
+          "2 (20)",
+          "345"
+        ],
+        [
+          "نظام ERP",
+          "4 (120)",
+          "4 (100)",
+          "3 (60)",
+          "4 (60)",
+          "4 (40)",
+          "380"
+        ],
+        [
+          "custom build",
+          "1 (30)",
+          "5 (125)",
+          "4 (80)",
+          "2 (30)",
+          "5 (50)",
+          "315"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Off-the-shelf",
+          "5 (150)",
+          "2 (50)",
+          "4 (80)",
+          "3 (45)",
+          "2 (20)",
+          "345"
+        ],
+        [
+          "ERP system",
+          "4 (120)",
+          "4 (100)",
+          "3 (60)",
+          "4 (60)",
+          "4 (40)",
+          "380"
+        ],
+        [
+          "Custom build",
+          "1 (30)",
+          "5 (125)",
+          "4 (80)",
+          "2 (30)",
+          "5 (50)",
+          "315"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "ويفوز خيار ERP — لكن غيّر الأوزان وقد تتغير الإجابة، فالمناقشة مهمة بقدر أهمية الرقم.",
+      "text_en": "The ERP option wins — but change the weights and the answer may change, so the discussion matters as much as the number."
+    },
+    {
+      "type": "heading",
+      "text_ar": "16. Analytic Hierarchy Process (AHP)",
+      "text_en": "16. Analytic Hierarchy Process (AHP)"
+    },
+    {
+      "type": "text",
+      "text_ar": "طريقة متقدمة: مقارنة المعايير اثنين اثنين — هل التكلفة أهم من الملاءمة، وبأي مقدار؟ فتأتي الأوزان من حكم منظم لا من تخمين، ويُفحص اتساق الأحكام. ويُستخدم AHP في القرارات الكبيرة المتنازع عليها مع أصحاب مصلحة كثيرين.",
+      "text_en": "An advanced method: compare criteria two at a time — is cost more important than fit, and by how much? Weights then come from structured judgement, not guesses, and the consistency of the judgements is checked. AHP is used for large, contested decisions with many stakeholders."
+    },
+    {
+      "type": "heading",
+      "text_ar": "17. الابتكار: التعريف والأنواع الثلاثة",
+      "text_en": "17. Innovation: definition and three types"
+    },
+    {
+      "type": "text",
+      "text_ar": "الابتكار هو فكرة أو عملية أو تكنولوجيا جديدة تخلق قيمة عند اعتمادها. وتجد المنظمات الابتكارات بمراقبة اتجاهات التكنولوجيا والاستماع إلى العملاء والموظفين ودراسة المنافسين.",
+      "text_en": "An innovation is a new idea, process or technology that creates value when adopted. Organisations find innovations by watching technology trends, listening to customers and staff, and studying competitors."
+    },
+    {
+      "type": "table",
+      "title_ar": "الأنواع الثلاثة للابتكار",
+      "title_en": "Three types of innovation",
+      "columns_ar": [
+        "النوع",
+        "ماذا يفعل",
+        "مثال"
+      ],
+      "columns_en": [
+        "Type",
+        "What it does",
+        "Example"
+      ],
+      "rows_ar": [
+        [
+          "incremental innovation",
+          "يحسّن ما هو موجود",
+          "شاشة طلب أسرع"
+        ],
+        [
+          "process innovation",
+          "يغيّر طريقة إنجاز العمل",
+          "المسح بالباركود في المستودعات"
+        ],
+        [
+          "disruptive innovation",
+          "يغيّر نموذج العمل",
+          "طلب العملاء عبر تطبيق بدلًا من الهاتف"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Incremental innovation",
+          "Improves what exists",
+          "A faster ordering screen"
+        ],
+        [
+          "Process innovation",
+          "Changes how work is done",
+          "Barcode scanning in warehouses"
+        ],
+        [
+          "Disruptive innovation",
+          "Changes the business model",
+          "Customers ordering by app instead of by phone"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "18. diffusion of innovation: من يعتمد، ومتى؟",
+      "text_en": "18. Diffusion of innovation: who adopts, and when"
+    },
+    {
+      "type": "text",
+      "text_ar": "تصف نظرية diffusion of innovation لـ Everett Rogers من يعتمد الابتكار ومتى:",
+      "text_en": "Everett Rogers' diffusion of innovation theory describes who adopts, and when:"
+    },
+    {
+      "type": "table",
+      "title_ar": "diffusion of innovation: من يعتمد، ومتى؟",
+      "title_en": "Diffusion of innovation: who adopts, and when",
+      "columns_ar": [
+        "adopter category",
+        "النسبة",
+        "متى يعتمدون"
+      ],
+      "columns_en": [
+        "Adopter category",
+        "Share",
+        "When they adopt"
+      ],
+      "rows_ar": [
+        [
+          "innovators",
+          "2.5%",
+          "يجربون الأشياء الجديدة أولًا"
+        ],
+        [
+          "early adopters",
+          "13.5%",
+          "قادة الرأي"
+        ],
+        [
+          "early majority",
+          "34%",
+          "تعتمد بعد رؤية الدليل"
+        ],
+        [
+          "late majority",
+          "34%",
+          "تعتمد تحت الضغط"
+        ],
+        [
+          "laggards",
+          "16%",
+          "يعتمدون أخيرًا إن اعتمدوا أصلًا"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Innovators",
+          "2.5%",
+          "Try new things first"
+        ],
+        [
+          "Early adopters",
+          "13.5%",
+          "Opinion leaders"
+        ],
+        [
+          "Early majority",
+          "34%",
+          "Adopt after seeing proof"
+        ],
+        [
+          "Late majority",
+          "34%",
+          "Adopt under pressure"
+        ],
+        [
+          "Laggards",
+          "16%",
+          "Adopt last, if ever"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "والنصيحة: اكسب early adopters أولًا، لأن مثالهم يقنع الأغلبية.",
+      "text_en": "The advice: win the early adopters first, because their example persuades the majority."
+    },
+    {
+      "type": "heading",
+      "text_ar": "19. خمسة عوامل تجعل الابتكار سهل الاعتماد",
+      "text_en": "19. Five factors that make an innovation easy to adopt"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "relative advantage — أفضل بوضوح من الطريقة الحالية.",
+        "compatibility — يناسب القيم والعادات والأنظمة الحالية.",
+        "low complexity — سهل الفهم والاستخدام.",
+        "trialability — يمكن تجربته على نطاق صغير أولًا.",
+        "observability — نتائجه ظاهرة للآخرين."
+      ],
+      "items_en": [
+        "Relative advantage — clearly better than the current way.",
+        "Compatibility — fits existing values, habits and systems.",
+        "Low complexity — easy to understand and use.",
+        "Trialability — can be tried on a small scale first.",
+        "Observability — results are visible to others."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "ويجب تصميم الطرح حول العوامل الخمسة كلها.",
+      "text_en": "The rollout should be designed around all five."
+    },
+    {
+      "type": "heading",
+      "text_ar": "20. تنفيذ الابتكارات بنجاح: خمسة أشياء",
+      "text_en": "20. Implementing innovations successfully: five things"
+    },
+    {
+      "type": "steps",
+      "title_ar": "تنفيذ الابتكارات بنجاح: خمسة أشياء",
+      "title_en": "Implementing innovations successfully: five things",
+      "steps_ar": [
+        "pilot أولًا — البدء بفرع واحد أو مجموعة واحدة من المستخدمين.",
+        "إيجاد روّاد — موظفون محترمون يُظهرون للآخرين كيف يساعد.",
+        "التدريب الجيد — تدريب عملي وقت الإطلاق.",
+        "إدارة المقاومة — شرح السبب والاستماع إلى المخاوف والتعديل.",
+        "قياس الفوائد — مقارنة النتائج الفعلية مع business case."
+      ],
+      "steps_en": [
+        "Pilot first — start with one branch or one group of users.",
+        "Find champions — respected staff who show others how it helps.",
+        "Train properly — hands-on training at the time of launch.",
+        "Manage resistance — explain why, listen to concerns and adjust.",
+        "Measure benefits — compare actual results with the business case."
+      ]
+    }
+  ],
+  "image": null
+}

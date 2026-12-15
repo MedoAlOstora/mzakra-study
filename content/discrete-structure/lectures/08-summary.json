@@ -1,0 +1,1117 @@
+{
+ "schema_version": 4,
+ "subject": "discrete-structure",
+ "lecture": 8,
+ "title_ar": "الفصل الثامن: نظرية الأعداد — gcd وEuler Totient وRSA",
+ "title_en": "Chapter 8: Number Theory — gcd, Euler's Totient and RSA",
+ "image": null,
+ "blocks": [
+  {
+   "type": "heading",
+   "text_ar": "8.0 القواعد السريعة لـ\\(\\phi\\) — احفظها قبل أي شيء",
+   "text_en": "8.0 The fast rules for \\(\\phi\\) — before anything else"
+  },
+  {
+   "type": "table",
+   "title_ar": "القواعد الأربعة ومثال لكل واحدة",
+   "title_en": "The four rules with one example each",
+   "columns_ar": [
+    "القاعدة",
+    "متى تُستخدم",
+    "مثال"
+   ],
+   "columns_en": [
+    "Rule",
+    "When to use it",
+    "Example"
+   ],
+   "rows_ar": [
+    [
+     "\\(\\phi(p)=p-1\\)",
+     "\\(p\\) عدد أولي",
+     "\\(\\phi(7)=6\\)"
+    ],
+    [
+     "\\(\\phi(p_{1}p_{2})=\\phi(p_{1})\\phi(p_{2})\\)",
+     "حاصل ضرب عددين أوليين مختلفين",
+     "\\(\\phi(21)=\\phi(3)\\phi(7)=2\\times 6=12\\)"
+    ],
+    [
+     "\\(\\phi(p^{k})=p^{k}-p^{k-1}=p^{k}\\left(1-\\frac{1}{p}\\right)\\)",
+     "قوة عدد أولي واحد",
+     "\\(\\phi(125)=125-25=100\\)"
+    ],
+    [
+     "\\(\\phi(n)=n\\left(1-\\frac{1}{p_{1}}\\right)\\left(1-\\frac{1}{p_{2}}\\right)\\dots\\)",
+     "أي تحليل إلى عوامل أولية",
+     "\\(\\phi(1000)=1000\\left(1-\\frac{1}{5}\\right)\\left(1-\\frac{1}{2}\\right)=400\\)"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(\\phi(p)=p-1\\)",
+     "\\(p\\) is prime",
+     "\\(\\phi(7)=6\\)"
+    ],
+    [
+     "\\(\\phi(p_{1}p_{2})=\\phi(p_{1})\\phi(p_{2})\\)",
+     "a product of two distinct primes",
+     "\\(\\phi(21)=\\phi(3)\\phi(7)=2\\times 6=12\\)"
+    ],
+    [
+     "\\(\\phi(p^{k})=p^{k}-p^{k-1}=p^{k}\\left(1-\\frac{1}{p}\\right)\\)",
+     "a power of one prime",
+     "\\(\\phi(125)=125-25=100\\)"
+    ],
+    [
+     "\\(\\phi(n)=n\\left(1-\\frac{1}{p_{1}}\\right)\\left(1-\\frac{1}{p_{2}}\\right)\\dots\\)",
+     "any prime factorisation",
+     "\\(\\phi(1000)=1000\\left(1-\\frac{1}{5}\\right)\\left(1-\\frac{1}{2}\\right)=400\\)"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "8.1) gcd — القاسم المشترك الأكبر",
+   "text_en": "8.1) gcd — greatest common divisor"
+  },
+  {
+   "type": "text",
+   "text_ar": "الـ\\(\\gcd(x,y)\\) هو أكبر عدد يقسم \\(x\\) و\\(y\\) معًا. في المحاضرة يُحسب بالطرح المتكرر: اطرح الصغير من الكبير، واحتفظ بالصغير، وكرّر حتى يتساوى العددان.",
+   "text_en": "\\(\\gcd(x,y)\\) is the largest number dividing both \\(x\\) and \\(y\\). In the lecture it is found by repeated subtraction: subtract the smaller from the larger, keep the smaller, and repeat until the two numbers are equal."
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "\\(\\gcd(15,10)\\): لأن \\(15>10\\)، احسب \\(15-10=5\\).",
+    "تصبح المسألة \\(\\gcd(5,10)\\): لأن \\(5<10\\)، احسب \\(10-5=5\\).",
+    "تصبح \\(\\gcd(5,5)\\): العددان متساويان، فالناتج \\(5\\)."
+   ],
+   "steps_en": [
+    "\\(\\gcd(15,10)\\): since \\(15>10\\), compute \\(15-10=5\\).",
+    "The problem becomes \\(\\gcd(5,10)\\): since \\(5<10\\), compute \\(10-5=5\\).",
+    "It becomes \\(\\gcd(5,5)\\): the numbers are equal, so the result is \\(5\\)."
+   ],
+   "title_ar": "مثال: تتبّع gcd(15, 10)",
+   "title_en": "Example: tracing gcd(15, 10)"
+  },
+  {
+   "type": "diagram",
+   "kind": "flow",
+   "title_ar": "الـrecursion في gcd(15, 10)",
+   "title_en": "The recursion in gcd(15, 10)",
+   "caption_ar": "كل خطوة تستبدل الكبير بالفرق بينهما، حتى \\(x=y\\) فيُعاد \\(x=5\\).",
+   "caption_en": "Each step replaces the larger number by the difference, until \\(x=y\\) and \\(x=5\\) is returned.",
+   "nodes": [
+    {
+     "id": "a",
+     "label_ar": "(15, 10)",
+     "label_en": "(15, 10)"
+    },
+    {
+     "id": "b",
+     "label_ar": "(5, 10)",
+     "label_en": "(5, 10)"
+    },
+    {
+     "id": "c",
+     "label_ar": "(5, 5)",
+     "label_en": "(5, 5)"
+    },
+    {
+     "id": "d",
+     "label_ar": "return 5",
+     "label_en": "return 5"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label_ar": "x > y",
+     "label_en": "x > y",
+     "directed": true
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label_ar": "x < y",
+     "label_en": "x < y",
+     "directed": true
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label_ar": "x == y",
+     "label_en": "x == y",
+     "directed": true
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "إذا كان \\(x=y\\) أعد \\(x\\) — هذه حالة التوقف (base case).",
+    "إذا كان \\(x>y\\) أعد \\(\\gcd(x-y,y)\\).",
+    "وإلا (\\(x<y\\)) أعد \\(\\gcd(x,y-x)\\)."
+   ],
+   "items_en": [
+    "If \\(x=y\\), return \\(x\\) — this is the base case.",
+    "If \\(x>y\\), return \\(\\gcd(x-y,y)\\).",
+    "Otherwise (\\(x<y\\)), return \\(\\gcd(x,y-x)\\)."
+   ],
+   "title_ar": "قواعد الـalgorithm",
+   "title_en": "The algorithm rules"
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "`static int gcd(int x, int y) {`",
+    "`if (x == y) return x;`",
+    "`if (x > y) return gcd(x - y, y);`",
+    "`else return gcd(x, y - x);`",
+    "`}`",
+    "يُستدعى من `static void Main` مثل `gcd(15, 10)`."
+   ],
+   "items_en": [
+    "`static int gcd(int x, int y) {`",
+    "`if (x == y) return x;`",
+    "`if (x > y) return gcd(x - y, y);`",
+    "`else return gcd(x, y - x);`",
+    "`}`",
+    "It is called from `static void Main`, e.g. `gcd(15, 10)`."
+   ],
+   "title_ar": "الكود في C#",
+   "title_en": "The code in C#"
+  },
+  {
+   "type": "callout",
+   "kind": "exam",
+   "text_ar": "في الامتحان: اكتب حالة التوقف \\(x=y\\) أولًا، وبدون `static` لن يعمل الاستدعاء من `Main` في C#. وتتبّع الأزواج واحدًا واحدًا حتى التساوي.",
+   "text_en": "In the exam: write the base case \\(x=y\\) first, and without `static` the call from `Main` will not work in C#. Trace the pairs one by one until they are equal."
+  },
+  {
+   "type": "bullets",
+   "title_ar": "الكود في المحاضرة السادسة — نسخة عادية",
+   "title_en": "The code in lecture 6 — plain version",
+   "items_ar": [
+    "`int gcd (int x , int y){`",
+    "`   if (x==y)`",
+    "`      return x;`",
+    "` `",
+    "`   if (x>y)`",
+    "`      return gcd (x-y,y);`",
+    "`   else`",
+    "`      return gcd (x,y-x);`",
+    "`}`"
+   ],
+   "items_en": [
+    "`int gcd (int x , int y){`",
+    "`   if (x==y)`",
+    "`      return x;`",
+    "` `",
+    "`   if (x>y)`",
+    "`      return gcd (x-y,y);`",
+    "`   else`",
+    "`      return gcd (x,y-x);`",
+    "`}`"
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_ar": "الكود في المحاضرة السادسة — نسخة C# بـstatic",
+   "title_en": "The code in lecture 6 — C# version with static",
+   "items_ar": [
+    "`static int gcd (int x,int y){`",
+    "`   if (x==y)`",
+    "`      return x;`",
+    "`   if (x>y)`",
+    "`      return gcd(x-y,y);`",
+    "`   else if (x<y)`",
+    "`      return gcd(x,y-x);`",
+    "`static void Main`"
+   ],
+   "items_en": [
+    "`static int gcd (int x,int y){`",
+    "`   if (x==y)`",
+    "`      return x;`",
+    "`   if (x>y)`",
+    "`      return gcd(x-y,y);`",
+    "`   else if (x<y)`",
+    "`      return gcd(x,y-x);`",
+    "`static void Main`"
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "8.2) Euler Totient Function",
+   "text_en": "8.2) Euler Totient Function"
+  },
+  {
+   "type": "text",
+   "text_ar": "الـ\\(\\phi(n)\\) تعدّ الأعداد \\(i\\) حيث \\(1\\le i<n\\) و\\(\\gcd(i,n)=1\\)، أي عدد الوحدات (units) الأصغر من \\(n\\). فكل \\(i\\) قاسمه المشترك مع \\(n\\) يساوي \\(1\\) يُحسب مرة واحدة.",
+   "text_en": "\\(\\phi(n)\\) counts the numbers \\(i\\) with \\(1\\le i<n\\) and \\(\\gcd(i,n)=1\\), i.e. the number of units smaller than \\(n\\). Each \\(i\\) whose gcd with \\(n\\) is \\(1\\) is counted once."
+  },
+  {
+   "type": "table",
+   "title_ar": "φ(10) بالتعريف: عدد الـi التي gcd(i,10)=1",
+   "title_en": "\\(\\phi(10)\\) by definition: the \\(i\\) with \\(\\gcd(i,10)=1\\)",
+   "columns_ar": [
+    "\\(i\\)",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "columns_en": [
+    "\\(i\\)",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "rows_ar": [
+    [
+     "\\(\\gcd(i,10)\\)",
+     "1",
+     "2",
+     "1",
+     "2",
+     "5",
+     "2",
+     "1",
+     "2",
+     "1"
+    ],
+    [
+     "مقبول؟",
+     "نعم",
+     "لا",
+     "نعم",
+     "لا",
+     "لا",
+     "لا",
+     "نعم",
+     "لا",
+     "نعم"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(\\gcd(i,10)\\)",
+     "1",
+     "2",
+     "1",
+     "2",
+     "5",
+     "2",
+     "1",
+     "2",
+     "1"
+    ],
+    [
+     "counted?",
+     "yes",
+     "no",
+     "yes",
+     "no",
+     "no",
+     "no",
+     "yes",
+     "no",
+     "yes"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "φ(16) بالتعريف",
+   "title_en": "\\(\\phi(16)\\) by definition",
+   "columns_ar": [
+    "\\(i\\)",
+    "1",
+    "3",
+    "5",
+    "7",
+    "9",
+    "11",
+    "13",
+    "15"
+   ],
+   "columns_en": [
+    "\\(i\\)",
+    "1",
+    "3",
+    "5",
+    "7",
+    "9",
+    "11",
+    "13",
+    "15"
+   ],
+   "rows_ar": [
+    [
+     "\\(\\gcd(i,16)\\)",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(\\gcd(i,16)\\)",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "مثال: \\(\\phi(10)=4\\) — الوحدات هي \\(1,3,7,9\\)",
+   "title_en": "Example: \\(\\phi(10)=4\\) — the units are \\(1,3,7,9\\)",
+   "columns_ar": [
+    "\\(i\\)",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "columns_en": [
+    "\\(i\\)",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "rows_ar": [
+    [
+     "\\(\\gcd(i,10)\\)",
+     "1",
+     "2",
+     "1",
+     "2",
+     "5",
+     "2",
+     "1",
+     "2",
+     "1"
+    ],
+    [
+     "يُحسب؟",
+     "✓",
+     "—",
+     "✓",
+     "—",
+     "—",
+     "—",
+     "✓",
+     "—",
+     "✓"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(\\gcd(i,10)\\)",
+     "1",
+     "2",
+     "1",
+     "2",
+     "5",
+     "2",
+     "1",
+     "2",
+     "1"
+    ],
+    [
+     "Counted?",
+     "✓",
+     "—",
+     "✓",
+     "—",
+     "—",
+     "—",
+     "✓",
+     "—",
+     "✓"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "مثال: \\(\\phi(16)=8\\) — الوحدات هي الأعداد الفردية \\(1,3,5,7,9,11,13,15\\)",
+   "title_en": "Example: \\(\\phi(16)=8\\) — the units are the odd numbers \\(1,3,5,7,9,11,13,15\\)",
+   "columns_ar": [
+    "\\(i\\)",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+   ],
+   "columns_en": [
+    "\\(i\\)",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+   ],
+   "rows_ar": [
+    [
+     "\\(\\gcd(i,16)\\)",
+     "1",
+     "2",
+     "1",
+     "4",
+     "1",
+     "2",
+     "1",
+     "8",
+     "1",
+     "2",
+     "1",
+     "4",
+     "1",
+     "2",
+     "1"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(\\gcd(i,16)\\)",
+     "1",
+     "2",
+     "1",
+     "4",
+     "1",
+     "2",
+     "1",
+     "8",
+     "1",
+     "2",
+     "1",
+     "4",
+     "1",
+     "2",
+     "1"
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "`int Euler(int n) {`",
+    "`int count = 0;`",
+    "`for (i = 1; i < n; i++)`",
+    "`if (gcd(i, n) == 1) count++;`",
+    "`return count;`",
+    "`}`"
+   ],
+   "items_en": [
+    "`int Euler(int n) {`",
+    "`int count = 0;`",
+    "`for (i = 1; i < n; i++)`",
+    "`if (gcd(i, n) == 1) count++;`",
+    "`return count;`",
+    "`}`"
+   ],
+   "title_ar": "كود Euler: عدّ من يحقق gcd(i, n) == 1",
+   "title_en": "Euler code: count those with gcd(i, n) == 1"
+  },
+  {
+   "type": "bullets",
+   "title_ar": "كود دالة Euler من المحاضرة السادسة",
+   "title_en": "Euler's function code from lecture 6",
+   "items_ar": [
+    "`int Euler(int n){`",
+    "`   int count = 0;`",
+    "`   for(i=1 ; i<n ; i++)`",
+    "`      if gcd(i,n)==1`",
+    "`         count ++ ;`",
+    "`   return count`",
+    "`}`"
+   ],
+   "items_en": [
+    "`int Euler(int n){`",
+    "`   int count = 0;`",
+    "`   for(i=1 ; i<n ; i++)`",
+    "`      if gcd(i,n)==1`",
+    "`         count ++ ;`",
+    "`   return count`",
+    "`}`"
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "8.3 نظريات حساب φ بسرعة",
+   "text_en": "8.3 Theorems for computing φ quickly"
+  },
+  {
+   "type": "table",
+   "title_ar": "القواعد الأربع",
+   "title_en": "The four rules",
+   "columns_ar": [
+    "الحالة",
+    "الصيغة"
+   ],
+   "columns_en": [
+    "Case",
+    "Formula"
+   ],
+   "rows_ar": [
+    [
+     "\\(p\\) عدد prime",
+     "\\(\\phi(p)=p-1\\)"
+    ],
+    [
+     "\\(p,q\\) عددان prime مختلفان",
+     "\\(\\phi(p\\times q)=\\phi(p)\\times\\phi(q)=(p-1)(q-1)\\)"
+    ],
+    [
+     "قوة prime: \\(p^k\\)",
+     "\\(\\phi(p^k)=p^k\\left(1-\\frac{1}{p}\\right)\\)"
+    ],
+    [
+     "\\(n=p_1^{k_1}\\times p_2^{k_2}\\times\\cdots\\times p_r^{k_r}\\)",
+     "\\(\\phi(n)=n\\left(1-\\frac{1}{p_1}\\right)\\left(1-\\frac{1}{p_2}\\right)\\cdots\\left(1-\\frac{1}{p_r}\\right)\\)"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(p\\) is prime",
+     "\\(\\phi(p)=p-1\\)"
+    ],
+    [
+     "\\(p,q\\) are distinct primes",
+     "\\(\\phi(p\\times q)=\\phi(p)\\times\\phi(q)=(p-1)(q-1)\\)"
+    ],
+    [
+     "A prime power \\(p^k\\)",
+     "\\(\\phi(p^k)=p^k\\left(1-\\frac{1}{p}\\right)\\)"
+    ],
+    [
+     "\\(n=p_1^{k_1}\\times p_2^{k_2}\\times\\cdots\\times p_r^{k_r}\\)",
+     "\\(\\phi(n)=n\\left(1-\\frac{1}{p_1}\\right)\\left(1-\\frac{1}{p_2}\\right)\\cdots\\left(1-\\frac{1}{p_r}\\right)\\)"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text_ar": "العدد الـprime يقبل القسمة على نفسه وعلى \\(1\\) فقط، لذلك كل الأعداد الأصغر منه وحدات و\\(\\phi(p)=p-1\\). وفي القاعدة العامة تظهر كل prime مختلفة مرة واحدة فقط مهما كانت قوتها.",
+   "text_en": "A prime is divisible only by itself and \\(1\\), so every smaller number is a unit and \\(\\phi(p)=p-1\\). In the general rule each distinct prime appears only once, whatever its power."
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "حلّل: \\(21=7\\times3\\)، وهما prime مختلفان.",
+    "\\(\\phi(21)=\\phi(7)\\times\\phi(3)=(7-1)\\times(3-1)\\).",
+    "\\(=6\\times2=12\\)."
+   ],
+   "steps_en": [
+    "Factor: \\(21=7\\times3\\), two distinct primes.",
+    "\\(\\phi(21)=\\phi(7)\\times\\phi(3)=(7-1)\\times(3-1)\\).",
+    "\\(=6\\times2=12\\)."
+   ],
+   "title_ar": "مثال: \\(\\phi(21)\\)",
+   "title_en": "Example: \\(\\phi(21)\\)"
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "حلّل: \\(125=5^3\\)، قوة prime واحدة.",
+    "\\(\\phi(125)=5^3\\left(1-\\frac{1}{5}\\right)=125\\times\\frac{4}{5}\\).",
+    "\\(=100\\)."
+   ],
+   "steps_en": [
+    "Factor: \\(125=5^3\\), a single prime power.",
+    "\\(\\phi(125)=5^3\\left(1-\\frac{1}{5}\\right)=125\\times\\frac{4}{5}\\).",
+    "\\(=100\\)."
+   ],
+   "title_ar": "مثال: \\(\\phi(125)\\)",
+   "title_en": "Example: \\(\\phi(125)\\)"
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "حلّل: \\(1000=5^3\\times2^3\\)، فالـprimes المختلفة هي \\(5\\) و\\(2\\).",
+    "\\(\\phi(1000)=1000\\left(1-\\frac{1}{5}\\right)\\left(1-\\frac{1}{2}\\right)=1000\\times\\frac{4}{5}\\times\\frac{1}{2}\\).",
+    "\\(=400\\)."
+   ],
+   "steps_en": [
+    "Factor: \\(1000=5^3\\times2^3\\), so the distinct primes are \\(5\\) and \\(2\\).",
+    "\\(\\phi(1000)=1000\\left(1-\\frac{1}{5}\\right)\\left(1-\\frac{1}{2}\\right)=1000\\times\\frac{4}{5}\\times\\frac{1}{2}\\).",
+    "\\(=400\\)."
+   ],
+   "title_ar": "مثال: \\(\\phi(1000)\\)",
+   "title_en": "Example: \\(\\phi(1000)\\)"
+  },
+  {
+   "type": "callout",
+   "kind": "warning",
+   "text_ar": "اختر القاعدة حسب التحليل: \\(\\phi(p\\times q)=\\phi(p)\\phi(q)\\) للـprimes المختلفة فقط، أما \\(p^k\\) فلها صيغة القوة. ولا تكرّر عامل \\(\\left(1-\\frac{1}{p}\\right)\\) مع كل قوة.",
+   "text_en": "Choose the rule from the factorisation: \\(\\phi(p\\times q)=\\phi(p)\\phi(q)\\) is only for distinct primes, while \\(p^k\\) uses the prime-power formula. Do not repeat the factor \\(\\left(1-\\frac{1}{p}\\right)\\) for each power."
+  },
+  {
+   "type": "heading",
+   "text_ar": "8.4) RSA — تطبيق على Euler Function",
+   "text_en": "8.4) RSA — an application of the Euler function"
+  },
+  {
+   "type": "text",
+   "text_ar": "الـRSA يستخدم \\(\\phi(n)\\) لبناء مفتاحي التشفير وفك التشفير. الفكرة كلها في اختيار \\(e\\) و\\(d\\) بحيث يلغي أحدهما أثر الآخر modulo \\(n\\).",
+   "text_en": "RSA uses \\(\\phi(n)\\) to build the encryption and decryption keys. The whole idea is choosing \\(e\\) and \\(d\\) so that each undoes the other modulo \\(n\\)."
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "اختر عددين prime هما \\(p\\) و\\(q\\).",
+    "احسب \\(n=p\\times q\\).",
+    "احسب \\(\\phi(n)=(p-1)(q-1)\\).",
+    "اختر \\(e\\) بحيث \\(\\gcd(e,\\phi(n))=1\\).",
+    "احسب \\(d\\) بحيث \\(d\\times e\\equiv1\\pmod{\\phi(n)}\\)."
+   ],
+   "steps_en": [
+    "Choose two primes \\(p\\) and \\(q\\).",
+    "Compute \\(n=p\\times q\\).",
+    "Compute \\(\\phi(n)=(p-1)(q-1)\\).",
+    "Select \\(e\\) with \\(\\gcd(e,\\phi(n))=1\\).",
+    "Calculate \\(d\\) with \\(d\\times e\\equiv1\\pmod{\\phi(n)}\\)."
+   ],
+   "title_ar": "خطوات إعداد RSA",
+   "title_en": "RSA setup steps"
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "term_ar": "Encryption",
+     "term_en": "Encryption",
+     "definition_ar": "تشفير الرسالة \\(m\\): \\(E=m^e\\bmod n\\).",
+     "definition_en": "Encrypting the message \\(m\\): \\(E=m^e\\bmod n\\)."
+    },
+    {
+     "term_ar": "Decryption",
+     "term_en": "Decryption",
+     "definition_ar": "فك تشفير \\(E\\): \\(m=E^d\\bmod n\\).",
+     "definition_en": "Decrypting \\(E\\): \\(m=E^d\\bmod n\\)."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "exam",
+   "text_ar": "شرطان لا يُنسيا: \\(\\gcd(e,\\phi(n))=1\\) عند اختيار \\(e\\)، و\\(d\\) هو الـinverse للـ\\(e\\) modulo \\(\\phi(n)\\) وليس modulo \\(n\\). التشفير بالأس \\(e\\) وفك التشفير بالأس \\(d\\)، وكلاهما \\(\\bmod n\\).",
+   "text_en": "Two conditions not to forget: \\(\\gcd(e,\\phi(n))=1\\) when selecting \\(e\\), and \\(d\\) is the inverse of \\(e\\) modulo \\(\\phi(n)\\), not modulo \\(n\\). Encryption uses exponent \\(e\\), decryption exponent \\(d\\), both \\(\\bmod n\\)."
+  },
+  {
+   "type": "heading",
+   "text_ar": "8.5 خلاصة الامتحان: نوع السؤال وطريقته",
+   "text_en": "8.5 Exam summary: question type and method"
+  },
+  {
+   "type": "table",
+   "title_ar": "اختر الطريقة",
+   "title_en": "Choosing the method",
+   "columns_ar": [
+    "السؤال",
+    "الطريقة"
+   ],
+   "columns_en": [
+    "Question",
+    "Method"
+   ],
+   "rows_ar": [
+    [
+     "اكتب كود \\(\\gcd\\) أو تتبّعه",
+     "recursion بالطرح: توقف عند \\(x=y\\)، وإلا اطرح الصغير من الكبير"
+    ],
+    [
+     "احسب \\(\\phi(n)\\) لعدد صغير",
+     "عدّ \\(i<n\\) التي تحقق \\(\\gcd(i,n)=1\\)، أو كود Euler"
+    ],
+    [
+     "احسب \\(\\phi(n)\\) لعدد كبير",
+     "حلّل \\(n\\) أولًا ثم طبّق قاعدة prime أو prime power أو القاعدة العامة"
+    ],
+    [
+     "خطوات RSA",
+     "\\(p,q\\) ثم \\(n=pq\\)، ثم \\(\\phi(n)=(p-1)(q-1)\\)، ثم \\(e\\) ثم \\(d\\)، ثم \\(m^e\\bmod n\\) و\\(E^d\\bmod n\\)"
+    ]
+   ],
+   "rows_en": [
+    [
+     "Write or trace gcd code",
+     "Recursion by subtraction: stop at \\(x=y\\), otherwise subtract the smaller from the larger"
+    ],
+    [
+     "Compute \\(\\phi(n)\\) for small \\(n\\)",
+     "Count \\(i<n\\) with \\(\\gcd(i,n)=1\\), or use the Euler code"
+    ],
+    [
+     "Compute \\(\\phi(n)\\) for large \\(n\\)",
+     "Factor \\(n\\) first, then apply the prime, prime-power, or general rule"
+    ],
+    [
+     "RSA steps",
+     "\\(p,q\\), then \\(n=pq\\), then \\(\\phi(n)=(p-1)(q-1)\\), then \\(e\\), then \\(d\\), then \\(m^e\\bmod n\\) and \\(E^d\\bmod n\\)"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_en": "8.6) Euclid's division algorithm",
+   "text_ar": "8.6) خوارزمية Euclid بالقسمة"
+  },
+  {
+   "type": "text",
+   "text_en": "Question type: find \\(\\gcd(a,b)\\) for large numbers. Write \\(a=bq+r\\) with \\(0\\le r<b\\), so \\(r=a\\bmod b\\). **Key fact:** \\(\\gcd(a,b)=\\gcd(b,a\\bmod b)\\), because both pairs have exactly the same common divisors. Repeat until the remainder is \\(0\\); the last non-zero remainder is the gcd. It needs only \\(O(\\log\\min(a,b))\\) divisions.",
+   "text_ar": "نوع السؤال: أوجد \\(\\gcd(a,b)\\) لأعداد كبيرة. اكتب \\(a=bq+r\\) مع \\(0\\le r<b\\)، فيكون \\(r=a\\bmod b\\). **الحقيقة الأساسية:** \\(\\gcd(a,b)=\\gcd(b,a\\bmod b)\\)، لأن للزوجين نفس القواسم المشتركة تمامًا. كرّر حتى يصبح الباقي \\(0\\)؛ وآخر باقٍ غير صفري هو الـgcd. وتحتاج فقط إلى \\(O(\\log\\min(a,b))\\) عملية قسمة."
+  },
+  {
+   "type": "steps",
+   "title_en": "Example: \\(\\gcd(252,105)\\)",
+   "title_ar": "مثال: \\(\\gcd(252,105)\\)",
+   "steps_en": [
+    "\\(252=2\\cdot105+42\\), so \\(\\gcd(252,105)=\\gcd(105,42)\\).",
+    "\\(105=2\\cdot42+21\\), so \\(\\gcd(105,42)=\\gcd(42,21)\\).",
+    "\\(42=2\\cdot21+0\\), so \\(\\gcd(252,105)=21\\).",
+    "Check: \\(252=21\\cdot12\\) and \\(105=21\\cdot5\\), with \\(\\gcd(12,5)=1\\)."
+   ],
+   "steps_ar": [
+    "\\(252=2\\cdot105+42\\)، إذن \\(\\gcd(252,105)=\\gcd(105,42)\\).",
+    "\\(105=2\\cdot42+21\\)، إذن \\(\\gcd(105,42)=\\gcd(42,21)\\).",
+    "\\(42=2\\cdot21+0\\)، إذن \\(\\gcd(252,105)=21\\).",
+    "تحقق: \\(252=21\\cdot12\\) و\\(105=21\\cdot5\\)، مع \\(\\gcd(12,5)=1\\)."
+   ]
+  },
+  {
+   "type": "diagram",
+   "kind": "flow",
+   "title_en": "Euclid step by step",
+   "title_ar": "خوارزمية Euclid خطوة بخطوة",
+   "caption_en": "Each step replaces \\((a,b)\\) by \\((b,a\\bmod b)\\). Remainder \\(0\\) means the other number is the gcd.",
+   "caption_ar": "كل خطوة تستبدل بالزوج \\((a,b)\\) الزوجَ \\((b,a\\bmod b)\\). والباقي \\(0\\) يعني أن العدد الآخر هو الـgcd.",
+   "nodes": [
+    {
+     "id": "s1",
+     "label_en": "(252, 105)",
+     "label_ar": "(252, 105)"
+    },
+    {
+     "id": "s2",
+     "label_en": "(105, 42)",
+     "label_ar": "(105, 42)"
+    },
+    {
+     "id": "s3",
+     "label_en": "(42, 21)",
+     "label_ar": "(42, 21)"
+    },
+    {
+     "id": "s4",
+     "label_en": "(21, 0)",
+     "label_ar": "(21, 0)"
+    },
+    {
+     "id": "ans",
+     "label_en": "gcd = 21",
+     "label_ar": "gcd = 21"
+    }
+   ],
+   "edges": [
+    {
+     "from": "s1",
+     "to": "s2",
+     "label_en": "r = 42",
+     "label_ar": "r = 42",
+     "directed": true
+    },
+    {
+     "from": "s2",
+     "to": "s3",
+     "label_en": "r = 21",
+     "label_ar": "r = 21",
+     "directed": true
+    },
+    {
+     "from": "s3",
+     "to": "s4",
+     "label_en": "r = 0",
+     "label_ar": "r = 0",
+     "directed": true
+    },
+    {
+     "from": "s4",
+     "to": "ans",
+     "directed": true
+    }
+   ],
+   "layout": "row"
+  },
+  {
+   "type": "heading",
+   "text_en": "8.7) Extended Euclid, Bézout and modular inverse",
+   "text_ar": "8.7) Euclid الممتدة وBézout والـmodular inverse"
+  },
+  {
+   "type": "callout",
+   "kind": "note",
+   "text_ar": "المصدر: مش في ملفات الدكتور ولا في المحاضرة السادسة المكتوبة بخطه. اللي عندنا هو سؤال في امتحان 2023: \\(sa+tb=\\gcd(a,b)\\) مع \\(a=414\\) و\\(b=662\\).",
+   "text_en": "Source: not in the doctor's documents and not in his handwritten sixth lecture. What we hold is a 2023 exam question: \\(sa+tb=\\gcd(a,b)\\) with \\(a=414\\) and \\(b=662\\)."
+  },
+  {
+   "type": "steps",
+   "title_en": "Back-substitution: Bézout coefficients",
+   "title_ar": "التعويض العكسي: معاملات Bézout",
+   "steps_en": [
+    "**Bézout:** integers \\(x,y\\) always exist with \\(ax+by=\\gcd(a,b)\\). Extended Euclid finds them by working backwards through the division steps.",
+    "Above, \\(42=252-2\\cdot105\\) and \\(21=105-2\\cdot42\\).",
+    "Substitute: \\(21=105-2(252-2\\cdot105)=5\\cdot105-2\\cdot252\\).",
+    "So \\(252\\cdot(-2)+105\\cdot5=21\\): \\(x=-2,\\ y=5\\). Check: \\(-504+525=21\\)."
+   ],
+   "steps_ar": [
+    "**Bézout:** يوجد دائمًا عددان صحيحان \\(x,y\\) بحيث \\(ax+by=\\gcd(a,b)\\). وخوارزمية Euclid الممتدة تجدهما بالرجوع عكسيًا في خطوات القسمة.",
+    "أعلاه، \\(42=252-2\\cdot105\\) و\\(21=105-2\\cdot42\\).",
+    "عوّض: \\(21=105-2(252-2\\cdot105)=5\\cdot105-2\\cdot252\\).",
+    "إذن \\(252\\cdot(-2)+105\\cdot5=21\\): أي \\(x=-2,\\ y=5\\). تحقق: \\(-504+525=21\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_en": "Example: inverse of \\(7\\) modulo \\(26\\)",
+   "title_ar": "مثال: معكوس \\(7\\) modulo \\(26\\)",
+   "steps_en": [
+    "An inverse of \\(a\\) modulo \\(m\\) is \\(x\\) with \\(ax\\equiv1\\pmod{m}\\). It exists **iff** \\(\\gcd(a,m)=1\\) (then Bézout gives it), and is unique modulo \\(m\\). Here \\(\\gcd(7,26)=1\\).",
+    "Euclid: \\(26=3\\cdot7+5\\); \\(7=1\\cdot5+2\\); \\(5=2\\cdot2+1\\).",
+    "Back-substitute: \\(1=5-2\\cdot2=3\\cdot5-2\\cdot7=3\\cdot26-11\\cdot7\\).",
+    "So \\(7\\cdot(-11)\\equiv1\\pmod{26}\\) and \\(-11\\equiv15\\pmod{26}\\): the inverse is \\(15\\). Check: \\(7\\cdot15=105=4\\cdot26+1\\)."
+   ],
+   "steps_ar": [
+    "معكوس \\(a\\) modulo \\(m\\) هو \\(x\\) بحيث \\(ax\\equiv1\\pmod{m}\\). وهو يوجد **إذا وفقط إذا** كان \\(\\gcd(a,m)=1\\) (وعندئذ تعطيه Bézout)، وهو وحيد modulo \\(m\\). هنا \\(\\gcd(7,26)=1\\).",
+    "خوارزمية Euclid: \\(26=3\\cdot7+5\\)؛ و\\(7=1\\cdot5+2\\)؛ و\\(5=2\\cdot2+1\\).",
+    "التعويض العكسي: \\(1=5-2\\cdot2=3\\cdot5-2\\cdot7=3\\cdot26-11\\cdot7\\).",
+    "إذن \\(7\\cdot(-11)\\equiv1\\pmod{26}\\) و\\(-11\\equiv15\\pmod{26}\\): فالمعكوس هو \\(15\\). تحقق: \\(7\\cdot15=105=4\\cdot26+1\\)."
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "exam",
+   "text_en": "Trap: check \\(\\gcd(a,m)=1\\) first. \\(6\\) has **no** inverse modulo \\(26\\), since \\(\\gcd(6,26)=2\\): every multiple of \\(6\\) is even, never \\(\\equiv1\\pmod{26}\\).",
+   "text_ar": "فخ: تحقق أولًا من \\(\\gcd(a,m)=1\\). العدد \\(6\\) **ليس له** معكوس modulo \\(26\\)، لأن \\(\\gcd(6,26)=2\\): فكل مضاعفات \\(6\\) زوجية، ولا تطابق \\(1\\) modulo \\(26\\) أبدًا."
+  },
+  {
+   "type": "heading",
+   "text_en": "8.8) Prime factorisation",
+   "text_ar": "8.8) الـprime factorisation"
+  },
+  {
+   "type": "text",
+   "text_en": "A prime \\(p>1\\) has only divisors \\(1\\) and \\(p\\) (\\(1\\) is not prime; \\(2\\) is the only even prime); other integers \\(>1\\) are composite. **Fundamental theorem of arithmetic:** every \\(n>1\\) is uniquely \\(n=p_1^{e_1}\\cdots p_k^{e_k}\\) up to order. Find it by **trial division** by primes \\(2,3,5,7,11,\\ldots\\), dividing each out fully. Stop testing a remaining \\(m\\) once the test prime exceeds \\(\\sqrt{m}\\): a composite \\(m\\) would have a prime factor \\(\\le\\sqrt{m}\\), so \\(m\\) is prime.",
+   "text_ar": "العدد الـprime \\(p>1\\) قواسمه فقط \\(1\\) و\\(p\\) (\\(1\\) ليس prime، و\\(2\\) هو الـprime الزوجي الوحيد)؛ وبقية الأعداد الصحيحة \\(>1\\) مركّبة. **النظرية الأساسية في الحساب:** كل \\(n>1\\) يُكتب وحيدًا \\(n=p_1^{e_1}\\cdots p_k^{e_k}\\) باستثناء الترتيب. أوجده بـ**القسمة التجريبية** على الـprimes \\(2,3,5,7,11,\\ldots\\) مع إخراج كل واحد تمامًا. وتوقف عن اختبار باقٍ \\(m\\) متى تجاوز الـprime المختبر \\(\\sqrt{m}\\): فالمركّب \\(m\\) له عامل prime \\(\\le\\sqrt{m}\\)، إذن \\(m\\) prime."
+  },
+  {
+   "type": "table",
+   "title_en": "Quick divisibility tests",
+   "title_ar": "اختبارات سريعة للقابلية للقسمة",
+   "columns_en": [
+    "Divisible by",
+    "Test",
+    "Example: 756"
+   ],
+   "columns_ar": [
+    "يقبل القسمة على",
+    "الاختبار",
+    "مثال: 756"
+   ],
+   "rows_en": [
+    [
+     "2",
+     "last digit even",
+     "ends in \\(6\\): yes"
+    ],
+    [
+     "3",
+     "digit sum divisible by 3",
+     "\\(7+5+6=18\\): yes"
+    ],
+    [
+     "5",
+     "last digit 0 or 5",
+     "ends in \\(6\\): no"
+    ],
+    [
+     "9",
+     "digit sum divisible by 9",
+     "\\(18\\): yes"
+    ]
+   ],
+   "rows_ar": [
+    [
+     "2",
+     "الرقم الأخير زوجي",
+     "ينتهي بـ\\(6\\): نعم"
+    ],
+    [
+     "3",
+     "مجموع الأرقام يقبل القسمة على 3",
+     "\\(7+5+6=18\\): نعم"
+    ],
+    [
+     "5",
+     "الرقم الأخير 0 أو 5",
+     "ينتهي بـ\\(6\\): لا"
+    ],
+    [
+     "9",
+     "مجموع الأرقام يقبل القسمة على 9",
+     "\\(18\\): نعم"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title_en": "Factorise 756; test 391",
+   "title_ar": "تحليل 756 واختبار 391",
+   "steps_en": [
+    "\\(756=2\\cdot378=2^2\\cdot189\\), and \\(189\\) is odd: exponent of \\(2\\) is \\(2\\).",
+    "\\(189=3\\cdot63=3^3\\cdot7\\); since \\(\\sqrt{7}<3\\), \\(7\\) is prime. So \\(756=2^2\\cdot3^3\\cdot7\\). Check: \\(4\\cdot27\\cdot7=756\\).",
+    "Is \\(391\\) prime? \\(\\sqrt{391}\\approx19.8\\), so test primes up to \\(19\\). Not divisible by \\(2,3,5,7,11,13\\), but \\(391=17\\cdot23\\): composite."
+   ],
+   "steps_ar": [
+    "\\(756=2\\cdot378=2^2\\cdot189\\)، والعدد \\(189\\) فردي: فأس \\(2\\) هو \\(2\\).",
+    "\\(189=3\\cdot63=3^3\\cdot7\\)؛ وبما أن \\(\\sqrt{7}<3\\) فالعدد \\(7\\) prime. إذن \\(756=2^2\\cdot3^3\\cdot7\\). تحقق: \\(4\\cdot27\\cdot7=756\\).",
+    "هل \\(391\\) prime؟ \\(\\sqrt{391}\\approx19.8\\)، فاختبر الـprimes حتى \\(19\\). لا يقبل القسمة على \\(2,3,5,7,11,13\\)، لكن \\(391=17\\cdot23\\): مركّب."
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_en": "What factorisation gives you",
+   "title_ar": "ماذا يعطيك التحليل",
+   "items_en": [
+    "**Number of divisors:** \\((e_1+1)\\cdots(e_k+1)\\) — choose each exponent from \\(0\\) to \\(e_i\\). For \\(756\\): \\(3\\cdot4\\cdot2=24\\).",
+    "**gcd / lcm:** per prime take the **smaller** / **larger** exponent. \\(252=2^2\\cdot3^2\\cdot7,\\ 105=3\\cdot5\\cdot7\\): \\(\\gcd=3\\cdot7=21\\), \\(\\operatorname{lcm}=2^2\\cdot3^2\\cdot5\\cdot7=1260\\). Also \\(\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab\\).",
+    "**Why Euclid wins:** factorising large numbers is believed very hard, while Euclid finds a gcd fast without factorising — the gap RSA rests on."
+   ],
+   "items_ar": [
+    "**عدد القواسم:** \\((e_1+1)\\cdots(e_k+1)\\) — اختر كل أس من \\(0\\) إلى \\(e_i\\). وللعدد \\(756\\): \\(3\\cdot4\\cdot2=24\\).",
+    "**الـgcd / الـlcm:** لكل prime خذ الأس **الأصغر** / **الأكبر**. مع \\(252=2^2\\cdot3^2\\cdot7,\\ 105=3\\cdot5\\cdot7\\): يكون \\(\\gcd=3\\cdot7=21\\) و\\(\\operatorname{lcm}=2^2\\cdot3^2\\cdot5\\cdot7=1260\\). وأيضًا \\(\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab\\).",
+    "**لماذا تتفوق Euclid؟** يُعتقد أن تحليل الأعداد الكبيرة صعب جدًا، بينما تجد Euclid الـgcd بسرعة دون تحليل — وهذه الفجوة يقوم عليها RSA."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_en": "8.9) RSA: worked example, why it works, security",
+   "text_ar": "8.9) RSA: مثال محلول ولماذا ينجح والأمان"
+  },
+  {
+   "type": "steps",
+   "title_en": "Tiny example: p = 5, q = 11",
+   "title_ar": "مثال صغير: p = 5 وq = 11",
+   "steps_en": [
+    "Setup as in Lecture 6 gives \\(n=55\\) and \\(\\phi(n)=40\\). Take \\(e=3\\); \\(d\\) is its modular inverse modulo \\(\\phi(n)\\): \\(d=27\\), since \\(3\\cdot27=81=2\\cdot40+1\\).",
+    "Encrypt \\(m=7\\): \\(c\\equiv7^3=343=6\\cdot55+13\\), so \\(c=13\\).",
+    "Decrypt: \\(13^{27}\\bmod55=7\\), recovering \\(m\\). By hand square repeatedly: \\(13^2\\equiv4,\\ 13^4\\equiv16,\\ 13^8\\equiv36,\\ 13^{16}\\equiv31\\pmod{55}\\), and \\(27=16+8+2+1\\)."
+   ],
+   "steps_ar": [
+    "الإعداد كما في المحاضرة 6 يعطي \\(n=55\\) و\\(\\phi(n)=40\\). خذ \\(e=3\\)؛ و\\(d\\) هو معكوسه modulo \\(\\phi(n)\\): أي \\(d=27\\)، لأن \\(3\\cdot27=81=2\\cdot40+1\\).",
+    "شفّر \\(m=7\\): \\(c\\equiv7^3=343=6\\cdot55+13\\)، لذا \\(c=13\\).",
+    "فك التشفير: \\(13^{27}\\bmod55=7\\)، فيعود \\(m\\). يدويًا ربّع تكرارًا: \\(13^2\\equiv4,\\ 13^4\\equiv16,\\ 13^8\\equiv36,\\ 13^{16}\\equiv31\\pmod{55}\\)، و\\(27=16+8+2+1\\)."
+   ]
+  },
+  {
+   "type": "text",
+   "text_en": "**Why decryption works:** \\(ed\\equiv1\\pmod{\\phi(n)}\\), so \\(ed=1+k\\phi(n)\\). If \\(\\gcd(m,n)=1\\), Euler gives \\(m^{\\phi(n)}\\equiv1\\pmod{n}\\), hence \\(c^d\\equiv m^{ed}=m\\cdot\\left(m^{\\phi(n)}\\right)^k\\equiv m\\pmod{n}\\). (It holds for every \\(m\\), checking modulo \\(p\\) and \\(q\\) with Fermat.)",
+   "text_ar": "**لماذا ينجح فك التشفير؟** لأن \\(ed\\equiv1\\pmod{\\phi(n)}\\)، فيكون \\(ed=1+k\\phi(n)\\). وإذا كان \\(\\gcd(m,n)=1\\) أعطت Euler أن \\(m^{\\phi(n)}\\equiv1\\pmod{n}\\)، ومن ثم \\(c^d\\equiv m^{ed}=m\\cdot\\left(m^{\\phi(n)}\\right)^k\\equiv m\\pmod{n}\\). (وهي صحيحة لكل \\(m\\)، بالتحقق modulo \\(p\\) و\\(q\\) بنظرية Fermat.)"
+  },
+  {
+   "type": "bullets",
+   "title_en": "Security and traps",
+   "title_ar": "الأمان والفخاخ",
+   "items_en": [
+    "**Security:** attacker knows \\((e,n)\\) and \\(c\\); finding \\(d\\) needs \\(\\phi(n)\\), which needs factorising \\(n=pq\\) — infeasible for \\(p,q\\) of hundreds of digits. The toy \\(55\\) factorises instantly, so it is insecure.",
+    "**Message size:** one operation handles only \\(m<n\\); longer messages are split into blocks with random padding in real systems.",
+    "**Trap:** \\(d\\) is the inverse of \\(e\\) modulo \\(\\phi(n)\\), **not** modulo \\(n\\). Here inverse of \\(3\\) modulo \\(55\\) is \\(37\\) — using \\(d=37\\) would not decrypt."
+   ],
+   "items_ar": [
+    "**الأمان:** المهاجم يعرف \\((e,n)\\) و\\(c\\)؛ وإيجاد \\(d\\) يحتاج \\(\\phi(n)\\)، وهذا يحتاج تحليل \\(n=pq\\) — غير ممكن عمليًا عندما يكون \\(p,q\\) بمئات الأرقام. والمثال \\(55\\) يتحلل فورًا، فهو غير آمن.",
+    "**حجم الرسالة:** عملية واحدة تتعامل فقط مع \\(m<n\\)؛ والرسائل الأطول تُقسَّم إلى كتل مع حشو عشوائي في الأنظمة الحقيقية.",
+    "**فخ:** \\(d\\) هو معكوس \\(e\\) modulo \\(\\phi(n)\\)، **لا** modulo \\(n\\). فهنا معكوس \\(3\\) modulo \\(55\\) هو \\(37\\) — واستخدام \\(d=37\\) لن يفك التشفير."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "8.10 ملخص الفصل",
+   "text_en": "8.10 Chapter summary"
+  },
+  {
+   "type": "bullets",
+   "title_ar": "اللي لازم تخرج بيه من الفصل",
+   "title_en": "What to take away from the chapter",
+   "items_ar": [
+    "\\(\\gcd(a,b)\\) يُحسب بخوارزمية Euclid، وهي أسرع من الطرح المتكرر وتحتاج \\(O(\\log\\min(a,b))\\) قسمة.",
+    "دالة Euler totient \\(\\phi(n)\\) تُحسب من التعريف بعدّ الأعداد الأولية نسبيًا لـ\\(n\\)، أو من الصيغ: \\(\\phi(prime)=prime-1\\)، و\\(\\phi(p_{1}p_{2})=\\phi(p_{1})\\phi(p_{2})\\)، و\\(\\phi(p^{k})=p^{k}-p^{k-1}\\).",
+    "Euler وFermat يربطان الأسس بالـmod، والـRSA يبني على ذلك: \\(n=p\\times q\\)، و\\(\\phi(n)=(p-1)(q-1)\\)، و\\(d\\times e\\equiv 1\\pmod{\\phi(n)}\\).",
+    "التشفير \\(C=M^{e}\\bmod n\\) وفك التشفير \\(M=C^{d}\\bmod n\\).",
+    "هذه المادة مش في ملفات الدكتور السبعة، لكنها مطلوبة في الامتحانات الأربعة كلها وفي ملاحظات المحاضرة السادسة."
+   ],
+   "items_en": [
+    "\\(\\gcd(a,b)\\) is computed by Euclid's algorithm, which beats repeated subtraction and needs \\(O(\\log\\min(a,b))\\) divisions.",
+    "Euler's totient \\(\\phi(n)\\) comes from the definition by counting integers relatively prime to \\(n\\), or from the rules \\(\\phi(prime)=prime-1\\), \\(\\phi(p_{1}p_{2})=\\phi(p_{1})\\phi(p_{2})\\), \\(\\phi(p^{k})=p^{k}-p^{k-1}\\).",
+    "Euler and Fermat link exponents to mod, and RSA builds on them: \\(n=p\\times q\\), \\(\\phi(n)=(p-1)(q-1)\\), \\(d\\times e\\equiv 1\\pmod{\\phi(n)}\\).",
+    "Encryption is \\(C=M^{e}\\bmod n\\) and decryption is \\(M=C^{d}\\bmod n\\).",
+    "This material is not in the doctor's seven documents, but all four exams ask it and his sixth lecture notes cover it."
+   ]
+  }
+ ]
+}

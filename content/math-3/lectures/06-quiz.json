@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "subject": "math-3",
+  "lecture": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "math-3/6/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(F_{x}\\left[\\cos 2\\pi k_{0}x\\right](k)\\)?",
+      "question_ar": "ما قيمة \\(F_{x}\\left[\\cos 2\\pi k_{0}x\\right](k)\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\frac{1}{2}\\left[\\delta(k-k_{0})+\\delta(k+k_{0})\\right]\\)",
+        "\\(\\frac{1}{2i}\\left[\\delta(k-k_{0})-\\delta(k+k_{0})\\right]\\)",
+        "\\(\\delta(k-k_{0})\\)",
+        "\\(\\frac{1}{2}\\left[\\delta(k-k_{0})-\\delta(k+k_{0})\\right]\\)"
+      ],
+      "choices_ar": [
+        "\\(\\frac{1}{2}\\left[\\delta(k-k_{0})+\\delta(k+k_{0})\\right]\\)",
+        "\\(\\frac{1}{2i}\\left[\\delta(k-k_{0})-\\delta(k+k_{0})\\right]\\)",
+        "\\(\\delta(k-k_{0})\\)",
+        "\\(\\frac{1}{2}\\left[\\delta(k-k_{0})-\\delta(k+k_{0})\\right]\\)"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Writing \\(\\cos 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}+e^{-2\\pi ik_{0}x}}{2}\\) gives two delta spikes of weight \\(\\frac{1}{2}\\) at \\(k=\\pm k_{0}\\).",
+      "explanation_ar": "كتابة \\(\\cos 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}+e^{-2\\pi ik_{0}x}}{2}\\) تعطي قمتي delta بوزن \\(\\frac{1}{2}\\) عند \\(k=\\pm k_{0}\\)."
+    },
+    {
+      "id": "q2",
+      "key": "math-3/6/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which exponential form is used for \\(\\sin 2\\pi k_{0}x\\) before transforming?",
+      "question_ar": "ما الصورة الأسية المستخدمة لـ\\(\\sin 2\\pi k_{0}x\\) قبل إجراء التحويل؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\sin 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}+e^{-2\\pi ik_{0}x}}{2}\\)",
+        "\\(\\sin 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}-e^{-2\\pi ik_{0}x}}{2i}\\)",
+        "\\(\\sin 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}-e^{-2\\pi ik_{0}x}}{2}\\)",
+        "\\(\\sin 2\\pi k_{0}x=e^{2\\pi ik_{0}x}-e^{-2\\pi ik_{0}x}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\sin 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}+e^{-2\\pi ik_{0}x}}{2}\\)",
+        "\\(\\sin 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}-e^{-2\\pi ik_{0}x}}{2i}\\)",
+        "\\(\\sin 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}-e^{-2\\pi ik_{0}x}}{2}\\)",
+        "\\(\\sin 2\\pi k_{0}x=e^{2\\pi ik_{0}x}-e^{-2\\pi ik_{0}x}\\)"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "The Sine is a difference divided by \\(2i\\), while the Cosine is a sum divided by \\(2\\): \\(\\cos 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}+e^{-2\\pi ik_{0}x}}{2}\\).",
+      "explanation_ar": "الـSine فرق مقسوم على \\(2i\\)، بينما الـCosine مجموع مقسوم على \\(2\\): \\(\\cos 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}+e^{-2\\pi ik_{0}x}}{2}\\)."
+    },
+    {
+      "id": "q3",
+      "key": "math-3/6/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(F_{x}\\left[\\sin 2\\pi k_{0}x\\right](k)\\)?",
+      "question_ar": "ما قيمة \\(F_{x}\\left[\\sin 2\\pi k_{0}x\\right](k)\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\frac{1}{2}\\left[\\delta(k-k_{0})+\\delta(k+k_{0})\\right]\\)",
+        "\\(\\frac{1}{2}\\left[\\delta(k-k_{0})-\\delta(k+k_{0})\\right]\\)",
+        "\\(\\frac{1}{2i}\\left[\\delta(k+k_{0})-\\delta(k-k_{0})\\right]\\)",
+        "\\(\\frac{1}{2i}\\left[\\delta(k-k_{0})-\\delta(k+k_{0})\\right]\\)"
+      ],
+      "choices_ar": [
+        "\\(\\frac{1}{2}\\left[\\delta(k-k_{0})+\\delta(k+k_{0})\\right]\\)",
+        "\\(\\frac{1}{2}\\left[\\delta(k-k_{0})-\\delta(k+k_{0})\\right]\\)",
+        "\\(\\frac{1}{2i}\\left[\\delta(k+k_{0})-\\delta(k-k_{0})\\right]\\)",
+        "\\(\\frac{1}{2i}\\left[\\delta(k-k_{0})-\\delta(k+k_{0})\\right]\\)"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Writing \\(\\sin 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}-e^{-2\\pi ik_{0}x}}{2i}\\) gives \\(\\frac{1}{2i}\\left[\\delta(k-k_{0})-\\delta(k+k_{0})\\right]\\).",
+      "explanation_ar": "كتابة \\(\\sin 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}-e^{-2\\pi ik_{0}x}}{2i}\\) تعطي \\(\\frac{1}{2i}\\left[\\delta(k-k_{0})-\\delta(k+k_{0})\\right]\\)."
+    },
+    {
+      "id": "q4",
+      "key": "math-3/6/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the forward complex Fourier transform \\(F_{x}\\left[f(x)\\right](k)\\) in the convention of this lecture?",
+      "question_ar": "ما تحويل Fourier المركّب المباشر \\(F_{x}\\left[f(x)\\right](k)\\) في اصطلاح هذه المحاضرة؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\int_{-\\infty}^{\\infty}f(x)e^{2\\pi ikx}\\,dx\\)",
+        "\\(\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\)",
+        "\\(\\frac{1}{2\\pi}\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\)",
+        "\\(\\int_{-\\infty}^{\\infty}f(k)e^{-2\\pi ikx}\\,dk\\)"
+      ],
+      "choices_ar": [
+        "\\(\\int_{-\\infty}^{\\infty}f(x)e^{2\\pi ikx}\\,dx\\)",
+        "\\(\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\)",
+        "\\(\\frac{1}{2\\pi}\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\)",
+        "\\(\\int_{-\\infty}^{\\infty}f(k)e^{-2\\pi ikx}\\,dk\\)"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "The forward transform, from \\(x\\) to \\(k\\), carries the minus sign: \\(F_{x}\\left[f(x)\\right](k)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\), with no extra normalising factor.",
+      "explanation_ar": "التحويل المباشر، من \\(x\\) إلى \\(k\\)، يحمل إشارة السالب: \\(F_{x}\\left[f(x)\\right](k)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\)، دون عامل تطبيع إضافي."
+    },
+    {
+      "id": "q5",
+      "key": "math-3/6/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "How is \\(f(x)\\) recovered from its transform \\(f(k)\\)?",
+      "question_ar": "كيف تُستعاد \\(f(x)\\) من تحويلها \\(f(k)\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(f(x)=\\int_{-\\infty}^{\\infty}f(k)e^{-2\\pi ikx}\\,dk\\)",
+        "\\(f(x)=\\int_{-\\infty}^{\\infty}f(k)e^{2\\pi ikx}\\,dx\\)",
+        "\\(f(x)=\\int_{-\\infty}^{\\infty}f(k)e^{2\\pi ikx}\\,dk\\)",
+        "\\(f(x)=\\int_{-\\infty}^{\\infty}f(x)e^{2\\pi ikx}\\,dk\\)"
+      ],
+      "choices_ar": [
+        "\\(f(x)=\\int_{-\\infty}^{\\infty}f(k)e^{-2\\pi ikx}\\,dk\\)",
+        "\\(f(x)=\\int_{-\\infty}^{\\infty}f(k)e^{2\\pi ikx}\\,dx\\)",
+        "\\(f(x)=\\int_{-\\infty}^{\\infty}f(k)e^{2\\pi ikx}\\,dk\\)",
+        "\\(f(x)=\\int_{-\\infty}^{\\infty}f(x)e^{2\\pi ikx}\\,dk\\)"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The inverse transform carries the plus sign and is integrated with respect to \\(k\\): \\(f(x)=\\int_{-\\infty}^{\\infty}f(k)e^{2\\pi ikx}\\,dk=F_{x}^{-1}\\left[f(k)\\right](x)\\).",
+      "explanation_ar": "التحويل العكسي يحمل إشارة الموجب ويُكامَل بالنسبة إلى \\(k\\): \\(f(x)=\\int_{-\\infty}^{\\infty}f(k)e^{2\\pi ikx}\\,dk=F_{x}^{-1}\\left[f(k)\\right](x)\\)."
+    },
+    {
+      "id": "q6",
+      "key": "math-3/6/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What are the Even and Odd parts in the decomposition \\(f(x)=E(x)+O(x)\\)?",
+      "question_ar": "ما الجزءان Even وOdd في التقسيم \\(f(x)=E(x)+O(x)\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(E(x)=\\frac{1}{2}\\left[f(x)-f(-x)\\right]\\) and \\(O(x)=\\frac{1}{2}\\left[f(x)+f(-x)\\right]\\)",
+        "\\(E(x)=f(x)+f(-x)\\) and \\(O(x)=f(x)-f(-x)\\)",
+        "\\(E(x)=\\frac{1}{2}\\left[f(x)+f(-x)\\right]\\) and \\(O(x)=\\frac{1}{2}\\left[f(x)-f(-x)\\right]\\)",
+        "\\(E(x)=\\frac{1}{2}f(x)\\) and \\(O(x)=\\frac{1}{2}f(-x)\\)"
+      ],
+      "choices_ar": [
+        "\\(E(x)=\\frac{1}{2}\\left[f(x)-f(-x)\\right]\\) و\\(O(x)=\\frac{1}{2}\\left[f(x)+f(-x)\\right]\\)",
+        "\\(E(x)=f(x)+f(-x)\\) و\\(O(x)=f(x)-f(-x)\\)",
+        "\\(E(x)=\\frac{1}{2}\\left[f(x)+f(-x)\\right]\\) و\\(O(x)=\\frac{1}{2}\\left[f(x)-f(-x)\\right]\\)",
+        "\\(E(x)=\\frac{1}{2}f(x)\\) و\\(O(x)=\\frac{1}{2}f(-x)\\)"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Adding \\(f(-x)\\) gives the Even part \\(E(x)=\\frac{1}{2}\\left[f(x)+f(-x)\\right]\\); subtracting it gives the Odd part \\(O(x)=\\frac{1}{2}\\left[f(x)-f(-x)\\right]\\).",
+      "explanation_ar": "جمع \\(f(-x)\\) يعطي الجزء Even وهو \\(E(x)=\\frac{1}{2}\\left[f(x)+f(-x)\\right]\\)؛ وطرحها يعطي الجزء Odd وهو \\(O(x)=\\frac{1}{2}\\left[f(x)-f(-x)\\right]\\)."
+    },
+    {
+      "id": "q7",
+      "key": "math-3/6/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "With \\(f(x)=E(x)+O(x)\\), how does the transform \\(F_{x}\\left[f(x)\\right](k)\\) split?",
+      "question_ar": "مع \\(f(x)=E(x)+O(x)\\)، كيف يُقسَّم التحويل \\(F_{x}\\left[f(x)\\right](k)\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\int_{-\\infty}^{\\infty}E(x)\\cos 2\\pi kx\\,dx-i\\int_{-\\infty}^{\\infty}O(x)\\sin 2\\pi kx\\,dx\\)",
+        "\\(\\int_{-\\infty}^{\\infty}E(x)\\sin 2\\pi kx\\,dx-i\\int_{-\\infty}^{\\infty}O(x)\\cos 2\\pi kx\\,dx\\)",
+        "\\(\\int_{-\\infty}^{\\infty}O(x)\\cos 2\\pi kx\\,dx-i\\int_{-\\infty}^{\\infty}E(x)\\sin 2\\pi kx\\,dx\\)",
+        "\\(\\int_{-\\infty}^{\\infty}E(x)\\cos 2\\pi kx\\,dx+i\\int_{-\\infty}^{\\infty}O(x)\\sin 2\\pi kx\\,dx\\)"
+      ],
+      "choices_ar": [
+        "\\(\\int_{-\\infty}^{\\infty}E(x)\\cos 2\\pi kx\\,dx-i\\int_{-\\infty}^{\\infty}O(x)\\sin 2\\pi kx\\,dx\\)",
+        "\\(\\int_{-\\infty}^{\\infty}E(x)\\sin 2\\pi kx\\,dx-i\\int_{-\\infty}^{\\infty}O(x)\\cos 2\\pi kx\\,dx\\)",
+        "\\(\\int_{-\\infty}^{\\infty}O(x)\\cos 2\\pi kx\\,dx-i\\int_{-\\infty}^{\\infty}E(x)\\sin 2\\pi kx\\,dx\\)",
+        "\\(\\int_{-\\infty}^{\\infty}E(x)\\cos 2\\pi kx\\,dx+i\\int_{-\\infty}^{\\infty}O(x)\\sin 2\\pi kx\\,dx\\)"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Using \\(e^{-2\\pi ikx}=\\cos 2\\pi kx-i\\sin 2\\pi kx\\), the cross terms vanish as odd integrands, leaving the Even part with Cosine and the Odd part with \\(-i\\) times Sine.",
+      "explanation_ar": "باستخدام \\(e^{-2\\pi ikx}=\\cos 2\\pi kx-i\\sin 2\\pi kx\\) ينعدم الحدان المتقاطعان لأنهما تكاملا دالتين Odd، فيبقى الجزء Even مع Cosine والجزء Odd مع \\(-i\\) مضروبًا في Sine."
+    },
+    {
+      "id": "q8",
+      "key": "math-3/6/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(F_{x}\\left[f'(x)\\right](k)\\) in terms of \\(F_{x}\\left[f(x)\\right](k)\\), assuming \\(f\\) vanishes at \\(\\pm\\infty\\)?",
+      "question_ar": "ما قيمة \\(F_{x}\\left[f'(x)\\right](k)\\) بدلالة \\(F_{x}\\left[f(x)\\right](k)\\)، بافتراض انعدام \\(f\\) عند \\(\\pm\\infty\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\((-2\\pi ik)F_{x}\\left[f(x)\\right](k)\\)",
+        "\\(\\frac{1}{2\\pi ik}F_{x}\\left[f(x)\\right](k)\\)",
+        "\\((2\\pi k)F_{x}\\left[f(x)\\right](k)\\)",
+        "\\((2\\pi ik)F_{x}\\left[f(x)\\right](k)\\)"
+      ],
+      "choices_ar": [
+        "\\((-2\\pi ik)F_{x}\\left[f(x)\\right](k)\\)",
+        "\\(\\frac{1}{2\\pi ik}F_{x}\\left[f(x)\\right](k)\\)",
+        "\\((2\\pi k)F_{x}\\left[f(x)\\right](k)\\)",
+        "\\((2\\pi ik)F_{x}\\left[f(x)\\right](k)\\)"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Integration by parts gives a boundary term that vanishes, plus \\(2\\pi ik\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx=(2\\pi ik)F_{x}\\left[f(x)\\right](k)\\).",
+      "explanation_ar": "التكامل بالتجزئة يعطي حد حدود ينعدم، مضافًا إليه \\(2\\pi ik\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx=(2\\pi ik)F_{x}\\left[f(x)\\right](k)\\)."
+    },
+    {
+      "id": "q9",
+      "key": "math-3/6/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(F_{x}\\left[f^{(n)}(x)\\right](k)\\) in general?",
+      "question_ar": "ما قيمة \\(F_{x}\\left[f^{(n)}(x)\\right](k)\\) بوجه عام؟",
+      "image": null,
+      "choices_en": [
+        "\\((-2\\pi ik)^{n}F_{x}\\left[f(x)\\right](k)\\)",
+        "\\((2\\pi ik)^{n}F_{x}\\left[f(x)\\right](k)\\)",
+        "\\((2\\pi ik)F_{x}\\left[f(x)\\right](k)\\) for every \\(n\\)",
+        "\\(n(2\\pi ik)F_{x}\\left[f(x)\\right](k)\\)"
+      ],
+      "choices_ar": [
+        "\\((-2\\pi ik)^{n}F_{x}\\left[f(x)\\right](k)\\)",
+        "\\((2\\pi ik)^{n}F_{x}\\left[f(x)\\right](k)\\)",
+        "\\((2\\pi ik)F_{x}\\left[f(x)\\right](k)\\) لكل \\(n\\)",
+        "\\(n(2\\pi ik)F_{x}\\left[f(x)\\right](k)\\)"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Each derivative contributes one factor of \\(2\\pi ik\\), so \\(n\\) derivatives give \\((2\\pi ik)^{n}F_{x}\\left[f(x)\\right](k)\\); for example \\(F_{x}\\left[f''(x)\\right](k)=(2\\pi ik)^{2}F_{x}\\left[f(x)\\right](k)\\).",
+      "explanation_ar": "كل مشتقة تساهم بعامل واحد \\(2\\pi ik\\)، لذا تعطي \\(n\\) مشتقة العلاقة \\((2\\pi ik)^{n}F_{x}\\left[f(x)\\right](k)\\); فمثلًا \\(F_{x}\\left[f''(x)\\right](k)=(2\\pi ik)^{2}F_{x}\\left[f(x)\\right](k)\\)."
+    },
+    {
+      "id": "q10",
+      "key": "math-3/6/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "With the moment \\(U_{n}=\\int_{-\\infty}^{\\infty}x^{n}f(x)\\,dx\\), what is \\(U_{n}\\) in terms of the transform \\(f(k)\\)?",
+      "question_ar": "مع العزم \\(U_{n}=\\int_{-\\infty}^{\\infty}x^{n}f(x)\\,dx\\)، ما قيمة \\(U_{n}\\) بدلالة التحويل \\(f(k)\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(U_{n}=\\frac{f^{(n)}(0)}{(2\\pi i)^{n}}\\)",
+        "\\(U_{n}=(-2\\pi i)^{n}f^{(n)}(0)\\)",
+        "\\(U_{n}=\\frac{f^{(n)}(0)}{(-2\\pi i)^{n}}\\)",
+        "\\(U_{n}=\\frac{f(0)}{(-2\\pi i)^{n}}\\)"
+      ],
+      "choices_ar": [
+        "\\(U_{n}=\\frac{f^{(n)}(0)}{(2\\pi i)^{n}}\\)",
+        "\\(U_{n}=(-2\\pi i)^{n}f^{(n)}(0)\\)",
+        "\\(U_{n}=\\frac{f^{(n)}(0)}{(-2\\pi i)^{n}}\\)",
+        "\\(U_{n}=\\frac{f(0)}{(-2\\pi i)^{n}}\\)"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Differentiating the transform with respect to \\(k\\) brings down \\(-2\\pi ix\\) each time, so \\(f^{(n)}(0)=(-2\\pi i)^{n}U_{n}\\) and \\(U_{n}=\\frac{f^{(n)}(0)}{(-2\\pi i)^{n}}\\).",
+      "explanation_ar": "تفاضل التحويل بالنسبة إلى \\(k\\) يُنزل العامل \\(-2\\pi ix\\) في كل مرة، لذا \\(f^{(n)}(0)=(-2\\pi i)^{n}U_{n}\\) و\\(U_{n}=\\frac{f^{(n)}(0)}{(-2\\pi i)^{n}}\\)."
+    }
+  ]
+}

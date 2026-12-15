@@ -1,0 +1,1260 @@
+{
+  "schema_version": 2,
+  "subject": "technical-writing",
+  "exam": "final-01",
+  "title_en": "Technical Writing — Comprehensive Exam",
+  "title_ar": "الكتابة التقنية — الامتحان الشامل",
+  "total_marks": 50,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "technical-writing/final-01/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which example matches communicating through technology in the society definition of technical writing?",
+      "question_ar": "أى مثال يطابق التواصل من خلال التكنولوجيا فى تعريف الجمعية لـ technical writing؟",
+      "image": null,
+      "choices_en": [
+        "A printed personal letter",
+        "Web pages, help files, or social media sites",
+        "A handwritten diary",
+        "A face-to-face conversation with no document"
+      ],
+      "choices_ar": [
+        "خطاب شخصى مطبوع",
+        "صفحات الويب أو ملفات المساعدة أو مواقع التواصل الاجتماعى",
+        "مذكرات مكتوبة بخط اليد",
+        "محادثة وجهًا لوجه دون وثيقة"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Communicating through technology, such as web pages, help files, or social media sites, is the second characteristic in the society definition.",
+      "explanation_ar": "التواصل من خلال التكنولوجيا، مثل صفحات الويب أو ملفات المساعدة أو مواقع التواصل الاجتماعى، هو الخاصية الثانية فى تعريف الجمعية."
+    },
+    {
+      "id": "q2",
+      "key": "technical-writing/final-01/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "The technical writing development lifecycle often parallels what?",
+      "question_ar": "دورة حياة تطوير الكتابة التقنية غالبًا ما توازي ماذا؟",
+      "image": null,
+      "choices_en": [
+        "The reader's reading habits",
+        "The printing schedule only",
+        "The audience's education level",
+        "The product development lifecycle of an organization"
+      ],
+      "choices_ar": [
+        "عادات القراءة لدى القارئ",
+        "جدول الطباعة فقط",
+        "مستوى تعليم الجمهور",
+        "دورة حياة تطوير المنتج في المنظمة"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Technical writing follows a development lifecycle that often parallels the organization's product development lifecycle.",
+      "explanation_ar": "تتبع الكتابة التقنية دورة حياة تطوير غالبًا ما توازي دورة حياة تطوير المنتج في المنظمة."
+    },
+    {
+      "id": "q3",
+      "key": "technical-writing/final-01/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A writer groups related steps under clear headings and uses lists and charts so readers can see layers and hierarchies. Which design strategy is being applied?",
+      "question_ar": "يجمع كاتب الخطوات المرتبطة تحت عناوين واضحة ويستخدم القوائم والرسوم ليرى القراء الطبقات والتسلسلات الهرمية. ما استراتيجية التصميم المطبقة؟",
+      "image": null,
+      "choices_en": [
+        "Arrangement",
+        "Tone",
+        "Ethos",
+        "Conciseness"
+      ],
+      "choices_ar": [
+        "Arrangement",
+        "Tone",
+        "Ethos",
+        "Conciseness"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Arrangement organizes visual elements into groups, layers, and hierarchies. Headings, lists, charts, and images can increase usability in this way.",
+      "explanation_ar": "ينظم Arrangement العناصر البصرية في مجموعات وطبقات وتسلسلات هرمية. ويمكن للعناوين والقوائم والرسوم والصور زيادة قابلية الاستخدام بهذه الطريقة."
+    },
+    {
+      "id": "q4",
+      "key": "technical-writing/final-01/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which information is typically found in an abstract?",
+      "question_ar": "إيه المعلومات اللي بتوجد عادةً في الـ abstract؟",
+      "image": null,
+      "choices_en": [
+        "Only the list of figures and tables",
+        "Only the author's acknowledgements",
+        "Context, the central problem, methods, main findings, and significance or implications",
+        "The full text of every source reviewed"
+      ],
+      "choices_ar": [
+        "قائمة الـ figures والـ tables بس",
+        "شكر المؤلف بس",
+        "السياق، والمشكلة المركزية، والطرق، والنتائج الرئيسية، والأهمية أو الآثار",
+        "النص الكامل لكل مصدر تمت مراجعته"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Most abstracts cover background, the problem, what is known, the rationale and methods, findings, and significance.",
+      "explanation_ar": "معظم الـ abstracts بتغطي الخلفية، والمشكلة، والمعروف سابقًا، والمبرر والطرق، والنتائج، والأهمية."
+    },
+    {
+      "id": "q5",
+      "key": "technical-writing/final-01/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the purpose of a research proposal, when one is required?",
+      "question_ar": "ما الغرض من مقترح البحث، عندما يكون مطلوبًا؟",
+      "image": null,
+      "choices_en": [
+        "To report the results and discussion before data collection begins",
+        "To check that the proposed dissertation is valid, rigorous, and achievable in its aims, objectives, and research design",
+        "To replace the literature review and methodology sections entirely",
+        "To list acknowledgements and appendices for approval"
+      ],
+      "choices_ar": [
+        "الإبلاغ عن النتائج والمناقشة قبل بدء جمع البيانات",
+        "التحقق من أن dissertation المقترحة صالحة ودقيقة وقابلة للتحقيق في أهدافها العامة والمحددة وتصميم بحثها",
+        "استبدال قسمي مراجعة الأدبيات والمنهجية بالكامل",
+        "سرد الشكر والملاحق للموافقة عليها"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "A proposal briefly describes what you want to do, how you intend to do it, and what you hope to achieve, without actually carrying out the research.",
+      "explanation_ar": "يصف المقترح باختصار ما تريد فعله، وكيف تنوي فعله، وما تأمل تحقيقه، دون تنفيذ البحث فعليًا."
+    },
+    {
+      "id": "q6",
+      "key": "technical-writing/final-01/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "How do technical writers handle the information they convey?",
+      "question_ar": "كيف يتعامل الكتّاب التقنيون مع المعلومات التى ينقلونها؟",
+      "image": null,
+      "choices_en": [
+        "They present complex information only as program code, without analyzing it for readers",
+        "They leave complex information unchanged and hard to read, relying only on the reader",
+        "They convey information only through text, avoid computers, and do not need communication skills",
+        "They analyze often complex information and present it in a format that is easy to read and understand, using strong writing and communication skills and proficiency with computers"
+      ],
+      "choices_ar": [
+        "يقدمون المعلومات المعقدة ككود برمجى فقط، دون تحليلها للقراء",
+        "يتركون المعلومات المعقدة دون تغيير وصعبة القراءة، معتمدين على القارئ فقط",
+        "ينقلون المعلومات من خلال النص فقط، ويتجنبون الكمبيوتر، ولا يحتاجون مهارات تواصل",
+        "يحللون المعلومات التى غالبًا ما تكون معقدة ويقدمونها فى شكل سهل القراءة والفهم، باستخدام مهارات قوية فى الكتابة والتواصل وإتقان الكمبيوتر"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Technical writers analyze often complex information and present it in an easy-to-read format; they need strong writing and communication skills and must be proficient with computers.",
+      "explanation_ar": "الكتّاب التقنيون يحللون المعلومات التى غالبًا ما تكون معقدة ويقدمونها فى شكل سهل القراءة؛ ويحتاجون مهارات قوية فى الكتابة والتواصل ويجب أن يتقنوا الكمبيوتر."
+    },
+    {
+      "id": "q7",
+      "key": "technical-writing/final-01/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Besides writing skills, which set of tools illustrates the computer skills a technical writer should have?",
+      "question_ar": "إلى جانب مهارات الكتابة، أي مجموعة أدوات توضح مهارات الحاسوب التي يجب أن يمتلكها الكاتب التقني؟",
+      "image": null,
+      "choices_en": [
+        "Only a text editor for plain notes",
+        "Microsoft Office, RoboHelp, Madcap Flare, and HTML/XML editors",
+        "Only presentation software",
+        "Only email and web browsing"
+      ],
+      "choices_ar": [
+        "محرر نصوص فقط للملاحظات العادية",
+        "Microsoft Office وRoboHelp وMadcap Flare ومحررات HTML/XML",
+        "برامج العروض التقديمية فقط",
+        "البريد الإلكتروني وتصفح الويب فقط"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Technical writers should be able to use applications such as Microsoft Office, RoboHelp, Madcap Flare, and HTML/XML editors.",
+      "explanation_ar": "يجب أن يستطيع الكُتّاب التقنيون استخدام تطبيقات مثل Microsoft Office وRoboHelp وMadcap Flare ومحررات HTML/XML."
+    },
+    {
+      "id": "q8",
+      "key": "technical-writing/final-01/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A safety warning is placed prominently, in bold, in a strong colour, and in a larger type size. What is the purpose of this design choice?",
+      "question_ar": "يوضع تحذير سلامة في موضع بارز، بخط عريض، ولون قوي، وحجم خط أكبر. ما الغرض من اختيار التصميم هذا؟",
+      "image": null,
+      "choices_en": [
+        "To reduce the document's credibility",
+        "To add visual noise",
+        "To give Emphasis to an important section so readers notice it",
+        "To make the document more brief"
+      ],
+      "choices_ar": [
+        "تقليل مصداقية المستند",
+        "إضافة ضوضاء بصرية",
+        "إعطاء Emphasis لقسم مهم ليلاحظه القراء",
+        "جعل المستند أكثر إيجازًا"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Emphasis displays important sections such as warnings through prominence or intensity. Placement, bolding, colour, and type size achieve this.",
+      "explanation_ar": "يُظهر Emphasis الأقسام المهمة مثل التحذيرات من خلال البروز أو الشدة. ويحقق الموضع والخط العريض واللون وحجم الخط ذلك."
+    },
+    {
+      "id": "q9",
+      "key": "technical-writing/final-01/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What does the objectives section of a research paper deal with?",
+      "question_ar": "قسم الـ objectives في الـ research paper بيتناول إيه؟",
+      "image": null,
+      "choices_en": [
+        "Why the research is being written and what it aims to achieve",
+        "The exact font size for chapter headings",
+        "The journal's impact factor",
+        "How peer reviewers are selected"
+      ],
+      "choices_ar": [
+        "ليه البحث بيتكتب وإيه اللي بيهدف يحققه",
+        "حجم الخط الدقيق لعناوين الفصول",
+        "الـ impact factor بتاع الـ journal",
+        "إزاي بيتم اختيار الـ peer reviewers"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The objectives section explains the purpose of the research and the goals it seeks to achieve.",
+      "explanation_ar": "قسم الـ objectives بيشرح غرض البحث والأهداف اللي بيسعى يحققها."
+    },
+    {
+      "id": "q10",
+      "key": "technical-writing/final-01/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What should the introduction of a dissertation do?",
+      "question_ar": "ماذا يجب أن تفعل مقدمة dissertation؟",
+      "image": null,
+      "choices_en": [
+        "Introduce the subject, aims and objectives, significance, how it will be proved and with what methods, and outline each section's content",
+        "Present the raw data tables and direct quotations from participants",
+        "Summarise only the conclusions, since the rest is obvious",
+        "List the references in alphabetical order with no discussion"
+      ],
+      "choices_ar": [
+        "تقديم الموضوع والأهداف العامة والمحددة والأهمية وكيف سيُثبت وبأي مناهج، وتحديد محتوى كل قسم",
+        "عرض جداول البيانات الخام واقتباسات مباشرة من المشاركين",
+        "تلخيص الاستنتاجات فقط، لأن الباقي واضح",
+        "سرد المراجع بترتيب أبجدي دون مناقشة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The introduction sets out the subject, aims, significance, approach and methods, and outlines the content of each section.",
+      "explanation_ar": "تحدد المقدمة الموضوع والأهداف والأهمية والمنهج والمناهج، وتوضح محتوى كل قسم."
+    },
+    {
+      "id": "q11",
+      "key": "technical-writing/final-01/q11",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What are technical reports written to provide?",
+      "question_ar": "لماذا تُكتب التقارير التقنية (technical reports)؟",
+      "image": null,
+      "choices_en": [
+        "Information, instructions, and analysis on tasks, offering a way to view, format, and summarize the information",
+        "Only a person's backgrounds and skills",
+        "Only the cost of a project",
+        "A public announcement of a new product's value"
+      ],
+      "choices_ar": [
+        "معلومات وتعليمات وتحليل حول المهام، مع تقديم طريقة لعرض المعلومات وتنسيقها وتلخيصها",
+        "خلفيات الشخص ومهاراته فقط",
+        "تكلفة المشروع فقط",
+        "إعلان عام عن قيمة منتج جديد"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Technical reports provide information, instructions, and analysis on tasks and offer a way to view, format, and summarize information, including sorting, grouping, and summarizing data.",
+      "explanation_ar": "التقارير التقنية تقدم معلومات وتعليمات وتحليلًا حول المهام وتقدم طريقة لعرض المعلومات وتنسيقها وتلخيصها، بما فى ذلك فرز البيانات وتجميعها وتلخيصها."
+    },
+    {
+      "id": "q12",
+      "key": "technical-writing/final-01/q12",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What does outlining the manuscript do for a writing project?",
+      "question_ar": "ماذا يفعل وضع مخطط للمخطوط لمشروع الكتابة؟",
+      "image": null,
+      "choices_en": [
+        "It adds duplicated material",
+        "It removes the need for an audience",
+        "It sets the tone for the entire writing project",
+        "It replaces correct grammar"
+      ],
+      "choices_ar": [
+        "يضيف مواد مكررة",
+        "يلغي الحاجة إلى جمهور",
+        "يحدد نبرة مشروع الكتابة بأكمله",
+        "يغني عن القواعد الصحيحة"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Outlining the manuscript sets the tone for the entire writing project through its structure and style of presentation.",
+      "explanation_ar": "وضع مخطط للمخطوط يحدد نبرة مشروع الكتابة بأكمله من خلال بنيته وأسلوب عرضه."
+    },
+    {
+      "id": "q13",
+      "key": "technical-writing/final-01/q13",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which revision best improves Clarity in a document?",
+      "question_ar": "أي تعديل يحسّن Clarity في المستند بشكل أفضل؟",
+      "image": null,
+      "choices_en": [
+        "Lowering the contrast so text blends into the background",
+        "Simplifying an overly complex chart and using a legible font with good contrast",
+        "Adding more decorative boxes and lines around every paragraph",
+        "Making all headings the same size as body text"
+      ],
+      "choices_ar": [
+        "خفض التباين ليندمج النص مع الخلفية",
+        "تبسيط رسم مفرط التعقيد واستخدام خط مقروء بتباين جيد",
+        "إضافة المزيد من المربعات والخطوط الزخرفية حول كل فقرة",
+        "جعل كل العناوين بحجم نص المتن نفسه"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Clarity requires reducing visual noise such as low contrast, overly complex charts, and illegible fonts. This helps readers decode the message quickly and completely.",
+      "explanation_ar": "يتطلب Clarity تقليل الضوضاء البصرية مثل التباين المنخفض والرسوم المفرطة التعقيد والخطوط غير المقروءة. ويساعد ذلك القراء على فهم الرسالة بسرعة وبشكل كامل."
+    },
+    {
+      "id": "q14",
+      "key": "technical-writing/final-01/q14",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which description matches the MLA citation style?",
+      "question_ar": "إيه الوصف اللي بيطابق أسلوب MLA للـ citation؟",
+      "image": null,
+      "choices_en": [
+        "Author's last name and year in parentheses, used mainly for social sciences",
+        "Double-spaced and left-aligned, with specific title-page and bibliography requirements",
+        "Guidance for IEEE Transactions, Journals, and Letters",
+        "Author's name and page number in text, with full source information on a Works Cited page, used for humanities studies"
+      ],
+      "choices_ar": [
+        "اسم عائلة المؤلف والسنة بين قوسين، وبيستخدم أساسًا للعلوم الاجتماعية",
+        "مسافة مزدوجة ومحاذاة لليسار، مع متطلبات محددة لصفحة العنوان والـ bibliography",
+        "إرشادات لـ IEEE Transactions وJournals وLetters",
+        "اسم المؤلف ورقم الصفحة في النص، مع معلومات المصدر الكاملة في صفحة Works Cited، وبيستخدم لدراسات العلوم الإنسانية"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "MLA is used for humanities, foreign language, English, and rhetoric studies and cites author and page in text.",
+      "explanation_ar": "MLA بتستخدم لدراسات العلوم الإنسانية واللغات الأجنبية والإنجليزية والبلاغة وبتستشهد بالمؤلف والصفحة في النص."
+    },
+    {
+      "id": "q15",
+      "key": "technical-writing/final-01/q15",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Results and Discussion should combine which three elements?",
+      "question_ar": "يجب أن يجمع قسم النتائج والمناقشة أي ثلاثة عناصر؟",
+      "image": null,
+      "choices_en": [
+        "Acknowledgements, appendices, and bibliography",
+        "Title, abstract, and introduction",
+        "Description of what was found, interpretation of what it means, and evaluation of how reliable or meaningful it is",
+        "Aims, objectives, and a Gantt chart"
+      ],
+      "choices_ar": [
+        "الشكر والملاحق وقائمة المراجع",
+        "العنوان و abstract والمقدمة",
+        "وصف ما وُجد، وتفسير ما يعنيه، وتقييم مدى موثوقيته أو أهميته",
+        "الأهداف العامة والمحددة و Gantt chart"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Results and Discussion describes, displays, interprets, and evaluates results, including limitations and strengths and weaknesses.",
+      "explanation_ar": "يصف قسم النتائج والمناقشة النتائج ويعرضها ويفسرها ويقيمها، بما في ذلك القيود ونقاط القوة والضعف."
+    },
+    {
+      "id": "q16",
+      "key": "technical-writing/final-01/q16",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which pairing of document type and typical use is correct?",
+      "question_ar": "أي ربط بين نوع المستند واستخدامه المعتاد صحيح؟",
+      "image": null,
+      "choices_en": [
+        "A proposal records the decisions of a meeting that already happened",
+        "A user manual announces a product launch to the press",
+        "A proposal presents a plan and asks for approval or funding",
+        "Meeting minutes ask a client to approve a future project"
+      ],
+      "choices_ar": [
+        "المقترح يسجل قرارات اجتماع حدث بالفعل",
+        "دليل المستخدم يعلن إطلاق منتج للصحافة",
+        "المقترح يعرض خطة ويطلب الموافقة أو التمويل",
+        "محضر الاجتماع يطلب من عميل الموافقة على مشروع مستقبلي"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "A proposal presents a plan and asks for approval or funding; minutes record a meeting, and a press release announces news to the press.",
+      "explanation_ar": "المقترح يعرض خطة ويطلب الموافقة أو التمويل؛ أما المحضر فيسجل اجتماعًا، والبيان الصحفي يعلن خبرًا للصحافة."
+    },
+    {
+      "id": "q17",
+      "key": "technical-writing/final-01/q17",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What should the content of a technical manuscript contain?",
+      "question_ar": "ماذا يجب أن يحتوي محتوى مخطوط تقني؟",
+      "image": null,
+      "choices_en": [
+        "All of the material the writer wishes to communicate",
+        "Irrelevant material for length",
+        "Duplicated material in several places",
+        "Only superfluous detail"
+      ],
+      "choices_ar": [
+        "كل المواد التي يرغب الكاتب في توصيلها",
+        "مواد غير ذات صلة من أجل الإطالة",
+        "مواد مكررة في أماكن عدة",
+        "تفاصيل زائدة فقط"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The manuscript should contain all the material to be communicated, without irrelevant or duplicated material.",
+      "explanation_ar": "يجب أن يحتوي المخطوط على كل المواد المراد توصيلها، دون مواد غير ذات صلة أو مكررة."
+    },
+    {
+      "id": "q18",
+      "key": "technical-writing/final-01/q18",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A page has excessive headings, boxes, ornate drawings, and varied sizes that make it feel bulky and intricate, even though the text is short. Which strategy needs the most attention?",
+      "question_ar": "تحتوي صفحة على عناوين ومربعات مفرطة ورسومات مزخرفة وأحجام متنوعة تجعلها تبدو ضخمة ومعقدة، رغم أن النص قصير. ما الاستراتيجية التي تحتاج إلى أكبر اهتمام؟",
+      "image": null,
+      "choices_en": [
+        "Ethos",
+        "Tone",
+        "Emphasis",
+        "Conciseness"
+      ],
+      "choices_ar": [
+        "Ethos",
+        "Tone",
+        "Emphasis",
+        "Conciseness"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Conciseness concerns visual bulk and intricacy, not only word count. Headings, boxes, ornateness, and size variations all affect it.",
+      "explanation_ar": "يهتم Conciseness بالحجم البصري والتعقيد، وليس بعدد الكلمات فقط. وتؤثر فيه العناوين والمربعات والزخرفة وتنوع الأحجام."
+    },
+    {
+      "id": "q19",
+      "key": "technical-writing/final-01/q19",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In research elaboration, what is the Jump Start approach?",
+      "question_ar": "في تطوير البحث، إيه أسلوب Jump Start؟",
+      "image": null,
+      "choices_en": [
+        "Combining researched information using already accomplished work as a building block",
+        "Continuously receiving or asking for inputs from fellow researchers, enriching the paper with expert comments",
+        "Using software to mimic the research process and produce possible results",
+        "Writing the conclusion before choosing a topic"
+      ],
+      "choices_ar": [
+        "دمج المعلومات المبحوثة باستخدام شغل منجز بالفعل كلبنة بناء",
+        "تلقي أو طلب مدخلات باستمرار من باحثين زملاء، وإثراء الورقة بتعليقات الخبراء",
+        "استخدام برمجيات لمحاكاة عملية البحث وإنتاج نتائج ممكنة",
+        "كتابة الـ conclusion قبل اختيار الموضوع"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Jump Start works best with fellow researchers' guidance and expert input, giving the author confidence to start writing.",
+      "explanation_ar": "Jump Start بيشتغل أحسن مع إرشاد الباحثين الزملاء ومدخلات الخبراء، وبيدي المؤلف ثقة يبدأ الكتابة."
+    },
+    {
+      "id": "q20",
+      "key": "technical-writing/final-01/q20",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What makes a good conclusion to a dissertation?",
+      "question_ar": "ما الذي يجعل خاتمة dissertation جيدة؟",
+      "image": null,
+      "choices_en": [
+        "A word-for-word repetition of the results section",
+        "New data that was not discussed earlier in the work",
+        "A list of every source consulted, cited or not",
+        "Combining all strands of the argument into a convincing, justified answer, with future developments and practical implications"
+      ],
+      "choices_ar": [
+        "تكرار حرفي لقسم النتائج",
+        "بيانات جديدة لم تُناقش سابقًا في العمل",
+        "قائمة بكل مصدر تمت مراجعته، سواء ذُكر أم لا",
+        "جمع كل خيوط الحجة في إجابة مقنعة ومبررة، مع التطورات المستقبلية والآثار العملية"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "The conclusion answers the original question convincingly, shows how the reasoning connects, and notes future research and practical implications.",
+      "explanation_ar": "تجيب الخاتمة عن السؤال الأصلي بشكل مقنع، وتوضح كيف يتصل الاستدلال، وتذكر البحث المستقبلي والآثار العملية."
+    },
+    {
+      "id": "q21",
+      "key": "technical-writing/final-01/q21",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "When and why is a press release written?",
+      "question_ar": "متى ولماذا يُكتب البيان الصحفى (press release)؟",
+      "image": null,
+      "choices_en": [
+        "When a person presents their background and skills for a job",
+        "When another party must reconstruct an object",
+        "When readers need a short explanation of how something works",
+        "When a company wants to publicly reveal a new product or service, describing its functions and value to the public"
+      ],
+      "choices_ar": [
+        "عندما يعرض شخص خلفيته ومهاراته لوظيفة",
+        "عندما يجب على طرف آخر إعادة بناء شىء ما",
+        "عندما يحتاج القراء شرحًا قصيرًا لكيفية عمل شىء ما",
+        "عندما تريد شركة الكشف علنًا عن منتج أو خدمة جديدة، واصفة وظائفه وقيمته للجمهور"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "A press release publicly reveals a new product or service and describes its functions and value to the public.",
+      "explanation_ar": "البيان الصحفى يكشف علنًا عن منتج أو خدمة جديدة ويصف وظائفه وقيمته للجمهور."
+    },
+    {
+      "id": "q22",
+      "key": "technical-writing/final-01/q22",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What does internal consistency of the material mean?",
+      "question_ar": "ماذا يعني الاتساق الداخلي للمواد؟",
+      "image": null,
+      "choices_en": [
+        "Every paragraph repeats the same sentence",
+        "No part of the text contradicts any other part",
+        "Headings use different formats",
+        "Abbreviations change meaning between sections"
+      ],
+      "choices_ar": [
+        "كل فقرة تكرر الجملة نفسها",
+        "لا يتناقض أي جزء من النص مع أي جزء آخر",
+        "العناوين تستخدم تنسيقات مختلفة",
+        "الاختصارات يتغير معناها بين الأقسام"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Internally consistent material means no part of the text contradicts any other part.",
+      "explanation_ar": "المواد المتسقة داخليًا تعني أنه لا يتناقض أي جزء من النص مع أي جزء آخر."
+    },
+    {
+      "id": "q23",
+      "key": "technical-writing/final-01/q23",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Besides language choice, how can technical writers set the Tone of a document?",
+      "question_ar": "إلى جانب اختيار اللغة، كيف يمكن للكتّاب التقنيين تحديد Tone المستند؟",
+      "image": null,
+      "choices_en": [
+        "By removing all images and spacing",
+        "By applying the ten heuristics as a checklist only",
+        "Through spacing, images, and typefaces",
+        "By increasing visual noise"
+      ],
+      "choices_ar": [
+        "بإزالة كل الصور والمسافات",
+        "بتطبيق القواعد الإرشادية العشر كقائمة فحص فقط",
+        "من خلال المسافات والصور والخطوط",
+        "بزيادة الضوضاء البصرية"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Tone is the sound or feel of a document. Writers set it through language choice as well as spacing, images, and typefaces.",
+      "explanation_ar": "Tone هو صوت المستند أو إحساسه. ويحدده الكتّاب من خلال اختيار اللغة وكذلك المسافات والصور والخطوط."
+    },
+    {
+      "id": "q24",
+      "key": "technical-writing/final-01/q24",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is a journal impact factor broadly based on?",
+      "question_ar": "الـ impact factor بتاع الـ journal مبني بشكل عام على إيه؟",
+      "image": null,
+      "choices_en": [
+        "The number of citations received by the journal's publications within a specific timeframe",
+        "The number of pages in each article",
+        "The speed of the journal's website",
+        "The number of authors on the editorial board"
+      ],
+      "choices_ar": [
+        "عدد الـ citations اللي بتتلقاها منشورات الـ journal خلال إطار زمني محدد",
+        "عدد الصفحات في كل مقال",
+        "سرعة موقع الـ journal",
+        "عدد المؤلفين في هيئة التحرير"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Impact factor calculations are broadly based on citations to a journal's publications within a specific timeframe.",
+      "explanation_ar": "حسابات الـ impact factor مبنية بشكل عام على الـ citations لمنشورات الـ journal خلال إطار زمني محدد."
+    },
+    {
+      "id": "q25",
+      "key": "technical-writing/final-01/q25",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What belongs in the appendices, and how should similar items be organised?",
+      "question_ar": "ماذا ينتمي إلى الملاحق، وكيف يجب تنظيم العناصر المتشابهة؟",
+      "image": null,
+      "choices_en": [
+        "Evidence-gathering items such as questionnaires, surveys, letters, and statistical tables; similar materials go in the same numbered appendix, e.g. 1a and 1b",
+        "The abstract and acknowledgements, placed at the end for emphasis",
+        "Only decorative illustrations chosen for artistic effect",
+        "The full text of every article cited in the literature review"
+      ],
+      "choices_ar": [
+        "عناصر جمع الأدلة مثل الاستبيانات والمسوح والخطابات والجداول الإحصائية؛ والمواد المتشابهة توضع في نفس الملحق المرقم، مثل 1a و 1b",
+        "abstract والشكر، موضوعين في النهاية للتأكيد",
+        "الرسوم الزخرفية فقط المختارة للتأثير الفني",
+        "النص الكامل لكل مقال مذكور في مراجعة الأدبيات"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Appendices hold examples of evidence-gathering items, with similar materials grouped and numbered together.",
+      "explanation_ar": "تحتوي الملاحق على أمثلة لعناصر جمع الأدلة، مع تجميع المواد المتشابهة وترقيمها معًا."
+    },
+    {
+      "id": "q26",
+      "key": "technical-writing/final-01/q26",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What are descriptions as technical documents?",
+      "question_ar": "ما هى الأوصاف (descriptions) كوثائق تقنية؟",
+      "image": null,
+      "choices_en": [
+        "Documents that describe a project's purpose, tasks, methods, and cost",
+        "Published reports about a situation studied over time",
+        "Shorter explanations of instructions and processes that help readers understand how something works",
+        "Documents that help users configure a device"
+      ],
+      "choices_ar": [
+        "وثائق تصف غرض المشروع ومهامه وطرقه وتكلفته",
+        "تقارير منشورة عن موقف تمت دراسته على مدار الوقت",
+        "شروح أقصر للتعليمات والعمليات تساعد القراء على فهم كيفية عمل شىء ما",
+        "وثائق تساعد المستخدمين على ضبط جهاز"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Descriptions are shorter explanations of instructions and processes that help readers understand how something works, such as showing the effects of greenhouse gases.",
+      "explanation_ar": "الأوصاف شروح أقصر للتعليمات والعمليات تساعد القراء على فهم كيفية عمل شىء ما، مثل إظهار تأثيرات الغازات الدفيئة."
+    },
+    {
+      "id": "q27",
+      "key": "technical-writing/final-01/q27",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What effect do long and heavy words have in technical writing?",
+      "question_ar": "ما أثر الكلمات الطويلة والثقيلة في الكتابة التقنية؟",
+      "image": null,
+      "choices_en": [
+        "They burden the sentence with semantic noise and bore the reader",
+        "They make the idea more concrete",
+        "They improve subject-verb agreement",
+        "They shorten the document"
+      ],
+      "choices_ar": [
+        "تثقل الجملة بضوضاء دلالية وتُملّ القارئ",
+        "تجعل الفكرة أكثر ملموسية",
+        "تحسّن توافق الفعل مع الفاعل",
+        "تقصّر المستند"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Long and heavy words burden the sentence with semantic noise and bore the reader, so simple words are preferred.",
+      "explanation_ar": "الكلمات الطويلة والثقيلة تثقل الجملة بضوضاء دلالية وتُملّ القارئ، لذا تُفضَّل الكلمات البسيطة."
+    },
+    {
+      "id": "q28",
+      "key": "technical-writing/final-01/q28",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A document contains frequent errors and looks unprofessional, so readers doubt whether they can trust it. Which design strategy is weak?",
+      "question_ar": "يحتوي مستند على أخطاء متكررة ويبدو غير مهني، فيشك القراء في إمكانية الوثوق به. ما استراتيجية التصميم الضعيفة؟",
+      "image": null,
+      "choices_en": [
+        "Arrangement",
+        "Ethos",
+        "Clarity",
+        "Conciseness"
+      ],
+      "choices_ar": [
+        "Arrangement",
+        "Ethos",
+        "Clarity",
+        "Conciseness"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Ethos is the degree of credibility visual language achieves. Professional, error-free documentation is needed to establish credibility.",
+      "explanation_ar": "Ethos هو درجة المصداقية التي تحققها اللغة البصرية. ويلزم توثيق مهني خالٍ من الأخطاء لبناء المصداقية."
+    },
+    {
+      "id": "q29",
+      "key": "technical-writing/final-01/q29",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What does an effective research proposal describe?",
+      "question_ar": "الـ research proposal الفعال بيوصف إيه؟",
+      "image": null,
+      "choices_en": [
+        "Only the final results of completed research",
+        "Only the references and appendices",
+        "The journal template and page layout only",
+        "What you will investigate, why it is important, and how you will conduct the research"
+      ],
+      "choices_ar": [
+        "النتائج النهائية للبحث المكتمل بس",
+        "الـ references والـ appendices بس",
+        "قالب الـ journal وتخطيط الصفحة بس",
+        "إيه اللي هتحقق فيه، وليه هو مهم، وإزاي هتجري البحث"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "A proposal serves as a blueprint and guide for the research plan, covering the topic, its importance, and the method.",
+      "explanation_ar": "الـ proposal بيعمل كمخطط ودليل لخطة البحث، وبيغطي الموضوع وأهميته والطريقة."
+    },
+    {
+      "id": "q30",
+      "key": "technical-writing/final-01/q30",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which items are suitable for a dissertation log book?",
+      "question_ar": "أي عناصر مناسبة لسجل متابعة dissertation؟",
+      "image": null,
+      "choices_en": [
+        "Only the final submitted text, kept unchanged from the first draft",
+        "Diary of work done, target dates, ideas, problems and solutions, search terms, sources, references, and queries for the supervisor",
+        "Other students' results, copied to compare grades",
+        "Decorative graphics for the front page"
+      ],
+      "choices_ar": [
+        "النص النهائي المسلم فقط، محفوظًا دون تغيير من المسودة الأولى",
+        "يوميات العمل المنجز، والتواريخ المستهدفة، والأفكار، والمشكلات والحلول، ومصطلحات البحث، والمصادر، والمراجع، واستفسارات للمشرف",
+        "نتائج طلاب آخرين، منسوخة لمقارنة الدرجات",
+        "رسوم زخرفية للصفحة الأولى"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "A log book is a personal record of progress, plans, ideas, sources, references, and questions throughout the research.",
+      "explanation_ar": "سجل المتابعة سجل شخصي للتقدم والخطط والأفكار والمصادر والمراجع والأسئلة طوال البحث."
+    },
+    {
+      "id": "q31",
+      "key": "technical-writing/final-01/q31",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is a resume used for?",
+      "question_ar": "فيم تُستخدم السيرة الذاتية (resume)؟",
+      "image": null,
+      "choices_en": [
+        "To create help systems for software",
+        "To present a person's backgrounds and skills and inform readers of the author's credentials and qualification in a professional setting",
+        "To describe the solution to a technological challenge for experts",
+        "To publicly reveal a new service"
+      ],
+      "choices_ar": [
+        "إنشاء أنظمة مساعدة للبرمجيات",
+        "عرض خلفيات الشخص ومهاراته وإعلام القراء باعتمادات الكاتب ومؤهلاته فى بيئة مهنية",
+        "وصف حل لتحدى تكنولوجى للخبراء",
+        "الكشف علنًا عن خدمة جديدة"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "A resume and job application present backgrounds and skills and inform readers of credentials and qualification.",
+      "explanation_ar": "السيرة الذاتية وطلب التوظيف يعرضان الخلفيات والمهارات ويعلمان القراء بالاعتمادات والمؤهلات."
+    },
+    {
+      "id": "q32",
+      "key": "technical-writing/final-01/q32",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What does correctness require for effective technical communication?",
+      "question_ar": "ماذا تتطلب الصحة (correctness) للتواصل التقني الفعّال؟",
+      "image": null,
+      "choices_en": [
+        "Avoiding all headings",
+        "Using vague terms",
+        "Writing long paragraphs",
+        "Adhering to appropriate grammatical rules"
+      ],
+      "choices_ar": [
+        "تجنب كل العناوين",
+        "استخدام مصطلحات غامضة",
+        "كتابة فقرات طويلة",
+        "الالتزام بقواعد النحو المناسبة"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Effective technical communication cannot be achieved unless appropriate grammatical rules are followed.",
+      "explanation_ar": "لا يمكن تحقيق تواصل تقني فعّال ما لم تُتبع قواعد النحو المناسبة."
+    },
+    {
+      "id": "q33",
+      "key": "technical-writing/final-01/q33",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "The Documentation Usability heuristics are best described as what?",
+      "question_ar": "ما أفضل وصف لقواعد Documentation Usability heuristics؟",
+      "image": null,
+      "choices_en": [
+        "Rules of thumb to design, evaluate, and course-correct technical content",
+        "Rules for grading students' assignments",
+        "A list of decorative styles for documents",
+        "A replacement for considering document type and audience"
+      ],
+      "choices_ar": [
+        "قواعد إرشادية لتصميم المحتوى التقني وتقييمه وتصحيح مساره",
+        "قواعد لتقييم واجبات الطلاب",
+        "قائمة بأنماط زخرفية للمستندات",
+        "بديل عن مراعاة نوع المستند والجمهور"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The ten heuristics are rules of thumb. They are used to design, evaluate, and course-correct technical content.",
+      "explanation_ar": "القواعد العشر هي قواعد إرشادية. وتُستخدم لتصميم المحتوى التقني وتقييمه وتصحيح مساره."
+    },
+    {
+      "id": "q34",
+      "key": "technical-writing/final-01/q34",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "When is quoting most appropriate?",
+      "question_ar": "إمتى بيكون الـ quoting أنسب؟",
+      "image": null,
+      "choices_en": [
+        "When you want to present information entirely in your own voice",
+        "When you want only a broad overview of several sources",
+        "When you want to add the power of an author's exact words, highlight eloquent phrasing, or compare specific viewpoints",
+        "When you want to avoid citing the source"
+      ],
+      "choices_ar": [
+        "لما تحب تقدم المعلومات بصوتك بالكامل",
+        "لما تحب نظرة عامة واسعة بس على مصادر متعددة",
+        "لما تحب تضيف قوة كلمات المؤلف الدقيقة، أو تبرز صياغة بليغة، أو تقارن وجهات نظر محددة",
+        "لما تحب تتجنب الاستشهاد بالمصدر"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Quotations are an author's exact words, copied word for word, and they must be cited.",
+      "explanation_ar": "الـ quotations هي كلمات المؤلف الدقيقة، منسوخة كلمة بكلمة، ولازم يُستشهد بيها."
+    },
+    {
+      "id": "q35",
+      "key": "technical-writing/final-01/q35",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which is a suggested approach for choosing a dissertation topic when you are unsure?",
+      "question_ar": "أي مما يلي منهج مقترح لاختيار موضوع dissertation عندما تكون غير متأكد؟",
+      "image": null,
+      "choices_en": [
+        "Copy a previous student's title exactly to save time",
+        "Choose the broadest possible issue so nothing is excluded",
+        "Avoid primary sources and existing research on the topic",
+        "Explore a relevant theory, compare with something similar, re-evaluate existing research, or address a topical issue or problem"
+      ],
+      "choices_ar": [
+        "نسخ عنوان طالب سابق بالضبط لتوفير الوقت",
+        "اختيار أوسع قضية ممكنة حتى لا يُستبعد شيء",
+        "تجنب المصادر الأولية والبحث الموجود حول الموضوع",
+        "استكشاف نظرية ذات صلة، أو المقارنة بشيء مشابه، أو إعادة تقييم بحث موجود، أو معالجة قضية أو مشكلة راهنة"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Topic ideas can come from testing a theory, comparison, re-evaluating earlier research, or tackling a topical problem, then posing a question.",
+      "explanation_ar": "يمكن أن تأتي أفكار الموضوع من اختبار نظرية، أو المقارنة، أو إعادة تقييم بحث سابق، أو معالجة مشكلة راهنة، ثم طرح سؤال."
+    },
+    {
+      "id": "q36",
+      "key": "technical-writing/final-01/q36",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is a case study?",
+      "question_ar": "ما هى دراسة الحالة (case study)؟",
+      "image": null,
+      "choices_en": [
+        "A published report about a person, group, or situation that has been studied over time, or a real-life situation studied to learn about something",
+        "A document describing structure, parts, packaging, and delivery",
+        "A short explanation of how something works",
+        "A tool for taking screenshots"
+      ],
+      "choices_ar": [
+        "تقرير منشور عن شخص أو مجموعة أو موقف تمت دراسته على مدار الوقت، أو موقف من الحياة الواقعية يُدرس لتعلم شىء ما",
+        "وثيقة تصف الهيكل والأجزاء والتغليف والتسليم",
+        "شرح قصير لكيفية عمل شىء ما",
+        "أداة لالتقاط لقطات الشاشة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "A case study is a published report about a person, group, or situation studied over time, or a real-life situation studied to learn about something.",
+      "explanation_ar": "دراسة الحالة تقرير منشور عن شخص أو مجموعة أو موقف تمت دراسته على مدار الوقت، أو موقف من الحياة الواقعية يُدرس لتعلم شىء ما."
+    },
+    {
+      "id": "q37",
+      "key": "technical-writing/final-01/q37",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Who belongs to the non-technical audience type?",
+      "question_ar": "من ينتمي إلى نوع الجمهور غير التقني؟",
+      "image": null,
+      "choices_en": [
+        "Technical experts",
+        "Equipment operators",
+        "General readers (laypeople), students, or children",
+        "Other technicians"
+      ],
+      "choices_ar": [
+        "الخبراء التقنيون",
+        "مشغّلو المعدات",
+        "القراء العامون (غير المتخصصين) أو الطلاب أو الأطفال",
+        "تقنيون آخرون"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The non-technical audience includes general readers, students, and children.",
+      "explanation_ar": "يشمل الجمهور غير التقني القراء العامين والطلاب والأطفال."
+    },
+    {
+      "id": "q38",
+      "key": "technical-writing/final-01/q38",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Document design is best defined as designing a document for what?",
+      "question_ar": "ما أفضل تعريف لتصميم المستند؟",
+      "image": null,
+      "choices_en": [
+        "Maximum length and detail",
+        "Decoration above usefulness",
+        "Hiding structure from readers",
+        "Optimal readability and usability"
+      ],
+      "choices_ar": [
+        "أقصى طول وتفصيل",
+        "الزخرفة فوق الفائدة",
+        "إخفاء البنية عن القراء",
+        "أفضل قابلية للقراءة والاستخدام"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "A document is designed for optimal readability and usability. Technical writers use the six design strategies to plan and create it.",
+      "explanation_ar": "يُصمم المستند لتحقيق أفضل قابلية للقراءة والاستخدام. ويستخدم الكتّاب التقنيون استراتيجيات التصميم الست لتخطيطه وإنشائه."
+    },
+    {
+      "id": "q39",
+      "key": "technical-writing/final-01/q39",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "How does summarizing differ from quoting?",
+      "question_ar": "إزاي الـ summarizing بيختلف عن الـ quoting؟",
+      "image": null,
+      "choices_en": [
+        "Summarizing copies exact words, while quoting uses only main points",
+        "Summarizing puts only the main idea or points into your own words and is significantly shorter than the original",
+        "Summarizing never requires attribution to the source",
+        "Summarizing is longer and more detailed than the original"
+      ],
+      "choices_ar": [
+        "الـ summarizing بينسخ الكلمات الدقيقة، بينما الـ quoting بيستخدم النقاط الرئيسية بس",
+        "الـ summarizing بيحط الفكرة أو النقاط الرئيسية بس بكلماتك وبيكون أقصر بكتير من الأصل",
+        "الـ summarizing مش بيحتاج أبدًا نسبة للمصدر",
+        "الـ summarizing أطول وأكثر تفصيلًا من الأصل"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "A summary gives a broad overview of the main points in your own words, and the ideas must still be attributed.",
+      "explanation_ar": "الملخص بيدي نظرة عامة واسعة على النقاط الرئيسية بكلماتك، والأفكار لسه لازم تتنسب لمصادرها."
+    },
+    {
+      "id": "q40",
+      "key": "technical-writing/final-01/q40",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In the conclusion of a literature review, what should you do?",
+      "question_ar": "في خاتمة مراجعة الأدبيات، ماذا يجب أن تفعل؟",
+      "image": null,
+      "choices_en": [
+        "Introduce entirely new sources that were not reviewed",
+        "Repeat the introduction word for word",
+        "Summarise the contribution of what was read, evaluate gaps or flaws and inconsistencies, and point to future study",
+        "Present your own results and statistical analysis"
+      ],
+      "choices_ar": [
+        "تقديم مصادر جديدة تمامًا لم تُراجع",
+        "تكرار المقدمة حرفيًا",
+        "تلخيص مساهمة ما قُرئ، وتقييم الفجوات أو العيوب والتناقضات، والإشارة إلى دراسة مستقبلية",
+        "عرض نتائجك الخاصة وتحليلك الإحصائي"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The literature review conclusion highlights significant studies, gaps, methodological flaws, and inconsistencies, and relates the topic to the wider discipline.",
+      "explanation_ar": "تسلط خاتمة مراجعة الأدبيات الضوء على الدراسات المهمة والفجوات والعيوب المنهجية والتناقضات، وتربط الموضوع بالتخصص الأوسع."
+    },
+    {
+      "id": "q41",
+      "key": "technical-writing/final-01/q41",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is hypertext in the context of websites?",
+      "question_ar": "ما هو hypertext فى سياق المواقع الإلكترونية؟",
+      "image": null,
+      "choices_en": [
+        "A printed document with no links",
+        "A graphing tool for statistical information",
+        "A document which leads a user to another site or to another part of the same document when the user clicks on a certain place in the document",
+        "A help system packaged with software"
+      ],
+      "choices_ar": [
+        "وثيقة مطبوعة دون روابط",
+        "أداة رسم بيانى للمعلومات الإحصائية",
+        "وثيقة تقود المستخدم إلى موقع آخر أو إلى جزء آخر من نفس الوثيقة عندما ينقر المستخدم على مكان معين فى الوثيقة",
+        "نظام مساعدة مرفق مع البرمجيات"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Hypertext leads a user to another site or another part of the same document when clicked, changing how documents are read, organized, and accessed.",
+      "explanation_ar": "hypertext يقود المستخدم إلى موقع آخر أو جزء آخر من نفس الوثيقة عند النقر، مما غيّر كيفية قراءة الوثائق وتنظيمها والوصول إليها."
+    },
+    {
+      "id": "q42",
+      "key": "technical-writing/final-01/q42",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which pair of practices helps achieve clarity?",
+      "question_ar": "أي زوج من الممارسات يساعد على تحقيق الوضوح؟",
+      "image": null,
+      "choices_en": [
+        "Using sufficient detail and providing examples and analogies",
+        "Using vague terms and big words",
+        "Avoiding detail and examples",
+        "Writing run-on sentences and fragments"
+      ],
+      "choices_ar": [
+        "استخدام تفاصيل كافية وتقديم أمثلة وتشبيهات",
+        "استخدام مصطلحات غامضة وكلمات كبيرة",
+        "تجنب التفاصيل والأمثلة",
+        "كتابة جمل متصلة بلا فواصل وأجزاء ناقصة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Clarity is helped by sufficient detail and by examples and analogies, along with knowing the audience and avoiding vague terms.",
+      "explanation_ar": "يساعد على الوضوح استخدام تفاصيل كافية وتقديم أمثلة وتشبيهات، إلى جانب معرفة الجمهور وتجنب المصطلحات الغامضة."
+    },
+    {
+      "id": "q43",
+      "key": "technical-writing/final-01/q43",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which pairing of a strategy with its meaning is correct?",
+      "question_ar": "أي ربط بين استراتيجية ومعناها صحيح؟",
+      "image": null,
+      "choices_en": [
+        "Tone — the order and organization of visual elements",
+        "Clarity — helping the receiver decode the message quickly and completely",
+        "Ethos — being brief and comprehensive",
+        "Emphasis — the sound or feel of a document"
+      ],
+      "choices_ar": [
+        "Tone — ترتيب العناصر البصرية وتنظيمها",
+        "Clarity — مساعدة المتلقي على فهم الرسالة بسرعة وبشكل كامل",
+        "Ethos — الإيجاز والشمول",
+        "Emphasis — صوت المستند أو إحساسه"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Clarity strategies help the receiver decode the message quickly and completely. The other pairings swap the meanings of different strategies.",
+      "explanation_ar": "تساعد استراتيجيات Clarity المتلقي على فهم الرسالة بسرعة وبشكل كامل. أما الارتباطات الأخرى فتبدّل معاني استراتيجيات مختلفة."
+    },
+    {
+      "id": "q44",
+      "key": "technical-writing/final-01/q44",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "According to thesis report guidelines, where should figure and table captions be placed?",
+      "question_ar": "حسب إرشادات تقرير الـ thesis، فين المفروض تتحط عناوين الـ figures والـ tables؟",
+      "image": null,
+      "choices_en": [
+        "Both above the figure and table",
+        "Both below the figure and table",
+        "Figure caption above the figure and table caption below the table",
+        "Figure caption below the figure and table caption above the table"
+      ],
+      "choices_ar": [
+        "الاتنين فوق الـ figure والـ table",
+        "الاتنين تحت الـ figure والـ table",
+        "عنوان الـ figure فوق الـ figure وعنوان الـ table تحت الـ table",
+        "عنوان الـ figure تحت الـ figure وعنوان الـ table فوق الـ table"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "The guideline is to write the figure indication below the figure and the table indication above the table.",
+      "explanation_ar": "الإرشاد هو كتابة إشارة الـ figure تحت الـ figure وإشارة الـ table فوق الـ table."
+    },
+    {
+      "id": "q45",
+      "key": "technical-writing/final-01/q45",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which statement about case studies is correct?",
+      "question_ar": "أي عبارة عن دراسات الحالة صحيحة؟",
+      "image": null,
+      "choices_en": [
+        "They manipulate participants in a controlled laboratory to prove cause and effect",
+        "They study a single issue in depth in its natural environment over time, though generalising from one case can be questioned",
+        "They use standardised written questions given to a large sample only",
+        "They require the researcher to join and live within another culture"
+      ],
+      "choices_ar": [
+        "إنها تتلاعب بالمشاركين في مختبر مضبوط لإثبات السبب والنتيجة",
+        "إنها تدرس قضية واحدة بعمق في بيئتها الطبيعية عبر الزمن، رغم أن التعميم من حالة واحدة يمكن التشكيك فيه",
+        "إنها تستخدم أسئلة مكتوبة موحدة تُعطى لعينة كبيرة فقط",
+        "إنها تتطلب من الباحث الانضمام والعيش داخل ثقافة أخرى"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "A case study examines one typical example in context without manipulation; triangulation can help validate results.",
+      "explanation_ar": "تفحص دراسة الحالة مثالًا نموذجيًا واحدًا في سياقه دون تلاعب؛ ويمكن أن يساعد triangulation في التحقق من النتائج."
+    },
+    {
+      "id": "q46",
+      "key": "technical-writing/final-01/q46",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which pairing of a technical writing tool category with its use or example is correct?",
+      "question_ar": "أى ربط بين فئة أدوات technical writing واستخدامها أو مثالها صحيح؟",
+      "image": null,
+      "choices_en": [
+        "Desktop publishing tools record screenshots, collaborative software portrays statistics, web development tools print documents, graphing software helps writers work together, and screen capture tools produce website content",
+        "Desktop publishing tools help writers work together, collaborative software records screenshots, web development tools portray statistics, graphing software prints documents, and screen capture tools design page layout",
+        "Desktop publishing tools produce website content, collaborative software designs documents for print, web development tools record tasks, graphing software creates shared workspaces, and screen capture tools portray statistics",
+        "Desktop publishing tools are used to author, edit, design, and print documents, collaborative software helps writers work together, web development tools produce website content, graphing software portrays statistical information, and screen capture tools record tasks and take screenshots"
+      ],
+      "choices_ar": [
+        "أدوات النشر المكتبى تسجل لقطات الشاشة، وبرامج التعاون تعرض الإحصائيات، وأدوات تطوير الويب تطبع الوثائق، وبرامج الرسم البيانى تساعد الكتّاب على العمل معًا، وأدوات التقاط الشاشة تنتج محتوى المواقع",
+        "أدوات النشر المكتبى تساعد الكتّاب على العمل معًا، وبرامج التعاون تسجل لقطات الشاشة، وأدوات تطوير الويب تعرض الإحصائيات، وبرامج الرسم البيانى تطبع الوثائق، وأدوات التقاط الشاشة تصمم تخطيط الصفحة",
+        "أدوات النشر المكتبى تنتج محتوى المواقع، وبرامج التعاون تصمم الوثائق للطباعة، وأدوات تطوير الويب تسجل المهام، وبرامج الرسم البيانى تنشئ مساحات عمل مشتركة، وأدوات التقاط الشاشة تعرض الإحصائيات",
+        "أدوات النشر المكتبى تُستخدم لتأليف الوثائق وتحريرها وتصميمها وطباعتها، وبرامج التعاون تساعد الكتّاب على العمل معًا، وأدوات تطوير الويب تنتج محتوى المواقع، وبرامج الرسم البيانى تعرض المعلومات الإحصائية، وأدوات التقاط الشاشة تسجل المهام وتلتقط لقطات الشاشة"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Desktop publishing tools author, edit, design, and print documents; collaborative software such as Google Docs and SharePoint supports joint work; web tools such as HTML, CSS, and JavaScript produce website content; graphing software portrays statistics; screen capture tools such as Camtasia Studio and Snagit record tasks and take screenshots.",
+      "explanation_ar": "أدوات النشر المكتبى تؤلف الوثائق وتحررها وتصممها وتطبعها؛ وبرامج التعاون مثل Google Docs وMicrosoft SharePoint تدعم العمل المشترك؛ وأدوات الويب مثل HTML وCSS وJavaScript تنتج محتوى المواقع؛ وبرامج الرسم البيانى تعرض الإحصائيات؛ وأدوات التقاط الشاشة مثل Camtasia Studio وSnagit تسجل المهام وتلتقط لقطات الشاشة."
+    },
+    {
+      "id": "q47",
+      "key": "technical-writing/final-01/q47",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which items must be consistent throughout a technical communication?",
+      "question_ar": "أي عناصر يجب أن تكون متسقة في كل التواصل التقني؟",
+      "image": null,
+      "choices_en": [
+        "Only the page numbers",
+        "Format, pattern, word use, abbreviations, numbers, headings, and information/data",
+        "Only the title page",
+        "The writer's personal opinions"
+      ],
+      "choices_ar": [
+        "أرقام الصفحات فقط",
+        "التنسيق والنمط واستخدام الكلمات والاختصارات والأرقام والعناوين والمعلومات/البيانات",
+        "صفحة العنوان فقط",
+        "آراء الكاتب الشخصية"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Consistency demands that format, pattern, word use, abbreviations, numbers, headings, and especially information/data stay consistent throughout.",
+      "explanation_ar": "يتطلب الاتساق أن يبقى التنسيق والنمط واستخدام الكلمات والاختصارات والأرقام والعناوين، وخاصة المعلومات/البيانات، متسقة في كل النص."
+    },
+    {
+      "id": "q48",
+      "key": "technical-writing/final-01/q48",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A formal report for a professional audience and a light-hearted guide for beginners differ mainly in which strategy?",
+      "question_ar": "يختلف تقرير رسمي لجمهور مهني عن دليل خفيف للمبتدئين بشكل رئيسي في أي استراتيجية؟",
+      "image": null,
+      "choices_en": [
+        "Tone",
+        "Arrangement",
+        "Conciseness",
+        "Ethos"
+      ],
+      "choices_ar": [
+        "Tone",
+        "Arrangement",
+        "Conciseness",
+        "Ethos"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Tone is the sound or feel of a document. Document type and audience dictate whether it is formal and professional or light-hearted and humorous.",
+      "explanation_ar": "Tone هو صوت المستند أو إحساسه. ويحدد نوع المستند والجمهور ما إذا كان رسميًا ومهنيًا أم خفيفًا وفكاهيًا."
+    },
+    {
+      "id": "q49",
+      "key": "technical-writing/final-01/q49",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Why does indexing status matter when selecting a journal?",
+      "question_ar": "ليه حالة الـ indexing مهمة عند اختيار journal؟",
+      "image": null,
+      "choices_en": [
+        "It removes the need for peer review",
+        "It guarantees acceptance within hours",
+        "Authors want their research to be discoverable and read by others, and quality journals are indexed by major bibliographic and citation databases",
+        "It allows authors to transfer all copyright without a signed agreement"
+      ],
+      "choices_ar": [
+        "بيشيل الحاجة لـ peer review",
+        "بيضمن القبول خلال ساعات",
+        "المؤلفين عايزين بحثهم يكون قابل للاكتشاف ويتقرأ من الآخرين، والـ journals الجيدة مفهرسة في قواعد بيانات ببليوجرافية وcitation رئيسية",
+        "بيسمح للمؤلفين بنقل كل حقوق النشر من غير اتفاق موقع"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "A quality journal is indexed by major databases, which helps the research be discovered and read.",
+      "explanation_ar": "الـ journal الجيد مفهرس في قواعد بيانات رئيسية، وده بيساعد البحث يكون قابل للاكتشاف والقراءة."
+    },
+    {
+      "id": "q50",
+      "key": "technical-writing/final-01/q50",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "If you change your methods after a pilot study, what must you do?",
+      "question_ar": "إذا غيرت مناهجك بعد دراسة تجريبية، ماذا يجب أن تفعل؟",
+      "image": null,
+      "choices_en": [
+        "Include the pilot results in the main research to save time",
+        "Use exactly the same sample again for the real research",
+        "Use most of the original sample in the pilot so little is left",
+        "Not use the pilot results in the subsequent research, and use a different sample for the real research"
+      ],
+      "choices_ar": [
+        "تضمين نتائج الدراسة التجريبية في البحث الرئيسي لتوفير الوقت",
+        "استخدام نفس العينة بالضبط مرة أخرى للبحث الحقيقي",
+        "استخدام معظم العينة الأصلية في الدراسة التجريبية حتى لا يتبقى إلا القليل",
+        "عدم استخدام نتائج الدراسة التجريبية في البحث اللاحق، واستخدام عينة مختلفة للبحث الحقيقي"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "A pilot tests methods on a small sample to reveal weaknesses; after changes, its results cannot be reused and a fresh sample is needed.",
+      "explanation_ar": "تختبر الدراسة التجريبية المناهج على عينة صغيرة لكشف نقاط الضعف؛ وبعد التغييرات، لا يمكن إعادة استخدام نتائجها ويلزم عينة جديدة."
+    }
+  ]
+}

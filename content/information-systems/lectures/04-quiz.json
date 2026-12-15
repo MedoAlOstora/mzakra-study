@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "subject": "information-systems",
+  "lecture": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "information-systems/4/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "According to the lecture, when does a firm have a competitive advantage?",
+      "question_ar": "وفقًا للمحاضرة، متى تمتلك الشركة ميزة تنافسية؟",
+      "image": null,
+      "choices_en": [
+        "When it buys the most expensive software available",
+        "When it has more employees than its rivals",
+        "When it performs better than its rivals in a way competitors find hard to copy",
+        "When it operates in more countries than its rivals"
+      ],
+      "choices_ar": [
+        "عندما تشتري أغلى البرمجيات المتاحة",
+        "عندما يكون لديها موظفون أكثر من منافسيها",
+        "عندما تحقق أداءً أفضل من منافسيها بطريقة يصعب عليهم تقليدها",
+        "عندما تعمل في دول أكثر من منافسيها"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "A firm has a competitive advantage when it performs better than its rivals — earning higher profits, growing faster or serving customers better — in a way that competitors find hard to copy.",
+      "explanation_ar": "تمتلك الشركة ميزة تنافسية عندما تحقق أداءً أفضل من منافسيها — بأرباح أعلى أو نمو أسرع أو خدمة عملاء أفضل — بطريقة يصعب على المنافسين تقليدها."
+    },
+    {
+      "id": "q2",
+      "key": "information-systems/4/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the four IS-enabled strategies uses systems to cut operating costs below rivals?",
+      "question_ar": "أي من الاستراتيجيات الأربع التي تمكّنها نظم المعلومات تستخدم الأنظمة لخفض تكاليف التشغيل دون المنافسين؟",
+      "image": null,
+      "choices_en": [
+        "Low-cost leadership",
+        "Product differentiation",
+        "Focus on a niche",
+        "Customer and supplier intimacy"
+      ],
+      "choices_ar": [
+        "low-cost leadership",
+        "product differentiation",
+        "focus on a niche",
+        "customer and supplier intimacy"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Low-cost leadership uses systems to cut operating costs below rivals; Walmart's continuous replenishment is the lecture's example of this strategy.",
+      "explanation_ar": "استراتيجية low-cost leadership تستخدم الأنظمة لخفض تكاليف التشغيل إلى ما دون المنافسين، ومثال المحاضرة عليها هو نظام continuous replenishment في Walmart."
+    },
+    {
+      "id": "q3",
+      "key": "information-systems/4/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of Porter's five forces describes how easily customers can switch to a rival or demand lower prices?",
+      "question_ar": "أي قوة من قوى Porter الخمس تصف مدى سهولة انتقال العملاء إلى منافس آخر أو مطالبتهم بأسعار أقل؟",
+      "image": null,
+      "choices_en": [
+        "Rivalry among competitors",
+        "Threat of new entrants",
+        "Threat of substitutes",
+        "Bargaining power of customers"
+      ],
+      "choices_ar": [
+        "التنافس بين المنافسين",
+        "تهديد الداخلين الجدد",
+        "تهديد البدائل",
+        "القوة التفاوضية للعملاء"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "The bargaining power of customers is how easily customers can switch or demand lower prices. A firm weakens this force by increasing switching costs, for example through its ordering portal.",
+      "explanation_ar": "القوة التفاوضية للعملاء هي مدى سهولة انتقال العملاء إلى منافس آخر أو مطالبتهم بأسعار أقل. وتُضعف الشركة هذه القوة بزيادة switching costs، على سبيل المثال عبر بوابة الطلبات الخاصة بها."
+    },
+    {
+      "id": "q4",
+      "key": "information-systems/4/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A distributor offers same-day delivery through route optimisation. Which force is this an IS response to?",
+      "question_ar": "يقدّم أحد الموزّعين توصيلًا في اليوم نفسه اعتمادًا على تحسين المسارات. استجابةً لأي قوة من القوى الخمس تُستخدم نظم المعلومات هنا؟",
+      "image": null,
+      "choices_en": [
+        "Threat of substitutes",
+        "Rivalry among competitors",
+        "Bargaining power of suppliers",
+        "Threat of new entrants"
+      ],
+      "choices_ar": [
+        "تهديد البدائل",
+        "التنافس بين المنافسين",
+        "القوة التفاوضية للموردين",
+        "تهديد الداخلين الجدد"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Against rivals, a firm uses lower costs and faster service — same-day delivery through route optimisation — to fight harder for customers.",
+      "explanation_ar": "في مواجهة المنافسين، تستخدم الشركة تكاليف أقل وخدمة أسرع — مثل التوصيل في اليوم نفسه اعتمادًا على تحسين المسارات — للتنافس بقوة أكبر على العملاء."
+    },
+    {
+      "id": "q5",
+      "key": "information-systems/4/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the main lesson of the Walmart continuous replenishment case?",
+      "question_ar": "ما الدرس الرئيسي من حالة continuous replenishment في Walmart؟",
+      "image": null,
+      "choices_en": [
+        "Buying the most expensive point-of-sale system guarantees lower costs",
+        "The advantage came from the process and the data, not only the technology",
+        "Holding more inventory than competitors is the key to low costs",
+        "Suppliers should never see a retailer's sales data"
+      ],
+      "choices_ar": [
+        "شراء أغلى نظام نقاط بيع يضمن تكاليف أقل",
+        "الميزة جاءت من العملية والبيانات، وليس من التكنولوجيا وحدها",
+        "الاحتفاظ بمخزون أكبر من المنافسين هو مفتاح التكاليف المنخفضة",
+        "يجب ألا يرى الموردون بيانات مبيعات تاجر التجزئة أبدًا"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Walmart shared point-of-sale data with suppliers in near real time so they restocked automatically, holding less inventory. The lesson is that the advantage came from the process and the data, not only the technology.",
+      "explanation_ar": "شاركت Walmart بيانات نقاط البيع مع الموردين في زمن شبه فوري، فأعادوا ملء المخزون تلقائيًا مع الاحتفاظ بمخزون أقل. والدرس هو أن الميزة جاءت من العملية والبيانات، وليس من التكنولوجيا وحدها."
+    },
+    {
+      "id": "q6",
+      "key": "information-systems/4/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following is a primary activity of the value chain?",
+      "question_ar": "أي مما يلي يُعد نشاطًا أساسيًا في value chain؟",
+      "image": null,
+      "choices_en": [
+        "Inbound logistics",
+        "Human resources",
+        "Technology development",
+        "Procurement"
+      ],
+      "choices_ar": [
+        "inbound logistics",
+        "human resources",
+        "technology development",
+        "procurement"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Inbound logistics — receiving and storing inputs — is one of the five primary activities, along with operations, outbound logistics, marketing and sales, and service. Human resources, technology development and procurement are support activities.",
+      "explanation_ar": "نشاط inbound logistics — استلام المدخلات وتخزينها — هو أحد الأنشطة الأساسية الخمسة، إلى جانب operations و outbound logistics و marketing and sales و service. أما human resources و technology development و procurement فهي أنشطة داعمة."
+    },
+    {
+      "id": "q7",
+      "key": "information-systems/4/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In a distributor's value chain, which system supports outbound logistics?",
+      "question_ar": "في value chain الخاصة بأحد الموزّعين، أي نظام يدعم outbound logistics؟",
+      "image": null,
+      "choices_en": [
+        "Supplier ordering and goods receipt with barcodes",
+        "Warehouse management system",
+        "B2B ordering portal and CRM",
+        "Route planning and delivery tracking"
+      ],
+      "choices_ar": [
+        "طلبات الموردين واستلام البضائع بالباركود",
+        "نظام إدارة المستودعات",
+        "بوابة طلبات B2B و CRM",
+        "تخطيط المسارات وتتبع التوصيل"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Outbound logistics uses route planning and delivery tracking, giving lower fuel cost and on-time delivery. Barcodes support inbound logistics, the warehouse management system supports operations, and the portal and CRM support marketing and sales.",
+      "explanation_ar": "يدعم outbound logistics كلٌّ من تخطيط المسارات وتتبع التوصيل، مما يقلل تكلفة الوقود ويحقق التوصيل في الموعد. أما الباركود فيدعم inbound logistics، ونظام إدارة المستودعات يدعم operations، بينما تدعم بوابة الطلبات و CRM نشاط marketing and sales."
+    },
+    {
+      "id": "q8",
+      "key": "information-systems/4/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is a network effect?",
+      "question_ar": "ما هو تأثير الشبكة؟",
+      "image": null,
+      "choices_en": [
+        "A service becomes cheaper for the firm as it buys more hardware",
+        "A service becomes more valuable as more people use it",
+        "A firm connects all its departments with one database",
+        "A platform charges every user the same fixed price"
+      ],
+      "choices_ar": [
+        "تصبح الخدمة أرخص للشركة كلما اشترت عتادًا أكثر",
+        "تصبح الخدمة أكثر قيمة كلما استخدمها عدد أكبر من الناس",
+        "تربط الشركة كل أقسامها بقاعدة بيانات واحدة",
+        "تفرض المنصة على كل مستخدم السعر الثابت نفسه"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "A network effect means a service becomes more valuable as more people use it, because each side attracts the other — for example ride-hailing, food delivery and payment apps in Egypt.",
+      "explanation_ar": "تأثير الشبكة يعني أن الخدمة تصبح أكثر قيمة كلما زاد عدد مستخدميها، لأن كل طرف يجذب الطرف الآخر، كما في تطبيقات طلب السيارات وتوصيل الطعام والمدفوعات في مصر."
+    },
+    {
+      "id": "q9",
+      "key": "information-systems/4/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "According to the lecture, what makes an IS advantage last when competitors can buy the same software?",
+      "question_ar": "وفقًا للمحاضرة، ما الذي يجعل ميزة نظم المعلومات تدوم عندما يستطيع المنافسون شراء البرمجيات نفسها؟",
+      "image": null,
+      "choices_en": [
+        "Keeping the software a secret from competitors",
+        "Buying newer software every year",
+        "Unique data built up over years, well-designed processes, and skilled people and culture",
+        "Reducing the number of users of the system"
+      ],
+      "choices_ar": [
+        "إبقاء البرمجيات سرًا عن المنافسين",
+        "شراء برمجيات أحدث كل عام",
+        "بيانات فريدة متراكمة على مدى سنوات وعمليات مصممة جيدًا وأفراد مهرة وثقافة",
+        "تقليل عدد مستخدمي النظام"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Technology advantages are often copied quickly, so what lasts is unique data built up over years, well-designed processes, and skilled people and culture — the complementary assets combined with IS.",
+      "explanation_ar": "يسهل تقليد مزايا التكنولوجيا غالبًا، فما يدوم هو البيانات الفريدة المتراكمة على مدى سنوات والعمليات المصممة جيدًا والأفراد المهرة والثقافة، وهي الـ complementary assets المقترنة بنظم المعلومات."
+    },
+    {
+      "id": "q10",
+      "key": "information-systems/4/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A transnational firm operates as one global organisation. What is its typical IS configuration?",
+      "question_ar": "تعمل الشركة transnational كمنظمة عالمية واحدة. ما التكوين المعتاد لأنظمة معلوماتها؟",
+      "image": null,
+      "choices_en": [
+        "Centralised at home",
+        "Networked, shared global systems",
+        "Decentralised, with each country running its own systems",
+        "Duplicated systems in each location"
+      ],
+      "choices_ar": [
+        "مركزية في المقر الرئيسي",
+        "أنظمة عالمية مشتركة ومترابطة شبكيًا",
+        "لامركزية، بحيث تدير كل دولة أنظمتها الخاصة",
+        "أنظمة مكررة في كل موقع"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "A transnational operates as one global organisation, with networked, shared global systems. Centralised-at-home fits the domestic exporter, decentralised fits the multinational, and duplicated systems fit the franchiser.",
+      "explanation_ar": "تعمل الشركة transnational كمنظمة عالمية واحدة بأنظمة عالمية مشتركة ومترابطة شبكيًا. أما التكوين المركزي في المقر الرئيسي فيناسب domestic exporter، واللامركزي يناسب multinational، والأنظمة المكررة تناسب franchiser."
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "subject": "math-3",
+  "lecture": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "math-3/4/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which is the general form of the Fourier series on \\(-\\pi<x<\\pi\\) in this lecture?",
+      "question_ar": "ما الصورة العامة لمتسلسلة فورييه على \\(-\\pi<x<\\pi\\) في هذه المحاضرة؟",
+      "image": null,
+      "choices_en": [
+        "\\(f(x)\\sim a_{0}+\\sum_{n=1}^{\\infty}\\left[a_{n}\\cos(nx)+b_{n}\\sin(nx)\\right]\\)",
+        "\\(f(x)\\sim\\sum_{n=1}^{\\infty}a_{n}\\cos(nx)\\) only",
+        "\\(f(x)\\sim a_{0}+\\sum_{n=1}^{\\infty}b_{n}\\sin(2x)\\)",
+        "\\(f(x)\\sim a_{0}x+\\sum_{n=1}^{\\infty}a_{n}x^{n}\\)"
+      ],
+      "choices_ar": [
+        "\\(f(x)\\sim a_{0}+\\sum_{n=1}^{\\infty}\\left[a_{n}\\cos(nx)+b_{n}\\sin(nx)\\right]\\)",
+        "\\(f(x)\\sim\\sum_{n=1}^{\\infty}a_{n}\\cos(nx)\\) فقط",
+        "\\(f(x)\\sim a_{0}+\\sum_{n=1}^{\\infty}b_{n}\\sin(2x)\\)",
+        "\\(f(x)\\sim a_{0}x+\\sum_{n=1}^{\\infty}a_{n}x^{n}\\)"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The series is a constant term plus cosine and sine harmonics \\(\\cos(nx)\\) and \\(\\sin(nx)\\) for \\(n=1,2,3,\\ldots\\)",
+      "explanation_ar": "المتسلسلة حد ثابت زائد توافقيات جيب تمام وجيب \\(\\cos(nx)\\) و\\(\\sin(nx)\\) عندما \\(n=1,2,3,\\ldots\\)"
+    },
+    {
+      "id": "q2",
+      "key": "math-3/4/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In this lecture's convention, \\(a_{0}\\) equals which of the following?",
+      "question_ar": "في اصطلاح هذه المحاضرة، أي مما يلي يساوي \\(a_{0}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)",
+        "\\(\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)",
+        "\\(\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)",
+        "\\(\\frac{1}{2}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)"
+      ],
+      "choices_ar": [
+        "\\(\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)",
+        "\\(\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)",
+        "\\(\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)",
+        "\\(\\frac{1}{2}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Here \\(a_{0}\\) is the constant term itself, and integrating the series gives \\(\\int_{-\\pi}^{\\pi}f(x)\\,dx=2\\pi a_{0}\\), so \\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\).",
+      "explanation_ar": "هنا \\(a_{0}\\) هو الحد الثابت نفسه، وتكامل المتسلسلة يعطي \\(\\int_{-\\pi}^{\\pi}f(x)\\,dx=2\\pi a_{0}\\)، إذن \\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)."
+    },
+    {
+      "id": "q3",
+      "key": "math-3/4/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which formula gives \\(b_{n}\\)?",
+      "question_ar": "أي صيغة تعطي \\(b_{n}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(b_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\cos(nx)\\,dx\\)",
+        "\\(b_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\sin(nx)\\,dx\\)",
+        "\\(b_{n}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\sin(nx)\\,dx\\)",
+        "\\(b_{n}=\\int_{-\\pi}^{\\pi}f(x)\\sin(nx)\\,dx\\)"
+      ],
+      "choices_ar": [
+        "\\(b_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\cos(nx)\\,dx\\)",
+        "\\(b_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\sin(nx)\\,dx\\)",
+        "\\(b_{n}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\sin(nx)\\,dx\\)",
+        "\\(b_{n}=\\int_{-\\pi}^{\\pi}f(x)\\sin(nx)\\,dx\\)"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "The sine coefficient is obtained by multiplying by \\(\\sin(nx)\\), integrating, and dividing by \\(\\pi\\).",
+      "explanation_ar": "معامل الجيب يُحصل عليه بالضرب في \\(\\sin(nx)\\) والتكامل والقسمة على \\(\\pi\\)."
+    },
+    {
+      "id": "q4",
+      "key": "math-3/4/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "For \\(n\\neq0\\), \\(\\int_{-\\pi}^{\\pi}\\sin(nx)\\,dx\\) equals what?",
+      "question_ar": "عندما \\(n\\neq0\\)، ما قيمة \\(\\int_{-\\pi}^{\\pi}\\sin(nx)\\,dx\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\pi\\)",
+        "\\(2\\pi\\)",
+        "\\(-\\frac{2}{n}\\)",
+        "\\(0\\)"
+      ],
+      "choices_ar": [
+        "\\(\\pi\\)",
+        "\\(2\\pi\\)",
+        "\\(-\\frac{2}{n}\\)",
+        "\\(0\\)"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "The antiderivative gives \\(-\\frac{1}{n}\\left[\\cos(n\\pi)-\\cos(-n\\pi)\\right]\\), and \\(\\cos\\) is even, so the bracket is \\(0\\).",
+      "explanation_ar": "المشتقة العكسية تعطي \\(-\\frac{1}{n}\\left[\\cos(n\\pi)-\\cos(-n\\pi)\\right]\\)، و\\(\\cos\\) زوجية، فيكون ما بين القوسين \\(0\\)."
+    },
+    {
+      "id": "q5",
+      "key": "math-3/4/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "For \\(n\\geq1\\), \\(\\int_{-\\pi}^{\\pi}\\cos^{2}(nx)\\,dx\\) equals what?",
+      "question_ar": "عندما \\(n\\geq1\\)، ما قيمة \\(\\int_{-\\pi}^{\\pi}\\cos^{2}(nx)\\,dx\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(0\\)",
+        "\\(\\pi\\)",
+        "\\(2\\pi\\)",
+        "\\(\\frac{\\pi}{2}\\)"
+      ],
+      "choices_ar": [
+        "\\(0\\)",
+        "\\(\\pi\\)",
+        "\\(2\\pi\\)",
+        "\\(\\frac{\\pi}{2}\\)"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Writing \\(\\cos^{2}(nx)=\\frac{1}{2}\\left(1+\\cos(2nx)\\right)\\), the constant part integrates to \\(\\frac{1}{2}(2\\pi)=\\pi\\) and the cosine part to \\(0\\).",
+      "explanation_ar": "بكتابة \\(\\cos^{2}(nx)=\\frac{1}{2}\\left(1+\\cos(2nx)\\right)\\) يتكامل الجزء الثابت إلى \\(\\frac{1}{2}(2\\pi)=\\pi\\) وجزء جيب التمام إلى \\(0\\)."
+    },
+    {
+      "id": "q6",
+      "key": "math-3/4/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which identity for \\(\\sin(mx)\\sin(nx)\\) is correct?",
+      "question_ar": "أي متطابقة لـ\\(\\sin(mx)\\sin(nx)\\) صحيحة؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\frac{\\sin((m-n)x)-\\sin((m+n)x)}{2}\\)",
+        "\\(\\frac{\\cos((m+n)x)+\\cos((m-n)x)}{2}\\)",
+        "\\(\\frac{\\cos((m-n)x)-\\cos((m+n)x)}{2}\\)",
+        "\\(\\frac{\\sin((m+n)x)+\\sin((m-n)x)}{2}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\frac{\\sin((m-n)x)-\\sin((m+n)x)}{2}\\)",
+        "\\(\\frac{\\cos((m+n)x)+\\cos((m-n)x)}{2}\\)",
+        "\\(\\frac{\\cos((m-n)x)-\\cos((m+n)x)}{2}\\)",
+        "\\(\\frac{\\sin((m+n)x)+\\sin((m-n)x)}{2}\\)"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The product of two sines gives cosines: \\(\\sin(mx)\\sin(nx)=\\frac{\\cos((m-n)x)-\\cos((m+n)x)}{2}\\). The version with sines on the right, as written in the notes, is incorrect.",
+      "explanation_ar": "حاصل ضرب جيبين يعطي جيوب تمام: \\(\\sin(mx)\\sin(nx)=\\frac{\\cos((m-n)x)-\\cos((m+n)x)}{2}\\). والصورة التي فيها جيوب في الطرف الأيمن، كما في الملاحظات، غير صحيحة."
+    },
+    {
+      "id": "q7",
+      "key": "math-3/4/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "When \\(m\\neq n\\), \\(\\int_{-\\pi}^{\\pi}\\cos(mx)\\cos(nx)\\,dx\\) equals what?",
+      "question_ar": "عندما \\(m\\neq n\\)، ما قيمة \\(\\int_{-\\pi}^{\\pi}\\cos(mx)\\cos(nx)\\,dx\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(0\\)",
+        "\\(\\pi\\)",
+        "\\(2\\pi\\)",
+        "\\(1\\)"
+      ],
+      "choices_ar": [
+        "\\(0\\)",
+        "\\(\\pi\\)",
+        "\\(2\\pi\\)",
+        "\\(1\\)"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "This is orthogonality: products of different harmonics integrate to \\(0\\) over \\(-\\pi\\) to \\(\\pi\\). The value \\(\\pi\\) occurs only for a square, when \\(m=n\\).",
+      "explanation_ar": "هذا هو التعامد: حاصل ضرب التوافقيات المختلفة يتكامل إلى \\(0\\) من \\(-\\pi\\) إلى \\(\\pi\\). والقيمة \\(\\pi\\) تحدث فقط للمربع، عندما \\(m=n\\)."
+    },
+    {
+      "id": "q8",
+      "key": "math-3/4/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "For \\(f(x)=x\\) on \\(-\\pi<x<\\pi\\), what are \\(a_{0}\\) and \\(a_{n}\\)?",
+      "question_ar": "للدالة \\(f(x)=x\\) على \\(-\\pi<x<\\pi\\)، ما قيمتا \\(a_{0}\\) و\\(a_{n}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(a_{0}=\\pi\\) and \\(a_{n}=0\\)",
+        "\\(a_{0}=0\\) and \\(a_{n}=\\frac{2}{n}\\)",
+        "\\(a_{0}=1\\) and \\(a_{n}=1\\)",
+        "\\(a_{0}=0\\) and \\(a_{n}=0\\)"
+      ],
+      "choices_ar": [
+        "\\(a_{0}=\\pi\\) و\\(a_{n}=0\\)",
+        "\\(a_{0}=0\\) و\\(a_{n}=\\frac{2}{n}\\)",
+        "\\(a_{0}=1\\) و\\(a_{n}=1\\)",
+        "\\(a_{0}=0\\) و\\(a_{n}=0\\)"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Both integrands, \\(x\\) and \\(x\\cos(nx)\\), are odd functions on the symmetric interval \\(-\\pi<x<\\pi\\), so both integrals are \\(0\\).",
+      "explanation_ar": "الدالتان داخل التكامل، \\(x\\) و\\(x\\cos(nx)\\)، فرديتان على الفترة المتماثلة \\(-\\pi<x<\\pi\\)، فيساوي التكاملان \\(0\\)."
+    },
+    {
+      "id": "q9",
+      "key": "math-3/4/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "For \\(f(x)=x\\) on \\(-\\pi<x<\\pi\\), \\(b_{n}\\) equals what?",
+      "question_ar": "للدالة \\(f(x)=x\\) على \\(-\\pi<x<\\pi\\)، ما قيمة \\(b_{n}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\frac{2}{n}\\) for every \\(n\\)",
+        "\\(\\frac{2(-1)^{n+1}}{n}\\)",
+        "\\(\\frac{(-1)^{n}}{n^{2}}\\)",
+        "\\(0\\)"
+      ],
+      "choices_ar": [
+        "\\(\\frac{2}{n}\\) لكل \\(n\\)",
+        "\\(\\frac{2(-1)^{n+1}}{n}\\)",
+        "\\(\\frac{(-1)^{n}}{n^{2}}\\)",
+        "\\(0\\)"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Integration by parts gives \\(b_{n}=\\frac{2(-1)^{n+1}}{n}\\); for example \\(b_{1}=2\\) and \\(b_{2}=-1\\), so the signs alternate.",
+      "explanation_ar": "التكامل بالتجزئة يعطي \\(b_{n}=\\frac{2(-1)^{n+1}}{n}\\)؛ فمثلًا \\(b_{1}=2\\) و\\(b_{2}=-1\\)، فتتناوب الإشارات."
+    },
+    {
+      "id": "q10",
+      "key": "math-3/4/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which expansion is correct for \\(x\\) when \\(-\\pi<x<\\pi\\)?",
+      "question_ar": "أي مفكوك صحيح لـ\\(x\\) عندما \\(-\\pi<x<\\pi\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(x\\sim2\\left(\\sin x+\\frac{\\sin(2x)}{2}+\\frac{\\sin(3x)}{3}+\\cdots\\right)\\)",
+        "\\(x\\sim\\sin x-\\frac{\\sin(2x)}{2}+\\frac{\\sin(3x)}{3}-\\cdots\\)",
+        "\\(x\\sim2\\left(\\sin x-\\frac{\\sin(2x)}{2}+\\frac{\\sin(3x)}{3}-\\frac{\\sin(4x)}{4}+\\cdots\\right)\\)",
+        "\\(x\\sim2\\left(\\cos x-\\frac{\\cos(2x)}{2}+\\frac{\\cos(3x)}{3}-\\cdots\\right)\\)"
+      ],
+      "choices_ar": [
+        "\\(x\\sim2\\left(\\sin x+\\frac{\\sin(2x)}{2}+\\frac{\\sin(3x)}{3}+\\cdots\\right)\\)",
+        "\\(x\\sim\\sin x-\\frac{\\sin(2x)}{2}+\\frac{\\sin(3x)}{3}-\\cdots\\)",
+        "\\(x\\sim2\\left(\\sin x-\\frac{\\sin(2x)}{2}+\\frac{\\sin(3x)}{3}-\\frac{\\sin(4x)}{4}+\\cdots\\right)\\)",
+        "\\(x\\sim2\\left(\\cos x-\\frac{\\cos(2x)}{2}+\\frac{\\cos(3x)}{3}-\\cdots\\right)\\)"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Only sine terms appear, with \\(b_{n}=\\frac{2(-1)^{n+1}}{n}\\), giving \\(2\\left(\\sin x-\\frac{\\sin(2x)}{2}+\\frac{\\sin(3x)}{3}-\\frac{\\sin(4x)}{4}+\\cdots\\right)\\).",
+      "explanation_ar": "تظهر حدود الجيب فقط، مع \\(b_{n}=\\frac{2(-1)^{n+1}}{n}\\)، فيعطي \\(2\\left(\\sin x-\\frac{\\sin(2x)}{2}+\\frac{\\sin(3x)}{3}-\\frac{\\sin(4x)}{4}+\\cdots\\right)\\)."
+    }
+  ]
+}

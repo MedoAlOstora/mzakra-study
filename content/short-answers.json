@@ -1,0 +1,563 @@
+{
+ "schema_version": 1,
+ "note": "Questions whose answer is short and checkable: the site asks for fields and marks them on submit instead of asking for a photo. One entry per question key; each field lists the answers that count as right. Comparison ignores spacing, separator style, Arabic-Indic digits and set element order (sequences keep their order). This mirrors assets/js/short-answers.js, which is what the running site reads.",
+ "answers": {
+  "discrete-structure/final-01/q1": {
+   "fields": [
+    {
+     "label_ar": "مادة واحدة على الأقل",
+     "label_en": "At least one subject",
+     "accept": [
+      "78"
+     ]
+    },
+    {
+     "label_ar": "لا يدرس أي مادة",
+     "label_en": "No subject",
+     "accept": [
+      "22"
+     ]
+    },
+    {
+     "label_ar": "الرياضيات فقط",
+     "label_en": "Mathematics only",
+     "accept": [
+      "23"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/final-01/q2": {
+   "fields": [
+    {
+     "label_ar": "A − B",
+     "label_en": "A − B",
+     "accept": [
+      "{6,9,12,15}"
+     ]
+    },
+    {
+     "label_ar": "(A ∪ B)′",
+     "label_en": "(A ∪ B)′",
+     "accept": [
+      "{1,4,8,10,14}"
+     ]
+    },
+    {
+     "label_ar": "المجموعات الجزئية الفعلية لـ A",
+     "label_en": "Proper subsets of A",
+     "accept": [
+      "31"
+     ]
+    },
+    {
+     "label_ar": "|P(A ∩ B)|",
+     "label_en": "|P(A ∩ B)|",
+     "accept": [
+      "2"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/final-01/q5": {
+   "fields": [
+    {
+     "label_ar": "preorder",
+     "label_en": "preorder",
+     "hint_ar": "الأرقام بالترتيب، مفصولة بفاصلة",
+     "hint_en": "The nodes in order, separated by commas",
+     "accept": [
+      "42,28,15,35,32,65,55,80"
+     ]
+    },
+    {
+     "label_ar": "inorder",
+     "label_en": "inorder",
+     "hint_ar": "الأرقام بالترتيب، مفصولة بفاصلة",
+     "hint_en": "The nodes in order, separated by commas",
+     "accept": [
+      "15,28,32,35,42,55,65,80"
+     ]
+    },
+    {
+     "label_ar": "postorder",
+     "label_en": "postorder",
+     "hint_ar": "الأرقام بالترتيب، مفصولة بفاصلة",
+     "hint_en": "The nodes in order, separated by commas",
+     "accept": [
+      "15,32,35,28,55,80,65,42"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/final-01/q17": {
+   "fields": [
+    {
+     "label_ar": "n",
+     "label_en": "n",
+     "accept": [
+      "143"
+     ]
+    },
+    {
+     "label_ar": "φ(n)",
+     "label_en": "φ(n)",
+     "accept": [
+      "120"
+     ]
+    },
+    {
+     "label_ar": "الأس الخاص d",
+     "label_en": "Private exponent d",
+     "accept": [
+      "11"
+     ]
+    },
+    {
+     "label_ar": "النص المشفر c",
+     "label_en": "Ciphertext c",
+     "accept": [
+      "50"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/final-01/q18": {
+   "fields": [
+    {
+     "label_ar": "φ(540)",
+     "label_en": "φ(540)",
+     "accept": [
+      "144"
+     ]
+    },
+    {
+     "label_ar": "gcd(391, 299)",
+     "label_en": "gcd(391, 299)",
+     "accept": [
+      "23"
+     ]
+    },
+    {
+     "label_ar": "lcm(391, 299)",
+     "label_en": "lcm(391, 299)",
+     "accept": [
+      "5083"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/final-01/q6": {
+   "fields": [
+    {
+     "label_ar": "طول المسار الموزون",
+     "label_en": "Weighted path length",
+     "accept": [
+      "192"
+     ]
+    },
+    {
+     "label_ar": "متوسط عدد البتات لكل رمز",
+     "label_en": "Average bits per symbol",
+     "accept": [
+      "2.4"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/final-01/q13": {
+   "fields": [
+    {
+     "label_ar": "المسافة النهائية إلى T",
+     "label_en": "Final distance to T",
+     "accept": [
+      "14"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/final-01/q12": {
+   "fields": [
+    {
+     "label_ar": "الوزن الكلي للشجرة الممتدة الصغرى",
+     "label_en": "Total weight of the MST",
+     "accept": [
+      "17"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/final-01/q16": {
+   "fields": [
+    {
+     "label_ar": "الإغلاق المتعدي (أزواج مرتبة)",
+     "label_en": "Transitive closure (ordered pairs)",
+     "hint_ar": "بين قوسين معقوفين، والأزواج بأى ترتيب",
+     "hint_en": "In braces; the pairs in any order",
+     "accept": [
+      "{(1,1),(1,2),(1,3),(1,4),(2,1),(2,2),(2,3),(2,4),(3,1),(3,2),(3,3),(3,4)}"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/final-01/q14": {
+   "fields": [
+    {
+     "label_ar": "(f ∘ g)(2)",
+     "label_en": "(f ∘ g)(2)",
+     "accept": [
+      "25"
+     ]
+    },
+    {
+     "label_ar": "(g ∘ f)(2)",
+     "label_en": "(g ∘ f)(2)",
+     "accept": [
+      "10"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/8/q1": {
+   "fields": [
+    {
+     "label_ar": "\\(\\gcd(48,18)\\)",
+     "label_en": "\\(\\gcd(48,18)\\)",
+     "accept": [
+      "6"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/8/q2": {
+   "fields": [
+    {
+     "label_ar": "\\(\\phi(10)\\)",
+     "label_en": "\\(\\phi(10)\\)",
+     "accept": [
+      "4"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/8/q4": {
+   "fields": [
+    {
+     "label_ar": "\\(\\phi(125)\\)",
+     "label_en": "\\(\\phi(125)\\)",
+     "accept": [
+      "100"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/8/q5": {
+   "fields": [
+    {
+     "label_ar": "\\(\\phi(n)\\)",
+     "label_en": "\\(\\phi(n)\\)",
+     "accept": [
+      "20"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/1/q1": {
+   "fields": [
+    {
+     "label_ar": "ما قيمة \\(|\\{\\emptyset, \\{1\\}, 1, 1\\}|\\)؟",
+     "label_en": "What is \\(|\\{\\emptyset, \\{1\\}, 1, 1\\}|\\)?",
+     "accept": [
+      "3"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/1/q3": {
+   "fields": [
+    {
+     "label_ar": "كم مجموعة جزئية فعلية لمجموعة ذات 5 عناصر؟",
+     "label_en": "How many proper subsets does a set with 5 elements have?",
+     "accept": [
+      "31"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/1/q4": {
+   "fields": [
+    {
+     "label_ar": "إذا كان \\(|A| = 4\\)، فما قيمة \\(|P(P(A))|\\)؟",
+     "label_en": "If \\(|A| = 4\\), what is \\(|P(P(A))|\\)?",
+     "accept": [
+      "2^{16}"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/1/q7": {
+   "fields": [
+    {
+     "label_ar": "في فصل من 100 طالب، 45 يدرسون الرياضيات و38 علوم الحاسب و15 كلتيهما. كم طالبًا ل",
+     "label_en": "In a class of 100, 45 study Mathematics, 38 Computer Science and 15 both. How ma",
+     "accept": [
+      "32"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/2/q6": {
+   "fields": [
+    {
+     "label_ar": "على \\(A=\\{1,2,3,4\\}\\)، العلاقة \\(R=\\{(1,2),(2,3),(1,3),(3,4)\\}\\) ليست متعدية لأن",
+     "label_en": "On \\(A=\\{1,2,3,4\\}\\), \\(R=\\{(1,2),(2,3),(1,3),(3,4)\\}\\) is not transitive becaus",
+     "accept": [
+      "(2,4)"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/3/q1": {
+   "fields": [
+    {
+     "label_ar": "غابة بها 40 رأسًا و3 أشجار. كم عدد حوافها؟",
+     "label_en": "A forest has 40 vertices and 3 trees. How many edges does it have?",
+     "accept": [
+      "37"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/3/q2": {
+   "fields": [
+    {
+     "label_ar": "شجرة 3-ary كاملة (full) بها 10 رؤوس داخلية. كم عدد أوراقها؟",
+     "label_en": "A full 3-ary tree has 10 internal vertices. How many leaves does it have?",
+     "accept": [
+      "21"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/3/q3": {
+   "fields": [
+    {
+     "label_ar": "ما أقل ارتفاع لشجرة ثنائية بها 100 عقدة؟",
+     "label_en": "What is the minimum height of a binary tree with 100 nodes?",
+     "accept": [
+      "6"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/3/q4": {
+   "fields": [
+    {
+     "label_ar": "شجرة ثنائية جذرها A وابنها الأيسر B والأيمن C؛ ولـB ابنان D وE؛ ولـC ابن أيمن F؛",
+     "label_en": "A binary tree has root A, left child B, right child C; B has children D and E; C",
+     "accept": [
+      "D B G E A C H F I"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/3/q6": {
+   "fields": [
+    {
+     "label_ar": "في BST المبنية بإدخال 50 و30 و70 و20 و40 و60 و80 و35، حُذفت العقدة 30 (لها ابنان",
+     "label_en": "In the BST built by inserting 50, 30, 70, 20, 40, 60, 80, 35, node 30 (with two ",
+     "accept": [
+      "35"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/4/q3": {
+   "fields": [
+    {
+     "label_ar": "في برهنة \\(1+3+\\cdots+(2n-1)=n^2\\)، ما الحد الذي تضيفه خطوة الاستقراء إلى \\(k^2\\",
+     "label_en": "In proving \\(1+3+\\cdots+(2n-1)=n^2\\), the inductive step adds which term to \\(k^",
+     "accept": [
+      "2k+1, giving (k+1)^2"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/4/q8": {
+   "fields": [
+    {
+     "label_ar": "الحد الأدنى في أبراج هانوي \\(H_n=2^n-1\\) يعطي \\(H_{10}\\) مساويًا:",
+     "label_en": "The Towers of Hanoi minimum \\(H_n=2^n-1\\) gives \\(H_{10}\\) equal to:",
+     "accept": [
+      "1023"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/5/q3": {
+   "fields": [
+    {
+     "label_ar": "كم عدد صفوف جدول صدق قضية مركبة فيها 4 متغيرات؟",
+     "label_en": "A compound proposition with 4 variables has how many rows in its truth table?",
+     "accept": [
+      "16 rows"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/5/q6": {
+   "fields": [
+    {
+     "label_ar": "عند \\(p=T\\) و\\(q=F\\)، ما قيمة \\(p\\rightarrow q\\)؟",
+     "label_en": "For \\(p=T\\), \\(q=F\\), what is \\(p\\rightarrow q\\)?",
+     "accept": [
+      "F"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/5/q9": {
+   "fields": [
+    {
+     "label_ar": "من \\(p\\) و\\(p\\rightarrow q\\)، أي قاعدة تعطي \\(q\\)؟",
+     "label_en": "From \\(p\\) and \\(p\\rightarrow q\\), which rule gives \\(q\\)?",
+     "accept": [
+      "modus ponens"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/5/q10": {
+   "fields": [
+    {
+     "label_ar": "كم صفًا يحتاج جدول الحقيقة لثلاثة متغيرات؟",
+     "label_en": "How many rows does a truth table with 3 variables need?",
+     "accept": [
+      "8"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/6/q2": {
+   "fields": [
+    {
+     "label_ar": "يستخدم A* الدالة \\(f(n)=g(n)+h(n)\\). متى يُضمن أن A* أمثل في بحث الرسم؟",
+     "label_en": "A* uses \\(f(n)=g(n)+h(n)\\). When is A* guaranteed optimal in graph search?",
+     "accept": [
+      "When h is consistent"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/6/q5": {
+   "fields": [
+    {
+     "label_ar": "رسم متصل فيه \\(n\\) رأسًا: كم ضلعًا في الـMST؟",
+     "label_en": "A connected graph with \\(n\\) vertices has an MST with how many edges?",
+     "accept": [
+      "n-1"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/7/q3": {
+   "fields": [
+    {
+     "label_ar": "كم function من مجموعة من 4 عناصر onto مجموعة من 3 عناصر؟",
+     "label_en": "How many functions from a 4-element set onto a 3-element set are there?",
+     "accept": [
+      "36"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/7/q4": {
+   "fields": [
+    {
+     "label_ar": "إذا كان \\(f(x)=2x+3\\) و\\(g(x)=x^2\\)، فما قيمة \\((g\\circ f)(1)\\)؟",
+     "label_en": "If \\(f(x)=2x+3\\) and \\(g(x)=x^2\\), what is \\((g\\circ f)(1)\\)?",
+     "accept": [
+      "25"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/7/q5": {
+   "fields": [
+    {
+     "label_ar": "إذا كان \\(f(x)=3x+2\\)، فما قيمة \\(f^{-1}(14)\\)؟",
+     "label_en": "If \\(f(x)=3x+2\\), what is \\(f^{-1}(14)\\)?",
+     "accept": [
+      "4"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/7/q6": {
+   "fields": [
+    {
+     "label_ar": "ما قيمة \\(\\lfloor-2.3\\rfloor\\) وعدد الـbytes اللازمة لتخزين 100 bits؟",
+     "label_en": "What are \\(\\lfloor-2.3\\rfloor\\) and the number of bytes needed to store 100 bits",
+     "accept": [
+      "-3 and 13"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/7/q7": {
+   "fields": [
+    {
+     "label_ar": "ما قيمتا \\(-17\\ \\mathrm{div}\\ 5\\) و\\(-17\\bmod 5\\) في الرياضيات؟",
+     "label_en": "What are \\(-17\\ \\mathrm{div}\\ 5\\) and \\(-17\\bmod 5\\) in mathematics?",
+     "accept": [
+      "-4 and 3"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/7/q8": {
+   "fields": [
+    {
+     "label_ar": "في hash table حجمها 13 بـ\\(h(k)=k\\bmod13\\) وlinear probing، أُدخلت الـkeys ‏18، ",
+     "label_en": "In a hash table of size 13 with \\(h(k)=k\\bmod13\\) and linear probing, keys 18, 4",
+     "accept": [
+      "10"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/7/q10": {
+   "fields": [
+    {
+     "label_ar": "كم طالبًا يلزم لضمان أن 6 على الأقل يحصلون على الدرجة نفسها، إذا كانت الدرجات A,",
+     "label_en": "How many students are needed to guarantee that at least 6 get the same grade, if",
+     "accept": [
+      "26"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/7/q11": {
+   "fields": [
+    {
+     "label_ar": "ليكن \\(p = T\\)، و\\(q = F\\)، و\\(r = T\\). ما قيمة \\(q \\rightarrow (p \\wedge \\neg r",
+     "label_en": "Let \\(p = T\\), \\(q = F\\), \\(r = T\\). What is the value of \\(q \\rightarrow (p \\we",
+     "accept": [
+      "T"
+     ]
+    }
+   ]
+  },
+  "discrete-structure/8/q3": {
+   "fields": [
+    {
+     "label_ar": "لعدد أولي \\(p\\)، ما قيمة \\(\\phi(p)\\)؟",
+     "label_en": "For a prime \\(p\\), what is \\(\\phi(p)\\)?",
+     "accept": [
+      "p-1"
+     ]
+    }
+   ]
+  }
+ }
+}

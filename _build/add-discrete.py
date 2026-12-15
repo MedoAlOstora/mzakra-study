@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Publish Muse's Discrete Structure content: chapter summaries and lecture quizzes.
 
-Source: Muse's JSON in his Drive content folder, downloaded to /downloads
+Source: Muse's JSON, committed in this repo under content/discrete-structure/lectures
 (0N-summary.json, 0N-quiz.json). Blocks are converted from his snake_case keys
 to the site's camelCase shapes; diagrams pass through untouched because
 diagram.js reads both spellings.
@@ -17,7 +17,7 @@ import sys
 SITE = '/tmp/site'
 CONTENT = os.path.join(SITE, 'assets/js/content.js')
 SUBJECT = 'discrete-structure'
-SRC = '/downloads'
+SRC = os.path.join(SITE, 'content/discrete-structure/lectures')
 CHAPTERS = [int(x) for x in os.environ.get('DS_CHAPTERS', '1,2,3,4,5,6,7').split(',')]
 
 

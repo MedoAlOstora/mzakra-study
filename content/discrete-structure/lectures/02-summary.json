@@ -1,0 +1,1075 @@
+{
+ "schema_version": 4,
+ "subject": "discrete-structure",
+ "lecture": 2,
+ "title_en": "Relations and Their Properties",
+ "title_ar": "العلاقات وخواصها",
+ "blocks": [
+  {
+   "type": "heading",
+   "text_ar": "العلاقة وتمثيلها: الأزواج والمصفوفة والـdigraph",
+   "text_en": "A relation and its representations: pairs, matrix, digraph"
+  },
+  {
+   "type": "text",
+   "text_ar": "العلاقة \\(R\\) على مجموعة \\(A\\) هي مجموعة جزئية من \\(A\\times A\\)، أي مجموعة أزواج مرتبة \\((x,y)\\)، والترتيب مهم: \\((1,2)\\ne(2,1)\\). مثال المحاضرة: \\(A=\\{1,2,3\\}\\) و\\(R=\\{(1,1),(1,2),(1,3),(2,2),(2,3),(3,1)\\}\\).",
+   "text_en": "A relation \\(R\\) on a set \\(A\\) is a subset of \\(A\\times A\\): a set of ordered pairs \\((x,y)\\), where order matters, \\((1,2)\\ne(2,1)\\). Lecture example: \\(A=\\{1,2,3\\}\\), \\(R=\\{(1,1),(1,2),(1,3),(2,2),(2,3),(3,1)\\}\\)."
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "term_ar": "matrix العلاقة \\(M_R\\)",
+     "term_en": "Relation matrix \\(M_R\\)",
+     "definition_ar": "صفوفها العنصر الأول وأعمدتها العنصر الثاني؛ الخلية 1 إذا كان الزوج في العلاقة و0 إذا لم يكن.",
+     "definition_en": "Rows are the first element, columns the second; entry 1 if the pair is in the relation, else 0."
+    },
+    {
+     "term_ar": "digraph",
+     "term_en": "Digraph",
+     "definition_ar": "نقطة لكل عنصر، وسهم من x إلى y لكل زوج (x,y) في العلاقة.",
+     "definition_en": "One node per element and an arrow x to y for each pair (x,y) in the relation."
+    },
+    {
+     "term_ar": "loop",
+     "term_en": "Loop",
+     "definition_ar": "سهم من العنصر إلى نفسه، يقابل زوجًا مثل (1,1) وواحدًا على قطر المصفوفة.",
+     "definition_en": "An arrow from an element to itself, i.e. a pair like (1,1) and a 1 on the matrix diagonal."
+    },
+    {
+     "term_ar": "transpose \\(M_R^T\\)",
+     "term_en": "Transpose \\(M_R^T\\)",
+     "definition_ar": "تبديل الصفوف والأعمدة، وهو يقابل عكس كل زوج في العلاقة.",
+     "definition_en": "Swapping rows and columns, which reverses every pair of the relation."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "مصفوفة مثال المحاضرة",
+   "title_en": "Matrix of the lecture example",
+   "columns_ar": [
+    "\\(M_R\\): صف \\ عمود",
+    "1",
+    "2",
+    "3"
+   ],
+   "columns_en": [
+    "\\(M_R\\): row \\ column",
+    "1",
+    "2",
+    "3"
+   ],
+   "rows_ar": [
+    [
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    [
+     "2",
+     "0",
+     "1",
+     "1"
+    ],
+    [
+     "3",
+     "1",
+     "0",
+     "0"
+    ]
+   ],
+   "rows_en": [
+    [
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    [
+     "2",
+     "0",
+     "1",
+     "1"
+    ],
+    [
+     "3",
+     "1",
+     "0",
+     "0"
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "من الأزواج إلى المصفوفة: ضع 1 في صف العنصر الأول وعمود العنصر الثاني لكل زوج، و0 في الباقي؛ وعدد الواحدات يساوي \\(|R|\\).",
+    "من المصفوفة إلى الأزواج: كل خلية فيها 1 تعطي زوجًا (رقم الصف، رقم العمود)؛ فالواحدات هنا تعطي الأزواج الستة أعلاه.",
+    "في الـdigraph: الزوج \\((x,x)\\) يصبح loop، والزوج \\((x,y)\\) مع \\(x\\ne y\\) يصبح سهمًا من \\(x\\) إلى \\(y\\)."
+   ],
+   "items_en": [
+    "Pairs to matrix: put 1 at (row = first element, column = second element) for each pair, 0 elsewhere; the number of 1s equals \\(|R|\\).",
+    "Matrix to pairs: every 1 gives the pair (its row, its column); the 1s here give the six pairs above.",
+    "In the digraph: \\((x,x)\\) becomes a loop, and \\((x,y)\\) with \\(x\\ne y\\) becomes an arrow from \\(x\\) to \\(y\\)."
+   ]
+  },
+  {
+   "type": "diagram",
+   "kind": "relation",
+   "title_ar": "الـdigraph لعلاقة المثال",
+   "title_en": "Digraph of the example relation",
+   "caption_ar": "loops عند 1 و2، وأسهم \\(1\\to2\\) و\\(1\\to3\\) و\\(2\\to3\\) و\\(3\\to1\\): سهم لكل زوج في \\(R\\).",
+   "caption_en": "Loops at 1 and 2; arrows \\(1\\to2\\), \\(1\\to3\\), \\(2\\to3\\), \\(3\\to1\\): one arrow per pair in \\(R\\).",
+   "nodes": [
+    {
+     "id": "1",
+     "label_ar": "1",
+     "label_en": "1"
+    },
+    {
+     "id": "2",
+     "label_ar": "2",
+     "label_en": "2"
+    },
+    {
+     "id": "3",
+     "label_ar": "3",
+     "label_en": "3"
+    }
+   ],
+   "edges": [
+    {
+     "from": "1",
+     "to": "1",
+     "directed": true
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "directed": true
+    },
+    {
+     "from": "1",
+     "to": "3",
+     "directed": true
+    },
+    {
+     "from": "2",
+     "to": "2",
+     "directed": true
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "directed": true
+    },
+    {
+     "from": "3",
+     "to": "1",
+     "directed": true
+    }
+   ],
+   "layout": "circle"
+  },
+  {
+   "type": "heading",
+   "text_ar": "نوع سؤال متكرر: أوجد \\(R\\) وارسم الـdigraph وأوجد \\(M_R^2\\) و\\(M_R^T\\)",
+   "text_en": "Recurring question type: find \\(R\\), draw the digraph, find \\(M_R^2\\) and \\(M_R^T\\)"
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "أوجد \\(R\\): اقرأ مواضع الواحدات في \\(M_R\\) كأزواج (صف، عمود)، ثم ارسم سهمًا لكل زوج.",
+    "أوجد \\(M_R^2\\): اضرب المصفوفة في نفسها ضربًا عاديًا (صف × عمود)، ثم حوّل كل ناتج أكبر من 0 إلى 1؛ فمثلًا الخلية (1,1): \\((1)(1)+(1)(0)+(1)(1)=2\\) فتصبح 1.",
+    "النتيجة هنا كلها واحدات: \\(M_R^2=\\begin{pmatrix}1&1&1\\\\1&1&1\\\\1&1&1\\end{pmatrix}\\)، أي من كل عنصر يمكن الوصول لأي عنصر في خطوتين.",
+    "أوجد \\(M_R^T\\): اجعل الصفوف أعمدة والعكس: \\(M_R^T=\\begin{pmatrix}1&0&1\\\\1&1&0\\\\1&1&0\\end{pmatrix}\\)."
+   ],
+   "steps_en": [
+    "Find \\(R\\): read the positions of the 1s in \\(M_R\\) as (row, column) pairs, then draw one arrow per pair.",
+    "Find \\(M_R^2\\): multiply the matrix by itself (row times column), then turn every entry greater than 0 into 1; e.g. entry (1,1): \\((1)(1)+(1)(0)+(1)(1)=2\\), which becomes 1.",
+    "Here the result is all ones: \\(M_R^2=\\begin{pmatrix}1&1&1\\\\1&1&1\\\\1&1&1\\end{pmatrix}\\), i.e. every element reaches every element in two steps.",
+    "Find \\(M_R^T\\): turn rows into columns and vice versa: \\(M_R^T=\\begin{pmatrix}1&0&1\\\\1&1&0\\\\1&1&0\\end{pmatrix}\\)."
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "exam",
+   "text_ar": "أشهر غلطة: عكس الصف والعمود. الصف دائمًا هو العنصر الأول (بداية السهم) والعمود هو العنصر الثاني (نهايته)، والـtranspose يعكس اتجاه كل الأسهم.",
+   "text_en": "Commonest slip: swapping row and column. The row is always the first element (tail of the arrow), the column the second (head); transposing reverses every arrow."
+  },
+  {
+   "type": "heading",
+   "text_ar": "بناء العلاقة من شرط",
+   "text_en": "Building a relation from a condition"
+  },
+  {
+   "type": "text",
+   "text_ar": "عند إعطاء شرط على \\((a,b)\\) اختبر كل أزواج \\(A\\times A\\) واحتفظ بمن يحقق الشرط فقط. مثال: \\(A=\\{-1,0,1,2\\}\\).",
+   "text_en": "Given a condition on \\((a,b)\\), test every pair in \\(A\\times A\\) and keep only those satisfying it. Example: \\(A=\\{-1,0,1,2\\}\\)."
+  },
+  {
+   "type": "table",
+   "title_ar": "الأزواج المحققة لكل شرط",
+   "title_en": "Pairs satisfying each condition",
+   "columns_ar": [
+    "العلاقة",
+    "الشرط",
+    "الأزواج"
+   ],
+   "columns_en": [
+    "Relation",
+    "Condition",
+    "Ordered pairs"
+   ],
+   "rows_ar": [
+    [
+     "\\(R_1\\)",
+     "\\(a<b\\)",
+     "\\(\\{(-1,0),(-1,1),(-1,2),(0,1),(0,2),(1,2)\\}\\)"
+    ],
+    [
+     "\\(R_2\\)",
+     "\\(a>b\\)",
+     "\\(\\{(0,-1),(1,-1),(1,0),(2,-1),(2,0),(2,1)\\}\\)"
+    ],
+    [
+     "\\(R_3\\)",
+     "\\(a=b\\)",
+     "\\(\\{(-1,-1),(0,0),(1,1),(2,2)\\}\\)"
+    ],
+    [
+     "\\(R_4\\)",
+     "\\(a=-b\\)",
+     "\\(\\{(-1,1),(0,0),(1,-1)\\}\\)"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(R_1\\)",
+     "\\(a<b\\)",
+     "\\(\\{(-1,0),(-1,1),(-1,2),(0,1),(0,2),(1,2)\\}\\)"
+    ],
+    [
+     "\\(R_2\\)",
+     "\\(a>b\\)",
+     "\\(\\{(0,-1),(1,-1),(1,0),(2,-1),(2,0),(2,1)\\}\\)"
+    ],
+    [
+     "\\(R_3\\)",
+     "\\(a=b\\)",
+     "\\(\\{(-1,-1),(0,0),(1,1),(2,2)\\}\\)"
+    ],
+    [
+     "\\(R_4\\)",
+     "\\(a=-b\\)",
+     "\\(\\{(-1,1),(0,0),(1,-1)\\}\\)"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "خواص العلاقة في جدول واحد",
+   "text_en": "Properties of a relation at a glance"
+  },
+  {
+   "type": "table",
+   "title_ar": "الخواص الأساسية واختبارها السريع",
+   "title_en": "Basic properties and their quick tests",
+   "columns_ar": [
+    "الخاصية",
+    "التعريف",
+    "الاختبار السريع"
+   ],
+   "columns_en": [
+    "Property",
+    "Definition",
+    "Quick test"
+   ],
+   "rows_ar": [
+    [
+     "empty",
+     "\\(R=\\varnothing\\)",
+     "المصفوفة كلها أصفار"
+    ],
+    [
+     "full / universal",
+     "\\(R=A\\times A\\)",
+     "المصفوفة كلها واحدات"
+    ],
+    [
+     "reflexive",
+     "\\((a,a)\\in R\\) لكل \\(a\\in A\\)",
+     "loop عند كل نقطة؛ قطر المصفوفة كله واحدات"
+    ],
+    [
+     "irreflexive",
+     "\\((a,a)\\notin R\\) لكل \\(a\\in A\\)",
+     "لا loops إطلاقًا؛ قطر المصفوفة كله أصفار"
+    ]
+   ],
+   "rows_en": [
+    [
+     "empty",
+     "\\(R=\\varnothing\\)",
+     "Matrix all zeros"
+    ],
+    [
+     "full / universal",
+     "\\(R=A\\times A\\)",
+     "Matrix all ones"
+    ],
+    [
+     "reflexive",
+     "\\((a,a)\\in R\\) for every \\(a\\in A\\)",
+     "Loop at every node; matrix diagonal all ones"
+    ],
+    [
+     "irreflexive",
+     "\\((a,a)\\notin R\\) for every \\(a\\in A\\)",
+     "No loops at all; matrix diagonal all zeros"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "خواص الأزواج المعكوسة والسلاسل",
+   "title_en": "Properties about reversed pairs and chains",
+   "columns_ar": [
+    "الخاصية",
+    "التعريف",
+    "الاختبار السريع"
+   ],
+   "columns_en": [
+    "Property",
+    "Definition",
+    "Quick test"
+   ],
+   "rows_ar": [
+    [
+     "symmetric",
+     "\\((a,b)\\in R\\Rightarrow(b,a)\\in R\\)",
+     "\\(M_R=M_R^T\\)؛ كل سهم له سهم معاكس"
+    ],
+    [
+     "antisymmetric",
+     "\\((a,b),(b,a)\\in R\\Rightarrow a=b\\)",
+     "لا زوج معكوس لعنصرين مختلفين؛ الـloops مسموحة"
+    ],
+    [
+     "asymmetric",
+     "\\((a,b)\\in R\\Rightarrow(b,a)\\notin R\\)",
+     "لا زوج معكوس أبدًا، وبالتالي لا loops"
+    ],
+    [
+     "transitive",
+     "\\((a,b),(b,c)\\in R\\Rightarrow(a,c)\\in R\\)",
+     "كل سلسلة من خطوتين لها زوج مُغلق؛ أي لا واحدات جديدة في \\(M_R^2\\)"
+    ],
+    [
+     "equivalence",
+     "reflexive وsymmetric وtransitive معًا",
+     "تحقق من الخواص الثلاث كلها"
+    ]
+   ],
+   "rows_en": [
+    [
+     "symmetric",
+     "\\((a,b)\\in R\\Rightarrow(b,a)\\in R\\)",
+     "\\(M_R=M_R^T\\); every arrow has a reverse arrow"
+    ],
+    [
+     "antisymmetric",
+     "\\((a,b),(b,a)\\in R\\Rightarrow a=b\\)",
+     "No reversed pair of distinct elements; loops allowed"
+    ],
+    [
+     "asymmetric",
+     "\\((a,b)\\in R\\Rightarrow(b,a)\\notin R\\)",
+     "No reversed pair ever, hence no loops"
+    ],
+    [
+     "transitive",
+     "\\((a,b),(b,c)\\in R\\Rightarrow(a,c)\\in R\\)",
+     "Every two-step chain has its closing pair; no new 1s in \\(M_R^2\\)"
+    ],
+    [
+     "equivalence",
+     "Reflexive, symmetric and transitive together",
+     "Check all three properties"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "warning",
+   "text_ar": "تصحيحان مهمان على صياغة النوتس: شرط الـtransitive بالمصفوفة ليس \\(M_R=M_R^2\\) بل ألا تظهر واحدات جديدة في \\(M_R^2\\) (أي \\(R^2\\subseteq R\\)). والـantisymmetric تمنع الزوج المعكوس لعنصرين مختلفين فقط، فالـloops مسموحة فيها وممنوعة في الـasymmetric.",
+   "text_en": "Two corrections to the notes' wording: transitivity is not \\(M_R=M_R^2\\) but no new 1s appearing in \\(M_R^2\\) (i.e. \\(R^2\\subseteq R\\)). And antisymmetric only forbids reversed pairs of distinct elements, so loops are allowed there but forbidden in asymmetric."
+  },
+  {
+   "type": "heading",
+   "text_ar": "reflexive مقابل irreflexive",
+   "text_en": "Reflexive versus irreflexive"
+  },
+  {
+   "type": "text",
+   "text_ar": "افحص القطر فقط: كل العناصر مع نفسها يعني reflexive، ولا عنصر مع نفسه يعني irreflexive، وبعضها فقط يعني لا هذه ولا تلك. فـnot reflexive لا تعني irreflexive.",
+   "text_en": "Check only the diagonal: every element paired with itself is reflexive, none paired with itself is irreflexive, and some but not all is neither. So not reflexive does not mean irreflexive."
+  },
+  {
+   "type": "table",
+   "title_ar": "أمثلة على \\(A=\\{1,2,3,4\\}\\)",
+   "title_en": "Examples on \\(A=\\{1,2,3,4\\}\\)",
+   "columns_ar": [
+    "العلاقة",
+    "الحكم",
+    "السبب"
+   ],
+   "columns_en": [
+    "Relation",
+    "Verdict",
+    "Reason"
+   ],
+   "rows_ar": [
+    [
+     "\\(R_1=\\{(1,1),(1,2),(2,1),(2,2),(3,4),(4,1),(4,4)\\}\\)",
+     "not reflexive",
+     "ينقصها \\((3,3)\\)"
+    ],
+    [
+     "\\(R_2=\\{(1,1),(1,2),(2,1)\\}\\)",
+     "not reflexive",
+     "ينقصها \\((2,2),(3,3),(4,4)\\)"
+    ],
+    [
+     "\\(R_3=\\{(1,1),(1,2),(1,4),(2,1),(2,2),(3,3),(4,1),(4,4)\\}\\)",
+     "reflexive",
+     "الأزواج القطرية الأربعة كلها موجودة"
+    ],
+    [
+     "\\(R_4=\\{(2,1),(3,1),(3,2),(4,1),(4,2),(4,3)\\}\\)",
+     "irreflexive",
+     "لا زوج قطري واحد"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(R_1=\\{(1,1),(1,2),(2,1),(2,2),(3,4),(4,1),(4,4)\\}\\)",
+     "Not reflexive",
+     "\\((3,3)\\) is missing"
+    ],
+    [
+     "\\(R_2=\\{(1,1),(1,2),(2,1)\\}\\)",
+     "Not reflexive",
+     "\\((2,2),(3,3),(4,4)\\) are missing"
+    ],
+    [
+     "\\(R_3=\\{(1,1),(1,2),(1,4),(2,1),(2,2),(3,3),(4,1),(4,4)\\}\\)",
+     "Reflexive",
+     "All four diagonal pairs present"
+    ],
+    [
+     "\\(R_4=\\{(2,1),(3,1),(3,2),(4,1),(4,2),(4,3)\\}\\)",
+     "Irreflexive",
+     "No diagonal pair at all"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "علاقات على الأعداد الصحيحة: عوّض b = a في الشرط",
+   "title_en": "Relations on the integers: substitute b = a in the condition",
+   "columns_ar": [
+    "الشرط",
+    "الحكم",
+    "لماذا"
+   ],
+   "columns_en": [
+    "Condition",
+    "Verdict",
+    "Why"
+   ],
+   "rows_ar": [
+    [
+     "\\(a\\le b\\)",
+     "reflexive",
+     "\\(a\\le a\\) صحيحة دائمًا (فيها تساوٍ)"
+    ],
+    [
+     "\\(a>b\\)",
+     "irreflexive",
+     "\\(a>a\\) مستحيلة"
+    ],
+    [
+     "\\(a=b\\)",
+     "reflexive",
+     "\\(a=a\\) دائمًا"
+    ],
+    [
+     "\\(a=b+1\\)",
+     "irreflexive",
+     "\\(a=a+1\\) مستحيلة"
+    ],
+    [
+     "\\(a=b\\) أو \\(a=-b\\)",
+     "reflexive",
+     "الشق \\(a=b\\) وحده يكفي"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(a\\le b\\)",
+     "Reflexive",
+     "\\(a\\le a\\) always true (equality included)"
+    ],
+    [
+     "\\(a>b\\)",
+     "Irreflexive",
+     "\\(a>a\\) impossible"
+    ],
+    [
+     "\\(a=b\\)",
+     "Reflexive",
+     "\\(a=a\\) always"
+    ],
+    [
+     "\\(a=b+1\\)",
+     "Irreflexive",
+     "\\(a=a+1\\) impossible"
+    ],
+    [
+     "\\(a=b\\) or \\(a=-b\\)",
+     "Reflexive",
+     "The \\(a=b\\) part alone suffices"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "symmetric مقابل antisymmetric",
+   "text_en": "Symmetric versus antisymmetric"
+  },
+  {
+   "type": "text",
+   "text_ar": "لكل زوج \\((a,b)\\) مع \\(a\\ne b\\) ابحث عن معكوسه \\((b,a)\\): وجوده دائمًا يعني symmetric، وغيابه دائمًا يعني antisymmetric. الـloops لا تؤثر في أيٍّ منهما.",
+   "text_en": "For each pair \\((a,b)\\) with \\(a\\ne b\\), look for its reverse \\((b,a)\\): always present means symmetric, always absent means antisymmetric. Loops affect neither."
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "\\(R_1\\): لا symmetric لأن \\((3,4)\\) بلا معكوس، ولا antisymmetric لأن \\((1,2)\\) و\\((2,1)\\) موجودان معًا.",
+    "\\(R_2\\) و\\(R_3\\): symmetric (كل زوج له معكوسه)، وليستا antisymmetric لوجود \\((1,2)\\) و\\((2,1)\\).",
+    "\\(R_4\\): antisymmetric (لا زوج له معكوس)، وليست symmetric.",
+    "\\(R_5=\\{(1,1),(1,2),(1,3),(1,4),(2,2),(2,3),(2,4),(3,3),(3,4),(4,4)\\}\\) وهي علاقة \\(\\le\\): antisymmetric رغم وجود الـloops، وليست symmetric.",
+    "علاقة قد تكون symmetric وantisymmetric معًا (إذا لم يكن فيها إلا loops) أو لا هذه ولا تلك مثل R1."
+   ],
+   "items_en": [
+    "\\(R_1\\): not symmetric since \\((3,4)\\) has no reverse, and not antisymmetric since \\((1,2)\\) and \\((2,1)\\) both occur.",
+    "\\(R_2\\) and \\(R_3\\): symmetric (every pair has its reverse), not antisymmetric because of \\((1,2)\\) and \\((2,1)\\).",
+    "\\(R_4\\): antisymmetric (no pair has its reverse), not symmetric.",
+    "\\(R_5=\\{(1,1),(1,2),(1,3),(1,4),(2,2),(2,3),(2,4),(3,3),(3,4),(4,4)\\}\\), the \\(\\le\\) relation: antisymmetric despite its loops, not symmetric.",
+    "A relation can be both symmetric and antisymmetric (only loops present) or neither, like R1."
+   ],
+   "title_ar": "نفس أمثلة R1 إلى R4 أعلاه، مضافًا إليها R5",
+   "title_en": "Same R1 to R4 as above, plus R5"
+  },
+  {
+   "type": "heading",
+   "text_ar": "transitive: إغلاق كل سلسلة",
+   "text_en": "Transitive: closing every chain"
+  },
+  {
+   "type": "text",
+   "text_ar": "العنصر الأوسط \\(b\\) كالكوبري: إذا وُجد \\((a,b)\\) و\\((b,c)\\) وجب وجود الزوج المُغلق \\((a,c)\\)، وذلك لكل \\(a,b,c\\in A\\). مثال: \\(\\{(1,2),(2,3),(1,3)\\}\\) transitive لأن \\((1,3)\\) موجود.",
+   "text_en": "The middle element \\(b\\) is a bridge: whenever \\((a,b)\\) and \\((b,c)\\) occur, the closing pair \\((a,c)\\) must occur too, for all \\(a,b,c\\in A\\). Example: \\(\\{(1,2),(2,3),(1,3)\\}\\) is transitive because \\((1,3)\\) is present."
+  },
+  {
+   "type": "diagram",
+   "kind": "relation",
+   "title_ar": "سلسلة transitive وزوجها المُغلق",
+   "title_en": "A transitive chain and its closing pair",
+   "caption_ar": "من \\((a,b)\\) و\\((b,c)\\) يجب أن يوجد \\((a,c)\\)؛ غيابه وحده يكفي لنفي الـtransitive.",
+   "caption_en": "From \\((a,b)\\) and \\((b,c)\\) the pair \\((a,c)\\) must exist; its absence alone disproves transitivity.",
+   "nodes": [
+    {
+     "id": "a",
+     "label_ar": "a",
+     "label_en": "a"
+    },
+    {
+     "id": "b",
+     "label_ar": "b",
+     "label_en": "b"
+    },
+    {
+     "id": "c",
+     "label_ar": "c",
+     "label_en": "c"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "directed": true
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "directed": true
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "directed": true
+    }
+   ],
+   "layout": "row"
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "كوّن كل السلاسل: زوج ينتهي عند b يتبعه زوج يبدأ من b.",
+    "لكل سلسلة تحقق من وجود الزوج المُغلق؛ سلسلة واحدة بلا إغلاق تعني not transitive، واذكرها كمثال مضاد.",
+    "إذا لم توجد أي سلسلة أصلًا فالعلاقة transitive تلقائيًا (vacuously)."
+   ],
+   "steps_en": [
+    "Form every chain: a pair ending at b followed by a pair starting at b.",
+    "For each chain check the closing pair exists; one unclosed chain means not transitive, and cite it as the counterexample.",
+    "If no chain exists at all, the relation is transitive vacuously."
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "الحكم على R1 إلى R7",
+   "title_en": "Verdicts on R1 to R7",
+   "columns_ar": [
+    "العلاقة",
+    "الحكم",
+    "الدليل"
+   ],
+   "columns_en": [
+    "Relation",
+    "Verdict",
+    "Evidence"
+   ],
+   "rows_ar": [
+    [
+     "\\(R_1\\)",
+     "not transitive",
+     "\\((3,4),(4,1)\\) بلا \\((3,1)\\)"
+    ],
+    [
+     "\\(R_2\\)",
+     "not transitive",
+     "\\((2,1),(1,2)\\) بلا \\((2,2)\\)"
+    ],
+    [
+     "\\(R_3\\)",
+     "not transitive",
+     "\\((2,1),(1,4)\\) بلا \\((2,4)\\)"
+    ],
+    [
+     "\\(R_4\\) (علاقة \\(>\\))",
+     "transitive",
+     "كل سلسلة مُغلقة"
+    ],
+    [
+     "\\(R_5\\) (علاقة \\(\\le\\))",
+     "transitive",
+     "كل سلسلة مُغلقة"
+    ],
+    [
+     "\\(R_6=\\{(3,4)\\}\\)",
+     "transitive",
+     "لا سلسلة أصلًا: vacuously"
+    ],
+    [
+     "\\(R_7=\\{(1,1),(2,2)\\}\\)",
+     "transitive",
+     "السلاسل الوحيدة loops تُغلق نفسها"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(R_1\\)",
+     "Not transitive",
+     "\\((3,4),(4,1)\\) without \\((3,1)\\)"
+    ],
+    [
+     "\\(R_2\\)",
+     "Not transitive",
+     "\\((2,1),(1,2)\\) without \\((2,2)\\)"
+    ],
+    [
+     "\\(R_3\\)",
+     "Not transitive",
+     "\\((2,1),(1,4)\\) without \\((2,4)\\)"
+    ],
+    [
+     "\\(R_4\\) (the \\(>\\) relation)",
+     "Transitive",
+     "Every chain is closed"
+    ],
+    [
+     "\\(R_5\\) (the \\(\\le\\) relation)",
+     "Transitive",
+     "Every chain is closed"
+    ],
+    [
+     "\\(R_6=\\{(3,4)\\}\\)",
+     "Transitive",
+     "No chain at all: vacuously"
+    ],
+    [
+     "\\(R_7=\\{(1,1),(2,2)\\}\\)",
+     "Transitive",
+     "The only chains are loops closing themselves"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "الـtransitive closure: إضافة كل ما تفرضه السلاسل",
+   "text_en": "Transitive closure: adding everything chains force"
+  },
+  {
+   "type": "text",
+   "text_ar": "الـ**transitive closure** للعلاقة \\(R\\)، وتُكتب \\(R^+\\)، هي أصغر علاقة transitive تحتوي \\(R\\): نضيف \\((a,c)\\) كلما وُجد طريق موجّه من \\(a\\) إلى \\(c\\) في الـdigraph، مهما كان طوله، ولا نضيف غير ذلك. فالزوج يدخل إذا وفقط إذا وُجد طريق، لا لمجرد أن العلاقة «تبدو» ناقصة.",
+   "text_en": "The **transitive closure** of \\(R\\), written \\(R^+\\), is the smallest transitive relation containing \\(R\\): add \\((a,c)\\) whenever a directed path from \\(a\\) to \\(c\\) exists in the digraph, of any length, and add nothing else. A pair enters if and only if a path exists, not merely because the relation looks incomplete."
+  },
+  {
+   "type": "diagram",
+   "kind": "relation",
+   "title_ar": "العلاقة الأصلية قبل الإغلاق",
+   "title_en": "The original relation before closure",
+   "caption_ar": "الأسهم هي \\(R=\\{(1,2),(2,3),(3,1),(3,4)\\}\\) فقط؛ كل طريق في هذه الرسمة يفرض زوجًا في \\(R^+\\)، ومنه الطريق \\(1\\to2\\to3\\to4\\) الذي يفرض \\((1,4)\\).",
+   "caption_en": "The arrows are only \\(R=\\{(1,2),(2,3),(3,1),(3,4)\\}\\); every path in this drawing forces a pair in \\(R^+\\), including \\(1\\to2\\to3\\to4\\), which forces \\((1,4)\\).",
+   "nodes": [
+    {
+     "id": "1",
+     "label_ar": "1",
+     "label_en": "1"
+    },
+    {
+     "id": "2",
+     "label_ar": "2",
+     "label_en": "2"
+    },
+    {
+     "id": "3",
+     "label_ar": "3",
+     "label_en": "3"
+    },
+    {
+     "id": "4",
+     "label_ar": "4",
+     "label_en": "4"
+    }
+   ],
+   "edges": [
+    {
+     "from": "1",
+     "to": "2",
+     "directed": true
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "directed": true
+    },
+    {
+     "from": "3",
+     "to": "1",
+     "directed": true
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "directed": true
+    }
+   ],
+   "layout": "circle"
+  },
+  {
+   "type": "table",
+   "title_ar": "مثال محسوب: ما يُضاف بحسب طول الطريق",
+   "title_en": "Worked example: additions by path length",
+   "columns_ar": [
+    "طول الطريق",
+    "الأزواج المضافة"
+   ],
+   "columns_en": [
+    "Path length",
+    "Pairs added"
+   ],
+   "rows_ar": [
+    [
+     "\\(2\\)",
+     "\\((1,3)\\)، \\((2,1)\\)، \\((3,2)\\)، \\((2,4)\\)"
+    ],
+    [
+     "\\(3\\)",
+     "\\((1,1)\\)، \\((2,2)\\)، \\((3,3)\\)، \\((1,4)\\)"
+    ],
+    [
+     "النتيجة",
+     "\\(R^+\\) فيها الأزواج الأصلية الأربعة زائد الثمانية أعلاه: \\(12\\) زوجًا، ولا \\((4,\\cdot)\\) لأن لا سهم يخرج من \\(4\\)"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(2\\)",
+     "\\((1,3)\\), \\((2,1)\\), \\((3,2)\\), \\((2,4)\\)"
+    ],
+    [
+     "\\(3\\)",
+     "\\((1,1)\\), \\((2,2)\\), \\((3,3)\\), \\((1,4)\\)"
+    ],
+    [
+     "Result",
+     "\\(R^+\\) has the original four pairs plus the eight above: \\(12\\) pairs, and no \\((4,\\cdot)\\) because no arrow leaves \\(4\\)"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "ارسم الـdigraph أو اكتب مصفوفة العلاقة، ثم تتبّع الطرق من كل عنصر: كل عنصر تصل إليه يعطيك زوجًا في الإغلاق.",
+    "أضف أزواج الطرق بطول \\(2\\) أولًا، ثم الأطول، حتى لا يظهر زوج جديد؛ الدورة \\(1\\to2\\to3\\to1\\) تفرض الـloops الثلاثة \\((1,1)\\) و\\((2,2)\\) و\\((3,3)\\).",
+    "تحقق أخيرًا: كل سلسلة في النتيجة مُغلقة، وكل زوج مضاف له طريق يبرره. خوارزمية Warshall تفعل الشيء نفسه على المصفوفة بإدخال العناصر واحدًا واحدًا كوسيط مسموح."
+   ],
+   "steps_en": [
+    "Draw the digraph or write the relation matrix, then trace paths from each element: every element you can reach gives a pair in the closure.",
+    "Add length-\\(2\\) path pairs first, then longer ones, until nothing new appears; the cycle \\(1\\to2\\to3\\to1\\) forces the three loops \\((1,1)\\), \\((2,2)\\) and \\((3,3)\\).",
+    "Finally check: every chain in the result is closed, and every added pair has a path justifying it. Warshall's algorithm does the same on the matrix, allowing intermediate vertices one at a time."
+   ],
+   "title_ar": "طريقة الحل في الامتحان",
+   "title_en": "Exam method"
+  },
+  {
+   "type": "heading",
+   "text_ar": "من المحاضرة الثانية: أربع علاقات على \\(A=\\{-1,0,1,2\\}\\)",
+   "text_en": "From lecture 2: four relations on \\(A=\\{-1,0,1,2\\}\\)"
+  },
+  {
+   "type": "text",
+   "text_ar": "هذه العلاقات الأربع هي التي بدأ بها المحاضرة، وكل واحدة تُفحص بنفس الخصائص: reflexive، irreflexive، symmetric، antisymmetric، transitive.",
+   "text_en": "These are the four relations the lecture starts from; each is tested with the same properties: reflexive, irreflexive, symmetric, antisymmetric, transitive."
+  },
+  {
+   "type": "table",
+   "title_ar": "الخصائص على \\(A=\\{-1,0,1,2\\}\\)",
+   "title_en": "Properties on \\(A=\\{-1,0,1,2\\}\\)",
+   "columns_ar": [
+    "العلاقة",
+    "الشرط",
+    "reflexive",
+    "symmetric",
+    "antisymmetric",
+    "transitive"
+   ],
+   "columns_en": [
+    "Relation",
+    "Condition",
+    "reflexive",
+    "symmetric",
+    "antisymmetric",
+    "transitive"
+   ],
+   "rows_ar": [
+    [
+     "\\(R_{1}\\)",
+     "\\(a<b\\)",
+     "لا",
+     "لا",
+     "نعم",
+     "نعم"
+    ],
+    [
+     "\\(R_{2}\\)",
+     "\\(a>b\\)",
+     "لا",
+     "لا",
+     "نعم",
+     "نعم"
+    ],
+    [
+     "\\(R_{3}\\)",
+     "\\(a=b\\)",
+     "نعم",
+     "نعم",
+     "نعم",
+     "نعم"
+    ],
+    [
+     "\\(R_{4}\\)",
+     "\\(a=-b\\)",
+     "لا",
+     "نعم",
+     "لا",
+     "لا"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(R_{1}\\)",
+     "\\(a<b\\)",
+     "no",
+     "no",
+     "yes",
+     "yes"
+    ],
+    [
+     "\\(R_{2}\\)",
+     "\\(a>b\\)",
+     "no",
+     "no",
+     "yes",
+     "yes"
+    ],
+    [
+     "\\(R_{3}\\)",
+     "\\(a=b\\)",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    [
+     "\\(R_{4}\\)",
+     "\\(a=-b\\)",
+     "no",
+     "yes",
+     "no",
+     "no"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text_ar": "\\(R_{3}\\) هي علاقة التكافؤ الوحيدة بين الأربع، لأنها reflexive وsymmetric وtransitive معًا. و\\(R_{4}\\) على هذه المجموعة تساوي \\(\\{(-1,1),(1,-1),(0,0)\\}\\)، فليست reflexive لأن \\((2,2)\\) غائبة، وليست transitive لأن \\((-1,1)\\) و\\((1,-1)\\) تحتاجان \\((-1,-1)\\).",
+   "text_en": "\\(R_{3}\\) is the only equivalence relation of the four, being reflexive, symmetric and transitive together. \\(R_{4}\\) on this set is \\(\\{(-1,1),(1,-1),(0,0)\\}\\), so it is not reflexive because \\((2,2)\\) is missing, and not transitive because \\((-1,1)\\) and \\((1,-1)\\) would need \\((-1,-1)\\)."
+  },
+  {
+   "type": "heading",
+   "text_ar": "Hasse diagram: رسم الـpartial order بلا زحمة",
+   "text_en": "Hasse diagram: drawing a partial order without clutter"
+  },
+  {
+   "type": "text",
+   "text_ar": "العلاقة **partial order** إذا كانت reflexive وantisymmetric وtransitive معًا، مثل القسمة على الأعداد الموجبة. الـ**Hasse diagram** يرسمها مختصرة: العنصر الأصغر تحت والأكبر فوق، ونرسم خطًا فقط بين عنصرين متتاليين في الترتيب (cover: \\(x<y\\) ولا عنصر بينهما)، ونحذف الـloops وكل سهم تفرضه الـtransitivity.",
+   "text_en": "A relation is a **partial order** if it is reflexive, antisymmetric and transitive together, like divisibility on positive integers. A **Hasse diagram** draws it compressed: smaller elements below, larger above, a line only between consecutive elements in the order (a cover: \\(x<y\\) with nothing between them), and no loops or arrows forced by transitivity."
+  },
+  {
+   "type": "diagram",
+   "kind": "relation",
+   "title_ar": "Hasse diagram للقسمة على \\(\\{1,2,3,6,12\\}\\)",
+   "title_en": "Hasse diagram of divisibility on \\(\\{1,2,3,6,12\\}\\)",
+   "caption_ar": "الأسهم لأعلى بين المتتاليين فقط: لا خط \\(2\\) إلى \\(12\\) رغم أن \\(2\\mid12\\)، لأن الطريق عبر \\(6\\) يقوله. ولا خط بين \\(2\\) و\\(3\\) لأنهما غير قابلين للمقارنة.",
+   "caption_en": "Arrows go up between consecutive elements only: no line from \\(2\\) to \\(12\\) even though \\(2\\mid12\\), because the path through \\(6\\) says it. No line joins \\(2\\) and \\(3\\): they are incomparable.",
+   "nodes": [
+    {
+     "id": "12",
+     "label_ar": "12",
+     "label_en": "12"
+    },
+    {
+     "id": "6",
+     "label_ar": "6",
+     "label_en": "6"
+    },
+    {
+     "id": "2",
+     "label_ar": "2",
+     "label_en": "2"
+    },
+    {
+     "id": "3",
+     "label_ar": "3",
+     "label_en": "3"
+    },
+    {
+     "id": "1",
+     "label_ar": "1",
+     "label_en": "1"
+    }
+   ],
+   "edges": [
+    {
+     "from": "1",
+     "to": "2",
+     "directed": true
+    },
+    {
+     "from": "1",
+     "to": "3",
+     "directed": true
+    },
+    {
+     "from": "2",
+     "to": "6",
+     "directed": true
+    },
+    {
+     "from": "3",
+     "to": "6",
+     "directed": true
+    },
+    {
+     "from": "6",
+     "to": "12",
+     "directed": true
+    }
+   ],
+   "layout": "layers"
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "لاستعادة العلاقة من الرسمة: أضف كل \\((x,x)\\)، وكل زوج يصله طريق صاعد، مثل \\((1,6)\\) و\\((1,12)\\) و\\((2,12)\\) و\\((3,12)\\).",
+    "الـmaximal elements هي التي لا شيء فوقها (هنا \\(12\\))، والـminimal هي التي لا شيء تحتها (هنا \\(1\\))؛ الـmaximum والـminimum إن وُجدا فهما وحيدان ويقارنان بكل العناصر.",
+    "عنصران بلا طريق صاعد بينهما في أي اتجاه يعني أنهما incomparable، وهذا طبيعي في partial order وليس خطأ في الرسمة."
+   ],
+   "items_en": [
+    "To recover the relation from the drawing: add every \\((x,x)\\) and every pair joined by an upward path, such as \\((1,6)\\), \\((1,12)\\), \\((2,12)\\) and \\((3,12)\\).",
+    "Maximal elements have nothing above them (here \\(12\\)); minimal elements have nothing below them (here \\(1\\)); a maximum or minimum, if it exists, is unique and comparable with every element.",
+    "Two elements with no upward path between them either way are incomparable; that is normal in a partial order, not a drawing error."
+   ],
+   "title_ar": "قراءة الرسمة في الامتحان",
+   "title_en": "Reading the diagram in the exam"
+  },
+  {
+   "type": "heading",
+   "text_ar": "equivalence والحالات الخاصة",
+   "text_en": "Equivalence and the special cases"
+  },
+  {
+   "type": "text",
+   "text_ar": "العلاقة equivalence إذا كانت reflexive وsymmetric وtransitive معًا؛ سقوط خاصية واحدة يسقطها. فمن الأمثلة أعلاه لا واحدة من \\(R_1\\) إلى \\(R_5\\) equivalence: \\(R_3\\) تسقط في transitive و\\(R_5\\) تسقط في symmetric.",
+   "text_en": "A relation is an equivalence if it is reflexive, symmetric and transitive together; failing one property fails it. None of \\(R_1\\) to \\(R_5\\) above is an equivalence: \\(R_3\\) fails transitivity and \\(R_5\\) fails symmetry."
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "إذا كانت \\(A=\\varnothing\\) فالعلاقة الفارغة reflexive وsymmetric وtransitive vacuously (لا عنصر يخالف أي شرط).",
+    "على أي مجموعة \\(A\\)، العلاقة الفارغة \\(R=\\varnothing\\) تكون irreflexive وsymmetric وantisymmetric وtransitive، لكنها ليست reflexive ما لم تكن \\(A\\) فارغة.",
+    "العلاقة الكاملة \\(R=A\\times A\\) تكون reflexive وsymmetric وtransitive، أي equivalence."
+   ],
+   "items_en": [
+    "If \\(A=\\varnothing\\), the empty relation is reflexive, symmetric and transitive vacuously (no element can break any condition).",
+    "On any set \\(A\\), the empty relation \\(R=\\varnothing\\) is irreflexive, symmetric, antisymmetric and transitive, but not reflexive unless \\(A\\) is empty.",
+    "The full relation \\(R=A\\times A\\) is reflexive, symmetric and transitive, i.e. an equivalence."
+   ],
+   "title_ar": "ملحوظات الحالات الحدّية",
+   "title_en": "Edge-case notes"
+  },
+  {
+   "type": "callout",
+   "kind": "exam",
+   "text_ar": "لتصنيف أي علاقة في الامتحان امشِ بالترتيب: القطر (reflexive / irreflexive)، ثم الأزواج المعكوسة (symmetric / antisymmetric)، ثم السلاسل (transitive)، وأخيرًا equivalence. خاصية واحدة فاشلة بمثال مضاد واحد تكفي للحكم بالنفي.",
+   "text_en": "To classify any relation in the exam, go in order: diagonal (reflexive / irreflexive), reversed pairs (symmetric / antisymmetric), chains (transitive), then equivalence. One failing property with one counterexample settles a negative verdict."
+  }
+ ],
+ "image": null
+}

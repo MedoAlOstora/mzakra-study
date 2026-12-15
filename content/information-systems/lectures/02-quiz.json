@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "subject": "information-systems",
+  "lecture": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "information-systems/2/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "According to the lecture, how do information systems change organisational structure?",
+      "question_ar": "وفقًا للمحاضرة، كيف تغيّر نظم المعلومات البنية التنظيمية؟",
+      "image": null,
+      "choices_en": [
+        "They make structures flatter, because managers can supervise more people when information flows automatically",
+        "They always add more management layers",
+        "They remove the need for any hierarchy",
+        "They make structures taller by adding supervisors"
+      ],
+      "choices_ar": [
+        "تجعل الهياكل أكثر تسطحًا، لأن المديرين يستطيعون الإشراف على عدد أكبر من الأفراد عندما تتدفق المعلومات تلقائيًا",
+        "تضيف دائمًا المزيد من مستويات الإدارة",
+        "تزيل الحاجة إلى أي تسلسل هرمي",
+        "تجعل الهياكل أطول بإضافة مشرفين"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The lecture lists flatter structures as one of the five ways IS change organisations: managers can supervise more people when information flows automatically.",
+      "explanation_ar": "تذكر المحاضرة الهياكل الأكثر تسطحًا كإحدى الطرق الخمس التي تغيّر بها نظم المعلومات المنظمات: فالمديرون يستطيعون الإشراف على عدد أكبر من الأفراد عندما تتدفق المعلومات تلقائيًا."
+    },
+    {
+      "id": "q2",
+      "key": "information-systems/2/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A functional organisational structure carries which main risk, according to the lecture?",
+      "question_ar": "ما الخطر الرئيسي للبنية التنظيمية الوظيفية وفقًا للمحاضرة؟",
+      "image": null,
+      "choices_en": [
+        "Duplicated systems across divisions",
+        "Each department builds its own isolated system",
+        "Staff report to two managers at once",
+        "There are no departments at all"
+      ],
+      "choices_ar": [
+        "تكرار الأنظمة عبر الأقسام",
+        "كل قسم يبني نظامه المعزول الخاص به",
+        "الموظفون يتبعون مديرين اثنين في وقت واحد",
+        "لا توجد أقسام إطلاقًا"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "In a functional structure departments are organised by function, and the lecture's stated risk is that each department builds its own isolated system. Duplicated systems are the divisional risk, and dual reporting is the matrix structure.",
+      "explanation_ar": "في البنية الوظيفية تُنظَّم الأقسام حسب الوظيفة، والخطر الذي ذكرته المحاضرة هو أن كل قسم يبني نظامه المعزول الخاص به. أما تكرار الأنظمة فهو خطر البنية التقسيمية، والتبعية المزدوجة هي بنية المصفوفة."
+    },
+    {
+      "id": "q3",
+      "key": "information-systems/2/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which management level makes decisions with a time horizon of months, and needs summaries, comparisons and exception reports?",
+      "question_ar": "أي مستوى إداري يتخذ قرارات بأفق زمني يُقاس بالأشهر، ويحتاج إلى ملخصات ومقارنات وException Reports؟",
+      "image": null,
+      "choices_en": [
+        "Strategic level",
+        "Transactional level",
+        "Tactical level",
+        "Operational level"
+      ],
+      "choices_ar": [
+        "المستوى الاستراتيجي",
+        "المستوى التعاملي",
+        "المستوى التكتيكي",
+        "المستوى التشغيلي"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The lecture's table gives the tactical level a time horizon of months, semi-structured decisions, and information in the form of summaries, comparisons and exceptions.",
+      "explanation_ar": "يعطي جدول المحاضرة المستوى التكتيكي أفقًا زمنيًا يُقاس بالأشهر، وقرارات شبه منظمة، ومعلومات في صورة ملخصات ومقارنات وException Reports."
+    },
+    {
+      "id": "q4",
+      "key": "information-systems/2/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A monthly payroll run, in which transactions are collected and processed together, is an example of what?",
+      "question_ar": "تشغيل الرواتب الشهرية، حيث تُجمع المعاملات وتُعالج معًا، هو مثال على ماذا؟",
+      "image": null,
+      "choices_en": [
+        "Online transaction processing (OLTP)",
+        "Batch processing",
+        "What-if analysis",
+        "Drill-down reporting"
+      ],
+      "choices_ar": [
+        "OLTP",
+        "Batch Processing",
+        "What-if Analysis",
+        "Drill-down"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Batch processing collects transactions and processes them together; the lecture's example is the monthly payroll run. OLTP processes each transaction immediately, as in an ATM withdrawal.",
+      "explanation_ar": "Batch Processing تجمع المعاملات وتعالجها معًا؛ ومثال المحاضرة هو تشغيل الرواتب الشهرية. أما OLTP فتعالج كل معاملة فورًا، كما في السحب من ATM."
+    },
+    {
+      "id": "q5",
+      "key": "information-systems/2/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A report that appears only when stock falls below its minimum is which type of MIS report?",
+      "question_ar": "تقرير يظهر فقط عند انخفاض المخزون عن حده الأدنى، فهو أي نوع من تقارير MIS؟",
+      "image": null,
+      "choices_en": [
+        "Scheduled report",
+        "On-demand report",
+        "Exception report",
+        "Drill-down report"
+      ],
+      "choices_ar": [
+        "Scheduled Report",
+        "On-demand Report",
+        "Exception Report",
+        "Drill-down Report"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Exception reports are produced only when something unusual happens, and the lecture's example is stock falling below its minimum. Scheduled reports are produced regularly, such as weekly sales by branch.",
+      "explanation_ar": "Exception Reports تُنتج فقط عند حدوث شيء غير عادي، ومثال المحاضرة هو انخفاض المخزون عن حده الأدنى. أما Scheduled Reports فتُنتج بانتظام، مثل المبيعات الأسبوعية لكل فرع."
+    },
+    {
+      "id": "q6",
+      "key": "information-systems/2/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A manager asks: if fuel prices rise 20%, what happens to delivery costs on each route? Which system supports this analysis?",
+      "question_ar": "يسأل مدير: إذا ارتفعت أسعار الوقود 20%، فماذا يحدث لتكاليف التوصيل على كل مسار؟ أي نظام يدعم هذا التحليل؟",
+      "image": null,
+      "choices_en": [
+        "Transaction Processing System (TPS)",
+        "Management Information System (MIS)",
+        "Decision Support System (DSS)",
+        "Executive Information System (EIS)"
+      ],
+      "choices_ar": [
+        "TPS",
+        "MIS",
+        "DSS",
+        "EIS"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "This is the lecture's own DSS example of what-if analysis: a DSS combines data and models with an interactive interface so the manager can explore options. It supports judgement, it does not replace it.",
+      "explanation_ar": "هذا هو مثال المحاضرة نفسه على What-if Analysis باستخدام DSS: فهو يجمع بين البيانات والنماذج وواجهة تفاعلية ليستكشف المدير الخيارات. وهو يدعم الحكم البشري ولا يحل محله."
+    },
+    {
+      "id": "q7",
+      "key": "information-systems/2/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In the lecture's comparison table, which system has senior managers as its users, summaries and external data as its inputs, and dashboards and KPIs as its outputs?",
+      "question_ar": "في جدول المقارنة في المحاضرة، أي نظام مستخدموه كبار المديرين، ومدخلاته ملخصات وبيانات خارجية، ومخرجاته Dashboards وKPIs؟",
+      "image": null,
+      "choices_en": [
+        "TPS",
+        "MIS",
+        "DSS",
+        "EIS"
+      ],
+      "choices_ar": [
+        "TPS",
+        "MIS",
+        "DSS",
+        "EIS"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "That row describes the Executive Information System (EIS): senior managers use it, its inputs are summaries and external data, and its outputs are dashboards and KPIs.",
+      "explanation_ar": "هذا الصف يصف EIS: يستخدمه كبار المديرون، ومدخلاته ملخصات وبيانات خارجية، ومخرجاته Dashboards وKPIs."
+    },
+    {
+      "id": "q8",
+      "key": "information-systems/2/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Why does poor data entry at the TPS level matter to executives?",
+      "question_ar": "لماذا يهم إدخال البيانات الضعيف على مستوى TPS المديرين التنفيذيين؟",
+      "image": null,
+      "choices_en": [
+        "Because TPS data is never used by higher systems",
+        "Because data flows upward, so poor TPS entry corrupts decisions at every level above it",
+        "Because executives enter the TPS data themselves",
+        "Because TPS reports replace executive dashboards"
+      ],
+      "choices_ar": [
+        "لأن بيانات TPS لا تستخدمها الأنظمة الأعلى أبدًا",
+        "لأن البيانات تتدفق صعودًا، فإدخال TPS الضعيف يفسد القرارات على كل مستوى فوقه",
+        "لأن المديرين التنفيذيين يدخلون بيانات TPS بأنفسهم",
+        "لأن تقارير TPS تحل محل Dashboards التنفيذية"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Data flows upward from TPS to database to MIS to DSS to EIS, so every executive dashboard is only as good as the transactions recorded at the bottom.",
+      "explanation_ar": "تتدفق البيانات صعودًا من TPS إلى قاعدة البيانات إلى MIS إلى DSS إلى EIS، فكل Dashboard تنفيذي جيد فقط بقدر جودة المعاملات المسجلة في الأسفل."
+    },
+    {
+      "id": "q9",
+      "key": "information-systems/2/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the difference between a CIO and a CTO, according to the lecture?",
+      "question_ar": "ما الفرق بين CIO وCTO وفقًا للمحاضرة؟",
+      "image": null,
+      "choices_en": [
+        "The CIO focuses on internal systems and business alignment; the CTO focuses on the technology in the products sold to customers",
+        "The CIO builds products for customers; the CTO runs internal systems",
+        "The CIO works only in tech companies; the CTO works only in banks",
+        "There is no difference between the two roles"
+      ],
+      "choices_ar": [
+        "يركز CIO على الأنظمة الداخلية ومواءمة الأعمال؛ ويركز CTO على التكنولوجيا في المنتجات المباعة للعملاء",
+        "يبني CIO منتجات للعملاء؛ ويدير CTO الأنظمة الداخلية",
+        "يعمل CIO فقط في شركات التكنولوجيا؛ ويعمل CTO فقط في البنوك",
+        "لا يوجد فرق بين الدورين"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The CIO asks how IT makes the organisation work better and is common in banks, hospitals and government, while the CTO asks what technology the organisation should build on and is common in software and tech companies.",
+      "explanation_ar": "يسأل CIO كيف تجعل IT المنظمة تعمل بشكل أفضل، وهو شائع في البنوك والمستشفيات والحكومة، بينما يسأل CTO ما التكنولوجيا التي يجب أن تبني عليها المنظمة، وهو شائع في شركات البرمجيات والتكنولوجيا."
+    },
+    {
+      "id": "q10",
+      "key": "information-systems/2/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Deciding how much of each product to reorder given demand and current stock levels is supported by which system?",
+      "question_ar": "تحديد كمية إعادة طلب كل منتج بالنظر إلى الطلب ومستويات المخزون الحالية يدعمه أي نظام؟",
+      "image": null,
+      "choices_en": [
+        "TPS, because it records the orders",
+        "MIS, because it produces weekly sales reports",
+        "DSS, because it is a reorder model",
+        "EIS, because it shows revenue on a dashboard"
+      ],
+      "choices_ar": [
+        "TPS، لأنه يسجل الطلبات",
+        "MIS، لأنه ينتج تقارير المبيعات الأسبوعية",
+        "DSS، لأنه نموذج إعادة طلب",
+        "EIS، لأنه يعرض الإيرادات على Dashboard"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "This reorder decision is supported by a DSS: a reorder model that decides how much of each product to reorder given demand and current stock levels. The TPS records the orders, the MIS reports weekly sales, and the EIS shows the management dashboard.",
+      "explanation_ar": "قرار إعادة الطلب هذا يدعمه DSS: نموذج إعادة طلب يحدد كمية إعادة طلب كل منتج بالنظر إلى الطلب ومستويات المخزون الحالية. أما TPS فيسجل الطلبات، وMIS ينتج تقارير المبيعات الأسبوعية، وEIS يعرض Dashboard الإدارة."
+    }
+  ]
+}

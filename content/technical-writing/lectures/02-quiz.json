@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "subject": "technical-writing",
+  "lecture": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "technical-writing/2/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In the technical writing lifecycle, which step comes immediately before testing / review and revision?",
+      "question_ar": "في دورة حياة الكتابة التقنية، أي خطوة تأتي مباشرة قبل الاختبار / المراجعة والتنقيح؟",
+      "image": null,
+      "choices_en": [
+        "Delivery / production",
+        "Research and content development",
+        "Evaluation and feedback",
+        "Disposition"
+      ],
+      "choices_ar": [
+        "التسليم / الإنتاج",
+        "البحث وتطوير المحتوى",
+        "التقييم والتغذية الراجعة",
+        "التصرف النهائي"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "The lifecycle order is identification of audience needs and scope, planning, research and content development, then testing / review and revision.",
+      "explanation_ar": "ترتيب دورة الحياة هو تحديد احتياجات الجمهور والنطاق، ثم التخطيط، ثم البحث وتطوير المحتوى، ثم الاختبار / المراجعة والتنقيح."
+    },
+    {
+      "id": "q2",
+      "key": "technical-writing/2/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In the technical writing lifecycle, what does the final step, disposition, involve?",
+      "question_ar": "في دورة حياة الكتابة التقنية، ماذا تتضمن الخطوة الأخيرة، وهي التصرف النهائي (disposition)؟",
+      "image": null,
+      "choices_en": [
+        "Research and content development",
+        "Testing and review",
+        "Revision, archiving, or destruction",
+        "Identifying the audience"
+      ],
+      "choices_ar": [
+        "البحث وتطوير المحتوى",
+        "الاختبار والمراجعة",
+        "المراجعة أو الأرشفة أو الإتلاف",
+        "تحديد الجمهور"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Disposition is the last step and means revision, archiving, or destruction of the document.",
+      "explanation_ar": "التصرف النهائي هو الخطوة الأخيرة ويعني مراجعة المستند أو أرشفته أو إتلافه."
+    },
+    {
+      "id": "q3",
+      "key": "technical-writing/2/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Why is careful planning before beginning technical writing worthwhile?",
+      "question_ar": "لماذا يستحق التخطيط الدقيق قبل بدء الكتابة التقنية العناء؟",
+      "image": null,
+      "choices_en": [
+        "It pays off both during and after the writing process",
+        "It removes the need to know the audience",
+        "It allows superfluous material to be kept",
+        "It replaces the need for revision"
+      ],
+      "choices_ar": [
+        "يعود بفائدة كبيرة أثناء عملية الكتابة وبعدها",
+        "يلغي الحاجة إلى معرفة الجمهور",
+        "يسمح بالإبقاء على المواد الزائدة",
+        "يغني عن الحاجة إلى المراجعة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Careful planning before beginning pays off handsomely during and after writing.",
+      "explanation_ar": "التخطيط الدقيق قبل البدء يعود بفائدة كبيرة أثناء الكتابة وبعدها."
+    },
+    {
+      "id": "q4",
+      "key": "technical-writing/2/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is one common form of superfluous material in a technical manuscript?",
+      "question_ar": "ما أحد الأشكال الشائعة للمواد الزائدة في مخطوط تقني؟",
+      "image": null,
+      "choices_en": [
+        "A clear heading",
+        "A concrete example",
+        "Consistent abbreviations",
+        "Simple wordiness"
+      ],
+      "choices_ar": [
+        "عنوان واضح",
+        "مثال ملموس",
+        "اختصارات متسقة",
+        "الإطناب البسيط في الكلمات"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Simple wordiness is a common form of superfluous material that must be eliminated.",
+      "explanation_ar": "الإطناب البسيط في الكلمات شكل شائع للمواد الزائدة التي يجب حذفها."
+    },
+    {
+      "id": "q5",
+      "key": "technical-writing/2/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What does uniformity of presentation require in a technical manuscript?",
+      "question_ar": "ماذا تتطلب وحدة العرض في مخطوط تقني؟",
+      "image": null,
+      "choices_en": [
+        "Several competing interpretations of the facts",
+        "A diversity of perspective throughout",
+        "Only one interpretation of the facts",
+        "Long and heavy words"
+      ],
+      "choices_ar": [
+        "عدة تفسيرات متنافسة للحقائق",
+        "تنوع في وجهات النظر في كل النص",
+        "تفسير واحد فقط للحقائق",
+        "كلمات طويلة وثقيلة"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "A technical manuscript should present only one interpretation of the facts.",
+      "explanation_ar": "يجب أن يقدم المخطوط التقني تفسيرًا واحدًا فقط للحقائق."
+    },
+    {
+      "id": "q6",
+      "key": "technical-writing/2/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In what kind of writing do technical writers specialize?",
+      "question_ar": "في أي نوع من الكتابة يتخصص الكُتّاب التقنيون؟",
+      "image": null,
+      "choices_en": [
+        "Vague and ambiguous writing",
+        "Writing with many interpretations",
+        "Wordy and duplicated writing",
+        "Precise, unambiguous writing"
+      ],
+      "choices_ar": [
+        "كتابة غامضة وملتبسة",
+        "كتابة ذات تفسيرات كثيرة",
+        "كتابة مطنبة ومكررة",
+        "كتابة دقيقة وغير ملتبسة"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Technical writers specialize in precise, unambiguous writing, such as product manuals and guides.",
+      "explanation_ar": "يتخصص الكُتّاب التقنيون في الكتابة الدقيقة وغير الملتبسة، مثل أدلة المنتجات وإرشاداتها."
+    },
+    {
+      "id": "q7",
+      "key": "technical-writing/2/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which revision best improves conciseness without losing meaning?",
+      "question_ar": "أي تنقيح يحسّن الإيجاز أكثر دون فقدان المعنى؟",
+      "image": null,
+      "choices_en": [
+        "Adding background the reader does not need",
+        "Removing superfluous words and repeated ideas",
+        "Using a different term for the same concept each time",
+        "Replacing precise numbers with vague words"
+      ],
+      "choices_ar": [
+        "إضافة خلفية لا يحتاجها القارئ",
+        "حذف الكلمات الزائدة والأفكار المكررة",
+        "استخدام مصطلح مختلف للمفهوم نفسه في كل مرة",
+        "استبدال الأرقام الدقيقة بكلمات غامضة"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Conciseness means saying what is needed without superfluous words or repeated ideas, while keeping the meaning complete.",
+      "explanation_ar": "الإيجاز يعني قول ما يلزم دون كلمات زائدة أو أفكار مكررة، مع بقاء المعنى كاملًا."
+    },
+    {
+      "id": "q8",
+      "key": "technical-writing/2/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "To achieve clarity, what does being concrete mean?",
+      "question_ar": "لتحقيق الوضوح، ماذا يعني أن تكون ملموسًا (concrete)؟",
+      "image": null,
+      "choices_en": [
+        "Using words that give clear, direct images to the reader",
+        "Using big words instead of small ones",
+        "Using vague and ambiguous terms",
+        "Breaking every sentence into fragments"
+      ],
+      "choices_ar": [
+        "استخدام كلمات تعطي القارئ صورًا واضحة ومباشرة",
+        "استخدام كلمات كبيرة بدلًا من الصغيرة",
+        "استخدام مصطلحات غامضة وملتبسة",
+        "تقسيم كل جملة إلى أجزاء ناقصة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Being concrete means using words that give clear, direct images to the reader.",
+      "explanation_ar": "أن تكون ملموسًا يعني استخدام كلمات تعطي القارئ صورًا واضحة ومباشرة."
+    },
+    {
+      "id": "q9",
+      "key": "technical-writing/2/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which sentence contains a faulty modifier?",
+      "question_ar": "أي جملة تحتوي على وصف مُعدِّل خاطئ (faulty modifier)؟",
+      "image": null,
+      "choices_en": [
+        "When the man ran down the street, the house was on fire.",
+        "The house was on fire when the man ran down the street.",
+        "The man ran down the street past the burning house.",
+        "Running down the street, the house was on fire."
+      ],
+      "choices_ar": [
+        "عندما ركض الرجل في الشارع، كان المنزل يحترق.",
+        "كان المنزل يحترق عندما ركض الرجل في الشارع.",
+        "ركض الرجل في الشارع مارًّا بالمنزل المحترق.",
+        "أثناء الركض في الشارع، كان المنزل يحترق."
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "'Running down the street, the house was on fire' wrongly suggests the house was running, so the modifier is faulty.",
+      "explanation_ar": "جملة «أثناء الركض في الشارع، كان المنزل يحترق» توحي خطأً بأن المنزل كان يركض، لذا فالوصف المعدِّل خاطئ."
+    },
+    {
+      "id": "q10",
+      "key": "technical-writing/2/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Who belongs to the semi-technical audience type?",
+      "question_ar": "من ينتمي إلى نوع الجمهور شبه التقني؟",
+      "image": null,
+      "choices_en": [
+        "Technical experts",
+        "General readers and children",
+        "Other technicians or equipment operators",
+        "Students only"
+      ],
+      "choices_ar": [
+        "الخبراء التقنيون",
+        "القراء العامون والأطفال",
+        "تقنيون آخرون أو مشغّلو المعدات",
+        "الطلاب فقط"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The semi-technical audience consists of other technicians or equipment operators.",
+      "explanation_ar": "يتكون الجمهور شبه التقني من تقنيين آخرين أو مشغّلي المعدات."
+    }
+  ]
+}

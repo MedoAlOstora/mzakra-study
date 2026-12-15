@@ -1,0 +1,1484 @@
+{
+ "schema_version": 4,
+ "subject": "discrete-structure",
+ "lecture": 5,
+ "title_ar": "الفصل الخامس: المنطق الاستقرائي (Propositional Logic)",
+ "title_en": "Chapter 5: Propositional Logic",
+ "image": null,
+ "blocks": [
+  {
+   "type": "heading",
+   "text_ar": "5.1 مقدمة",
+   "text_en": "5.1 Introduction"
+  },
+  {
+   "type": "text",
+   "text_ar": "المنطق يعطي معنى دقيقًا للعبارات الرياضية، وهو أساس البراهين والدوائر الرقمية وشروط البرامج واستعلامات قواعد البيانات والذكاء الاصطناعي. والـpropositional logic يدرس العبارات التي تكون صحيحة أو خاطئة وكيف تتحدد بالروابط مثل NOT وAND وOR وIF…THEN.",
+   "text_en": "Logic gives precise meaning to mathematical statements and is the foundation of proofs, digital circuits, programming conditions, database queries and artificial intelligence. Propositional logic studies statements that are either true or false and how they combine using connectives such as NOT, AND, OR and IF…THEN."
+  },
+  {
+   "type": "heading",
+   "text_ar": "5.2 القضايا (propositions)",
+   "text_en": "5.2 Propositions"
+  },
+  {
+   "type": "callout",
+   "kind": "note",
+   "text_ar": "Definition 5.1 — الـproposition هي جملة خبرية تكون إما صحيحة (\\(T\\) أو 1) أو خاطئة (\\(F\\) أو 0)، وليست الاثنين معًا. ومتغيراتها تُكتب \\(p,q,r,s,\\dots\\)",
+   "text_en": "Definition 5.1 — A proposition is a declarative sentence that is either true (\\(T\\), 1) or false (\\(F\\), 0), but not both. Its variables are written \\(p,q,r,s,\\dots\\)"
+  },
+  {
+   "type": "table",
+   "title_ar": "مثال 5.1 — قضية أم لا؟",
+   "title_en": "Example 5.1 — proposition or not?",
+   "columns_ar": [
+    "العبارة",
+    "قضية؟",
+    "السبب"
+   ],
+   "columns_en": [
+    "Statement",
+    "Proposition?",
+    "Why"
+   ],
+   "rows_ar": [
+    [
+     "Cairo is the capital of Egypt",
+     "نعم، صحيحة",
+     "جملة خبرية لها قيمة صدق"
+    ],
+    [
+     "\\(2+3=7\\)",
+     "نعم، خاطئة",
+     "جملة خبرية، وقيمتها خاطئة"
+    ],
+    [
+     "What time is it?",
+     "لا",
+     "سؤال وليس جملة خبرية"
+    ],
+    [
+     "Close the door",
+     "لا",
+     "أمر"
+    ],
+    [
+     "\\(x+1=3\\)",
+     "لا",
+     "صدقها يعتمد على \\(x\\)، وتصبح قضية عند تحديد قيمة \\(x\\)"
+    ],
+    [
+     "Every even number greater than 2 is the sum of two primes",
+     "نعم",
+     "لها قيمة صدق حتى لو لم نعرفها بعد"
+    ]
+   ],
+   "rows_en": [
+    [
+     "Cairo is the capital of Egypt",
+     "Yes, true",
+     "a declarative sentence with a truth value"
+    ],
+    [
+     "\\(2+3=7\\)",
+     "Yes, false",
+     "a declarative sentence, and its value is false"
+    ],
+    [
+     "What time is it?",
+     "No",
+     "a question, not a declarative sentence"
+    ],
+    [
+     "Close the door",
+     "No",
+     "a command"
+    ],
+    [
+     "\\(x+1=3\\)",
+     "No",
+     "its truth depends on \\(x\\); it becomes a proposition once \\(x\\) is given"
+    ],
+    [
+     "Every even number greater than 2 is the sum of two primes",
+     "Yes",
+     "it has a truth value even if we do not know it yet"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "5.3 الروابط المنطقية",
+   "text_en": "5.3 Logical connectives"
+  },
+  {
+   "type": "table",
+   "title_ar": "الرابط ورمزه ومتى يكون صحيحًا",
+   "title_en": "Connective, symbol and when it is true",
+   "columns_ar": [
+    "الرابط",
+    "الرمز",
+    "يُقرأ",
+    "صحيح عندما"
+   ],
+   "columns_en": [
+    "Connective",
+    "Symbol",
+    "Read as",
+    "True when"
+   ],
+   "rows_ar": [
+    [
+     "Negation",
+     "\\(\\neg p\\)",
+     "not \\(p\\)",
+     "\\(p\\) خاطئة"
+    ],
+    [
+     "Conjunction",
+     "\\(p\\wedge q\\)",
+     "\\(p\\) and \\(q\\)",
+     "كلتاهما صحيحة"
+    ],
+    [
+     "Disjunction",
+     "\\(p\\vee q\\)",
+     "\\(p\\) or \\(q\\) (شاملة)",
+     "واحدة على الأقل صحيحة"
+    ],
+    [
+     "Exclusive or",
+     "\\(p\\oplus q\\)",
+     "\\(p\\) xor \\(q\\)",
+     "واحدة فقط صحيحة"
+    ],
+    [
+     "Conditional",
+     "\\(p\\rightarrow q\\)",
+     "if \\(p\\) then \\(q\\)",
+     "كل الحالات ما عدا \\(p\\) صحيحة و\\(q\\) خاطئة"
+    ],
+    [
+     "Biconditional",
+     "\\(p\\leftrightarrow q\\)",
+     "\\(p\\) if and only if \\(q\\)",
+     "لهما نفس القيمة"
+    ]
+   ],
+   "rows_en": [
+    [
+     "Negation",
+     "\\(\\neg p\\)",
+     "not \\(p\\)",
+     "\\(p\\) is false"
+    ],
+    [
+     "Conjunction",
+     "\\(p\\wedge q\\)",
+     "\\(p\\) and \\(q\\)",
+     "both are true"
+    ],
+    [
+     "Disjunction",
+     "\\(p\\vee q\\)",
+     "\\(p\\) or \\(q\\) (inclusive)",
+     "at least one is true"
+    ],
+    [
+     "Exclusive or",
+     "\\(p\\oplus q\\)",
+     "\\(p\\) xor \\(q\\)",
+     "exactly one is true"
+    ],
+    [
+     "Conditional",
+     "\\(p\\rightarrow q\\)",
+     "if \\(p\\) then \\(q\\)",
+     "every case except \\(p\\) true and \\(q\\) false"
+    ],
+    [
+     "Biconditional",
+     "\\(p\\leftrightarrow q\\)",
+     "\\(p\\) if and only if \\(q\\)",
+     "they have the same value"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "5.3.1 جدول الحقيقة لكل الروابط",
+   "text_en": "5.3.1 Truth table of all connectives"
+  },
+  {
+   "type": "table",
+   "title_ar": "الأربع حالات الأساسية",
+   "title_en": "The four basic rows",
+   "columns_ar": [
+    "\\(p\\)",
+    "\\(q\\)",
+    "\\(\\neg p\\)",
+    "\\(p\\wedge q\\)"
+   ],
+   "columns_en": [
+    "\\(p\\)",
+    "\\(q\\)",
+    "\\(\\neg p\\)",
+    "\\(p\\wedge q\\)"
+   ],
+   "rows_ar": [
+    [
+     "T",
+     "T",
+     "F",
+     "T"
+    ],
+    [
+     "T",
+     "F",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "T",
+     "T",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "T",
+     "F"
+    ]
+   ],
+   "rows_en": [
+    [
+     "T",
+     "T",
+     "F",
+     "T"
+    ],
+    [
+     "T",
+     "F",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "T",
+     "T",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "T",
+     "F"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "",
+   "title_en": "",
+   "columns_ar": [
+    "\\(p\\)",
+    "\\(q\\)",
+    "\\(p\\vee q\\)",
+    "\\(p\\oplus q\\)"
+   ],
+   "columns_en": [
+    "\\(p\\)",
+    "\\(q\\)",
+    "\\(p\\vee q\\)",
+    "\\(p\\oplus q\\)"
+   ],
+   "rows_ar": [
+    [
+     "T",
+     "T",
+     "T",
+     "F"
+    ],
+    [
+     "T",
+     "F",
+     "T",
+     "T"
+    ],
+    [
+     "F",
+     "T",
+     "T",
+     "T"
+    ],
+    [
+     "F",
+     "F",
+     "F",
+     "F"
+    ]
+   ],
+   "rows_en": [
+    [
+     "T",
+     "T",
+     "T",
+     "F"
+    ],
+    [
+     "T",
+     "F",
+     "T",
+     "T"
+    ],
+    [
+     "F",
+     "T",
+     "T",
+     "T"
+    ],
+    [
+     "F",
+     "F",
+     "F",
+     "F"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "",
+   "title_en": "",
+   "columns_ar": [
+    "\\(p\\)",
+    "\\(q\\)",
+    "\\(p\\rightarrow q\\)",
+    "\\(p\\leftrightarrow q\\)"
+   ],
+   "columns_en": [
+    "\\(p\\)",
+    "\\(q\\)",
+    "\\(p\\rightarrow q\\)",
+    "\\(p\\leftrightarrow q\\)"
+   ],
+   "rows_ar": [
+    [
+     "T",
+     "T",
+     "T",
+     "T"
+    ],
+    [
+     "T",
+     "F",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "T",
+     "T",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "T",
+     "T"
+    ]
+   ],
+   "rows_en": [
+    [
+     "T",
+     "T",
+     "T",
+     "T"
+    ],
+    [
+     "T",
+     "F",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "T",
+     "T",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "T",
+     "T"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.2 — تقييم عبارات مركبة",
+   "title_en": "Example 5.2 — evaluating compound propositions",
+   "steps_ar": [
+    "المعطى: \\(p\\) هي «\\(5>3\\)» صحيحة، و\\(q\\) هي «4 عدد فردي» خاطئة، و\\(r\\) هي «7 عدد أولي» صحيحة.",
+    "(a) \\(p\\wedge q=T\\wedge F=F\\)",
+    "(b) \\(p\\vee q=T\\vee F=T\\)",
+    "(c) \\(\\neg q\\rightarrow r=T\\rightarrow T=T\\)",
+    "(d) \\((p\\wedge \\neg q)\\leftrightarrow r=(T\\wedge T)\\leftrightarrow T=T\\)",
+    "(e) \\(q\\rightarrow (p\\wedge \\neg r)=F\\rightarrow F=T\\)، لأن الفرض الخاطئ يجعل الـconditional صحيحة",
+    "(f) \\(p\\oplus r=T\\oplus T=F\\)"
+   ],
+   "steps_en": [
+    "Given: \\(p\\) is \"\\(5>3\\)\" (T), \\(q\\) is \"4 is odd\" (F), \\(r\\) is \"7 is prime\" (T).",
+    "(a) \\(p\\wedge q=T\\wedge F=F\\)",
+    "(b) \\(p\\vee q=T\\vee F=T\\)",
+    "(c) \\(\\neg q\\rightarrow r=T\\rightarrow T=T\\)",
+    "(d) \\((p\\wedge \\neg q)\\leftrightarrow r=(T\\wedge T)\\leftrightarrow T=T\\)",
+    "(e) \\(q\\rightarrow (p\\wedge \\neg r)=F\\rightarrow F=T\\), because a false hypothesis makes the conditional true",
+    "(f) \\(p\\oplus r=T\\oplus T=F\\)"
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "5.3.2 فهم الـconditional \\(p\\rightarrow q\\)",
+   "text_en": "5.3.2 Understanding the conditional \\(p\\rightarrow q\\)"
+  },
+  {
+   "type": "text",
+   "text_ar": "\\(p\\) هي الـhypothesis (الفرض) و\\(q\\) هي الـconclusion (النتيجة). اعتبر \\(p\\rightarrow q\\) وعدًا: «لو حصلت على 90 فسوف تأخذ A». الوعد يُخلف في حالة واحدة فقط: أن تحصل على 90 ولا تأخذ A. أما إذا لم تحصل على 90 فالوعد لم يُخلف مهما حدث، ولذلك يكون الـconditional صحيحًا.",
+   "text_en": "\\(p\\) is the hypothesis (antecedent) and \\(q\\) is the conclusion (consequent). Think of \\(p\\rightarrow q\\) as a promise: \"If you score 90, then you get an A.\" The promise is broken only when you score 90 and do not get an A. If you do not score 90 the promise is not broken whatever happens, so the conditional is true."
+  },
+  {
+   "type": "bullets",
+   "title_ar": "صيغ إنجليزية أخرى لـ\\(p\\rightarrow q\\)",
+   "title_en": "Other English forms of \\(p\\rightarrow q\\)",
+   "items_ar": [
+    "\\(q\\) if \\(p\\)",
+    "\\(p\\) only if \\(q\\)",
+    "\\(p\\) is sufficient for \\(q\\)",
+    "\\(q\\) is necessary for \\(p\\)",
+    "\\(q\\) whenever \\(p\\)",
+    "\\(q\\) unless \\(\\neg p\\)"
+   ],
+   "items_en": [
+    "\\(q\\) if \\(p\\)",
+    "\\(p\\) only if \\(q\\)",
+    "\\(p\\) is sufficient for \\(q\\)",
+    "\\(q\\) is necessary for \\(p\\)",
+    "\\(q\\) whenever \\(p\\)",
+    "\\(q\\) unless \\(\\neg p\\)"
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_ar": "الـconverse والـinverse والـcontrapositive",
+   "title_en": "Converse, inverse and contrapositive",
+   "items_ar": [
+    "الـconverse: \\(q\\rightarrow p\\)",
+    "الـinverse: \\(\\neg p\\rightarrow \\neg q\\)",
+    "الـcontrapositive: \\(\\neg q\\rightarrow \\neg p\\)",
+    "الـcontrapositive مكافئ للعبارة الأصلية، أما الـconverse والـinverse فمتكافئان معًا وليسا مكافئين للأصل."
+   ],
+   "items_en": [
+    "Converse: \\(q\\rightarrow p\\)",
+    "Inverse: \\(\\neg p\\rightarrow \\neg q\\)",
+    "Contrapositive: \\(\\neg q\\rightarrow \\neg p\\)",
+    "The contrapositive is equivalent to the original; the converse and inverse are equivalent to each other but NOT to the original."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.3 — المطر والأرض المبللة",
+   "title_en": "Example 5.3 — rain and wet ground",
+   "steps_ar": [
+    "العبارة: «إذا أمطرت فالأرض مبتلة»، أي \\(p\\rightarrow q\\).",
+    "الـconverse: «إذا كانت الأرض مبتلة فقد أمطرت»، وقد تكون خاطئة (رشاش مياه).",
+    "الـinverse: «إذا لم تمطر فالأرض غير مبتلة»، وقد تكون خاطئة.",
+    "الـcontrapositive: «إذا لم تكن الأرض مبتلة فلم تمطر»، ولها دائمًا نفس قيمة العبارة الأصلية."
+   ],
+   "steps_en": [
+    "Statement: \"If it rains, then the ground is wet\" (\\(p\\rightarrow q\\)).",
+    "Converse: \"If the ground is wet, then it rains\", which may be false (a sprinkler).",
+    "Inverse: \"If it does not rain, then the ground is not wet\", which may be false.",
+    "Contrapositive: \"If the ground is not wet, then it did not rain\", always with the same truth value as the statement."
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "جدول الـconverse والـinverse والـcontrapositive",
+   "title_en": "Truth table for converse, inverse and contrapositive",
+   "columns_ar": [
+    "\\(p\\)",
+    "\\(q\\)",
+    "\\(p\\rightarrow q\\)",
+    "\\(q\\rightarrow p\\)",
+    "\\(\\neg p\\rightarrow \\neg q\\)",
+    "\\(\\neg q\\rightarrow \\neg p\\)"
+   ],
+   "columns_en": [
+    "\\(p\\)",
+    "\\(q\\)",
+    "\\(p\\rightarrow q\\)",
+    "\\(q\\rightarrow p\\)",
+    "\\(\\neg p\\rightarrow \\neg q\\)",
+    "\\(\\neg q\\rightarrow \\neg p\\)"
+   ],
+   "rows_ar": [
+    [
+     "T",
+     "T",
+     "T",
+     "T",
+     "T",
+     "T"
+    ],
+    [
+     "T",
+     "F",
+     "F",
+     "T",
+     "T",
+     "F"
+    ],
+    [
+     "F",
+     "T",
+     "T",
+     "F",
+     "F",
+     "T"
+    ],
+    [
+     "F",
+     "F",
+     "T",
+     "T",
+     "T",
+     "T"
+    ]
+   ],
+   "rows_en": [
+    [
+     "T",
+     "T",
+     "T",
+     "T",
+     "T",
+     "T"
+    ],
+    [
+     "T",
+     "F",
+     "F",
+     "T",
+     "T",
+     "F"
+    ],
+    [
+     "F",
+     "T",
+     "T",
+     "F",
+     "F",
+     "T"
+    ],
+    [
+     "F",
+     "F",
+     "T",
+     "T",
+     "T",
+     "T"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "5.3.3 أولوية العمليات",
+   "text_en": "5.3.3 Precedence of operators"
+  },
+  {
+   "type": "text",
+   "text_ar": "من الأعلى إلى الأقل: \\(\\neg\\) ثم \\(\\wedge\\) ثم \\(\\vee\\) ثم \\(\\rightarrow\\) ثم \\(\\leftrightarrow\\). فالعبارة \\(\\neg p\\wedge q\\rightarrow r\\vee s\\) تعني \\(((\\neg p)\\wedge q)\\rightarrow (r\\vee s)\\). وعند الشك استخدم الأقواس.",
+   "text_en": "From highest to lowest: \\(\\neg\\), then \\(\\wedge\\), then \\(\\vee\\), then \\(\\rightarrow\\), then \\(\\leftrightarrow\\). So \\(\\neg p\\wedge q\\rightarrow r\\vee s\\) means \\(((\\neg p)\\wedge q)\\rightarrow (r\\vee s)\\). When in doubt, use brackets."
+  },
+  {
+   "type": "heading",
+   "text_ar": "5.4 جداول الحقيقة للعبارات المركبة",
+   "text_en": "5.4 Truth tables for compound propositions"
+  },
+  {
+   "type": "text",
+   "text_ar": "العبارة المركبة التي فيها \\(n\\) متغيرًا لها \\(2^{n}\\) صفًا: متغيران 4 صفوف، وثلاثة 8 صفوف، وأربعة 16 صفًا. واكتب الصفوف بترتيب منظم: العمود الأول يتبدل في مجموعات طولها \\(2^{n-1}\\)، والعمود الأخير يتبدل كل صف.",
+   "text_en": "A compound proposition with \\(n\\) variables has \\(2^{n}\\) rows: two variables give 4 rows, three give 8, four give 16. List the rows systematically: the first column alternates in blocks of \\(2^{n-1}\\) and the last column alternates every row."
+  },
+  {
+   "type": "table",
+   "title_ar": "مثال 5.4 — جدول الحقيقة لعبارة مركبة",
+   "title_en": "Example 5.4 — truth table of a compound proposition",
+   "columns_ar": [
+    "\\(p\\)",
+    "\\(q\\)",
+    "\\(\\neg q\\)"
+   ],
+   "columns_en": [
+    "\\(p\\)",
+    "\\(q\\)",
+    "\\(\\neg q\\)"
+   ],
+   "rows_ar": [
+    [
+     "T",
+     "T",
+     "F"
+    ],
+    [
+     "T",
+     "F",
+     "T"
+    ],
+    [
+     "F",
+     "T",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "T"
+    ]
+   ],
+   "rows_en": [
+    [
+     "T",
+     "T",
+     "F"
+    ],
+    [
+     "T",
+     "F",
+     "T"
+    ],
+    [
+     "F",
+     "T",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "T"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "",
+   "title_en": "",
+   "columns_ar": [
+    "\\(p\\vee \\neg q\\)",
+    "\\(p\\wedge q\\)",
+    "\\((p\\vee \\neg q)\\rightarrow (p\\wedge q)\\)"
+   ],
+   "columns_en": [
+    "\\(p\\vee \\neg q\\)",
+    "\\(p\\wedge q\\)",
+    "\\((p\\vee \\neg q)\\rightarrow (p\\wedge q)\\)"
+   ],
+   "rows_ar": [
+    [
+     "T",
+     "T",
+     "T"
+    ],
+    [
+     "T",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "T"
+    ],
+    [
+     "T",
+     "F",
+     "F"
+    ]
+   ],
+   "rows_en": [
+    [
+     "T",
+     "T",
+     "T"
+    ],
+    [
+     "T",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "T"
+    ],
+    [
+     "T",
+     "F",
+     "F"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text_ar": "مثال 5.5 — ثلاثة متغيرات \\((p\\wedge q)\\vee \\neg r\\): الجدول يحتاج 8 صفوف، والعبارة صحيحة في 5 صفوف من 8، وتكون خاطئة بالضبط عندما يكون \\(r\\) صحيحة و\\(p\\wedge q\\) خاطئة.",
+   "text_en": "Example 5.5 — three variables, \\((p\\wedge q)\\vee \\neg r\\): the table needs 8 rows, the proposition is true in 5 of them, and false exactly when \\(r\\) is true and \\(p\\wedge q\\) is false."
+  },
+  {
+   "type": "heading",
+   "text_ar": "5.5 Tautology والـcontradiction والـcontingency",
+   "text_en": "5.5 Tautology, contradiction and contingency"
+  },
+  {
+   "type": "callout",
+   "kind": "note",
+   "text_ar": "Definition 5.2 — الـtautology صحيحة في كل الصفوف، والـcontradiction خاطئة في كل الصفوف، والـcontingency ليست هذه ولا تلك. والعبارة satisfiable إذا كان صف واحد على الأقل يجعلها صحيحة، فكل tautology وكل contingency قابلة للإرضاء.",
+   "text_en": "Definition 5.2 — A tautology is always true (every row T), a contradiction is always false (every row F), and a contingency is neither. A proposition is satisfiable if at least one row makes it true, so every tautology and contingency is satisfiable."
+  },
+  {
+   "type": "table",
+   "title_ar": "أمثلة على الأنواع الثلاثة",
+   "title_en": "Examples of the three kinds",
+   "columns_ar": [
+    "\\(p\\)",
+    "\\(q\\)",
+    "\\(p\\vee \\neg p\\)",
+    "\\(p\\wedge \\neg p\\)",
+    "\\((p\\wedge q)\\rightarrow p\\)",
+    "\\(p\\rightarrow q\\)"
+   ],
+   "columns_en": [
+    "\\(p\\)",
+    "\\(q\\)",
+    "\\(p\\vee \\neg p\\)",
+    "\\(p\\wedge \\neg p\\)",
+    "\\((p\\wedge q)\\rightarrow p\\)",
+    "\\(p\\rightarrow q\\)"
+   ],
+   "rows_ar": [
+    [
+     "T",
+     "T",
+     "T",
+     "F",
+     "T",
+     "T"
+    ],
+    [
+     "T",
+     "F",
+     "T",
+     "F",
+     "T",
+     "F"
+    ],
+    [
+     "F",
+     "T",
+     "T",
+     "F",
+     "T",
+     "T"
+    ],
+    [
+     "F",
+     "F",
+     "T",
+     "F",
+     "T",
+     "T"
+    ]
+   ],
+   "rows_en": [
+    [
+     "T",
+     "T",
+     "T",
+     "F",
+     "T",
+     "T"
+    ],
+    [
+     "T",
+     "F",
+     "T",
+     "F",
+     "T",
+     "F"
+    ],
+    [
+     "F",
+     "T",
+     "T",
+     "F",
+     "T",
+     "T"
+    ],
+    [
+     "F",
+     "F",
+     "T",
+     "F",
+     "T",
+     "T"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.6 — هل \\([(p\\rightarrow q)\\wedge p]\\rightarrow q\\) tautology؟",
+   "title_en": "Example 5.6 — is \\([(p\\rightarrow q)\\wedge p]\\rightarrow q\\) a tautology?",
+   "steps_ar": [
+    "احسب العمود \\(p\\rightarrow q\\): قيمه T وF وT وT.",
+    "ثم \\((p\\rightarrow q)\\wedge p\\): قيمه T وF وF وF.",
+    "ثم \\([(p\\rightarrow q)\\wedge p]\\rightarrow q\\): كل صفوفه T.",
+    "إذن هي tautology، وهذه هي قاعدة الاستنتاج المسماة modus ponens."
+   ],
+   "steps_en": [
+    "Compute the \\(p\\rightarrow q\\) column: T, F, T, T.",
+    "Then \\((p\\rightarrow q)\\wedge p\\): T, F, F, F.",
+    "Then \\([(p\\rightarrow q)\\wedge p]\\rightarrow q\\): every row is T.",
+    "So it is a tautology, and this is the rule of inference called modus ponens."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "5.6 التكافؤ المنطقي",
+   "text_en": "5.6 Logical equivalence"
+  },
+  {
+   "type": "callout",
+   "kind": "note",
+   "text_ar": "Definition 5.3 — \\(p\\) و\\(q\\) متكافئتان منطقيًا، ويُكتب \\(p\\equiv q\\)، إذا كانت \\(p\\leftrightarrow q\\) tautology، أي أن عموديهما في جدول الحقيقة متطابقان.",
+   "text_en": "Definition 5.3 — \\(p\\) and \\(q\\) are logically equivalent, written \\(p\\equiv q\\), if \\(p\\leftrightarrow q\\) is a tautology, that is, their truth-table columns are identical."
+  },
+  {
+   "type": "table",
+   "title_ar": "قوانين التكافؤ",
+   "title_en": "Laws of logical equivalence",
+   "columns_ar": [
+    "الاسم",
+    "التكافؤ"
+   ],
+   "columns_en": [
+    "Name",
+    "Equivalence"
+   ],
+   "rows_ar": [
+    [
+     "Identity",
+     "\\(p\\wedge T\\equiv p\\) و\\(p\\vee F\\equiv p\\)"
+    ],
+    [
+     "Domination",
+     "\\(p\\vee T\\equiv T\\) و\\(p\\wedge F\\equiv F\\)"
+    ],
+    [
+     "Idempotent",
+     "\\(p\\vee p\\equiv p\\) و\\(p\\wedge p\\equiv p\\)"
+    ],
+    [
+     "Double negation",
+     "\\(\\neg(\\neg p)\\equiv p\\)"
+    ],
+    [
+     "Commutative",
+     "\\(p\\vee q\\equiv q\\vee p\\) و\\(p\\wedge q\\equiv q\\wedge p\\)"
+    ],
+    [
+     "Associative",
+     "\\((p\\vee q)\\vee r\\equiv p\\vee (q\\vee r)\\)"
+    ],
+    [
+     "Distributive",
+     "\\(p\\vee (q\\wedge r)\\equiv (p\\vee q)\\wedge (p\\vee r)\\)"
+    ],
+    [
+     "De Morgan",
+     "\\(\\neg(p\\wedge q)\\equiv \\neg p\\vee \\neg q\\) و\\(\\neg(p\\vee q)\\equiv \\neg p\\wedge \\neg q\\)"
+    ],
+    [
+     "Absorption",
+     "\\(p\\vee (p\\wedge q)\\equiv p\\) و\\(p\\wedge (p\\vee q)\\equiv p\\)"
+    ],
+    [
+     "Negation",
+     "\\(p\\vee \\neg p\\equiv T\\) و\\(p\\wedge \\neg p\\equiv F\\)"
+    ],
+    [
+     "Conditional",
+     "\\(p\\rightarrow q\\equiv \\neg p\\vee q\\equiv \\neg q\\rightarrow \\neg p\\)"
+    ],
+    [
+     "Biconditional",
+     "\\(p\\leftrightarrow q\\equiv (p\\rightarrow q)\\wedge (q\\rightarrow p)\\)"
+    ],
+    [
+     "Negating a conditional",
+     "\\(\\neg(p\\rightarrow q)\\equiv p\\wedge \\neg q\\)"
+    ]
+   ],
+   "rows_en": [
+    [
+     "Identity",
+     "\\(p\\wedge T\\equiv p\\); \\(p\\vee F\\equiv p\\)"
+    ],
+    [
+     "Domination",
+     "\\(p\\vee T\\equiv T\\); \\(p\\wedge F\\equiv F\\)"
+    ],
+    [
+     "Idempotent",
+     "\\(p\\vee p\\equiv p\\); \\(p\\wedge p\\equiv p\\)"
+    ],
+    [
+     "Double negation",
+     "\\(\\neg(\\neg p)\\equiv p\\)"
+    ],
+    [
+     "Commutative",
+     "\\(p\\vee q\\equiv q\\vee p\\); \\(p\\wedge q\\equiv q\\wedge p\\)"
+    ],
+    [
+     "Associative",
+     "\\((p\\vee q)\\vee r\\equiv p\\vee (q\\vee r)\\)"
+    ],
+    [
+     "Distributive",
+     "\\(p\\vee (q\\wedge r)\\equiv (p\\vee q)\\wedge (p\\vee r)\\)"
+    ],
+    [
+     "De Morgan",
+     "\\(\\neg(p\\wedge q)\\equiv \\neg p\\vee \\neg q\\); \\(\\neg(p\\vee q)\\equiv \\neg p\\wedge \\neg q\\)"
+    ],
+    [
+     "Absorption",
+     "\\(p\\vee (p\\wedge q)\\equiv p\\); \\(p\\wedge (p\\vee q)\\equiv p\\)"
+    ],
+    [
+     "Negation",
+     "\\(p\\vee \\neg p\\equiv T\\); \\(p\\wedge \\neg p\\equiv F\\)"
+    ],
+    [
+     "Conditional",
+     "\\(p\\rightarrow q\\equiv \\neg p\\vee q\\equiv \\neg q\\rightarrow \\neg p\\)"
+    ],
+    [
+     "Biconditional",
+     "\\(p\\leftrightarrow q\\equiv (p\\rightarrow q)\\wedge (q\\rightarrow p)\\)"
+    ],
+    [
+     "Negating a conditional",
+     "\\(\\neg(p\\rightarrow q)\\equiv p\\wedge \\neg q\\)"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.7 — إثبات \\(p\\rightarrow q\\equiv \\neg p\\vee q\\) بجدول الحقيقة",
+   "title_en": "Example 5.7 — verifying \\(p\\rightarrow q\\equiv \\neg p\\vee q\\) with a truth table",
+   "steps_ar": [
+    "اكتب الأعمدة: \\(p\\) و\\(q\\) و\\(\\neg p\\) و\\(\\neg p\\vee q\\) و\\(p\\rightarrow q\\).",
+    "قيم \\(\\neg p\\vee q\\): T وF وT وT.",
+    "قيم \\(p\\rightarrow q\\): T وF وT وT.",
+    "العمودان متطابقان، فالعبارتان متكافئتان."
+   ],
+   "steps_en": [
+    "Write the columns: \\(p\\), \\(q\\), \\(\\neg p\\), \\(\\neg p\\vee q\\), \\(p\\rightarrow q\\).",
+    "The values of \\(\\neg p\\vee q\\) are T, F, T, T.",
+    "The values of \\(p\\rightarrow q\\) are T, F, T, T.",
+    "The two columns are identical, so the propositions are equivalent."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.8 — إثبات تكافؤ بالقوانين",
+   "title_en": "Example 5.8 — proving an equivalence with the laws",
+   "steps_ar": [
+    "المطلوب: \\(\\neg(p\\vee (\\neg p\\wedge q))\\equiv \\neg p\\wedge \\neg q\\).",
+    "\\(\\neg(p\\vee (\\neg p\\wedge q))\\equiv \\neg p\\wedge \\neg(\\neg p\\wedge q)\\) — De Morgan.",
+    "\\(\\equiv \\neg p\\wedge (\\neg\\neg p\\vee \\neg q)\\) — De Morgan مرة أخرى.",
+    "\\(\\equiv \\neg p\\wedge (p\\vee \\neg q)\\) — double negation.",
+    "\\(\\equiv (\\neg p\\wedge p)\\vee (\\neg p\\wedge \\neg q)\\) — distributive.",
+    "\\(\\equiv F\\vee (\\neg p\\wedge \\neg q)\\) — negation.",
+    "\\(\\equiv \\neg p\\wedge \\neg q\\) — identity."
+   ],
+   "steps_en": [
+    "Goal: \\(\\neg(p\\vee (\\neg p\\wedge q))\\equiv \\neg p\\wedge \\neg q\\).",
+    "\\(\\neg(p\\vee (\\neg p\\wedge q))\\equiv \\neg p\\wedge \\neg(\\neg p\\wedge q)\\) by De Morgan.",
+    "\\(\\equiv \\neg p\\wedge (\\neg\\neg p\\vee \\neg q)\\) by De Morgan again.",
+    "\\(\\equiv \\neg p\\wedge (p\\vee \\neg q)\\) by double negation.",
+    "\\(\\equiv (\\neg p\\wedge p)\\vee (\\neg p\\wedge \\neg q)\\) by distributivity.",
+    "\\(\\equiv F\\vee (\\neg p\\wedge \\neg q)\\) by negation.",
+    "\\(\\equiv \\neg p\\wedge \\neg q\\) by identity."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.9 — إثبات tautology بالجبر",
+   "title_en": "Example 5.9 — showing a tautology algebraically",
+   "steps_ar": [
+    "المطلوب: \\((p\\wedge q)\\rightarrow (p\\vee q)\\) tautology.",
+    "\\(\\equiv \\neg(p\\wedge q)\\vee (p\\vee q)\\) — conditional.",
+    "\\(\\equiv (\\neg p\\vee \\neg q)\\vee (p\\vee q)\\) — De Morgan.",
+    "\\(\\equiv (\\neg p\\vee p)\\vee (\\neg q\\vee q)\\) — associative وcommutative.",
+    "\\(\\equiv T\\vee T\\equiv T\\)."
+   ],
+   "steps_en": [
+    "Goal: show \\((p\\wedge q)\\rightarrow (p\\vee q)\\) is a tautology.",
+    "\\(\\equiv \\neg(p\\wedge q)\\vee (p\\vee q)\\) by the conditional law.",
+    "\\(\\equiv (\\neg p\\vee \\neg q)\\vee (p\\vee q)\\) by De Morgan.",
+    "\\(\\equiv (\\neg p\\vee p)\\vee (\\neg q\\vee q)\\) by associativity and commutativity.",
+    "\\(\\equiv T\\vee T\\equiv T\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.10 — نفي عبارات بالإنجليزية",
+   "title_en": "Example 5.10 — negating statements in English",
+   "steps_ar": [
+    "«Ali is tall and Sara is clever» → النفي: «Ali is not tall OR Sara is not clever» بقانون De Morgan.",
+    "«If the program compiles then it runs» → النفي: «The program compiles AND it does not run»، لأن \\(\\neg(p\\rightarrow q)\\equiv p\\wedge \\neg q\\)."
+   ],
+   "steps_en": [
+    "\"Ali is tall and Sara is clever\" → negation: \"Ali is not tall OR Sara is not clever\" by De Morgan.",
+    "\"If the program compiles then it runs\" → negation: \"The program compiles AND it does not run\", since \\(\\neg(p\\rightarrow q)\\equiv p\\wedge \\neg q\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "5.7 الترجمة والصيغ الطبيعية",
+   "text_en": "5.7 Translating English and normal forms"
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.11 — الترجمة إلى منطق",
+   "title_en": "Example 5.11 — translation",
+   "steps_ar": [
+    "\\(p\\): «يمكنك الوصول للإنترنت»، \\(q\\): «أنت طالب حاسوب»، \\(r\\): «أنت طالب في السنة الأولى».",
+    "«You can access the internet only if you are a CS student or you are not a first-year student» → \\(p\\rightarrow (q\\vee \\neg r)\\).",
+    "«You cannot ride the roller coaster if you are under 1.2 m tall unless you are older than 16» مع \\(q\\): طولك أقل من 1.2، و\\(r\\): تركب، و\\(s\\): عمرك أكبر من 16 → \\((q\\wedge \\neg s)\\rightarrow \\neg r\\)."
+   ],
+   "steps_en": [
+    "\\(p\\): \"You can access the internet\", \\(q\\): \"You are a CS student\", \\(r\\): \"You are a first-year student\".",
+    "\"You can access the internet only if you are a CS student or you are not a first-year student\" → \\(p\\rightarrow (q\\vee \\neg r)\\).",
+    "\"You cannot ride the roller coaster if you are under 1.2 m tall unless you are older than 16\", with \\(q\\): under 1.2 m, \\(r\\): ride, \\(s\\): older than 16 → \\((q\\wedge \\neg s)\\rightarrow \\neg r\\)."
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_ar": "الصيغ الطبيعية",
+   "title_en": "Normal forms",
+   "items_ar": [
+    "الـliteral هو متغير أو نفيه.",
+    "الـminterm هو AND لـliterals، واحد لكل متغير، والـmaxterm هو OR لـliterals.",
+    "DNF: OR لـANDs، وتُبنى من الصفوف التي يكون الناتج فيها T.",
+    "CNF: AND لـORs، وتُبنى من الصفوف التي يكون الناتج فيها F."
+   ],
+   "items_en": [
+    "A literal is a variable or its negation.",
+    "A minterm is a conjunction of literals, one per variable; a maxterm is a disjunction of literals.",
+    "DNF is an OR of ANDs, built from the rows where the output is T.",
+    "CNF is an AND of ORs, built from the rows where the output is F."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.12 — DNF وCNF من جدول الحقيقة",
+   "title_en": "Example 5.12 — DNF and CNF from a truth table",
+   "steps_ar": [
+    "لتكن \\(f(p,q)\\) صحيحة في الصفين \\((T,F)\\) و\\((F,T)\\) فقط، وهي \\(p\\oplus q\\).",
+    "الـDNF من صفوف الـT: \\((p\\wedge \\neg q)\\vee (\\neg p\\wedge q)\\).",
+    "الـCNF من صفوف الـF، أي \\((T,T)\\) و\\((F,F)\\)، بنفي كل صف: \\(\\neg(p\\wedge q)\\wedge \\neg(\\neg p\\wedge \\neg q)\\equiv (\\neg p\\vee \\neg q)\\wedge (p\\vee q)\\).",
+    "مثال ثانٍ: \\(f=(p\\vee q)\\wedge \\neg r\\) صحيحة في الصفوف \\((T,T,F)\\) و\\((T,F,F)\\) و\\((F,T,F)\\).",
+    "الـDNF: \\((p\\wedge q\\wedge \\neg r)\\vee (p\\wedge \\neg q\\wedge \\neg r)\\vee (\\neg p\\wedge q\\wedge \\neg r)\\)، والـCNF جاهزة: \\((p\\vee q)\\wedge \\neg r\\)."
+   ],
+   "steps_en": [
+    "Let \\(f(p,q)\\) be true exactly in rows \\((T,F)\\) and \\((F,T)\\), which is \\(p\\oplus q\\).",
+    "DNF from the T rows: \\((p\\wedge \\neg q)\\vee (\\neg p\\wedge q)\\).",
+    "CNF from the F rows, \\((T,T)\\) and \\((F,F)\\), negating each: \\(\\neg(p\\wedge q)\\wedge \\neg(\\neg p\\wedge \\neg q)\\equiv (\\neg p\\vee \\neg q)\\wedge (p\\vee q)\\).",
+    "Second example: \\(f=(p\\vee q)\\wedge \\neg r\\) is true in rows \\((T,T,F)\\), \\((T,F,F)\\), \\((F,T,F)\\).",
+    "DNF: \\((p\\wedge q\\wedge \\neg r)\\vee (p\\wedge \\neg q\\wedge \\neg r)\\vee (\\neg p\\wedge q\\wedge \\neg r)\\); the CNF is already \\((p\\vee q)\\wedge \\neg r\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "5.8 قواعد الاستنتاج والبراهين الصحيحة",
+   "text_en": "5.8 Rules of inference and valid arguments"
+  },
+  {
+   "type": "text",
+   "text_ar": "الـargument قائمة من الـpremises تليها نتيجة. ويكون صحيحًا (valid) إذا وجب أن تكون النتيجة صحيحة كلما كانت كل الـpremises صحيحة، أي أن \\((P_{1}\\wedge\\dots\\wedge P_{n})\\) تؤدي إلى \\(C\\) في كل الحالات، أي أنها tautology.",
+   "text_en": "An argument is a list of premises followed by a conclusion. It is valid if the conclusion must be true whenever all premises are true: \\((P_{1}\\wedge\\dots\\wedge P_{n})\\) implies \\(C\\) in every case, that is, it is a tautology."
+  },
+  {
+   "type": "table",
+   "title_ar": "قواعد الاستنتاج",
+   "title_en": "Rules of inference",
+   "columns_ar": [
+    "القاعدة",
+    "الـpremises",
+    "النتيجة"
+   ],
+   "columns_en": [
+    "Rule",
+    "Premises",
+    "Conclusion"
+   ],
+   "rows_ar": [
+    [
+     "Modus ponens",
+     "\\(p\\) و\\(p\\rightarrow q\\)",
+     "\\(q\\)"
+    ],
+    [
+     "Modus tollens",
+     "\\(\\neg q\\) و\\(p\\rightarrow q\\)",
+     "\\(\\neg p\\)"
+    ],
+    [
+     "Hypothetical syllogism",
+     "\\(p\\rightarrow q\\) و\\(q\\rightarrow r\\)",
+     "\\(p\\rightarrow r\\)"
+    ],
+    [
+     "Disjunctive syllogism",
+     "\\(p\\vee q\\) و\\(\\neg p\\)",
+     "\\(q\\)"
+    ],
+    [
+     "Addition",
+     "\\(p\\)",
+     "\\(p\\vee q\\)"
+    ],
+    [
+     "Simplification",
+     "\\(p\\wedge q\\)",
+     "\\(p\\)"
+    ],
+    [
+     "Conjunction",
+     "\\(p\\) و\\(q\\)",
+     "\\(p\\wedge q\\)"
+    ],
+    [
+     "Resolution",
+     "\\(p\\vee q\\) و\\(\\neg p\\vee r\\)",
+     "\\(q\\vee r\\)"
+    ]
+   ],
+   "rows_en": [
+    [
+     "Modus ponens",
+     "\\(p\\), \\(p\\rightarrow q\\)",
+     "\\(q\\)"
+    ],
+    [
+     "Modus tollens",
+     "\\(\\neg q\\), \\(p\\rightarrow q\\)",
+     "\\(\\neg p\\)"
+    ],
+    [
+     "Hypothetical syllogism",
+     "\\(p\\rightarrow q\\), \\(q\\rightarrow r\\)",
+     "\\(p\\rightarrow r\\)"
+    ],
+    [
+     "Disjunctive syllogism",
+     "\\(p\\vee q\\), \\(\\neg p\\)",
+     "\\(q\\)"
+    ],
+    [
+     "Addition",
+     "\\(p\\)",
+     "\\(p\\vee q\\)"
+    ],
+    [
+     "Simplification",
+     "\\(p\\wedge q\\)",
+     "\\(p\\)"
+    ],
+    [
+     "Conjunction",
+     "\\(p\\), \\(q\\)",
+     "\\(p\\wedge q\\)"
+    ],
+    [
+     "Resolution",
+     "\\(p\\vee q\\), \\(\\neg p\\vee r\\)",
+     "\\(q\\vee r\\)"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.13 — اشتقاق صوري",
+   "title_en": "Example 5.13 — a formal derivation",
+   "steps_ar": [
+    "الـpremises: (1) \\(p\\wedge q\\)، (2) \\(p\\rightarrow r\\)، (3) \\(r\\rightarrow s\\). والمطلوب: \\(s\\vee t\\).",
+    "من (1) بالـsimplification نحصل على \\(p\\).",
+    "من \\(p\\) و(2) بالـmodus ponens نحصل على \\(r\\).",
+    "من \\(r\\) و(3) بالـmodus ponens نحصل على \\(s\\).",
+    "من \\(s\\) بالـaddition نحصل على \\(s\\vee t\\)."
+   ],
+   "steps_en": [
+    "Premises: (1) \\(p\\wedge q\\), (2) \\(p\\rightarrow r\\), (3) \\(r\\rightarrow s\\). Prove: \\(s\\vee t\\).",
+    "From (1) by simplification we get \\(p\\).",
+    "From \\(p\\) and (2) by modus ponens we get \\(r\\).",
+    "From \\(r\\) and (3) by modus ponens we get \\(s\\).",
+    "From \\(s\\) by addition we get \\(s\\vee t\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.14 — argument بالإنجليزية",
+   "title_en": "Example 5.14 — an English argument",
+   "steps_ar": [
+    "«إذا كانت الشمس ساطعة نذهب للسباحة. وإذا سبحنا نتعب. ونحن لسنا متعبين. إذن الشمس ليست ساطعة».",
+    "\\(p\\): الشمس ساطعة، \\(q\\): نسبح، \\(r\\): نتعب. الـpremises: \\(p\\rightarrow q\\) و\\(q\\rightarrow r\\) و\\(\\neg r\\).",
+    "من الأولين بالـhypothetical syllogism: \\(p\\rightarrow r\\).",
+    "ومن \\(p\\rightarrow r\\) و\\(\\neg r\\) بالـmodus tollens: \\(\\neg p\\). فالـargument صحيح."
+   ],
+   "steps_en": [
+    "\"If it is sunny we go swimming. If we go swimming we will be tired. We are not tired. Therefore it is not sunny.\"",
+    "\\(p\\): sunny, \\(q\\): swimming, \\(r\\): tired. Premises: \\(p\\rightarrow q\\), \\(q\\rightarrow r\\), \\(\\neg r\\).",
+    "From the first two by hypothetical syllogism: \\(p\\rightarrow r\\).",
+    "Then \\(\\neg p\\) by modus tollens with \\(\\neg r\\). The argument is valid."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.15 — فحص الصحة بجدول الحقيقة",
+   "title_en": "Example 5.15 — checking validity with a truth table",
+   "steps_ar": [
+    "الـargument: \\(p\\rightarrow q\\) و\\(q\\)، والنتيجة \\(p\\) («إذا أمطرت فالشوارع مبتلة، والشوارع مبتلة، إذن أمطرت»).",
+    "في الصف \\(p=F\\) و\\(q=T\\): الـpremises صحيحة لأن \\(F\\rightarrow T\\) صحيحة و\\(q\\) صحيحة، لكن النتيجة \\(p\\) خاطئة.",
+    "إذن الـargument غير صحيح، وهذا الخطأ يسمى affirming the consequent.",
+    "والخطأ المشابه \\(p\\rightarrow q\\) و\\(\\neg p\\) إذن \\(\\neg q\\) يسمى denying the antecedent."
+   ],
+   "steps_en": [
+    "Argument: \\(p\\rightarrow q\\), \\(q\\), therefore \\(p\\) (\"If it rains the road is wet. The road is wet. So it rained.\").",
+    "In the row \\(p=F\\), \\(q=T\\): both premises are true (\\(F\\rightarrow T\\) is T, and \\(q\\) is T) but the conclusion \\(p\\) is F.",
+    "So the argument is invalid; this mistake is called affirming the consequent.",
+    "The similar mistake \\(p\\rightarrow q\\), \\(\\neg p\\), therefore \\(\\neg q\\) is called denying the antecedent."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.16 — الـresolution",
+   "title_en": "Example 5.16 — resolution",
+   "steps_ar": [
+    "الـpremises: (1) \\(\\neg p\\vee q\\)، (2) \\(p\\vee r\\)، (3) \\(\\neg q\\). والمطلوب: \\(r\\).",
+    "نحل (1) مع (2) على \\(p\\) فنحصل على \\(q\\vee r\\).",
+    "ثم نحل \\(q\\vee r\\) مع (3) \\(\\neg q\\) فنحصل على \\(r\\).",
+    "والـresolution هي الطريقة التي تعمل بها براهين الذكاء الاصطناعي."
+   ],
+   "steps_en": [
+    "Premises: (1) \\(\\neg p\\vee q\\), (2) \\(p\\vee r\\), (3) \\(\\neg q\\). Prove: \\(r\\).",
+    "Resolve (1) with (2) on \\(p\\) to get \\(q\\vee r\\).",
+    "Resolve \\(q\\vee r\\) with (3) \\(\\neg q\\) to get \\(r\\).",
+    "Resolution is how AI theorem provers work."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "5.9 المنطق في علوم الحاسوب",
+   "text_en": "5.9 Logic in computer science"
+  },
+  {
+   "type": "text",
+   "text_ar": "مع اعتبار 1 هي T و0 هي F، تعمل الروابط على سلاسل البتات موضعًا بموضع، وهكذا تنفذ المعالجات تعليمات AND وOR وXOR. والـmasking مثل \\(x\\) AND \\(00001111\\) يحفظ البتات الأربع الصغرى فقط، وأي \\(x\\) XOR \\(x\\) يساوي 0.",
+   "text_en": "With 1 as T and 0 as F, the connectives act on bit strings position by position; this is how processors implement AND, OR and XOR instructions. Masking such as \\(x\\) AND \\(00001111\\) keeps only the low four bits, and \\(x\\) XOR \\(x\\) is 0 for any \\(x\\)."
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.18 — نصف الجامع (half adder)",
+   "title_en": "Example 5.18 — half adder",
+   "steps_ar": [
+    "جمع بتين \\(a\\) و\\(b\\) يعطي بت مجموع \\(S=a\\oplus b\\) وبت حمل \\(C=a\\wedge b\\).",
+    "\\(0+0\\): \\(C=0\\) و\\(S=0\\).",
+    "\\(0+1\\) و\\(1+0\\): \\(C=0\\) و\\(S=1\\).",
+    "\\(1+1\\): \\(C=1\\) و\\(S=0\\)، لأن \\(1+1=10\\) في النظام الثنائي."
+   ],
+   "steps_en": [
+    "Adding two bits \\(a\\) and \\(b\\) gives a sum bit \\(S=a\\oplus b\\) and a carry bit \\(C=a\\wedge b\\).",
+    "\\(0+0\\): \\(C=0\\), \\(S=0\\).",
+    "\\(0+1\\) and \\(1+0\\): \\(C=0\\), \\(S=1\\).",
+    "\\(1+1\\): \\(C=1\\), \\(S=0\\), since \\(1+1=10\\) in binary."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.19 — بوابة NAND شاملة",
+   "title_en": "Example 5.19 — NAND is universal",
+   "steps_ar": [
+    "لتكن \\(p\\uparrow q=\\neg(p\\wedge q)\\).",
+    "\\(\\neg p\\equiv p\\uparrow p\\).",
+    "\\(p\\wedge q\\equiv (p\\uparrow q)\\uparrow (p\\uparrow q)\\).",
+    "\\(p\\vee q\\equiv (p\\uparrow p)\\uparrow (q\\uparrow q)\\).",
+    "تحقق عند \\(p=F\\) و\\(q=F\\): \\(p\\uparrow p=T\\) و\\(q\\uparrow q=T\\)، و\\(T\\uparrow T=F=F\\vee F\\)."
+   ],
+   "steps_en": [
+    "Let \\(p\\uparrow q=\\neg(p\\wedge q)\\).",
+    "\\(\\neg p\\equiv p\\uparrow p\\).",
+    "\\(p\\wedge q\\equiv (p\\uparrow q)\\uparrow (p\\uparrow q)\\).",
+    "\\(p\\vee q\\equiv (p\\uparrow p)\\uparrow (q\\uparrow q)\\).",
+    "Check at \\(p=F\\), \\(q=F\\): \\(p\\uparrow p=T\\), \\(q\\uparrow q=T\\), and \\(T\\uparrow T=F=F\\vee F\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.20 — تبسيط شروط البرامج",
+   "title_en": "Example 5.20 — simplifying program conditions",
+   "steps_ar": [
+    "\\(!(x>0\\ \\&\\&\\ y>0)\\) هي نفسها \\(x<=0\\ ||\\ y<=0\\) بقانون De Morgan.",
+    "\\(flag\\ ||\\ (flag\\ \\&\\&\\ done)\\) هي نفسها \\(flag\\) بقانون absorption."
+   ],
+   "steps_en": [
+    "\\(!(x>0\\ \\&\\&\\ y>0)\\) is the same as \\(x<=0\\ ||\\ y<=0\\) by De Morgan.",
+    "\\(flag\\ ||\\ (flag\\ \\&\\&\\ done)\\) is the same as \\(flag\\) by absorption."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 5.21 — أحجية الفرسان والكذابين",
+   "title_en": "Example 5.21 — knights and knaves",
+   "steps_ar": [
+    "الفرسان يقولون الصدق دائمًا والكذابون يكذبون دائمًا. A يقول: «B فارس». وB يقول: «A وأنا من نوعين مختلفين».",
+    "لو كان A فارسًا لكان B فارسًا، فتكون عبارة B صحيحة، أي أنهما مختلفان، وهذا تناقض.",
+    "إذن A كذاب، فعبارته خاطئة، أي أن B كذاب أيضًا.",
+    "وعندها يجب أن تكون عبارة B خاطئة: أي أنهما من نفس النوع، وهما كذابان، وهذا متسق.",
+    "الجواب: A وB كلاهما كذابان."
+   ],
+   "steps_en": [
+    "Knights always tell the truth and knaves always lie. A says: \"B is a knight.\" B says: \"A and I are of opposite types.\"",
+    "Suppose A is a knight; then B is a knight, so B's statement is true, meaning they are opposite, a contradiction.",
+    "So A is a knave, its statement is false, so B is a knave too.",
+    "Then B's statement must be false: they are the same type, both knaves, which is consistent.",
+    "Answer: both A and B are knaves."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "5.10 تمارين بأجوبة",
+   "text_en": "5.10 Exercises with answers"
+  },
+  {
+   "type": "table",
+   "title_ar": "ستة تمارين من الفصل الخامس",
+   "title_en": "Six exercises from chapter 5",
+   "columns_ar": [
+    "#",
+    "التمرين",
+    "الجواب"
+   ],
+   "columns_en": [
+    "#",
+    "Exercise",
+    "Answer"
+   ],
+   "rows_ar": [
+    [
+     "1",
+     "جدول الحقيقة لـ\\((p\\rightarrow q)\\leftrightarrow (\\neg q\\rightarrow \\neg p)\\)، وما نوعها؟",
+     "العمود T في الصفوف الأربعة: tautology، وهي قانون الـcontrapositive."
+    ],
+    [
+     "2",
+     "مع \\(p=T\\) و\\(q=F\\) و\\(r=T\\): احسب \\((p\\vee q)\\rightarrow (q\\wedge r)\\) و\\(\\neg(p\\oplus r)\\vee q\\)",
+     "الأولى \\(T\\rightarrow F=F\\)، والثانية \\(\\neg F\\vee F=T\\)."
+    ],
+    [
+     "3",
+     "بالقوانين: \\((p\\wedge q)\\rightarrow q\\) tautology",
+     "\\(\\neg(p\\wedge q)\\vee q\\equiv \\neg p\\vee \\neg q\\vee q\\equiv \\neg p\\vee T\\equiv T\\)."
+    ],
+    [
+     "4",
+     "الـconverse والـinverse والـcontrapositive لـ«إذا كان \\(n\\) يقبل القسمة على 4 فهو زوجي»",
+     "الـconverse خاطئة (\\(n=6\\))، والـinverse خاطئة (\\(n=6\\))، والـcontrapositive صحيحة."
+    ],
+    [
+     "5",
+     "هل \\(p\\vee q\\) و\\(\\neg q\\vee r\\) و\\(\\neg r\\) إذن \\(p\\) صحيح؟",
+     "نعم: من \\(\\neg q\\vee r\\) و\\(\\neg r\\) نحصل على \\(\\neg q\\)، ثم من \\(p\\vee q\\) و\\(\\neg q\\) نحصل على \\(p\\)."
+    ],
+    [
+     "6",
+     "الـDNF للعبارة الصحيحة فقط عندما يكون اثنان من \\(p,q,r\\) صحيحين",
+     "\\((p\\wedge q\\wedge \\neg r)\\vee (p\\wedge \\neg q\\wedge r)\\vee (\\neg p\\wedge q\\wedge r)\\)."
+    ]
+   ],
+   "rows_en": [
+    [
+     "1",
+     "truth table of \\((p\\rightarrow q)\\leftrightarrow (\\neg q\\rightarrow \\neg p)\\); what kind is it?",
+     "T in all four rows: a tautology, the contrapositive law."
+    ],
+    [
+     "2",
+     "with \\(p=T\\), \\(q=F\\), \\(r=T\\): evaluate \\((p\\vee q)\\rightarrow (q\\wedge r)\\) and \\(\\neg(p\\oplus r)\\vee q\\)",
+     "the first is \\(T\\rightarrow F=F\\); the second is \\(\\neg F\\vee F=T\\)."
+    ],
+    [
+     "3",
+     "by the laws, show \\((p\\wedge q)\\rightarrow q\\) is a tautology",
+     "\\(\\neg(p\\wedge q)\\vee q\\equiv \\neg p\\vee \\neg q\\vee q\\equiv \\neg p\\vee T\\equiv T\\)."
+    ],
+    [
+     "4",
+     "converse, inverse and contrapositive of \"if \\(n\\) is divisible by 4 then \\(n\\) is even\"",
+     "the converse is false (\\(n=6\\)), the inverse is false (\\(n=6\\)), the contrapositive is true."
+    ],
+    [
+     "5",
+     "is \\(p\\vee q\\), \\(\\neg q\\vee r\\), \\(\\neg r\\) therefore \\(p\\) valid?",
+     "yes: from \\(\\neg q\\vee r\\) and \\(\\neg r\\) get \\(\\neg q\\), then from \\(p\\vee q\\) and \\(\\neg q\\) get \\(p\\)."
+    ],
+    [
+     "6",
+     "DNF of the proposition true only when exactly two of \\(p,q,r\\) are true",
+     "\\((p\\wedge q\\wedge \\neg r)\\vee (p\\wedge \\neg q\\wedge r)\\vee (\\neg p\\wedge q\\wedge r)\\)."
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "5.11 ملخص الفصل",
+   "text_en": "5.11 Chapter summary"
+  },
+  {
+   "type": "bullets",
+   "title_ar": "اللي لازم تخرج بيه من الفصل",
+   "title_en": "What to take away from the chapter",
+   "items_ar": [
+    "الـproposition صحيحة أو خاطئة، والروابط \\(\\neg\\) و\\(\\wedge\\) و\\(\\vee\\) و\\(\\oplus\\) و\\(\\rightarrow\\) و\\(\\leftrightarrow\\) تبني العبارات المركبة.",
+    "\\(p\\rightarrow q\\) خاطئة فقط عندما تكون \\(p\\) صحيحة و\\(q\\) خاطئة، وهي مكافئة لـcontrapositive \\(\\neg q\\rightarrow \\neg p\\).",
+    "جدول الحقيقة لـ\\(n\\) متغيرًا فيه \\(2^{n}\\) صفًا، ويصنف العبارة tautology أو contradiction أو contingency.",
+    "قوانين التكافؤ (De Morgan، distributive، conditional) تبسط العبارات بدون جدول.",
+    "قواعد الاستنتاج (modus ponens، modus tollens، syllogisms، resolution) تبني arguments صحيحة.",
+    "المنطق يُستخدم مباشرة في عمليات البتات والدوائر الرقمية وشروط البرامج والاستدلال في الذكاء الاصطناعي."
+   ],
+   "items_en": [
+    "A proposition is true or false; \\(\\neg\\), \\(\\wedge\\), \\(\\vee\\), \\(\\oplus\\), \\(\\rightarrow\\), \\(\\leftrightarrow\\) build compound propositions.",
+    "\\(p\\rightarrow q\\) is false only when \\(p\\) is true and \\(q\\) is false; it is equivalent to its contrapositive \\(\\neg q\\rightarrow \\neg p\\).",
+    "A truth table with \\(n\\) variables has \\(2^{n}\\) rows and classifies a proposition as tautology, contradiction or contingency.",
+    "Equivalence laws (De Morgan, distributive, conditional) simplify expressions without a truth table.",
+    "Rules of inference (modus ponens, modus tollens, syllogisms, resolution) build valid arguments.",
+    "Logic is used directly in bit operations, digital circuits, program conditions and AI reasoning."
+   ]
+  }
+ ]
+}

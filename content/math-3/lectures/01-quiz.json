@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "subject": "math-3",
+  "lecture": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "math-3/1/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the definition of the Laplace transform of \\(f(t)\\)?",
+      "question_ar": "ما تعريف تحويل لابلاس للدالة \\(f(t)\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\mathcal{L}\\{f(t)\\}=\\int_{0}^{\\infty} e^{st} f(t)\\,dt\\)",
+        "\\(\\mathcal{L}\\{f(t)\\}=\\int_{0}^{\\infty} e^{-st} f(t)\\,dt\\)",
+        "\\(\\mathcal{L}\\{f(t)\\}=\\int_{-\\infty}^{\\infty} e^{-st} f(t)\\,dt\\)",
+        "\\(\\mathcal{L}\\{f(t)\\}=\\int_{0}^{\\infty} e^{-st} f(s)\\,ds\\)"
+      ],
+      "choices_ar": [
+        "\\(\\mathcal{L}\\{f(t)\\}=\\int_{0}^{\\infty} e^{st} f(t)\\,dt\\)",
+        "\\(\\mathcal{L}\\{f(t)\\}=\\int_{0}^{\\infty} e^{-st} f(t)\\,dt\\)",
+        "\\(\\mathcal{L}\\{f(t)\\}=\\int_{-\\infty}^{\\infty} e^{-st} f(t)\\,dt\\)",
+        "\\(\\mathcal{L}\\{f(t)\\}=\\int_{0}^{\\infty} e^{-st} f(s)\\,ds\\)"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "By the general rule, \\(\\mathcal{L}\\{f(t)\\}=\\int_{0}^{\\infty} e^{-st} f(t)\\,dt\\): the integral runs from \\(0\\) to \\(\\infty\\) and the exponential factor is \\(e^{-st}\\).",
+      "explanation_ar": "بالقاعدة العامة، \\(\\mathcal{L}\\{f(t)\\}=\\int_{0}^{\\infty} e^{-st} f(t)\\,dt\\): فالتكامل من \\(0\\) إلى \\(\\infty\\) والعامل الأسي هو \\(e^{-st}\\)."
+    },
+    {
+      "id": "q2",
+      "key": "math-3/1/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(\\mathcal{L}\\{7\\}\\)?",
+      "question_ar": "ما قيمة \\(\\mathcal{L}\\{7\\}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\frac{7}{s}\\)",
+        "\\(\\frac{1}{s-7}\\)",
+        "\\(\\frac{7}{s^{2}}\\)",
+        "\\(\\frac{1}{7s}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\frac{7}{s}\\)",
+        "\\(\\frac{1}{s-7}\\)",
+        "\\(\\frac{7}{s^{2}}\\)",
+        "\\(\\frac{1}{7s}\\)"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The transform of a constant \\(c\\) is \\(\\mathcal{L}\\{c\\}=\\frac{c}{s}\\), so with \\(c=7\\) the answer is \\(\\frac{7}{s}\\).",
+      "explanation_ar": "تحويل الثابت \\(c\\) هو \\(\\mathcal{L}\\{c\\}=\\frac{c}{s}\\)، فعند \\(c=7\\) تكون الإجابة \\(\\frac{7}{s}\\)."
+    },
+    {
+      "id": "q3",
+      "key": "math-3/1/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(\\mathcal{L}\\{e^{-3t}\\}\\)?",
+      "question_ar": "ما قيمة \\(\\mathcal{L}\\{e^{-3t}\\}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\frac{1}{s-3}\\)",
+        "\\(\\frac{3}{s}\\)",
+        "\\(\\frac{1}{s+3}\\)",
+        "\\(\\frac{-3}{s}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\frac{1}{s-3}\\)",
+        "\\(\\frac{3}{s}\\)",
+        "\\(\\frac{1}{s+3}\\)",
+        "\\(\\frac{-3}{s}\\)"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Use rule 2, \\(\\mathcal{L}\\{e^{at}\\}=\\frac{1}{s-a}\\), with \\(a=-3\\): \\(\\frac{1}{s-(-3)}=\\frac{1}{s+3}\\).",
+      "explanation_ar": "استخدم القاعدة 2، \\(\\mathcal{L}\\{e^{at}\\}=\\frac{1}{s-a}\\)، مع \\(a=-3\\): \\(\\frac{1}{s-(-3)}=\\frac{1}{s+3}\\)."
+    },
+    {
+      "id": "q4",
+      "key": "math-3/1/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(\\mathcal{L}\\{t^{4}\\}\\)?",
+      "question_ar": "ما قيمة \\(\\mathcal{L}\\{t^{4}\\}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\frac{4}{s^{5}}\\)",
+        "\\(\\frac{24}{s^{4}}\\)",
+        "\\(\\frac{120}{s^{5}}\\)",
+        "\\(\\frac{24}{s^{5}}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\frac{4}{s^{5}}\\)",
+        "\\(\\frac{24}{s^{4}}\\)",
+        "\\(\\frac{120}{s^{5}}\\)",
+        "\\(\\frac{24}{s^{5}}\\)"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Use rule 3, \\(\\mathcal{L}\\{t^{n}\\}=\\frac{n!}{s^{n+1}}\\), with \\(n=4\\): \\(\\frac{4!}{s^{5}}=\\frac{24}{s^{5}}\\).",
+      "explanation_ar": "استخدم القاعدة 3، \\(\\mathcal{L}\\{t^{n}\\}=\\frac{n!}{s^{n+1}}\\)، مع \\(n=4\\): \\(\\frac{4!}{s^{5}}=\\frac{24}{s^{5}}\\)."
+    },
+    {
+      "id": "q5",
+      "key": "math-3/1/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(\\mathcal{L}\\{\\sin 5t\\}\\)?",
+      "question_ar": "ما قيمة \\(\\mathcal{L}\\{\\sin 5t\\}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\frac{s}{s^{2}+25}\\)",
+        "\\(\\frac{5}{s^{2}+25}\\)",
+        "\\(\\frac{5}{s^{2}-25}\\)",
+        "\\(\\frac{25}{s^{2}+25}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\frac{s}{s^{2}+25}\\)",
+        "\\(\\frac{5}{s^{2}+25}\\)",
+        "\\(\\frac{5}{s^{2}-25}\\)",
+        "\\(\\frac{25}{s^{2}+25}\\)"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Use rule 4, \\(\\mathcal{L}\\{\\sin at\\}=\\frac{a}{s^{2}+a^{2}}\\), with \\(a=5\\): \\(\\frac{5}{s^{2}+25}\\).",
+      "explanation_ar": "استخدم القاعدة 4، \\(\\mathcal{L}\\{\\sin at\\}=\\frac{a}{s^{2}+a^{2}}\\)، مع \\(a=5\\): \\(\\frac{5}{s^{2}+25}\\)."
+    },
+    {
+      "id": "q6",
+      "key": "math-3/1/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(\\mathcal{L}\\{\\cos 5t\\}\\)?",
+      "question_ar": "ما قيمة \\(\\mathcal{L}\\{\\cos 5t\\}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\frac{s}{s^{2}+25}\\)",
+        "\\(\\frac{5}{s^{2}+25}\\)",
+        "\\(\\frac{s}{s^{2}-25}\\)",
+        "\\(\\frac{5}{s^{2}-25}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\frac{s}{s^{2}+25}\\)",
+        "\\(\\frac{5}{s^{2}+25}\\)",
+        "\\(\\frac{s}{s^{2}-25}\\)",
+        "\\(\\frac{5}{s^{2}-25}\\)"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Use rule 5, \\(\\mathcal{L}\\{\\cos at\\}=\\frac{s}{s^{2}+a^{2}}\\), with \\(a=5\\): \\(\\frac{s}{s^{2}+25}\\). The numerator is \\(s\\), not \\(a\\).",
+      "explanation_ar": "استخدم القاعدة 5، \\(\\mathcal{L}\\{\\cos at\\}=\\frac{s}{s^{2}+a^{2}}\\)، مع \\(a=5\\): \\(\\frac{s}{s^{2}+25}\\). والبسط هو \\(s\\) وليس \\(a\\)."
+    },
+    {
+      "id": "q7",
+      "key": "math-3/1/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(\\mathcal{L}\\{\\sinh 3t\\}\\)?",
+      "question_ar": "ما قيمة \\(\\mathcal{L}\\{\\sinh 3t\\}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\frac{3}{s^{2}+9}\\)",
+        "\\(\\frac{s}{s^{2}-9}\\)",
+        "\\(\\frac{s}{s^{2}+9}\\)",
+        "\\(\\frac{3}{s^{2}-9}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\frac{3}{s^{2}+9}\\)",
+        "\\(\\frac{s}{s^{2}-9}\\)",
+        "\\(\\frac{s}{s^{2}+9}\\)",
+        "\\(\\frac{3}{s^{2}-9}\\)"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Use rule 6, \\(\\mathcal{L}\\{\\sinh at\\}=\\frac{a}{s^{2}-a^{2}}\\), with \\(a=3\\): \\(\\frac{3}{s^{2}-9}\\). The hyperbolic rule has a minus in the denominator.",
+      "explanation_ar": "استخدم القاعدة 6، \\(\\mathcal{L}\\{\\sinh at\\}=\\frac{a}{s^{2}-a^{2}}\\)، مع \\(a=3\\): \\(\\frac{3}{s^{2}-9}\\). والقاعدة الزائدية فيها إشارة سالبة في المقام."
+    },
+    {
+      "id": "q8",
+      "key": "math-3/1/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(\\mathcal{L}\\{2f(x)-3g(x)\\}\\) in terms of \\(\\mathcal{L}\\{f(x)\\}\\) and \\(\\mathcal{L}\\{g(x)\\}\\)?",
+      "question_ar": "ما قيمة \\(\\mathcal{L}\\{2f(x)-3g(x)\\}\\) بدلالة \\(\\mathcal{L}\\{f(x)\\}\\) و\\(\\mathcal{L}\\{g(x)\\}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(2\\mathcal{L}\\{f(x)\\}+3\\mathcal{L}\\{g(x)\\}\\)",
+        "\\(6\\mathcal{L}\\{f(x)\\}\\mathcal{L}\\{g(x)\\}\\)",
+        "\\(2\\mathcal{L}\\{f(x)\\}-3\\mathcal{L}\\{g(x)\\}\\)",
+        "\\(-2\\mathcal{L}\\{f(x)\\}+3\\mathcal{L}\\{g(x)\\}\\)"
+      ],
+      "choices_ar": [
+        "\\(2\\mathcal{L}\\{f(x)\\}+3\\mathcal{L}\\{g(x)\\}\\)",
+        "\\(6\\mathcal{L}\\{f(x)\\}\\mathcal{L}\\{g(x)\\}\\)",
+        "\\(2\\mathcal{L}\\{f(x)\\}-3\\mathcal{L}\\{g(x)\\}\\)",
+        "\\(-2\\mathcal{L}\\{f(x)\\}+3\\mathcal{L}\\{g(x)\\}\\)"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Transform each part and take each constant outside, keeping the minus sign: \\(\\mathcal{L}\\{2f(x)-3g(x)\\}=2\\mathcal{L}\\{f(x)\\}-3\\mathcal{L}\\{g(x)\\}\\).",
+      "explanation_ar": "حوّل كل جزء وأخرج كل ثابت، مع الحفاظ على الإشارة السالبة: \\(\\mathcal{L}\\{2f(x)-3g(x)\\}=2\\mathcal{L}\\{f(x)\\}-3\\mathcal{L}\\{g(x)\\}\\)."
+    },
+    {
+      "id": "q9",
+      "key": "math-3/1/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(\\mathcal{L}\\{4e^{2t}+3t^{2}\\}\\)?",
+      "question_ar": "ما قيمة \\(\\mathcal{L}\\{4e^{2t}+3t^{2}\\}\\)؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\frac{4}{s+2}+\\frac{6}{s^{3}}\\)",
+        "\\(\\frac{4}{s-2}+\\frac{6}{s^{3}}\\)",
+        "\\(\\frac{4}{s-2}+\\frac{3}{s^{3}}\\)",
+        "\\(\\frac{4}{s-2}+\\frac{6}{s^{2}}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\frac{4}{s+2}+\\frac{6}{s^{3}}\\)",
+        "\\(\\frac{4}{s-2}+\\frac{6}{s^{3}}\\)",
+        "\\(\\frac{4}{s-2}+\\frac{3}{s^{3}}\\)",
+        "\\(\\frac{4}{s-2}+\\frac{6}{s^{2}}\\)"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Term by term: \\(\\mathcal{L}\\{4e^{2t}\\}=4\\cdot\\frac{1}{s-2}\\) and \\(\\mathcal{L}\\{3t^{2}\\}=3\\cdot\\frac{2!}{s^{3}}=\\frac{6}{s^{3}}\\), so the sum is \\(\\frac{4}{s-2}+\\frac{6}{s^{3}}\\).",
+      "explanation_ar": "حدًا حدًا: \\(\\mathcal{L}\\{4e^{2t}\\}=4\\cdot\\frac{1}{s-2}\\) و\\(\\mathcal{L}\\{3t^{2}\\}=3\\cdot\\frac{2!}{s^{3}}=\\frac{6}{s^{3}}\\)، فيكون المجموع \\(\\frac{4}{s-2}+\\frac{6}{s^{3}}\\)."
+    },
+    {
+      "id": "q10",
+      "key": "math-3/1/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is \\(\\mathcal{L}\\{e^{3it}\\}\\), written with no imaginary unit in the denominator?",
+      "question_ar": "ما قيمة \\(\\mathcal{L}\\{e^{3it}\\}\\) مكتوبة دون وحدة تخيلية في المقام؟",
+      "image": null,
+      "choices_en": [
+        "\\(\\frac{s-3i}{s^{2}+9}\\)",
+        "\\(\\frac{1}{s+3i}\\)",
+        "\\(\\frac{s+3i}{s^{2}+9}\\)",
+        "\\(\\frac{s+3i}{s^{2}-9}\\)"
+      ],
+      "choices_ar": [
+        "\\(\\frac{s-3i}{s^{2}+9}\\)",
+        "\\(\\frac{1}{s+3i}\\)",
+        "\\(\\frac{s+3i}{s^{2}+9}\\)",
+        "\\(\\frac{s+3i}{s^{2}-9}\\)"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Rule 2 gives \\(\\mathcal{L}\\{e^{3it}\\}=\\frac{1}{s-3i}\\); multiplying numerator and denominator by \\(s+3i\\) and using \\(i^{2}=-1\\) gives \\(\\frac{s+3i}{s^{2}+9}\\).",
+      "explanation_ar": "تعطي القاعدة 2 أن \\(\\mathcal{L}\\{e^{3it}\\}=\\frac{1}{s-3i}\\)؛ وبضرب البسط والمقام في \\(s+3i\\) واستخدام \\(i^{2}=-1\\) ينتج \\(\\frac{s+3i}{s^{2}+9}\\)."
+    }
+  ]
+}

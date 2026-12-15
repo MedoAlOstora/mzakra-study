@@ -1,0 +1,1141 @@
+{
+ "schema_version": 4,
+ "subject": "discrete-structure",
+ "lecture": 4,
+ "title_ar": "الفصل الرابع: الاستقراء الرياضي",
+ "title_en": "Chapter 4: Mathematical Induction",
+ "image": null,
+ "blocks": [
+  {
+   "type": "heading",
+   "text_ar": "4.1 ليه التحقق من كام قيمة مش إثبات",
+   "text_en": "4.1 Why checking a few values is not a proof"
+  },
+  {
+   "type": "text",
+   "text_ar": "كثير من العبارات في علوم الحاسوب تقول إن شيئًا ما صحيح «لكل \\(n\\)»: صيغة لمجموع، أو زمن تنفيذ حلقة، أو صحة algorithm تكراري، أو عدد أضلاع شجرة. وتجربة كام قيمة تعطي احتمالًا مش إثباتًا. الاستقراء الرياضي هو الطريقة القياسية لإثبات هذه العبارات لكل الأعداد الطبيعية مرة واحدة.",
+   "text_en": "Many statements in computer science say that something holds \"for every \\(n\\)\": a formula for a sum, the running time of a loop, the correctness of a recursive algorithm, the number of edges in a tree. Checking a few values is evidence, not proof. Mathematical induction is the standard way to prove such statements for all natural numbers at once."
+  },
+  {
+   "type": "callout",
+   "kind": "exam",
+   "text_ar": "مثال 4.1 — هل \\(n^{2}+n+41\\) عدد أولي دائمًا؟ عند \\(n=0\\) الناتج 41، وعند \\(n=1\\) الناتج 43، وعند \\(n=2\\) الناتج 47، وعند \\(n=3\\) الناتج 53، وكلها أولية حتى \\(n=39\\). لكن عند \\(n=40\\) الناتج \\(1681=41\\times 41\\) وليس أوليًا. أربعون حالة صحيحة لم تثبت شيئًا.",
+   "text_en": "Example 4.1 — Is \\(n^{2}+n+41\\) always prime? For \\(n=0\\) it is 41, for \\(n=1\\) it is 43, for \\(n=2\\) it is 47, for \\(n=3\\) it is 53, and all are prime up to \\(n=39\\). But \\(n=40\\) gives \\(1681=41\\times 41\\), which is not prime. Forty correct cases proved nothing."
+  },
+  {
+   "type": "heading",
+   "text_ar": "4.2 مبدأ الاستقراء الرياضي",
+   "text_en": "4.2 The principle of mathematical induction"
+  },
+  {
+   "type": "bullets",
+   "title_ar": "Principle 4.1 — الاستقراء العادي (weak)",
+   "title_en": "Principle 4.1 — ordinary (weak) induction",
+   "items_ar": [
+    "خطوة الأساس: \\(P(n_{0})\\) صحيحة.",
+    "خطوة الاستقراء: لكل \\(k\\ge n_{0}\\)، إذا كانت \\(P(k)\\) صحيحة فإن \\(P(k+1)\\) صحيحة.",
+    "النتيجة: عندئذ \\(P(n)\\) صحيحة لكل \\(n\\ge n_{0}\\).",
+    "الافتراض \\(P(k)\\) الذي نستخدمه داخل الخطوة يسمى inductive hypothesis ويُختصر \\(IH\\)."
+   ],
+   "items_en": [
+    "Basis step: \\(P(n_{0})\\) is true.",
+    "Inductive step: for every \\(k\\ge n_{0}\\), \\(P(k)\\) implies \\(P(k+1)\\).",
+    "Conclusion: then \\(P(n)\\) is true for every \\(n\\ge n_{0}\\).",
+    "The assumption \\(P(k)\\) used inside the step is the inductive hypothesis, \\(IH\\)."
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "note",
+   "text_ar": "صورة الدومينو: الأساس يوقع أول حجر، وخطوة الاستقراء تضمن أن كل حجر واقع يوقع الذي بعده، فبقيا معًا يوقعان الكل.",
+   "text_en": "The domino picture: the basis knocks down the first domino, and the inductive step guarantees that each falling domino knocks down the next. Together they knock down all of them."
+  },
+  {
+   "type": "steps",
+   "title_ar": "9.2.1 قالب إثبات الاستقراء",
+   "title_en": "9.2.1 Template for an induction proof",
+   "steps_ar": [
+    "اكتب \\(P(n)\\) بوضوح وحدد لأي \\(n\\) يجب أن تصح.",
+    "الأساس: تحقق من \\(P(n_{0})\\) بحساب مباشر، واكتب الطرفين.",
+    "افترض \\(P(k)\\) صحيحة من أجل \\(k\\ge n_{0}\\) عشوائي، وهذا هو \\(IH\\).",
+    "الخطوة: اكتب هدف \\(P(k+1)\\)، ثم ابدأ من طرف واستخدم \\(IH\\) حتى تصل إلى الطرف الآخر.",
+    "الخاتمة: بمبدأ الاستقراء الرياضي، \\(P(n)\\) صحيحة لكل \\(n\\ge n_{0}\\)."
+   ],
+   "steps_en": [
+    "State \\(P(n)\\) clearly and say for which \\(n\\) it should hold.",
+    "Basis: verify \\(P(n_{0})\\) by direct calculation, showing both sides.",
+    "Assume \\(P(k)\\) is true for an arbitrary \\(k\\ge n_{0}\\); this is the \\(IH\\).",
+    "Step: write down \\(P(k+1)\\) as the goal, then start from one side and use the \\(IH\\) to reach the other side.",
+    "Conclusion: by the principle of induction, \\(P(n)\\) holds for all \\(n\\ge n_{0}\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "4.3 إثبات صيغ الجمع",
+   "text_en": "4.3 Proving summation formulas"
+  },
+  {
+   "type": "text",
+   "text_ar": "الطريقة واحدة في كل مثال: أضف الحد رقم \\(k+1\\) إلى طرف \\(IH\\)، ثم بسّط حتى تصل إلى صيغة \\(P(k+1)\\).",
+   "text_en": "The method is the same in every example: add the \\((k+1)\\)-th term to the \\(IH\\) side, then simplify until you reach the formula for \\(P(k+1)\\)."
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.2 — مجموع أول \\(n\\) عدد صحيح موجب",
+   "title_en": "Example 4.2 — sum of the first \\(n\\) positive integers",
+   "steps_ar": [
+    "المطلوب: \\(1+2+\\dots+n=\\frac{n(n+1)}{2}\\) لكل \\(n\\ge 1\\).",
+    "تحقق عددي: عند \\(n=5\\) المجموع 15، والصيغة \\(\\frac{5\\cdot 6}{2}=15\\).",
+    "الأساس \\(n=1\\): الطرف الأيسر 1، والطرف الأيمن \\(\\frac{1\\cdot 2}{2}=1\\).",
+    "الـ\\(IH\\): \\(1+2+\\dots+k=\\frac{k(k+1)}{2}\\).",
+    "الهدف: \\(1+2+\\dots+k+(k+1)=\\frac{(k+1)(k+2)}{2}\\).",
+    "الخطوة: \\(\\frac{k(k+1)}{2}+(k+1)=(k+1)\\left(\\frac{k}{2}+1\\right)=\\frac{(k+1)(k+2)}{2}\\).",
+    "تطبيق: \\(1+2+\\dots+100=\\frac{100\\cdot 101}{2}=5050\\)."
+   ],
+   "steps_en": [
+    "Claim: \\(1+2+\\dots+n=\\frac{n(n+1)}{2}\\) for all \\(n\\ge 1\\).",
+    "Numerical check: \\(n=5\\) gives 15, and \\(\\frac{5\\cdot 6}{2}=15\\).",
+    "Basis \\(n=1\\): the left side is 1 and the right side is \\(\\frac{1\\cdot 2}{2}=1\\).",
+    "\\(IH\\): \\(1+2+\\dots+k=\\frac{k(k+1)}{2}\\).",
+    "Goal: \\(1+2+\\dots+k+(k+1)=\\frac{(k+1)(k+2)}{2}\\).",
+    "Step: \\(\\frac{k(k+1)}{2}+(k+1)=(k+1)\\left(\\frac{k}{2}+1\\right)=\\frac{(k+1)(k+2)}{2}\\).",
+    "Application: \\(1+2+\\dots+100=\\frac{100\\cdot 101}{2}=5050\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.3 — مجموع أول \\(n\\) عدد فردي",
+   "title_en": "Example 4.3 — sum of the first \\(n\\) odd numbers",
+   "steps_ar": [
+    "المطلوب: \\(1+3+5+\\dots+(2n-1)=n^{2}\\).",
+    "تحقق عددي: عند \\(n=4\\) المجموع \\(1+3+5+7=16=4^{2}\\).",
+    "الأساس \\(n=1\\): \\(1=1^{2}\\).",
+    "الـ\\(IH\\): \\(1+3+\\dots+(2k-1)=k^{2}\\).",
+    "الخطوة: \\(k^{2}+(2k+1)=k^{2}+2k+1=(k+1)^{2}\\)."
+   ],
+   "steps_en": [
+    "Claim: \\(1+3+5+\\dots+(2n-1)=n^{2}\\).",
+    "Numerical check: \\(n=4\\) gives \\(1+3+5+7=16=4^{2}\\).",
+    "Basis \\(n=1\\): \\(1=1^{2}\\).",
+    "\\(IH\\): \\(1+3+\\dots+(2k-1)=k^{2}\\).",
+    "Step: \\(k^{2}+(2k+1)=k^{2}+2k+1=(k+1)^{2}\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.4 — مجموع المربعات",
+   "title_en": "Example 4.4 — sum of squares",
+   "steps_ar": [
+    "المطلوب: \\(1^{2}+2^{2}+\\dots+n^{2}=\\frac{n(n+1)(2n+1)}{6}\\).",
+    "تحقق عددي: عند \\(n=4\\) المجموع \\(1+4+9+16=30\\)، والصيغة \\(\\frac{4\\cdot 5\\cdot 9}{6}=30\\).",
+    "الأساس \\(n=1\\): \\(1=\\frac{1\\cdot 2\\cdot 3}{6}=1\\).",
+    "الخطوة: \\(\\frac{k(k+1)(2k+1)}{6}+(k+1)^{2}=\\frac{(k+1)\\left[k(2k+1)+6(k+1)\\right]}{6}\\).",
+    "وبفك القوس: \\(\\frac{(k+1)(2k^{2}+7k+6)}{6}=\\frac{(k+1)(k+2)(2k+3)}{6}\\)، وهي الصيغة عند \\(n=k+1\\)."
+   ],
+   "steps_en": [
+    "Claim: \\(1^{2}+2^{2}+\\dots+n^{2}=\\frac{n(n+1)(2n+1)}{6}\\).",
+    "Numerical check: \\(n=4\\) gives \\(1+4+9+16=30\\) and \\(\\frac{4\\cdot 5\\cdot 9}{6}=30\\).",
+    "Basis \\(n=1\\): \\(1=\\frac{1\\cdot 2\\cdot 3}{6}=1\\).",
+    "Step: \\(\\frac{k(k+1)(2k+1)}{6}+(k+1)^{2}=\\frac{(k+1)\\left[k(2k+1)+6(k+1)\\right]}{6}\\).",
+    "Expanding: \\(\\frac{(k+1)(2k^{2}+7k+6)}{6}=\\frac{(k+1)(k+2)(2k+3)}{6}\\), the formula with \\(n=k+1\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.5 — مجموع هندسي (قوى 2)",
+   "title_en": "Example 4.5 — geometric sum (powers of 2)",
+   "steps_ar": [
+    "المطلوب: \\(1+2+2^{2}+\\dots+2^{n}=2^{n+1}-1\\) لكل \\(n\\ge 0\\).",
+    "تحقق عددي: عند \\(n=4\\) المجموع \\(1+2+4+8+16=31=2^{5}-1\\).",
+    "الأساس \\(n=0\\): \\(1=2^{1}-1\\).",
+    "الخطوة: \\((2^{k+1}-1)+2^{k+1}=2\\cdot 2^{k+1}-1=2^{k+2}-1\\).",
+    "معنى في علوم الحاسوب: عدد ثنائي مكوّن من \\(n+1\\) آحاد قيمته \\(2^{n+1}-1\\)، مثل \\(11111_{2}=31\\)، وشجرة binary perfect ارتفاعها \\(n\\) فيها \\(2^{n+1}-1\\) عقدة."
+   ],
+   "steps_en": [
+    "Claim: \\(1+2+2^{2}+\\dots+2^{n}=2^{n+1}-1\\) for \\(n\\ge 0\\).",
+    "Numerical check: \\(n=4\\) gives \\(1+2+4+8+16=31=2^{5}-1\\).",
+    "Basis \\(n=0\\): \\(1=2^{1}-1\\).",
+    "Step: \\((2^{k+1}-1)+2^{k+1}=2\\cdot 2^{k+1}-1=2^{k+2}-1\\).",
+    "CS meaning: a binary number of \\(n+1\\) ones has value \\(2^{n+1}-1\\), such as \\(11111_{2}=31\\), and a perfect binary tree of height \\(n\\) has \\(2^{n+1}-1\\) nodes."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.6 — مجموع متداخل (telescoping)",
+   "title_en": "Example 4.6 — a telescoping sum",
+   "steps_ar": [
+    "المطلوب: \\(\\frac{1}{1\\cdot 2}+\\frac{1}{2\\cdot 3}+\\dots+\\frac{1}{n(n+1)}=\\frac{n}{n+1}\\).",
+    "تحقق عددي: عند \\(n=3\\) المجموع \\(\\frac{1}{2}+\\frac{1}{6}+\\frac{1}{12}=\\frac{9}{12}=\\frac{3}{4}\\).",
+    "الأساس \\(n=1\\): \\(\\frac{1}{2}=\\frac{1}{2}\\).",
+    "الخطوة: \\(\\frac{k}{k+1}+\\frac{1}{(k+1)(k+2)}=\\frac{k(k+2)+1}{(k+1)(k+2)}=\\frac{(k+1)^{2}}{(k+1)(k+2)}=\\frac{k+1}{k+2}\\)."
+   ],
+   "steps_en": [
+    "Claim: \\(\\frac{1}{1\\cdot 2}+\\frac{1}{2\\cdot 3}+\\dots+\\frac{1}{n(n+1)}=\\frac{n}{n+1}\\).",
+    "Numerical check: \\(n=3\\) gives \\(\\frac{1}{2}+\\frac{1}{6}+\\frac{1}{12}=\\frac{9}{12}=\\frac{3}{4}\\).",
+    "Basis \\(n=1\\): \\(\\frac{1}{2}=\\frac{1}{2}\\).",
+    "Step: \\(\\frac{k}{k+1}+\\frac{1}{(k+1)(k+2)}=\\frac{k(k+2)+1}{(k+1)(k+2)}=\\frac{(k+1)^{2}}{(k+1)(k+2)}=\\frac{k+1}{k+2}\\)."
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "صيغ الجمع التي تثبت بالاستقراء",
+   "title_en": "Summation formulas proved by induction",
+   "columns_ar": [
+    "الصيغة",
+    "الناتج",
+    "تبدأ من"
+   ],
+   "columns_en": [
+    "Formula",
+    "Result",
+    "Starts at"
+   ],
+   "rows_ar": [
+    [
+     "\\(1+2+\\dots+n\\)",
+     "\\(\\frac{n(n+1)}{2}\\)",
+     "\\(n\\ge 1\\)"
+    ],
+    [
+     "\\(1+3+\\dots+(2n-1)\\)",
+     "\\(n^{2}\\)",
+     "\\(n\\ge 1\\)"
+    ],
+    [
+     "\\(1^{2}+2^{2}+\\dots+n^{2}\\)",
+     "\\(\\frac{n(n+1)(2n+1)}{6}\\)",
+     "\\(n\\ge 1\\)"
+    ],
+    [
+     "\\(1+2+2^{2}+\\dots+2^{n}\\)",
+     "\\(2^{n+1}-1\\)",
+     "\\(n\\ge 0\\)"
+    ],
+    [
+     "\\(\\frac{1}{1\\cdot 2}+\\dots+\\frac{1}{n(n+1)}\\)",
+     "\\(\\frac{n}{n+1}\\)",
+     "\\(n\\ge 1\\)"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(1+2+\\dots+n\\)",
+     "\\(\\frac{n(n+1)}{2}\\)",
+     "\\(n\\ge 1\\)"
+    ],
+    [
+     "\\(1+3+\\dots+(2n-1)\\)",
+     "\\(n^{2}\\)",
+     "\\(n\\ge 1\\)"
+    ],
+    [
+     "\\(1^{2}+2^{2}+\\dots+n^{2}\\)",
+     "\\(\\frac{n(n+1)(2n+1)}{6}\\)",
+     "\\(n\\ge 1\\)"
+    ],
+    [
+     "\\(1+2+2^{2}+\\dots+2^{n}\\)",
+     "\\(2^{n+1}-1\\)",
+     "\\(n\\ge 0\\)"
+    ],
+    [
+     "\\(\\frac{1}{1\\cdot 2}+\\dots+\\frac{1}{n(n+1)}\\)",
+     "\\(\\frac{n}{n+1}\\)",
+     "\\(n\\ge 1\\)"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "4.4 إثبات قابلية القسمة",
+   "text_en": "4.4 Proving divisibility"
+  },
+  {
+   "type": "text",
+   "text_ar": "لإثبات أن \\(d\\) تقسم \\(f(n)\\)، اكتب \\(f(k+1)\\) على صورة مضاعف لـ\\(f(k)\\) زائد مضاعف لـ\\(d\\). الـ\\(IH\\) يقول إن \\(f(k)\\) مضاعف لـ\\(d\\)، فيكون التعبير كله كذلك.",
+   "text_en": "To prove that \\(d\\) divides \\(f(n)\\), write \\(f(k+1)\\) as a multiple of \\(f(k)\\) plus a multiple of \\(d\\). The \\(IH\\) says \\(f(k)\\) is a multiple of \\(d\\), so the whole expression is."
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.7 — 5 تقسم \\(6^{n}-1\\)",
+   "title_en": "Example 4.7 — 5 divides \\(6^{n}-1\\)",
+   "steps_ar": [
+    "تحقق عددي: عند \\(n=1\\) الناتج 5، وعند \\(n=2\\) الناتج 35، وعند \\(n=3\\) الناتج 215، وكلها من مضاعفات 5.",
+    "الأساس \\(n=1\\): \\(6-1=5\\) يقبل القسمة على 5.",
+    "الـ\\(IH\\): \\(6^{k}-1=5m\\) لعدد صحيح \\(m\\).",
+    "الخطوة: \\(6^{k+1}-1=6\\cdot 6^{k}-1=6\\left(6^{k}-1\\right)+5=6\\cdot 5m+5=5(6m+1)\\)."
+   ],
+   "steps_en": [
+    "Numerical check: \\(n=1\\) gives 5, \\(n=2\\) gives 35, \\(n=3\\) gives 215, all multiples of 5.",
+    "Basis \\(n=1\\): \\(6-1=5\\), divisible by 5.",
+    "\\(IH\\): \\(6^{k}-1=5m\\) for some integer \\(m\\).",
+    "Step: \\(6^{k+1}-1=6\\cdot 6^{k}-1=6\\left(6^{k}-1\\right)+5=6\\cdot 5m+5=5(6m+1)\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.8 — 3 تقسم \\(n^{3}+2n\\)",
+   "title_en": "Example 4.8 — 3 divides \\(n^{3}+2n\\)",
+   "steps_ar": [
+    "تحقق عددي: عند \\(n=1\\) الناتج 3، وعند \\(n=2\\) الناتج 12، وعند \\(n=3\\) الناتج 33، وعند \\(n=4\\) الناتج 72.",
+    "الأساس \\(n=1\\): \\(1+2=3\\).",
+    "الخطوة: \\((k+1)^{3}+2(k+1)=k^{3}+3k^{2}+3k+1+2k+2=\\left(k^{3}+2k\\right)+3\\left(k^{2}+k+1\\right)\\).",
+    "القوس الأول يقبل القسمة على 3 بالـ\\(IH\\)، والثاني مضاعف واضح لـ3، فالمجموع كذلك."
+   ],
+   "steps_en": [
+    "Numerical check: \\(n=1\\) gives 3, \\(n=2\\) gives 12, \\(n=3\\) gives 33, \\(n=4\\) gives 72.",
+    "Basis \\(n=1\\): \\(1+2=3\\).",
+    "Step: \\((k+1)^{3}+2(k+1)=k^{3}+3k^{2}+3k+1+2k+2=\\left(k^{3}+2k\\right)+3\\left(k^{2}+k+1\\right)\\).",
+    "The first bracket is divisible by 3 by the \\(IH\\), and the second is clearly a multiple of 3, so the sum is."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.9 — 4 تقسم \\(7^{n}-3^{n}\\)",
+   "title_en": "Example 4.9 — 4 divides \\(7^{n}-3^{n}\\)",
+   "steps_ar": [
+    "الأساس \\(n=1\\): \\(7-3=4\\).",
+    "الخطوة: \\(7^{k+1}-3^{k+1}=7\\cdot 7^{k}-7\\cdot 3^{k}+7\\cdot 3^{k}-3\\cdot 3^{k}=7\\left(7^{k}-3^{k}\\right)+4\\cdot 3^{k}\\).",
+    "الحدان كلاهما من مضاعفات 4.",
+    "تحقق: عند \\(n=3\\) الناتج \\(343-27=316=4\\times 79\\)."
+   ],
+   "steps_en": [
+    "Basis \\(n=1\\): \\(7-3=4\\).",
+    "Step: \\(7^{k+1}-3^{k+1}=7\\cdot 7^{k}-7\\cdot 3^{k}+7\\cdot 3^{k}-3\\cdot 3^{k}=7\\left(7^{k}-3^{k}\\right)+4\\cdot 3^{k}\\).",
+    "Both terms are multiples of 4.",
+    "Check: \\(n=3\\) gives \\(343-27=316=4\\times 79\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "4.5 إثبات المتباينات",
+   "text_en": "4.5 Proving inequalities"
+  },
+  {
+   "type": "text",
+   "text_ar": "ابدأ بجدول قيم صغير لتحدد \\(n_{0}\\) الصحيح، لأن بعض المتباينات تفشل عند القيم الصغيرة. بعدها استخدم \\(IH\\) ثم bound بسيط يوصل للطرف المطلوب.",
+   "text_en": "Start with a small table of values to find the right \\(n_{0}\\), because some inequalities fail for small values. Then use the \\(IH\\) and one simple bound to reach the target side."
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.10 — \\(2^{n}>n^{2}\\) من أجل \\(n\\ge 5\\)",
+   "title_en": "Example 4.10 — \\(2^{n}>n^{2}\\) for \\(n\\ge 5\\)",
+   "steps_ar": [
+    "جدول: عند \\(n=4\\) الطرفان 16 و16 وهي غير صحيحة (تساوٍ)، وعند \\(n=5\\) الناتج \\(32>25\\)، وعند \\(n=6\\) الناتج \\(64>36\\)، وعند \\(n=7\\) الناتج \\(128>49\\). إذن الأساس يجب أن يكون \\(n_{0}=5\\).",
+    "الأساس \\(n=5\\): \\(32>25\\).",
+    "الـ\\(IH\\): \\(2^{k}>k^{2}\\) من أجل \\(k\\ge 5\\).",
+    "الخطوة: \\(2^{k+1}=2\\cdot 2^{k}>2k^{2}=k^{2}+k^{2}\\).",
+    "وبما أن \\(k\\ge 5\\) فإن \\(k^{2}\\ge 5k=2k+3k>2k+1\\)، إذن \\(k^{2}+k^{2}>k^{2}+2k+1=(k+1)^{2}\\)."
+   ],
+   "steps_en": [
+    "Table: \\(n=4\\) gives 16 against 16, so it is false (equal); \\(n=5\\) gives \\(32>25\\); \\(n=6\\) gives \\(64>36\\); \\(n=7\\) gives \\(128>49\\). So the basis must be \\(n_{0}=5\\).",
+    "Basis \\(n=5\\): \\(32>25\\).",
+    "\\(IH\\): \\(2^{k}>k^{2}\\) for some \\(k\\ge 5\\).",
+    "Step: \\(2^{k+1}=2\\cdot 2^{k}>2k^{2}=k^{2}+k^{2}\\).",
+    "Since \\(k\\ge 5\\), \\(k^{2}\\ge 5k=2k+3k>2k+1\\), so \\(k^{2}+k^{2}>k^{2}+2k+1=(k+1)^{2}\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.11 — \\(n!>2^{n}\\) من أجل \\(n\\ge 4\\)",
+   "title_en": "Example 4.11 — \\(n!>2^{n}\\) for \\(n\\ge 4\\)",
+   "steps_ar": [
+    "جدول: \\(3!=6<8\\)، و\\(4!=24>16\\)، و\\(5!=120>32\\).",
+    "الأساس \\(n=4\\): \\(24>16\\).",
+    "الخطوة: \\((k+1)!=(k+1)\\cdot k!>(k+1)\\cdot 2^{k}\\ge 2\\cdot 2^{k}=2^{k+1}\\)، لأن \\(k+1\\ge 5>2\\)."
+   ],
+   "steps_en": [
+    "Table: \\(3!=6<8\\), \\(4!=24>16\\), \\(5!=120>32\\).",
+    "Basis \\(n=4\\): \\(24>16\\).",
+    "Step: \\((k+1)!=(k+1)\\cdot k!>(k+1)\\cdot 2^{k}\\ge 2\\cdot 2^{k}=2^{k+1}\\), because \\(k+1\\ge 5>2\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.12 — متباينة Bernoulli: \\((1+x)^{n}\\ge 1+nx\\) من أجل \\(x\\ge -1\\)",
+   "title_en": "Example 4.12 — Bernoulli's inequality: \\((1+x)^{n}\\ge 1+nx\\) for \\(x\\ge -1\\)",
+   "steps_ar": [
+    "الأساس \\(n=0\\): \\(1\\ge 1\\).",
+    "الخطوة: \\((1+x)^{k+1}=(1+x)^{k}(1+x)\\ge (1+kx)(1+x)\\)، باستخدام \\(IH\\) ومع \\(1+x\\ge 0\\).",
+    "وبفك القوس: \\(1+(k+1)x+kx^{2}\\ge 1+(k+1)x\\)، لأن \\(kx^{2}\\ge 0\\).",
+    "تحقق عددي: عند \\(x=0.1\\) و\\(n=10\\) الناتج \\(1.1^{10}\\approx 2.594\\ge 2\\)."
+   ],
+   "steps_en": [
+    "Basis \\(n=0\\): \\(1\\ge 1\\).",
+    "Step: \\((1+x)^{k+1}=(1+x)^{k}(1+x)\\ge (1+kx)(1+x)\\), by the \\(IH\\) and \\(1+x\\ge 0\\).",
+    "Expanding: \\(1+(k+1)x+kx^{2}\\ge 1+(k+1)x\\), since \\(kx^{2}\\ge 0\\).",
+    "Numerical check: \\(x=0.1\\), \\(n=10\\) gives \\(1.1^{10}\\approx 2.594\\ge 2\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "4.6 الاستقراء القوي (strong induction)",
+   "text_en": "4.6 Strong (complete) induction"
+  },
+  {
+   "type": "callout",
+   "kind": "note",
+   "text_ar": "Principle 4.2 — إذا كانت \\(P(n_{0}),\\dots,P(n_{1})\\) صحيحة (حالة أساس أو أكثر)، ولكل \\(k\\ge n_{1}\\) كان \\([P(n_{0})\\wedge\\dots\\wedge P(k)]\\rightarrow P(k+1)\\)، فإن \\(P(n)\\) صحيحة لكل \\(n\\ge n_{0}\\).",
+   "text_en": "Principle 4.2 — If \\(P(n_{0}),\\dots,P(n_{1})\\) are true (one or more basis cases), and for every \\(k\\ge n_{1}\\) \\([P(n_{0})\\wedge\\dots\\wedge P(k)]\\rightarrow P(k+1)\\), then \\(P(n)\\) is true for all \\(n\\ge n_{0}\\)."
+  },
+  {
+   "type": "text",
+   "text_ar": "الفرق عن الاستقراء العادي: الـhypothesis هنا يجوز أن يستخدم كل الحالات الأصغر، مش \\(P(k)\\) وحدها. ولهذا غالبًا يحتاج أكثر من حالة أساس.",
+   "text_en": "The difference from ordinary induction: here the hypothesis may use all earlier cases, not only \\(P(k)\\). That is why it often needs more than one basis case."
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.13 — طوابع 4 و5 سنت",
+   "title_en": "Example 4.13 — postage with 4- and 5-cent stamps",
+   "steps_ar": [
+    "المطلوب: كل مبلغ \\(n\\ge 12\\) سنت يمكن تكوينه من طوابع 4 و5 سنت.",
+    "الأساس أربع حالات: \\(12=4+4+4\\)، و\\(13=4+4+5\\)، و\\(14=4+5+5\\)، و\\(15=5+5+5\\).",
+    "الـ\\(IH\\): كل مبلغ \\(j\\) حيث \\(12\\le j\\le k\\) يمكن تكوينه، مع \\(k\\ge 15\\).",
+    "الخطوة: \\(k+1-4=k-3\\ge 12\\)، إذن \\(k-3\\) يمكن تكوينه بالـ\\(IH\\)، ونضيف طابع 4 سنت فنحصل على \\(k+1\\).",
+    "مثال: \\(23=19+4=(15+4)+4=5+5+5+4+4\\)."
+   ],
+   "steps_en": [
+    "Claim: every amount \\(n\\ge 12\\) cents can be made from 4-cent and 5-cent stamps.",
+    "Basis, four cases: \\(12=4+4+4\\), \\(13=4+4+5\\), \\(14=4+5+5\\), \\(15=5+5+5\\).",
+    "\\(IH\\): every amount \\(j\\) with \\(12\\le j\\le k\\) can be made, where \\(k\\ge 15\\).",
+    "Step: \\(k+1-4=k-3\\ge 12\\), so \\(k-3\\) can be made by the \\(IH\\); add one 4-cent stamp to get \\(k+1\\).",
+    "Example: \\(23=19+4=(15+4)+4=5+5+5+4+4\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.14 — كل عدد صحيح \\(n\\ge 2\\) حاصل ضرب أعداد أولية",
+   "title_en": "Example 4.14 — every integer \\(n\\ge 2\\) is a product of primes",
+   "steps_ar": [
+    "الأساس: 2 عدد أولي.",
+    "الـ\\(IH\\): كل عدد صحيح \\(j\\) حيث \\(2\\le j\\le k\\) حاصل ضرب أعداد أولية.",
+    "الخطوة: لو كان \\(k+1\\) أوليًا انتهينا. وإلا فـ\\(k+1=a\\cdot b\\) مع \\(2\\le a,b\\le k\\)، وبالـ\\(IH\\) كل من \\(a\\) و\\(b\\) حاصل ضرب أعداد أولية، فكذلك \\(a\\cdot b\\).",
+    "مثال: \\(360=2\\times 180=2\\times (2\\times 90)=\\dots=2^{3}\\times 3^{2}\\times 5\\)."
+   ],
+   "steps_en": [
+    "Basis: 2 is prime.",
+    "\\(IH\\): every integer \\(j\\) with \\(2\\le j\\le k\\) is a product of primes.",
+    "Step: if \\(k+1\\) is prime, done. Otherwise \\(k+1=a\\cdot b\\) with \\(2\\le a,b\\le k\\), and by the \\(IH\\) both are products of primes, so \\(a\\cdot b\\) is too.",
+    "Example: \\(360=2\\times 180=2\\times (2\\times 90)=\\dots=2^{3}\\times 3^{2}\\times 5\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.15 — حد أعلى لأعداد Fibonacci",
+   "title_en": "Example 4.15 — a bound on Fibonacci numbers",
+   "steps_ar": [
+    "التعريف: \\(F_{1}=1\\)، \\(F_{2}=1\\)، \\(F_{n}=F_{n-1}+F_{n-2}\\). المطلوب: \\(F_{n}<2^{n}\\) لكل \\(n\\ge 1\\).",
+    "الأساس حالتان: \\(F_{1}=1<2\\)، و\\(F_{2}=1<4\\)، لأن الـrecurrence يرجع خطوتين للخلف.",
+    "الخطوة: \\(F_{k+1}=F_{k}+F_{k-1}<2^{k}+2^{k-1}<2^{k}+2^{k}=2^{k+1}\\)."
+   ],
+   "steps_en": [
+    "Definition: \\(F_{1}=1\\), \\(F_{2}=1\\), \\(F_{n}=F_{n-1}+F_{n-2}\\). Claim: \\(F_{n}<2^{n}\\) for \\(n\\ge 1\\).",
+    "Two basis cases: \\(F_{1}=1<2\\) and \\(F_{2}=1<4\\), because the recurrence looks back two steps.",
+    "Step: \\(F_{k+1}=F_{k}+F_{k-1}<2^{k}+2^{k-1}<2^{k}+2^{k}=2^{k+1}\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "4.7 الاستقراء للمتتابعات المعرّفة بالتكرار",
+   "text_en": "4.7 Induction for recursively defined sequences"
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.16 — إيجاد صيغة مغلقة وإثباتها",
+   "title_en": "Example 4.16 — finding and proving a closed form",
+   "steps_ar": [
+    "المعطى: \\(a_{1}=2\\) و\\(a_{n+1}=2a_{n}+1\\).",
+    "احسب: \\(a_{1}=2\\)، \\(a_{2}=5\\)، \\(a_{3}=11\\)، \\(a_{4}=23\\)، \\(a_{5}=47\\).",
+    "خمّن: إضافة 1 تعطي 3 و6 و12 و24 و48، أي \\(3\\cdot 2^{n-1}\\)، إذن \\(a_{n}=3\\cdot 2^{n-1}-1\\).",
+    "الأساس: \\(a_{1}=3\\cdot 1-1=2\\).",
+    "الخطوة: \\(a_{k+1}=2a_{k}+1=2\\left(3\\cdot 2^{k-1}-1\\right)+1=3\\cdot 2^{k}-1\\)."
+   ],
+   "steps_en": [
+    "Given: \\(a_{1}=2\\) and \\(a_{n+1}=2a_{n}+1\\).",
+    "Compute: \\(a_{1}=2\\), \\(a_{2}=5\\), \\(a_{3}=11\\), \\(a_{4}=23\\), \\(a_{5}=47\\).",
+    "Guess: adding 1 gives 3, 6, 12, 24, 48, that is \\(3\\cdot 2^{n-1}\\), so \\(a_{n}=3\\cdot 2^{n-1}-1\\).",
+    "Basis: \\(a_{1}=3\\cdot 1-1=2\\).",
+    "Step: \\(a_{k+1}=2a_{k}+1=2\\left(3\\cdot 2^{k-1}-1\\right)+1=3\\cdot 2^{k}-1\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.17 — أبراج Hanoi",
+   "title_en": "Example 4.17 — Towers of Hanoi",
+   "steps_ar": [
+    "أقل عدد حركات لـ\\(n\\) أقراص: \\(H_{1}=1\\) و\\(H_{n}=2H_{n-1}+1\\)، لأنك تنقل \\(n-1\\) قرصًا جانبًا، ثم القرص الأكبر، ثم \\(n-1\\) قرصًا فوقه.",
+    "المطلوب: \\(H_{n}=2^{n}-1\\).",
+    "الأساس: \\(H_{1}=1=2^{1}-1\\).",
+    "الخطوة: \\(H_{k+1}=2\\left(2^{k}-1\\right)+1=2^{k+1}-1\\).",
+    "قيم: \\(H_{3}=7\\)، \\(H_{10}=1023\\)، \\(H_{64}=2^{64}-1\\approx 1.8\\times 10^{19}\\) حركة."
+   ],
+   "steps_en": [
+    "Minimum moves for \\(n\\) disks: \\(H_{1}=1\\) and \\(H_{n}=2H_{n-1}+1\\), because you move \\(n-1\\) disks aside, move the largest, then move \\(n-1\\) back on top.",
+    "Claim: \\(H_{n}=2^{n}-1\\).",
+    "Basis: \\(H_{1}=1=2^{1}-1\\).",
+    "Step: \\(H_{k+1}=2\\left(2^{k}-1\\right)+1=2^{k+1}-1\\).",
+    "Values: \\(H_{3}=7\\), \\(H_{10}=1023\\), \\(H_{64}=2^{64}-1\\approx 1.8\\times 10^{19}\\) moves."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.18 — مجموع أعداد Fibonacci",
+   "title_en": "Example 4.18 — sum of Fibonacci numbers",
+   "steps_ar": [
+    "المطلوب: \\(F_{1}+F_{2}+\\dots+F_{n}=F_{n+2}-1\\).",
+    "تحقق عددي: عند \\(n=5\\) المجموع \\(1+1+2+3+5=12\\)، و\\(F_{7}-1=13-1=12\\).",
+    "الأساس \\(n=1\\): \\(1=F_{3}-1=2-1\\).",
+    "الخطوة: \\((F_{k+2}-1)+F_{k+1}=F_{k+3}-1\\)."
+   ],
+   "steps_en": [
+    "Claim: \\(F_{1}+F_{2}+\\dots+F_{n}=F_{n+2}-1\\).",
+    "Numerical check: \\(n=5\\) gives \\(1+1+2+3+5=12\\) and \\(F_{7}-1=13-1=12\\).",
+    "Basis \\(n=1\\): \\(1=F_{3}-1=2-1\\).",
+    "Step: \\((F_{k+2}-1)+F_{k+1}=F_{k+3}-1\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "4.8 الاستقراء في علوم الحاسوب",
+   "text_en": "4.8 Induction in computer science"
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.19 — إثبات صحة \\(power(a,n)\\)",
+   "title_en": "Example 4.19 — proving \\(power(a,n)\\) correct",
+   "steps_ar": [
+    "الـfunction: \\(power(a,0)=1\\)، و\\(power(a,n)=a\\cdot power(a,n-1)\\) من أجل \\(n\\ge 1\\).",
+    "المطلوب: \\(power(a,n)\\) ترجع \\(a^{n}\\) لكل \\(n\\ge 0\\).",
+    "الأساس \\(n=0\\): ترجع 1 وهي \\(a^{0}\\).",
+    "الخطوة: افترض أن \\(power(a,k)\\) ترجع \\(a^{k}\\)، فإن \\(power(a,k+1)\\) ترجع \\(a\\cdot a^{k}=a^{k+1}\\).",
+    "Trace عند \\(a=3\\) و\\(n=4\\): \\(power(3,4)=3\\cdot power(3,3)=\\dots=3\\cdot 3\\cdot 3\\cdot 3\\cdot 1=81\\)."
+   ],
+   "steps_en": [
+    "The function: \\(power(a,0)=1\\) and \\(power(a,n)=a\\cdot power(a,n-1)\\) for \\(n\\ge 1\\).",
+    "Claim: \\(power(a,n)\\) returns \\(a^{n}\\) for every \\(n\\ge 0\\).",
+    "Basis \\(n=0\\): it returns 1, which is \\(a^{0}\\).",
+    "Step: assume \\(power(a,k)\\) returns \\(a^{k}\\); then \\(power(a,k+1)\\) returns \\(a\\cdot a^{k}=a^{k+1}\\).",
+    "Trace for \\(a=3\\), \\(n=4\\): \\(power(3,4)=3\\cdot power(3,3)=\\dots=3\\cdot 3\\cdot 3\\cdot 3\\cdot 1=81\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.20 — إثبات حلقة بـinvariant",
+   "title_en": "Example 4.20 — proving a loop with an invariant",
+   "steps_ar": [
+    "الحلقة: \\(sum=0\\) و\\(i=0\\)، ثم \\(i=i+1\\) و\\(sum=sum+i\\) ما دام \\(i<n\\).",
+    "الـinvariant: بعد تنفيذ جسم الحلقة \\(t\\) مرة، يكون \\(i=t\\) و\\(sum=\\frac{t(t+1)}{2}\\).",
+    "الأساس \\(t=0\\): \\(i=0\\) و\\(sum=0=\\frac{0\\cdot 1}{2}\\).",
+    "الخطوة: لو كان \\(i=t\\) و\\(sum=\\frac{t(t+1)}{2}\\)، فدورة أخرى تعطي \\(i=t+1\\) و\\(sum=\\frac{t(t+1)}{2}+(t+1)=\\frac{(t+1)(t+2)}{2}\\).",
+    "الحلقة تقف عند \\(i=n\\)، إذن \\(sum=\\frac{n(n+1)}{2}\\). Trace عند \\(n=4\\): 1 و3 و6 و10."
+   ],
+   "steps_en": [
+    "The loop: \\(sum=0\\) and \\(i=0\\), then \\(i=i+1\\) and \\(sum=sum+i\\) while \\(i<n\\).",
+    "Invariant: after the body has run \\(t\\) times, \\(i=t\\) and \\(sum=\\frac{t(t+1)}{2}\\).",
+    "Basis \\(t=0\\): \\(i=0\\) and \\(sum=0=\\frac{0\\cdot 1}{2}\\).",
+    "Step: if \\(i=t\\) and \\(sum=\\frac{t(t+1)}{2}\\), one more pass gives \\(i=t+1\\) and \\(sum=\\frac{t(t+1)}{2}+(t+1)=\\frac{(t+1)(t+2)}{2}\\).",
+    "The loop stops at \\(i=n\\), so \\(sum=\\frac{n(n+1)}{2}\\). Trace for \\(n=4\\): 1, 3, 6, 10."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.21 — مجموعة فيها \\(n\\) عنصر لها \\(2^{n}\\) مجموعة جزئية",
+   "title_en": "Example 4.21 — a set with \\(n\\) elements has \\(2^{n}\\) subsets",
+   "steps_ar": [
+    "الأساس: المجموعة الخالية لها مجموعة جزئية واحدة فقط (نفسها)، وهي \\(2^{0}\\).",
+    "الخطوة: خذ مجموعة \\(S\\) فيها \\(k+1\\) عنصر واختر عنصرًا \\(x\\). المجموعات الجزئية إما لا تحتوي \\(x\\)، وهي \\(2^{k}\\) مجموعة بالـ\\(IH\\)، أو تحتوي \\(x\\)، وكل واحدة منها مجموعة من الـ\\(2^{k}\\) زائد \\(x\\).",
+    "المجموع: \\(2^{k}+2^{k}=2^{k+1}\\)."
+   ],
+   "steps_en": [
+    "Basis: the empty set has exactly one subset (itself), which is \\(2^{0}\\).",
+    "Step: let \\(S\\) have \\(k+1\\) elements and pick \\(x\\). Subsets either omit \\(x\\), giving \\(2^{k}\\) by the \\(IH\\), or contain \\(x\\), and each of those is one of the \\(2^{k}\\) plus \\(x\\).",
+    "Total: \\(2^{k}+2^{k}=2^{k+1}\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_ar": "مثال 4.22 — شجرة فيها \\(n\\) رأس لها \\(n-1\\) ضلع",
+   "title_en": "Example 4.22 — a tree with \\(n\\) vertices has \\(n-1\\) edges",
+   "steps_ar": [
+    "الأساس: شجرة برأس واحد فيها 0 ضلع.",
+    "الخطوة: شجرة فيها \\(k+1\\ge 2\\) رأس لها leaf. احذف الـleaf والضلع الوحيد المتصل بها، فيبقى شجرة فيها \\(k\\) رأس، وبالـ\\(IH\\) فيها \\(k-1\\) ضلع.",
+    "بإعادة الـleaf نحصل على \\(k\\) ضلع، وهو \\((k+1)-1\\)."
+   ],
+   "steps_en": [
+    "Basis: a tree with one vertex has 0 edges.",
+    "Step: a tree with \\(k+1\\ge 2\\) vertices has a leaf. Remove it and its single edge; what remains is a tree with \\(k\\) vertices and, by the \\(IH\\), \\(k-1\\) edges.",
+    "Putting the leaf back gives \\(k\\) edges, which is \\((k+1)-1\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "4.9 Well-ordering والأخطاء الشائعة",
+   "text_en": "4.9 Well-ordering and common mistakes"
+  },
+  {
+   "type": "text",
+   "text_ar": "مبدأ الترتيب الجيد (well-ordering): كل مجموعة غير خالية من الأعداد الصحيحة غير السالبة لها أصغر عنصر. وهو منطقيًا مكافئ للاستقراء، ويُستخدم كثيرًا في البرهان بالتناقض: «خذ أصغر مثال مخالف».",
+   "text_en": "The well-ordering principle: every non-empty set of non-negative integers has a smallest element. It is logically equivalent to induction and is often used in proofs by contradiction: \"take the smallest counterexample\"."
+  },
+  {
+   "type": "callout",
+   "kind": "warning",
+   "text_ar": "مثال 4.23 — برهان خاطئ: «كل الخيول لها نفس اللون». الأساس: حصان واحد له لون واحد. الخطوة: في مجموعة \\(k+1\\) حصانًا، أول \\(k\\) لها نفس اللون وآخر \\(k\\) لها نفس اللون، والمجموعتان متداخلتان، فالكل نفس اللون. الخطأ عند \\(k=1\\): المجموعتان \\(\\{1\\}\\) و\\(\\{2\\}\\) غير متداخلتين، فالخطوة تفشل من أول انتقال.",
+   "text_en": "Example 4.23 — a false proof: \"all horses are the same colour\". Basis: one horse has one colour. Step: in a group of \\(k+1\\) horses the first \\(k\\) share a colour and the last \\(k\\) share a colour, and the groups overlap, so all do. The error is at \\(k=1\\): the groups \\(\\{1\\}\\) and \\(\\{2\\}\\) do not overlap, so the step fails at the very first move."
+  },
+  {
+   "type": "bullets",
+   "title_ar": "أخطاء تتكرر في الامتحانات",
+   "title_en": "Mistakes that repeat in exams",
+   "items_ar": [
+    "نسيان الأساس: العبارة \\(P(k)\\rightarrow P(k+1)\\) وحدها لا تثبت شيئًا.",
+    "افتراض ما تريد إثباته: الـ\\(IH\\) هو \\(P(k)\\) وليس \\(P(k+1)\\).",
+    "اختيار \\(n_{0}\\) غلط، كما في مثال 4.10 الذي يجب أن يبدأ من 5.",
+    "استخدام الاستقراء القوي بحالات أساس أقل من اللازم عندما ترجع الخطوة أكثر من قيمة واحدة."
+   ],
+   "items_en": [
+    "Forgetting the basis: \\(P(k)\\rightarrow P(k+1)\\) alone proves nothing.",
+    "Assuming what you want to prove: the \\(IH\\) is \\(P(k)\\), never \\(P(k+1)\\).",
+    "Choosing the wrong \\(n_{0}\\), as in Example 4.10 where it must be 5.",
+    "Using strong induction with too few basis cases when the step looks back more than one value."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "4.10 تمارين بأجوبة",
+   "text_en": "4.10 Exercises with answers"
+  },
+  {
+   "type": "table",
+   "title_ar": "ستة تمارين من الفصل الرابع",
+   "title_en": "Six exercises from chapter 4",
+   "columns_ar": [
+    "#",
+    "التمرين",
+    "الجواب"
+   ],
+   "columns_en": [
+    "#",
+    "Exercise",
+    "Answer"
+   ],
+   "rows_ar": [
+    [
+     "1",
+     "\\(1\\cdot 2+2\\cdot 3+\\dots+n(n+1)=\\frac{n(n+1)(n+2)}{3}\\)",
+     "الأساس \\(n=1\\): \\(2=2\\). الخطوة: \\(\\frac{k(k+1)(k+2)}{3}+(k+1)(k+2)=\\frac{(k+1)(k+2)(k+3)}{3}\\)."
+    ],
+    [
+     "2",
+     "7 تقسم \\(8^{n}-1\\) لكل \\(n\\ge 1\\)",
+     "الأساس: \\(8-1=7\\). الخطوة: \\(8^{k+1}-1=8\\left(8^{k}-1\\right)+7\\)."
+    ],
+    [
+     "3",
+     "\\(2^{n}\\ge n+1\\) لكل \\(n\\ge 0\\)",
+     "الأساس: \\(1\\ge 1\\). الخطوة: \\(2^{k+1}=2\\cdot 2^{k}\\ge 2(k+1)=2k+2\\ge k+2\\)."
+    ],
+    [
+     "4",
+     "\\(1^{3}+2^{3}+\\dots+n^{3}=\\left[\\frac{n(n+1)}{2}\\right]^{2}\\)",
+     "الأساس: \\(1=1\\). الخطوة: \\(\\left[\\frac{k(k+1)}{2}\\right]^{2}+(k+1)^{3}=\\left[\\frac{(k+1)(k+2)}{2}\\right]^{2}\\)."
+    ],
+    [
+     "5",
+     "كل مبلغ \\(n\\ge 8\\) سنت من عملات 3 و5",
+     "الأساس: \\(8=3+5\\)، و\\(9=3+3+3\\)، و\\(10=5+5\\). الخطوة (strong، \\(k\\ge 10\\)): \\(k+1=(k-2)+3\\) مع \\(k-2\\ge 8\\)."
+    ],
+    [
+     "6",
+     "\\(b_{0}=1\\) و\\(b_{n}=3b_{n-1}+2\\): خمّن صيغة مغلقة وأثبتها",
+     "القيم 1 و5 و17 و53، إذن \\(b_{n}=2\\cdot 3^{n}-1\\). الخطوة: \\(3\\left(2\\cdot 3^{k}-1\\right)+2=2\\cdot 3^{k+1}-1\\)."
+    ]
+   ],
+   "rows_en": [
+    [
+     "1",
+     "\\(1\\cdot 2+2\\cdot 3+\\dots+n(n+1)=\\frac{n(n+1)(n+2)}{3}\\)",
+     "Basis \\(n=1\\): \\(2=2\\). Step: \\(\\frac{k(k+1)(k+2)}{3}+(k+1)(k+2)=\\frac{(k+1)(k+2)(k+3)}{3}\\)."
+    ],
+    [
+     "2",
+     "7 divides \\(8^{n}-1\\) for \\(n\\ge 1\\)",
+     "Basis: \\(8-1=7\\). Step: \\(8^{k+1}-1=8\\left(8^{k}-1\\right)+7\\)."
+    ],
+    [
+     "3",
+     "\\(2^{n}\\ge n+1\\) for \\(n\\ge 0\\)",
+     "Basis: \\(1\\ge 1\\). Step: \\(2^{k+1}=2\\cdot 2^{k}\\ge 2(k+1)=2k+2\\ge k+2\\)."
+    ],
+    [
+     "4",
+     "\\(1^{3}+2^{3}+\\dots+n^{3}=\\left[\\frac{n(n+1)}{2}\\right]^{2}\\)",
+     "Basis: \\(1=1\\). Step: \\(\\left[\\frac{k(k+1)}{2}\\right]^{2}+(k+1)^{3}=\\left[\\frac{(k+1)(k+2)}{2}\\right]^{2}\\)."
+    ],
+    [
+     "5",
+     "every amount \\(n\\ge 8\\) cents from 3- and 5-cent coins",
+     "Basis: \\(8=3+5\\), \\(9=3+3+3\\), \\(10=5+5\\). Step (strong, \\(k\\ge 10\\)): \\(k+1=(k-2)+3\\) with \\(k-2\\ge 8\\)."
+    ],
+    [
+     "6",
+     "\\(b_{0}=1\\), \\(b_{n}=3b_{n-1}+2\\): guess a closed form and prove it",
+     "Values 1, 5, 17, 53, so \\(b_{n}=2\\cdot 3^{n}-1\\). Step: \\(3\\left(2\\cdot 3^{k}-1\\right)+2=2\\cdot 3^{k+1}-1\\)."
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_en": "Recurrence relations: homogeneous case",
+   "text_ar": "العلاقات التكرارية: الحالة المتجانسة"
+  },
+  {
+   "type": "terms",
+   "title_en": "Read the recurrence first",
+   "title_ar": "اقرأ العلاقة التكرارية أولًا",
+   "items": [
+    {
+     "term_en": "Linear, constant coefficients",
+     "term_ar": "خطية ذات معاملات ثابتة",
+     "definition_en": "\\(a_n=c_1a_{n-1}+\\cdots+c_ka_{n-k}+f(n)\\), with constants \\(c_i\\) and initial conditions.",
+     "definition_ar": "\\(a_n=c_1a_{n-1}+\\cdots+c_ka_{n-k}+f(n)\\)، حيث \\(c_i\\) ثوابت، مع شروط ابتدائية."
+    },
+    {
+     "term_en": "Order",
+     "term_ar": "الرتبة",
+     "definition_en": "The \\(k\\) above: how many earlier terms are used. Fibonacci \\(a_n=a_{n-1}+a_{n-2}\\) has order \\(2\\).",
+     "definition_ar": "هي \\(k\\) أعلاه: كم حدًّا سابقًا يُستخدم. وFibonacci \\(a_n=a_{n-1}+a_{n-2}\\) رتبتها \\(2\\)."
+    },
+    {
+     "term_en": "Homogeneous / non-homogeneous",
+     "term_ar": "متجانسة / غير متجانسة",
+     "definition_en": "Homogeneous if \\(f(n)=0\\); otherwise non-homogeneous.",
+     "definition_ar": "متجانسة إذا كان \\(f(n)=0\\)؛ وإلا فغير متجانسة."
+    },
+    {
+     "term_en": "Closed form",
+     "term_ar": "الصيغة المغلقة",
+     "definition_en": "\\(a_n\\) directly in terms of \\(n\\), with no earlier terms — the goal.",
+     "definition_ar": "\\(a_n\\) مباشرة بدلالة \\(n\\)، دون حدود سابقة — وهي الهدف."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text_en": "**Method:** try \\(a_n=r^n\\) (\\(r\\ne0\\)). Substituting and dividing by \\(r^{n-k}\\) gives the **characteristic equation** \\(r^k-c_1r^{k-1}-\\cdots-c_k=0\\). Its roots give the general solution (table); initial conditions fix the constants.",
+   "text_ar": "**الطريقة:** جرّب \\(a_n=r^n\\) (\\(r\\ne0\\)). التعويض والقسمة على \\(r^{n-k}\\) يعطيان **المعادلة المميزة** \\(r^k-c_1r^{k-1}-\\cdots-c_k=0\\). وجذورها تعطي الحل العام (الجدول)؛ والشروط الابتدائية تحدد الثوابت."
+  },
+  {
+   "type": "table",
+   "title_en": "General solution by root type (order 2)",
+   "title_ar": "الحل العام بحسب نوع الجذور (الرتبة 2)",
+   "columns_en": [
+    "Roots of \\(r^2-c_1r-c_2=0\\)",
+    "General solution",
+    "Example"
+   ],
+   "columns_ar": [
+    "جذور \\(r^2-c_1r-c_2=0\\)",
+    "الحل العام",
+    "مثال"
+   ],
+   "rows_en": [
+    [
+     "distinct real \\(r_1\\ne r_2\\)",
+     "\\(a_n=Ar_1^n+Br_2^n\\)",
+     "roots \\(2,3\\): \\(A\\cdot2^n+B\\cdot3^n\\)"
+    ],
+    [
+     "repeated \\(r\\)",
+     "\\(a_n=(A+Bn)r^n\\)",
+     "root \\(2\\) twice: \\((A+Bn)2^n\\)"
+    ],
+    [
+     "complex \\(\\alpha\\pm i\\beta=\\rho(\\cos\\theta\\pm i\\sin\\theta)\\)",
+     "\\(a_n=\\rho^n(A\\cos n\\theta+B\\sin n\\theta)\\)",
+     "\\(a_n=2a_{n-1}-2a_{n-2}\\): roots \\(1\\pm i\\)"
+    ]
+   ],
+   "rows_ar": [
+    [
+     "حقيقيان مختلفان \\(r_1\\ne r_2\\)",
+     "\\(a_n=Ar_1^n+Br_2^n\\)",
+     "الجذران \\(2,3\\): \\(A\\cdot2^n+B\\cdot3^n\\)"
+    ],
+    [
+     "مكرر \\(r\\)",
+     "\\(a_n=(A+Bn)r^n\\)",
+     "الجذر \\(2\\) مرتين: \\((A+Bn)2^n\\)"
+    ],
+    [
+     "مركّبان \\(\\alpha\\pm i\\beta=\\rho(\\cos\\theta\\pm i\\sin\\theta)\\)",
+     "\\(a_n=\\rho^n(A\\cos n\\theta+B\\sin n\\theta)\\)",
+     "\\(a_n=2a_{n-1}-2a_{n-2}\\): الجذران \\(1\\pm i\\)"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title_en": "Example: distinct roots",
+   "title_ar": "مثال: جذران مختلفان",
+   "steps_en": [
+    "Solve \\(a_n=5a_{n-1}-6a_{n-2}\\), \\(a_0=1,\\ a_1=4\\). Characteristic: \\(r^2-5r+6=(r-2)(r-3)=0\\).",
+    "General solution \\(a_n=A\\cdot2^n+B\\cdot3^n\\). Initial: \\(A+B=1,\\ 2A+3B=4\\), so \\(B=2,\\ A=-1\\).",
+    "\\(a_n=2\\cdot3^n-2^n\\). Check \\(a_2=18-4=14=5\\cdot4-6\\cdot1\\).",
+    "Fibonacci likewise: roots \\(\\frac{1\\pm\\sqrt{5}}{2}\\) give Binet's formula \\(a_n=\\frac{1}{\\sqrt{5}}\\left(\\left(\\frac{1+\\sqrt{5}}{2}\\right)^n-\\left(\\frac{1-\\sqrt{5}}{2}\\right)^n\\right)\\)."
+   ],
+   "steps_ar": [
+    "حل \\(a_n=5a_{n-1}-6a_{n-2}\\) مع \\(a_0=1,\\ a_1=4\\). المعادلة المميزة: \\(r^2-5r+6=(r-2)(r-3)=0\\).",
+    "الحل العام \\(a_n=A\\cdot2^n+B\\cdot3^n\\). الشروط: \\(A+B=1,\\ 2A+3B=4\\)، لذا \\(B=2,\\ A=-1\\).",
+    "\\(a_n=2\\cdot3^n-2^n\\). تحقق \\(a_2=18-4=14=5\\cdot4-6\\cdot1\\).",
+    "وFibonacci بالمثل: الجذران \\(\\frac{1\\pm\\sqrt{5}}{2}\\) يعطيان صيغة Binet: \\(a_n=\\frac{1}{\\sqrt{5}}\\left(\\left(\\frac{1+\\sqrt{5}}{2}\\right)^n-\\left(\\frac{1-\\sqrt{5}}{2}\\right)^n\\right)\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_en": "Example: repeated root",
+   "title_ar": "مثال: جذر مكرر",
+   "steps_en": [
+    "Solve \\(a_n=4a_{n-1}-4a_{n-2}\\), \\(a_0=1,\\ a_1=6\\). Characteristic: \\(r^2-4r+4=(r-2)^2=0\\).",
+    "General solution \\(a_n=(A+Bn)2^n\\) — the factor \\(n\\) is essential: \\(A\\cdot2^n\\) alone has one constant for two conditions.",
+    "\\(a_0=A=1\\); \\(a_1=(1+B)\\cdot2=6\\), so \\(B=2\\). Hence \\(a_n=(1+2n)2^n\\). Check \\(a_2=5\\cdot4=20=4\\cdot6-4\\cdot1\\)."
+   ],
+   "steps_ar": [
+    "حل \\(a_n=4a_{n-1}-4a_{n-2}\\) مع \\(a_0=1,\\ a_1=6\\). المعادلة المميزة: \\(r^2-4r+4=(r-2)^2=0\\).",
+    "الحل العام \\(a_n=(A+Bn)2^n\\) — والعامل \\(n\\) ضروري: فـ\\(A\\cdot2^n\\) وحدها فيها ثابت واحد لشرطين.",
+    "\\(a_0=A=1\\)؛ و\\(a_1=(1+B)\\cdot2=6\\)، لذا \\(B=2\\). ومن ثم \\(a_n=(1+2n)2^n\\). تحقق \\(a_2=5\\cdot4=20=4\\cdot6-4\\cdot1\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_en": "Non-homogeneous: particular solutions",
+   "text_ar": "غير المتجانسة: الحلول الخاصة"
+  },
+  {
+   "type": "table",
+   "title_en": "Guess the shape of f(n)",
+   "title_ar": "خمّن صورة f(n)",
+   "columns_en": [
+    "\\(f(n)\\)",
+    "Guess",
+    "Resonance?"
+   ],
+   "columns_ar": [
+    "\\(f(n)\\)",
+    "التخمين",
+    "رنين؟"
+   ],
+   "rows_en": [
+    [
+     "constant",
+     "constant \\(C\\)",
+     "only if \\(1\\) is a root"
+    ],
+    [
+     "polynomial, degree \\(d\\)",
+     "polynomial, degree \\(d\\)",
+     "multiply by \\(n\\) if it clashes"
+    ],
+    [
+     "\\(s^n\\)",
+     "\\(C\\cdot s^n\\)",
+     "if \\(s\\) is a characteristic root, use \\(Cn s^n\\) (then \\(Cn^2s^n\\))"
+    ]
+   ],
+   "rows_ar": [
+    [
+     "ثابتة",
+     "ثابت \\(C\\)",
+     "فقط إذا كان \\(1\\) جذرًا"
+    ],
+    [
+     "كثير حدود درجته \\(d\\)",
+     "كثير حدود درجته \\(d\\)",
+     "اضرب في \\(n\\) عند التعارض"
+    ],
+    [
+     "\\(s^n\\)",
+     "\\(C\\cdot s^n\\)",
+     "إذا كان \\(s\\) جذرًا مميزًا استخدم \\(Cn s^n\\) (ثم \\(Cn^2s^n\\))"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title_en": "Particular solution + resonance",
+   "title_ar": "حل خاص + رنين",
+   "steps_en": [
+    "General solution = homogeneous + one particular. Solve \\(a_n=2a_{n-1}+3\\), \\(a_0=1\\): homogeneous \\(A\\cdot2^n\\).",
+    "Guess constant \\(C\\): \\(C=2C+3\\), so \\(C=-3\\). Then \\(a_n=A\\cdot2^n-3\\); \\(a_0=1\\) gives \\(A=4\\): \\(a_n=4\\cdot2^n-3\\). Check \\(a_1=5,\\ a_2=13\\).",
+    "**Resonance:** for \\(a_n=2a_{n-1}+2^n\\), guessing \\(C\\cdot2^n\\) fails (\\(2^n\\) is already homogeneous). Guess \\(Cn2^n\\): substitution gives \\(C=1\\), particular solution \\(n2^n\\)."
+   ],
+   "steps_ar": [
+    "الحل العام = المتجانس + حل خاص واحد. حل \\(a_n=2a_{n-1}+3\\) مع \\(a_0=1\\): المتجانس \\(A\\cdot2^n\\).",
+    "خمّن ثابتًا \\(C\\): \\(C=2C+3\\)، لذا \\(C=-3\\). إذن \\(a_n=A\\cdot2^n-3\\)؛ ومن \\(a_0=1\\) يكون \\(A=4\\): \\(a_n=4\\cdot2^n-3\\). تحقق \\(a_1=5,\\ a_2=13\\).",
+    "**الرنين:** للعلاقة \\(a_n=2a_{n-1}+2^n\\) يفشل تخمين \\(C\\cdot2^n\\) (لأن \\(2^n\\) متجانسة أصلًا). خمّن \\(Cn2^n\\): التعويض يعطي \\(C=1\\)، فالحل الخاص \\(n2^n\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_en": "Divide and conquer: master theorem",
+   "text_ar": "فرّق تسد: نظرية Master"
+  },
+  {
+   "type": "text",
+   "text_en": "Form: \\[T(n)=a\\,T\\left(\\frac{n}{b}\\right)+f(n),\\qquad a\\ge1,\\ b>1\\] \\(a\\) subproblems of size \\(\\frac{n}{b}\\), plus \\(f(n)\\) split/combine work. Compare \\(f(n)\\) with \\(n^{\\log_b a}\\) (leaf work): the bigger by a polynomial factor wins; if balanced, every level does equal work and a \\(\\log n\\) factor appears.",
+   "text_ar": "الصورة: \\[T(n)=a\\,T\\left(\\frac{n}{b}\\right)+f(n),\\qquad a\\ge1,\\ b>1\\] أي \\(a\\) مسألة فرعية حجم كل منها \\(\\frac{n}{b}\\)، زائد عمل تقسيم ودمج \\(f(n)\\). قارن \\(f(n)\\) مع \\(n^{\\log_b a}\\) (عمل الأوراق): الأكبر بعامل كثير حدود يفوز؛ وإذا توازنا بذل كل مستوى نفس العمل وظهر عامل \\(\\log n\\)."
+  },
+  {
+   "type": "table",
+   "title_en": "The three cases",
+   "title_ar": "الحالات الثلاث",
+   "columns_en": [
+    "Case",
+    "Condition",
+    "Conclusion"
+   ],
+   "columns_ar": [
+    "الحالة",
+    "الشرط",
+    "النتيجة"
+   ],
+   "rows_en": [
+    [
+     "1: leaves dominate",
+     "\\(f(n)=O(n^{\\log_b a-\\varepsilon})\\), some \\(\\varepsilon>0\\)",
+     "\\(T(n)=\\Theta(n^{\\log_b a})\\)"
+    ],
+    [
+     "2: balanced",
+     "\\(f(n)=\\Theta(n^{\\log_b a})\\)",
+     "\\(T(n)=\\Theta(n^{\\log_b a}\\log n)\\)"
+    ],
+    [
+     "3: root dominates",
+     "\\(f(n)=\\Omega(n^{\\log_b a+\\varepsilon})\\) and \\(af(\\frac{n}{b})\\le cf(n)\\), some \\(c<1\\)",
+     "\\(T(n)=\\Theta(f(n))\\)"
+    ]
+   ],
+   "rows_ar": [
+    [
+     "1: الأوراق تهيمن",
+     "\\(f(n)=O(n^{\\log_b a-\\varepsilon})\\) لقيمة \\(\\varepsilon>0\\)",
+     "\\(T(n)=\\Theta(n^{\\log_b a})\\)"
+    ],
+    [
+     "2: متوازنة",
+     "\\(f(n)=\\Theta(n^{\\log_b a})\\)",
+     "\\(T(n)=\\Theta(n^{\\log_b a}\\log n)\\)"
+    ],
+    [
+     "3: الجذر يهيمن",
+     "\\(f(n)=\\Omega(n^{\\log_b a+\\varepsilon})\\) و\\(af(\\frac{n}{b})\\le cf(n)\\) لقيمة \\(c<1\\)",
+     "\\(T(n)=\\Theta(f(n))\\)"
+    ]
+   ]
+  },
+  {
+   "type": "diagram",
+   "kind": "tree",
+   "title_en": "Recursion tree, balanced case",
+   "title_ar": "شجرة الاستدعاء الذاتي، الحالة المتوازنة",
+   "caption_en": "Node labels are combining work \\(f\\) at that size. Each level totals \\(n\\); \\(\\log_2 n+1\\) levels give \\(\\Theta(n\\log n)\\) — case 2.",
+   "caption_ar": "وسوم العقد هي عمل الدمج \\(f\\) عند ذلك الحجم. مجموع كل مستوى \\(n\\)؛ وعدد المستويات \\(\\log_2 n+1\\) يعطي \\(\\Theta(n\\log n)\\) — الحالة 2.",
+   "nodes": [
+    {
+     "id": "root",
+     "label_en": "n",
+     "label_ar": "n"
+    },
+    {
+     "id": "l1",
+     "label_en": "n ÷ 2",
+     "label_ar": "n ÷ 2"
+    },
+    {
+     "id": "r1",
+     "label_en": "n ÷ 2",
+     "label_ar": "n ÷ 2"
+    },
+    {
+     "id": "l2",
+     "label_en": "n ÷ 4",
+     "label_ar": "n ÷ 4"
+    },
+    {
+     "id": "l3",
+     "label_en": "n ÷ 4",
+     "label_ar": "n ÷ 4"
+    },
+    {
+     "id": "r2",
+     "label_en": "n ÷ 4",
+     "label_ar": "n ÷ 4"
+    },
+    {
+     "id": "r3",
+     "label_en": "n ÷ 4",
+     "label_ar": "n ÷ 4"
+    }
+   ],
+   "edges": [
+    {
+     "from": "root",
+     "to": "l1"
+    },
+    {
+     "from": "root",
+     "to": "r1"
+    },
+    {
+     "from": "l1",
+     "to": "l2"
+    },
+    {
+     "from": "l1",
+     "to": "l3"
+    },
+    {
+     "from": "r1",
+     "to": "r2"
+    },
+    {
+     "from": "r1",
+     "to": "r3"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title_en": "Master theorem examples",
+   "title_ar": "أمثلة على نظرية Master",
+   "columns_en": [
+    "Recurrence",
+    "\\(n^{\\log_b a}\\)",
+    "Comparison",
+    "Result"
+   ],
+   "columns_ar": [
+    "العلاقة التكرارية",
+    "\\(n^{\\log_b a}\\)",
+    "المقارنة",
+    "النتيجة"
+   ],
+   "rows_en": [
+    [
+     "\\(T(n)=2T(\\frac{n}{2})+n\\) (merge sort)",
+     "\\(n\\)",
+     "\\(f=\\Theta(n)\\): case 2",
+     "\\(\\Theta(n\\log n)\\)"
+    ],
+    [
+     "\\(T(n)=T(\\frac{n}{2})+1\\) (binary search)",
+     "\\(1\\)",
+     "\\(f=\\Theta(1)\\): case 2",
+     "\\(\\Theta(\\log n)\\)"
+    ],
+    [
+     "\\(T(n)=2T(\\frac{n}{2})+1\\)",
+     "\\(n\\)",
+     "\\(f\\) smaller: case 1",
+     "\\(\\Theta(n)\\)"
+    ],
+    [
+     "\\(T(n)=4T(\\frac{n}{2})+n\\)",
+     "\\(n^2\\)",
+     "\\(f\\) smaller: case 1",
+     "\\(\\Theta(n^2)\\)"
+    ],
+    [
+     "\\(T(n)=9T(\\frac{n}{3})+n\\)",
+     "\\(n^{\\log_3 9}=n^2\\)",
+     "\\(f\\) smaller: case 1",
+     "\\(\\Theta(n^2)\\)"
+    ],
+    [
+     "\\(T(n)=2T(\\frac{n}{2})+n^2\\)",
+     "\\(n\\)",
+     "\\(f\\) bigger + regularity: case 3",
+     "\\(\\Theta(n^2)\\)"
+    ]
+   ],
+   "rows_ar": [
+    [
+     "\\(T(n)=2T(\\frac{n}{2})+n\\) (merge sort)",
+     "\\(n\\)",
+     "\\(f=\\Theta(n)\\): الحالة 2",
+     "\\(\\Theta(n\\log n)\\)"
+    ],
+    [
+     "\\(T(n)=T(\\frac{n}{2})+1\\) (binary search)",
+     "\\(1\\)",
+     "\\(f=\\Theta(1)\\): الحالة 2",
+     "\\(\\Theta(\\log n)\\)"
+    ],
+    [
+     "\\(T(n)=2T(\\frac{n}{2})+1\\)",
+     "\\(n\\)",
+     "\\(f\\) أصغر: الحالة 1",
+     "\\(\\Theta(n)\\)"
+    ],
+    [
+     "\\(T(n)=4T(\\frac{n}{2})+n\\)",
+     "\\(n^2\\)",
+     "\\(f\\) أصغر: الحالة 1",
+     "\\(\\Theta(n^2)\\)"
+    ],
+    [
+     "\\(T(n)=9T(\\frac{n}{3})+n\\)",
+     "\\(n^{\\log_3 9}=n^2\\)",
+     "\\(f\\) أصغر: الحالة 1",
+     "\\(\\Theta(n^2)\\)"
+    ],
+    [
+     "\\(T(n)=2T(\\frac{n}{2})+n^2\\)",
+     "\\(n\\)",
+     "\\(f\\) أكبر + الانتظام: الحالة 3",
+     "\\(\\Theta(n^2)\\)"
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_en": "Regularity check and limits",
+   "title_ar": "التحقق من الانتظام وحدود النظرية",
+   "items_en": [
+    "**Regularity (case 3):** for \\(T(n)=2T(\\frac{n}{2})+n^2\\): \\(2f(\\frac{n}{2})=2\\cdot\\frac{n^2}{4}=\\frac{n^2}{2}\\le cn^2\\) with \\(c=\\frac{1}{2}<1\\). Always show this check in case 3.",
+    "**Limits:** needs the exact form. \\(T(n)=2T(\\frac{n}{2})+n\\log n\\) fits no case (\\(f\\) bigger than \\(n\\), not by a polynomial factor); unequal subproblem sizes also fail. Use a recursion tree there."
+   ],
+   "items_ar": [
+    "**الانتظام (الحالة 3):** للعلاقة \\(T(n)=2T(\\frac{n}{2})+n^2\\): يكون \\(2f(\\frac{n}{2})=2\\cdot\\frac{n^2}{4}=\\frac{n^2}{2}\\le cn^2\\) مع \\(c=\\frac{1}{2}<1\\). أظهر هذا التحقق دائمًا في الحالة 3.",
+    "**الحدود:** تحتاج الصورة الدقيقة. فالعلاقة \\(T(n)=2T(\\frac{n}{2})+n\\log n\\) لا تناسب أي حالة (\\(f\\) أكبر من \\(n\\) لكن ليس بعامل كثير حدود)؛ والمسائل الفرعية غير المتساوية تفشل أيضًا. استخدم شجرة الاستدعاء الذاتي هناك."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "4.15 ملخص الفصل",
+   "text_en": "4.15 Chapter summary"
+  },
+  {
+   "type": "bullets",
+   "title_ar": "اللي لازم تخرج بيه من الفصل",
+   "title_en": "What to take away from the chapter",
+   "items_ar": [
+    "الاستقراء = خطوة أساس + خطوة استقراء \\(P(k)\\rightarrow P(k+1)\\).",
+    "تحقق من كام قيمة عدديًا أولًا: يساعدك تخمّن الصيغة وتحدد \\(n_{0}\\) الصحيح.",
+    "للجمع: أضف الحد رقم \\(k+1\\) إلى الـ\\(IH\\). للقسمة: اقسم \\(f(k+1)\\) إلى مضاعف لـ\\(f(k)\\) زائد مضاعف لـ\\(d\\). للمتباينات: استخدم \\(IH\\) ثم bound بسيط.",
+    "الاستقراء القوي يستخدم كل الحالات الأصغر، وغالبًا يحتاج أكثر من حالة أساس.",
+    "في علوم الحاسوب، الاستقراء يثبت صحة الـrecursion والحلقات، ويثبت حقائق عن الأشجار والمجموعات.",
+    "علاقات التكرار تُحل بالاستقراء أيضًا: احسب أول كم حد، خمّن الصيغة المغلقة، وأثبتها بالخطوات نفسها؛ وللحالة غير المتجانسة أضف حلًا خاصًا، ولـdivide and conquer استخدم master theorem."
+   ],
+   "items_en": [
+    "Induction = basis step + inductive step \\(P(k)\\rightarrow P(k+1)\\).",
+    "Check a few numerical cases first: they help you guess the formula and find the right \\(n_{0}\\).",
+    "For sums: add the \\((k+1)\\)-th term to the \\(IH\\). For divisibility: split \\(f(k+1)\\) into a multiple of \\(f(k)\\) plus a multiple of \\(d\\). For inequalities: use the \\(IH\\) then a simple bound.",
+    "Strong induction may use all earlier cases and often needs several basis cases.",
+    "In CS, induction proves recursive functions and loops correct and establishes facts about trees and sets.",
+    "Recurrence relations are also settled by induction: compute the first few terms, guess the closed form, then prove it with the same steps; for the non-homogeneous case add a particular solution, and for divide and conquer use the master theorem."
+   ]
+  }
+ ]
+}

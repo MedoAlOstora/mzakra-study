@@ -1,0 +1,855 @@
+{
+  "schema_version": 4,
+  "subject": "information-systems",
+  "lecture": 4,
+  "title_en": "Competitive Advantage, Value Chains and Globalization",
+  "title_ar": "competitive advantage و value chains والعولمة",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "1. ما معنى competitive advantage؟",
+      "text_en": "1. What competitive advantage means"
+    },
+    {
+      "type": "text",
+      "text_ar": "تمتلك الشركة competitive advantage عندما تؤدي أفضل من منافسيها — بتحقيق أرباح أعلى أو نمو أسرع أو خدمة عملاء أفضل — بطريقة يصعب على المنافسين تقليدها.",
+      "text_en": "A firm has a competitive advantage when it performs better than its rivals — earning higher profits, growing faster or serving customers better — in a way that competitors find hard to copy."
+    },
+    {
+      "type": "text",
+      "text_ar": "وتلعب نظم المعلومات دورًا محوريًا، لأنها تمكّن من عمليات ومنتجات وعلاقات جديدة تخفض التكاليف أو تحسّن المنتجات أو تقرّب الشركة من عملائها.",
+      "text_en": "Information systems play a central role, because they enable new processes, products and relationships that lower costs, improve products or bring the firm closer to its customers."
+    },
+    {
+      "type": "text",
+      "text_ar": "والصعوبة ليست في كسب الميزة، بل في الحفاظ عليها بعد أن يلاحظها المنافسون — لأن التكنولوجيا وحدها سهلة النسخ.",
+      "text_en": "The hard part is not gaining the advantage, but keeping it once rivals notice — because technology on its own is easy to copy."
+    },
+    {
+      "type": "heading",
+      "text_ar": "2. أربع استراتيجيات تمكّنها نظم المعلومات",
+      "text_en": "2. Four strategies enabled by information systems"
+    },
+    {
+      "type": "text",
+      "text_ar": "مقتبسة من Porter عبر Laudon وLaudon:",
+      "text_en": "Adapted from Porter by Laudon and Laudon:"
+    },
+    {
+      "type": "table",
+      "title_ar": "أربع استراتيجيات تمكّنها نظم المعلومات",
+      "title_en": "Four strategies enabled by information systems",
+      "columns_ar": [
+        "الاستراتيجية",
+        "كيف تُستخدم نظم المعلومات"
+      ],
+      "columns_en": [
+        "Strategy",
+        "How information systems are used"
+      ],
+      "rows_ar": [
+        [
+          "low-cost leadership",
+          "استخدام الأنظمة لخفض تكاليف التشغيل دون المنافسين."
+        ],
+        [
+          "product differentiation",
+          "استخدام الأنظمة لإنشاء منتجات أو خدمات فريدة."
+        ],
+        [
+          "focus on a niche",
+          "استخدام البيانات لخدمة شريحة واحدة أفضل من أي منافس."
+        ],
+        [
+          "customer and supplier intimacy",
+          "استخدام الأنظمة لبناء روابط قوية ودائمة مع العملاء والموردين."
+        ]
+      ],
+      "rows_en": [
+        [
+          "Low-cost leadership",
+          "Use systems to cut operating costs below rivals."
+        ],
+        [
+          "Product differentiation",
+          "Use systems to create unique products or services."
+        ],
+        [
+          "Focus on a niche",
+          "Use data to serve one market segment better than anyone else."
+        ],
+        [
+          "Customer and supplier intimacy",
+          "Use systems to build strong, lasting ties with customers and suppliers."
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وتؤطر هذه الاستراتيجيات الأربع كيف تدعم نظم المعلومات المنافسة، وقد تجمع الشركة بين أكثر من استراتيجية منها.",
+      "text_en": "These four strategies frame how information systems support competition, and a firm may combine more than one of them."
+    },
+    {
+      "type": "heading",
+      "text_ar": "3. Porter's five competitive forces",
+      "text_en": "3. Porter's five competitive forces"
+    },
+    {
+      "type": "text",
+      "text_ar": "تصف القوى الخمس بيئة المنافسة:",
+      "text_en": "The five forces describe the competitive environment:"
+    },
+    {
+      "type": "table",
+      "title_ar": "Porter's five competitive forces",
+      "title_en": "Porter's five competitive forces",
+      "columns_ar": [
+        "القوة",
+        "ما تصفه"
+      ],
+      "columns_en": [
+        "Force",
+        "What it describes"
+      ],
+      "rows_ar": [
+        [
+          "rivalry among existing competitors",
+          "مدى شراسة تنافس الشركات على العملاء."
+        ],
+        [
+          "threat of new entrants",
+          "مدى سهولة دخول شركات جديدة إلى السوق."
+        ],
+        [
+          "threat of substitutes",
+          "منتجات أخرى تلبي الحاجة نفسها."
+        ],
+        [
+          "bargaining power of customers",
+          "مدى سهولة تحويل العملاء إلى منافس أو مطالبتهم بأسعار أقل."
+        ],
+        [
+          "bargaining power of suppliers",
+          "مدى قدرة الموردين على رفع الأسعار أو تقييد الإمداد."
+        ]
+      ],
+      "rows_en": [
+        [
+          "Rivalry among existing competitors",
+          "How hard firms fight for customers."
+        ],
+        [
+          "Threat of new entrants",
+          "How easily new firms can enter the market."
+        ],
+        [
+          "Threat of substitutes",
+          "Other products that meet the same need."
+        ],
+        [
+          "Bargaining power of customers",
+          "How easily customers can switch or demand lower prices."
+        ],
+        [
+          "Bargaining power of suppliers",
+          "How much suppliers can raise prices or limit supply."
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "ويمكن لنظم المعلومات أن تحوّل كل قوة لصالح الشركة.",
+      "text_en": "Information systems can shift each force in the firm's favour."
+    },
+    {
+      "type": "heading",
+      "text_ar": "4. تحويل كل قوة لصالح الشركة",
+      "text_en": "4. Shifting each force in the firm's favour"
+    },
+    {
+      "type": "table",
+      "title_ar": "تحويل كل قوة لصالح الشركة",
+      "title_en": "Shifting each force in the firm's favour",
+      "columns_ar": [
+        "ضد",
+        "الاستجابة"
+      ],
+      "columns_en": [
+        "Against",
+        "Response"
+      ],
+      "rows_ar": [
+        [
+          "المنافسين",
+          "تكاليف أقل وخدمة أسرع، من خلال توصيل أفضل تنسيقًا."
+        ],
+        [
+          "الداخلين الجدد",
+          "رفع حاجز الدخول بشبكة شركاء كبيرة مرتبطة بالفعل بالأنظمة."
+        ],
+        [
+          "البدائل",
+          "إضافة خدمات لا يستطيع المنافسون تقديمها، مثل التنبيهات واقتراحات إعادة الطلب للعملاء."
+        ],
+        [
+          "العملاء",
+          "زيادة switching costs، لأن سجل طلبات العملاء وائتمانهم موجود في بوابة الشركة."
+        ],
+        [
+          "الموردين",
+          "مقارنة الموردين والتنسيق بينهم عبر بوابة موردين مع مقارنة الأسعار."
+        ]
+      ],
+      "rows_en": [
+        [
+          "Rivals",
+          "Lower costs and faster service, through better-coordinated delivery."
+        ],
+        [
+          "New entrants",
+          "Raise the entry barrier with a large partner network already linked by systems."
+        ],
+        [
+          "Substitutes",
+          "Add services rivals cannot offer, such as alerts and reorder suggestions for customers."
+        ],
+        [
+          "Customers",
+          "Increase switching costs, because customers' order history and credit sit in the company's portal."
+        ],
+        [
+          "Suppliers",
+          "Compare and coordinate suppliers through a supplier portal with price comparison."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "5. حالة كلاسيكية: continuous replenishment في Walmart",
+      "text_en": "5. Classic case: Walmart's continuous replenishment"
+    },
+    {
+      "type": "text",
+      "text_ar": "ربطت Walmart point-of-sale systems لديها مباشرة بمورديها: فكل عملية بيع تُرسل إلى المورد في زمن شبه فوري، ويعيد المورد التخزين تلقائيًا.",
+      "text_en": "Walmart linked its point-of-sale systems directly to its suppliers: every sale was transmitted to the supplier in near real time, and the supplier restocked automatically."
+    },
+    {
+      "type": "text",
+      "text_ar": "وسمح ذلك لـ Walmart بالاحتفاظ بمخزون أقل وخفض التكاليف دون المنافسين لعقود.",
+      "text_en": "This let Walmart hold less inventory and cut costs below competitors for decades."
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "الاستراتيجية — low-cost leadership.",
+        "الدرس — advantage جاءت من العملية والبيانات، وليس من التكنولوجيا وحدها."
+      ],
+      "items_en": [
+        "Strategy — low-cost leadership.",
+        "Lesson — the advantage came from the process and the data, not only the technology."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "6. value chain: primary و support activities",
+      "text_en": "6. The value chain: primary and support activities"
+    },
+    {
+      "type": "text",
+      "text_ar": "value chain عند Porter تقسّم الشركة إلى أنشطة يضيف كل منها قيمة: primary activities تنشئ المنتج وتسلّمه مباشرة، وsupport activities تجعلها ممكنة. ويمكن لنظم المعلومات أن تجعل كل نشاط أرخص أو أسرع أو أفضل.",
+      "text_en": "Porter's value chain breaks a firm into activities that each add value: primary activities directly create and deliver the product, and support activities make them possible. Information systems can make each activity cheaper, faster or better."
+    },
+    {
+      "type": "steps",
+      "steps_ar": [
+        "inbound logistics — استلام المدخلات وتخزينها.",
+        "operations — تحويل المدخلات إلى منتجات.",
+        "outbound logistics — التوصيل إلى العملاء.",
+        "marketing and sales — الترويج والبيع.",
+        "service — دعم العميل بعد البيع."
+      ],
+      "steps_en": [
+        "Inbound logistics — receiving and storing inputs.",
+        "Operations — transforming inputs into products.",
+        "Outbound logistics — delivering to customers.",
+        "Marketing and sales — promoting and selling.",
+        "Service — supporting the customer after the sale."
+      ],
+      "title_ar": "value chain: primary activities بالترتيب",
+      "title_en": "The value chain: primary activities in order"
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "افتكرها كده: يدخل ← يُصنع ← يخرج ← يُباع ← يُخدَم.",
+      "text_en": "Remember it like this: in → make → out → sell → serve."
+    },
+    {
+      "type": "text",
+      "text_ar": "support activities الأربعة تجعل primary activities ممكنة، ولكل منها أنظمة معلومات خاصة بها:",
+      "text_en": "Four support activities make the primary activities possible, and each has its own information systems:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "firm infrastructure — الإدارة والمالية والتخطيط والشؤون القانونية.",
+        "human resources — التوظيف والتدريب والرواتب.",
+        "technology development — البحث والتصميم وأنظمة تكنولوجيا المعلومات.",
+        "procurement — شراء المدخلات والخدمات."
+      ],
+      "items_en": [
+        "Firm infrastructure — management, finance, planning, legal.",
+        "Human resources — recruiting, training, payroll.",
+        "Technology development — research, design, IT systems.",
+        "Procurement — buying inputs and services."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "7. تطبيق value chain في شركة",
+      "text_en": "7. Applying the value chain in a company"
+    },
+    {
+      "type": "text",
+      "text_ar": "يرتبط كل نشاط بنظام و value added:",
+      "text_en": "Each activity maps to a system and a value added:"
+    },
+    {
+      "type": "table",
+      "title_ar": "تطبيق value chain في شركة",
+      "title_en": "Applying the value chain in a company",
+      "columns_ar": [
+        "النشاط",
+        "النظام",
+        "value added"
+      ],
+      "columns_en": [
+        "Activity",
+        "System",
+        "Value added"
+      ],
+      "rows_ar": [
+        [
+          "inbound logistics",
+          "طلبات الموردين واستلام البضائع بالباركود",
+          "مخزون دقيق وأخطاء أقل"
+        ],
+        [
+          "operations",
+          "warehouse management system",
+          "التقاط وتغليف أسرع"
+        ],
+        [
+          "outbound logistics",
+          "تخطيط المسارات وتتبع التوصيل",
+          "تكلفة وقود أقل وتوصيل في الموعد"
+        ],
+        [
+          "marketing and sales",
+          "B2B ordering portal و CRM",
+          "طلبات أكثر ومعرفة أفضل بالعملاء"
+        ],
+        [
+          "service",
+          "تتبع المرتجعات والشكاوى",
+          "حل أسرع وعملاء أوفياء"
+        ],
+        [
+          "procurement",
+          "مقارنة الموردين والعقود",
+          "أسعار أفضل"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Inbound logistics",
+          "Supplier ordering and goods receipt with barcodes",
+          "Accurate stock and fewer errors"
+        ],
+        [
+          "Operations",
+          "Warehouse management system",
+          "Faster picking and packing"
+        ],
+        [
+          "Outbound logistics",
+          "Route planning and delivery tracking",
+          "Lower fuel cost and on-time delivery"
+        ],
+        [
+          "Marketing and sales",
+          "B2B ordering portal and CRM",
+          "More orders and better customer knowledge"
+        ],
+        [
+          "Service",
+          "Returns and complaints tracking",
+          "Faster resolution and loyal customers"
+        ],
+        [
+          "Procurement",
+          "Supplier comparison and contracts",
+          "Better prices"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "8. value networks والمنصات و network effects",
+      "text_en": "8. Value networks, platforms and network effects"
+    },
+    {
+      "type": "text",
+      "text_ar": "بعيدًا عن جدران الشركة، فإن value network (أو value web) هي مجموعة من الشركات المستقلة — موردون وموزعون وشركاء وعملاء — تستخدم نظم المعلومات لتنسيق value chains الخاصة بها وخلق قيمة معًا.",
+      "text_en": "Beyond the firm's walls, a value network (or value web) is a group of independent firms — suppliers, distributors, partners and customers — that use information systems to coordinate their value chains and create value together."
+    },
+    {
+      "type": "text",
+      "text_ar": "ومن أمثلتها: الموردون المرتبطون ببيانات مبيعات تجار التجزئة، وشركاء اللوجستيات الذين يشاركون التتبع.",
+      "text_en": "Examples: suppliers linked to retailers' sales data, and logistics partners sharing tracking."
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "الفوائد — مخزون أقل واستجابة أسرع ورؤى مشتركة.",
+        "المتطلبات — معايير مشتركة وثقة، وتبادل بيانات آمن."
+      ],
+      "items_en": [
+        "Benefits — lower inventory, faster response and shared insight.",
+        "Requirements — shared standards and trust, plus secure data exchange."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "أما المنصات فتربط مجموعات مثل المشترين والبائعين، وتأتي القيمة من الروابط.",
+      "text_en": "Platforms connect groups such as buyers and sellers, and value comes from the connections."
+    },
+    {
+      "type": "text",
+      "text_ar": "و network effect يعني أن الخدمة تصبح أكثر قيمة كلما استخدمها عدد أكبر من الناس: فكل طرف يجذب الطرف الآخر. ومن الأمثلة المصرية تطبيقات طلب السيارات وتوصيل الطعام والمدفوعات، التي تزداد قوة كلما نمت.",
+      "text_en": "A network effect means a service becomes more valuable as more people use it: each side attracts the other. Egyptian examples such as ride-hailing, food delivery and payment apps grow stronger as they grow."
+    },
+    {
+      "type": "text",
+      "text_ar": "ويمكن لـ network effects أن تخلق مزايا قوية جدًا وأسواقًا «يفوز فيها الأغلب».",
+      "text_en": "Network effects can create very strong advantages and 'winner-takes-most' markets."
+    },
+    {
+      "type": "heading",
+      "text_ar": "9. switching costs",
+      "text_en": "9. Switching costs"
+    },
+    {
+      "type": "text",
+      "text_ar": "switching costs هي الجهد أو التكلفة التي يتحملها العميل للانتقال إلى منافس.",
+      "text_en": "Switching costs are the effort or cost for a customer to move to a rival."
+    },
+    {
+      "type": "text",
+      "text_ar": "وتخلقها نظم المعلومات من خلال السجل والتفضيلات المخزنة، والتكامل مع أنظمة العميل نفسه.",
+      "text_en": "Information systems create them through stored history and preferences, and through integration with the customer's own systems."
+    },
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text_ar": "ويجب استخدامها بعدالة: احتفظ بالعملاء من خلال قيمة حقيقية، وليس بحبس بياناتهم.",
+      "text_en": "Use them fairly: keep customers through real value, not by trapping their data."
+    },
+    {
+      "type": "heading",
+      "text_ar": "10. strategic alignment: IS تتبع الأعمال وتشكّلها",
+      "text_en": "10. Strategic alignment: IS follows and shapes the business"
+    },
+    {
+      "type": "text",
+      "text_ar": "strategic alignment تعني أن IS تتبع الأعمال وتشكّلها في الوقت نفسه.",
+      "text_en": "Strategic alignment means information systems follow the business and shape it at the same time."
+    },
+    {
+      "type": "table",
+      "title_ar": "strategic alignment: IS تتبع الأعمال وتشكّلها",
+      "title_en": "Strategic alignment: IS follows vs IS shapes the business",
+      "columns_ar": [
+        "الجانب",
+        "IS تتبع الأعمال",
+        "IS تشكّل الأعمال"
+      ],
+      "columns_en": [
+        "Aspect",
+        "IS follows the business",
+        "IS shapes the business"
+      ],
+      "rows_ar": [
+        [
+          "النهج",
+          "تُحدَّد أهداف الأعمال أولًا ويدعمها IS",
+          "يخلق IS خيارات استراتيجية جديدة"
+        ],
+        [
+          "التركيز",
+          "الكفاءة",
+          "الابتكار"
+        ],
+        [
+          "الخطر",
+          "أن يُرى IS كتكلفة فقط",
+          "تكنولوجيا بلا business case"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Approach",
+          "Business goals are set first and IS supports them",
+          "IS creates new strategic options"
+        ],
+        [
+          "Focus",
+          "Efficiency",
+          "Innovation"
+        ],
+        [
+          "Risk",
+          "IS is seen only as a cost",
+          "Technology without a business case"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "11. تطوير IS strategy: خمس خطوات",
+      "text_en": "11. Developing an IS strategy: five steps"
+    },
+    {
+      "type": "steps",
+      "steps_ar": [
+        "فهم أهداف الأعمال والوضع التنافسي.",
+        "تقييم الأنظمة والبيانات والمهارات الحالية.",
+        "تحديد الفرص التي تضيف فيها نظم المعلومات أكبر قيمة.",
+        "ترتيب الأولويات حسب القيمة والتكلفة والمخاطر.",
+        "بناء roadmap لمشاريع متتابعة على مدى عدة سنوات."
+      ],
+      "steps_en": [
+        "Understand business goals and competitive position.",
+        "Assess current systems, data and skills.",
+        "Identify opportunities where IS adds most value.",
+        "Prioritise by value, cost and risk.",
+        "Build a roadmap of sequenced projects over several years."
+      ],
+      "title_ar": "تطوير IS strategy: خمس خطوات",
+      "title_en": "Developing an IS strategy: five steps"
+    },
+    {
+      "type": "text",
+      "text_ar": "ويجب أن تملك IS strategy قيادات الأعمال، وليس قسم تكنولوجيا المعلومات وحده. ويجب أن تُراجَع سنويًا، لأن التكنولوجيا والمنافسة تتغيران بسرعة.",
+      "text_en": "The IS strategy must be owned by business leaders, not only the IT department. It must be reviewed yearly, because technology and competition change fast."
+    },
+    {
+      "type": "heading",
+      "text_ar": "12. هل يمكن أن تدوم IS advantage؟",
+      "text_en": "12. Can an IS advantage last?"
+    },
+    {
+      "type": "text",
+      "text_ar": "المشكلة: المنافسون يستطيعون شراء البرمجيات نفسها، ومزايا التكنولوجيا غالبًا ما تُنسخ بسرعة.",
+      "text_en": "The problem: competitors can buy the same software, and technology advantages are often copied quickly."
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "البيانات الفريدة المتراكمة على مدى سنوات.",
+        "العمليات المصممة جيدًا.",
+        "الأفراد المهرة والثقافة."
+      ],
+      "items_en": [
+        "Unique data built up over years.",
+        "Well-designed processes.",
+        "Skilled people and culture."
+      ],
+      "title_ar": "ما يدوم",
+      "title_en": "What lasts"
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "افتكرها كده: advantage تأتي من الجمع بين IS و complementary assets، وليس البرمجيات وحدها.",
+      "text_en": "Remember it like this: advantage comes from combining IS with complementary assets, not software alone."
+    },
+    {
+      "type": "heading",
+      "text_ar": "13. disruption case: Netflix مقابل Blockbuster",
+      "text_en": "13. Disruption case: Netflix vs Blockbuster"
+    },
+    {
+      "type": "text",
+      "text_ar": "وأعلنت Blockbuster إفلاسها في عام 2010.",
+      "text_en": "Blockbuster filed for bankruptcy in 2010."
+    },
+    {
+      "type": "table",
+      "title_ar": "disruption case: Netflix مقابل Blockbuster",
+      "title_en": "Disruption case: Netflix vs Blockbuster",
+      "columns_ar": [
+        "الجانب",
+        "Netflix",
+        "Blockbuster"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Netflix",
+        "Blockbuster"
+      ],
+      "rows_ar": [
+        [
+          "النموذج",
+          "بدأت بأقراص DVD عبر البريد، ثم انتقلت إلى البث",
+          "أدارت آلاف متاجر تأجير الفيديو"
+        ],
+        [
+          "استخدام IS والبيانات",
+          "استخدمت بيانات المشاهدة للتوصية ثم لإنتاج المحتوى؛ البيانات عن ما يشاهده العملاء، وعدم وجود متاجر فعلية",
+          "رأت IS داعمة للمتاجر لا بديلة عنها"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Model",
+          "Started with DVDs by mail, then moved to streaming",
+          "Ran thousands of video rental stores"
+        ],
+        [
+          "Use of IS and data",
+          "Used viewing data to recommend and later produce content; data on what customers watch, and no physical stores",
+          "Saw IS as supporting stores, not replacing them"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "الدرس — IS يمكن أن تغيّر قواعد الصناعة، لا أن تجعل العمل الحالي أسرع فقط."
+      ],
+      "items_en": [
+        "Lesson — IS can change the rules of an industry, not just make existing work faster."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "14. العولمة: ما هي، وما الذي يقودها؟",
+      "text_en": "14. Globalization: what it is, and what drives it"
+    },
+    {
+      "type": "text",
+      "text_ar": "العولمة هي التكامل المتزايد للأسواق والإنتاج والمعلومات عبر الحدود الوطنية.",
+      "text_en": "Globalization is the growing integration of markets, production and information across national borders."
+    },
+    {
+      "type": "text",
+      "text_ar": "ونظم المعلومات هي محرك للعولمة وأداة لإدارتها في الوقت نفسه:",
+      "text_en": "Information systems are both a driver of globalization and a tool for managing it:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "الأسواق — يستطيع العملاء في أي مكان الشراء من أي مكان.",
+        "الإنتاج — يُنجَز العمل حيث يكون أرخص أو أفضل.",
+        "المعلومات — تتدفق البيانات فورًا عبر الحدود."
+      ],
+      "items_en": [
+        "Markets — customers anywhere can buy from anywhere.",
+        "Production — work is done where it is cheapest or best.",
+        "Information — data flows instantly across borders."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وما يقود العولمة اليوم:",
+      "text_en": "What drives globalization today:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "الإنترنت — تكلفة شبه صفرية للاتصال العالمي.",
+        "cloud computing — بنية تحتية عالمية عند الطلب.",
+        "global logistics — شحن أرخص وأسرع ومتتبَّع.",
+        "الاتفاقيات التجارية — حواجز أقل بين الأسواق.",
+        "mobile access — مليارات العملاء المتصلين.",
+        "remote work — فرق منتشرة عبر الدول."
+      ],
+      "items_en": [
+        "The internet — near-zero cost of global communication.",
+        "Cloud computing — global infrastructure on demand.",
+        "Global logistics — cheaper, faster, tracked shipping.",
+        "Trade agreements — lower barriers between markets.",
+        "Mobile access — billions of connected customers.",
+        "Remote work — teams spread across countries."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "15. استراتيجيات الأعمال العالمية: أربع طرق لتنظيم الأنظمة",
+      "text_en": "15. Global business strategies: four ways to organise systems"
+    },
+    {
+      "type": "text",
+      "text_ar": "في إطار من Laudon وLaudon، تحدد الاستراتيجية كيفية تنظيم الأنظمة:",
+      "text_en": "In a framework from Laudon and Laudon, the strategy decides how systems are organised:"
+    },
+    {
+      "type": "table",
+      "title_ar": "استراتيجيات الأعمال العالمية: أربع طرق لتنظيم الأنظمة",
+      "title_en": "Global business strategies: four ways to organise systems",
+      "columns_ar": [
+        "الاستراتيجية",
+        "كيف تُنظَّم الشركة",
+        "الأنظمة"
+      ],
+      "columns_en": [
+        "Strategy",
+        "How the firm is organised",
+        "Systems"
+      ],
+      "rows_ar": [
+        [
+          "domestic exporter",
+          "يقع مقره في الوطن ويبيع في الخارج",
+          "مركزية في الوطن"
+        ],
+        [
+          "multinational",
+          "وحدات محلية تعمل باستقلالية",
+          "لامركزية، ولكل دولة أنظمتها الخاصة"
+        ],
+        [
+          "franchiser",
+          "يُحدَّد المنتج مركزيًا ويُشغَّل محليًا",
+          "مكررة في كل موقع"
+        ],
+        [
+          "transnational",
+          "تعمل كمنظمة عالمية واحدة",
+          "شبكية عالمية مشتركة"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Domestic exporter",
+          "Headquartered at home and sells abroad",
+          "Centralised at home"
+        ],
+        [
+          "Multinational",
+          "Local units run independently",
+          "Decentralised; each country has its own systems"
+        ],
+        [
+          "Franchiser",
+          "Product defined centrally, operated locally",
+          "Duplicated in each location"
+        ],
+        [
+          "Transnational",
+          "Operates as one global organisation",
+          "Networked, shared global systems"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "16. ستة تحديات لنظم المعلومات العالمية",
+      "text_en": "16. Six challenges for global information systems"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "اللغة والثقافة — الواجهات والتدريب وأساليب العمل تختلف.",
+        "العملات والضرائب — قواعد محاسبية متعددة.",
+        "المناطق الزمنية — دعم وتنسيق على مدار الساعة.",
+        "التنظيم — قوانين حماية البيانات وتوطينها.",
+        "البنية التحتية — جودة شبكات وتكاليف غير متساوية.",
+        "المعايير — صيغ وقواعد عمل مختلفة."
+      ],
+      "items_en": [
+        "Language and culture — interfaces, training and work styles differ.",
+        "Currencies and taxes — multiple accounting rules.",
+        "Time zones — support and coordination around the clock.",
+        "Regulation — data protection and data localisation laws.",
+        "Infrastructure — uneven network quality and costs.",
+        "Standards — different formats and business rules."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "17. offshoring و outsourcing: الفوائد والمخاطر",
+      "text_en": "17. Offshoring and outsourcing: benefits and risks"
+    },
+    {
+      "type": "table",
+      "title_ar": "offshoring و outsourcing: الفوائد والمخاطر",
+      "title_en": "Offshoring and outsourcing: benefits and risks",
+      "columns_ar": [
+        "الفوائد أو المخاطر",
+        "النقاط"
+      ],
+      "columns_en": [
+        "Benefits or risks",
+        "Points"
+      ],
+      "rows_ar": [
+        [
+          "الفوائد",
+          "تكاليف عمالة أقل؛ الوصول إلى مهارات وقدرات؛ عمل على مدار الساعة عبر المناطق الزمنية."
+        ],
+        [
+          "المخاطر",
+          "تكاليف خفية للتنسيق ومراقبة الجودة؛ فقدان المعرفة الداخلية؛ حماية البيانات عبر الحدود."
+        ]
+      ],
+      "rows_en": [
+        [
+          "Benefits",
+          "Lower labour costs; access to skills and capacity; round-the-clock work across time zones."
+        ],
+        [
+          "Risks",
+          "Hidden costs of coordination and quality control; loss of internal knowledge; data protection across borders."
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "ومصر نفسها وجهة لـ outsourcing، إذ يعمل كثير من الخريجين لعملاء في الخليج وأوروبا والولايات المتحدة.",
+      "text_en": "Egypt is itself an outsourcing destination, with many graduates working for clients in the Gulf, Europe and the US."
+    },
+    {
+      "type": "heading",
+      "text_ar": "18. مصر في الاقتصاد الرقمي العالمي",
+      "text_en": "18. Egypt in the global digital economy"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "IT outsourcing — شركات مصرية ومراكز عالمية تقدم البرمجيات والدعم والخدمات في الخارج.",
+        "ميزة لغوية — مهارات العربية والإنجليزية والفرنسية تخدم الأسواق الإقليمية والأوروبية.",
+        "دعم حكومي — هيئة ITIDA تروج لصادرات تكنولوجيا المعلومات وتدعم شركات التكنولوجيا المحلية."
+      ],
+      "items_en": [
+        "IT outsourcing — Egyptian firms and global centres delivering software, support and services abroad.",
+        "Language advantage — Arabic, English and French skills serving regional and European markets.",
+        "Government support — ITIDA promotes IT exports and supports local technology companies."
+      ],
+      "title_ar": "نقاط قوة مصر",
+      "title_en": "Egypt's strengths"
+    },
+    {
+      "type": "text",
+      "text_ar": "وتشكّل قواعد البيانات مثل القانون 151 لسنة 2020 وقوانين العملاء مثل GDPR كيفية عبور البيانات للحدود.",
+      "text_en": "Data rules such as Law 151/2020 and client laws such as GDPR shape how data may cross borders."
+    },
+    {
+      "type": "text",
+      "text_ar": "وبالنسبة لخريجي نظم المعلومات، فالعولمة ليست أمرًا نظريًا — بل هي سوق العمل.",
+      "text_en": "For IS graduates, globalization is not abstract — it is the job market."
+    }
+  ],
+  "image": null
+}

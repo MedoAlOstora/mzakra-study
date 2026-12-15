@@ -1,0 +1,1143 @@
+{
+ "schema_version": 4,
+ "subject": "discrete-structure",
+ "lecture": 3,
+ "title_en": "Chapter 3: Trees, Traversal and Search",
+ "title_ar": "الفصل الثالث: الأشجار والـtraversal والبحث",
+ "blocks": [
+  {
+   "type": "heading",
+   "text_ar": "1. أساسيات الـtree",
+   "text_en": "1. Tree basics"
+  },
+  {
+   "type": "text",
+   "text_ar": "الـtree مجموعة nodes (دوائر فيها حروف أو قيم) تصل بينها edges (خطوط). في أي tree عدد الـedges أقل من عدد الـnodes بواحد: إذا كان عدد الـnodes هو \\(N\\) فعدد الـedges هو \\(N-1\\).",
+   "text_en": "A tree is a set of nodes (circles holding letters or values) joined by edges (lines). In any tree the edges are one fewer than the nodes: with \\(N\\) nodes there are \\(N-1\\) edges."
+  },
+  {
+   "type": "diagram",
+   "kind": "tree",
+   "title_ar": "مثال الشجرة والـdepth",
+   "title_en": "The example tree and depths",
+   "caption_ar": "الـroot هو \\(A\\). الـleaves هي \\(\\{D,E,G,H\\}\\)، وsibling الـ\\(G\\) هو \\(F\\)، وsibling الـ\\(C\\) هو \\(B\\)، وancestor الـ\\(B\\) هو \\(A\\). ترتيب الأبناء من الشمال لليمين هو نفس ترتيب الـedges، والرقم بجانب كل node هو الـdepth بتاعها.",
+   "caption_en": "The root is \\(A\\). The leaves are \\(\\{D,E,G,H\\}\\); the sibling of \\(G\\) is \\(F\\), the sibling of \\(C\\) is \\(B\\), and the ancestor of \\(B\\) is \\(A\\). Left-to-right child order follows the edge order, and the number beside each node is its depth.",
+   "nodes": [
+    {
+     "id": "A",
+     "label_ar": "A, d=1",
+     "label_en": "A, d=1"
+    },
+    {
+     "id": "B",
+     "label_ar": "B, d=2",
+     "label_en": "B, d=2"
+    },
+    {
+     "id": "C",
+     "label_ar": "C, d=2",
+     "label_en": "C, d=2"
+    },
+    {
+     "id": "D",
+     "label_ar": "D, d=3",
+     "label_en": "D, d=3"
+    },
+    {
+     "id": "E",
+     "label_ar": "E, d=3",
+     "label_en": "E, d=3"
+    },
+    {
+     "id": "F",
+     "label_ar": "F, d=3",
+     "label_en": "F, d=3"
+    },
+    {
+     "id": "G",
+     "label_ar": "G, d=3",
+     "label_en": "G, d=3"
+    },
+    {
+     "id": "H",
+     "label_ar": "H, d=4",
+     "label_en": "H, d=4"
+    }
+   ],
+   "edges": [
+    {
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "from": "C",
+     "to": "F"
+    },
+    {
+     "from": "C",
+     "to": "G"
+    },
+    {
+     "from": "F",
+     "to": "H"
+    }
+   ]
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "term_ar": "node",
+     "term_en": "node",
+     "definition_ar": "الدائرة التي تحمل الحرف أو القيمة.",
+     "definition_en": "The circle holding a letter or value."
+    },
+    {
+     "term_ar": "edge",
+     "term_en": "edge",
+     "definition_ar": "الخط الواصل بين node وأخرى.",
+     "definition_en": "The line joining one node to another."
+    },
+    {
+     "term_ar": "root",
+     "term_en": "root",
+     "definition_ar": "الـnode التي ليس لها أب (parent)، وهي بداية الشجرة.",
+     "definition_en": "The node with no parent; the start of the tree."
+    },
+    {
+     "term_ar": "leaf",
+     "term_en": "leaf",
+     "definition_ar": "node ليس لها أبناء، أي لا يتفرع منها شيء.",
+     "definition_en": "A node with no children; nothing branches from it."
+    },
+    {
+     "term_ar": "sibling",
+     "term_en": "sibling",
+     "definition_ar": "node تشترك مع أخرى في نفس الأب.",
+     "definition_en": "A node sharing the same parent as another node."
+    },
+    {
+     "term_ar": "ancestor",
+     "term_en": "ancestor",
+     "definition_ar": "أي node على الطريق من الـnode صعودًا إلى الـroot.",
+     "definition_en": "Any node on the path from a node up to the root."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "2. الـdepth والـheight",
+   "text_en": "2. Depth and height"
+  },
+  {
+   "type": "text",
+   "text_ar": "في هذه المحاضرة الـdepth يُحسب لكل node بدءًا من الـroot بـ\\(d=1\\)، وكل ابن يزيد واحدًا عن أبيه. أما الـheight فيُحسب للـroot فقط، وهو أكبر depth في الشجرة.",
+   "text_en": "In this lecture depth is counted for every node starting with the root at \\(d=1\\), each child one more than its parent. Height is taken for the root only and equals the largest depth in the tree."
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "في المثال: \\(d(A)=1\\)، و\\(d(B)=d(C)=2\\)، و\\(d(H)=4\\) هي الأعمق.",
+    "إذن height الشجرة \\(=4\\)، والـleaves هي \\(\\{D,E,G,H\\}\\) لأن \\(F\\) لها ابن هو \\(H\\) فليست leaf."
+   ],
+   "items_en": [
+    "In the example: \\(d(A)=1\\), \\(d(B)=d(C)=2\\), and \\(d(H)=4\\) is the deepest.",
+    "So the height is \\(4\\), and the leaves are \\(\\{D,E,G,H\\}\\) since \\(F\\) has the child \\(H\\) and is not a leaf."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "3. الـbinary tree",
+   "text_en": "3. Binary tree"
+  },
+  {
+   "type": "text",
+   "text_ar": "في الـbinary tree كل أب له على الأكثر ابنان، أي عدد أبناء أي node هو \\(0\\) أو \\(1\\) أو \\(2\\) فقط. وجود node لها ثلاثة أبناء علامة حمراء: الشجرة ليست binary.",
+   "text_en": "In a binary tree every parent has at most two children, so each node has \\(0\\), \\(1\\) or \\(2\\) children only. A node with three children is a red flag: the tree is not binary."
+  },
+  {
+   "type": "heading",
+   "text_ar": "4. الـfull binary tree",
+   "text_en": "4. Full binary tree"
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "كل node لها \\(0\\) أو \\(2\\) من الأبناء فقط.",
+    "وجود node لها ابن واحد فقط يكسر شرط الـfull."
+   ],
+   "items_en": [
+    "Every node has either \\(0\\) or \\(2\\) children only.",
+    "A single node with exactly one child breaks the full condition."
+   ]
+  },
+  {
+   "type": "diagram",
+   "kind": "tree",
+   "title_ar": "مثال full binary tree",
+   "title_en": "Full binary tree example",
+   "caption_ar": "\\(A\\) و\\(B\\) لكل منهما ابنان، و\\(C\\) و\\(D\\) و\\(E\\) leaves بلا أبناء، فالشجرة full. ترتيب الأبناء من الشمال لليمين هو نفس ترتيب الـedges.",
+   "caption_en": "\\(A\\) and \\(B\\) each have two children, while \\(C\\), \\(D\\) and \\(E\\) are leaves with none, so the tree is full. Left-to-right child order follows the edge order.",
+   "nodes": [
+    {
+     "id": "A",
+     "label_ar": "A",
+     "label_en": "A"
+    },
+    {
+     "id": "B",
+     "label_ar": "B",
+     "label_en": "B"
+    },
+    {
+     "id": "C",
+     "label_ar": "C",
+     "label_en": "C"
+    },
+    {
+     "id": "D",
+     "label_ar": "D",
+     "label_en": "D"
+    },
+    {
+     "id": "E",
+     "label_ar": "E",
+     "label_en": "E"
+    }
+   ],
+   "edges": [
+    {
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "from": "B",
+     "to": "E"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "5. الـcomplete binary tree",
+   "text_en": "5. Complete binary tree"
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "كل المستويات ممتلئة تمامًا ما عدا المستوى الأخير.",
+    "المستوى الأخير يُملأ من الشمال إلى اليمين بلا فراغات: الزيادة على الشمال تبقى complete، أما node على اليمين مع فراغ على شمالها فليست complete."
+   ],
+   "items_en": [
+    "Every level is completely filled except possibly the last.",
+    "The last level is filled from left to right with no gaps: extra nodes on the left stay complete, but a node on the right with an empty place to its left is not complete."
+   ]
+  },
+  {
+   "type": "diagram",
+   "kind": "tree",
+   "title_ar": "مثال complete binary tree",
+   "title_en": "Complete binary tree example",
+   "caption_ar": "المستوى الأخير فيه \\(D\\) و\\(E\\) و\\(F\\) مملوء من الشمال بلا فراغ، و\\(F\\) هي الابن الشمال لـ\\(C\\). لو كانت \\(F\\) ابنًا يمينًا ومكان الشمال فارغًا لما كانت الشجرة complete. ترتيب الأبناء من الشمال لليمين هو نفس ترتيب الـedges.",
+   "caption_en": "The last level holds \\(D\\), \\(E\\) and \\(F\\) filled from the left with no gap, and \\(F\\) is the left child of \\(C\\). If \\(F\\) were a right child with the left place empty, the tree would not be complete. Left-to-right child order follows the edge order.",
+   "nodes": [
+    {
+     "id": "A",
+     "label_ar": "A",
+     "label_en": "A"
+    },
+    {
+     "id": "B",
+     "label_ar": "B",
+     "label_en": "B"
+    },
+    {
+     "id": "C",
+     "label_ar": "C",
+     "label_en": "C"
+    },
+    {
+     "id": "D",
+     "label_ar": "D",
+     "label_en": "D"
+    },
+    {
+     "id": "E",
+     "label_ar": "E",
+     "label_en": "E"
+    },
+    {
+     "id": "F",
+     "label_ar": "F",
+     "label_en": "F"
+    }
+   ],
+   "edges": [
+    {
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "from": "C",
+     "to": "F"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "6. الـperfect binary tree",
+   "text_en": "6. Perfect binary tree"
+  },
+  {
+   "type": "text",
+   "text_ar": "في الـperfect binary tree كل المستويات ممتلئة تمامًا. كل node داخلية لها ابنان، وكل الـleaves في نفس المستوى.",
+   "text_en": "In a perfect binary tree all levels are completely filled. Every internal node has two children and all leaves sit on the same level."
+  },
+  {
+   "type": "diagram",
+   "kind": "tree",
+   "title_ar": "مثال perfect binary tree",
+   "title_en": "Perfect binary tree example",
+   "caption_ar": "المستويات الثلاثة ممتلئة: \\(1\\) ثم \\(2\\) ثم \\(4\\) nodes، والـleaves \\(D\\) و\\(E\\) و\\(F\\) و\\(G\\) في نفس المستوى. ترتيب الأبناء من الشمال لليمين هو نفس ترتيب الـedges.",
+   "caption_en": "All three levels are filled: \\(1\\), then \\(2\\), then \\(4\\) nodes, and the leaves \\(D\\), \\(E\\), \\(F\\) and \\(G\\) share one level. Left-to-right child order follows the edge order.",
+   "nodes": [
+    {
+     "id": "A",
+     "label_ar": "A",
+     "label_en": "A"
+    },
+    {
+     "id": "B",
+     "label_ar": "B",
+     "label_en": "B"
+    },
+    {
+     "id": "C",
+     "label_ar": "C",
+     "label_en": "C"
+    },
+    {
+     "id": "D",
+     "label_ar": "D",
+     "label_en": "D"
+    },
+    {
+     "id": "E",
+     "label_ar": "E",
+     "label_en": "E"
+    },
+    {
+     "id": "F",
+     "label_ar": "F",
+     "label_en": "F"
+    },
+    {
+     "id": "G",
+     "label_ar": "G",
+     "label_en": "G"
+    }
+   ],
+   "edges": [
+    {
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "from": "C",
+     "to": "F"
+    },
+    {
+     "from": "C",
+     "to": "G"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "warning",
+   "text_ar": "لا تخلط بين الأنواع الثلاثة: node بابن واحد تكسر الـfull والـperfect، لكنها قد تبقى complete إذا كان الابن على الشمال والمستوى الأخير مملوءًا من الشمال بلا فراغ.",
+   "text_en": "Do not mix up the three types: a node with one child breaks full and perfect, but the tree can still be complete if that child is on the left and the last level is filled from the left with no gap."
+  },
+  {
+   "type": "heading",
+   "text_ar": "7. الـBST (binary search tree)",
+   "text_en": "7. BST (binary search tree)"
+  },
+  {
+   "type": "text",
+   "text_ar": "الـBST شجرة binary مرتّبة بالقيم: الأصغر على الشمال والأكبر على اليمين. الشرط يسري على الشجرة الفرعية كلها، لا على الابن المباشر فقط.",
+   "text_en": "A BST is a binary tree ordered by value: smaller on the left, larger on the right. The rule applies to the whole subtree, not only to the direct child."
+  },
+  {
+   "type": "diagram",
+   "kind": "tree",
+   "title_ar": "مثال BST",
+   "title_en": "BST example",
+   "caption_ar": "شمال \\(50\\) كل القيم أصغر منها ويمينها كل القيم أكبر منها. ترتيب الأبناء من الشمال لليمين هو نفس ترتيب الـedges.",
+   "caption_en": "Everything left of \\(50\\) is smaller than it and everything right of it is larger. Left-to-right child order follows the edge order.",
+   "nodes": [
+    {
+     "id": "50",
+     "label_ar": "50",
+     "label_en": "50"
+    },
+    {
+     "id": "30",
+     "label_ar": "30",
+     "label_en": "30"
+    },
+    {
+     "id": "70",
+     "label_ar": "70",
+     "label_en": "70"
+    },
+    {
+     "id": "20",
+     "label_ar": "20",
+     "label_en": "20"
+    },
+    {
+     "id": "40",
+     "label_ar": "40",
+     "label_en": "40"
+    },
+    {
+     "id": "60",
+     "label_ar": "60",
+     "label_en": "60"
+    },
+    {
+     "id": "80",
+     "label_ar": "80",
+     "label_en": "80"
+    }
+   ],
+   "edges": [
+    {
+     "from": "50",
+     "to": "30"
+    },
+    {
+     "from": "50",
+     "to": "70"
+    },
+    {
+     "from": "30",
+     "to": "20"
+    },
+    {
+     "from": "30",
+     "to": "40"
+    },
+    {
+     "from": "70",
+     "to": "60"
+    },
+    {
+     "from": "70",
+     "to": "80"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "لفحص أي node قارنها بكل أسلافها: \\(60\\) أكبر من \\(50\\) وأصغر من \\(70\\)، لذلك مكانها شمال \\(70\\) صحيح.",
+    "وبالمثل \\(40\\) أكبر من \\(30\\) وأصغر من \\(50\\)، و\\(20\\) أصغر من \\(30\\)، و\\(80\\) أكبر من \\(70\\)."
+   ],
+   "items_en": [
+    "To check any node, compare it with all its ancestors: \\(60\\) is greater than \\(50\\) and smaller than \\(70\\), so its place left of \\(70\\) is correct.",
+    "Likewise \\(40\\) is greater than \\(30\\) and smaller than \\(50\\), \\(20\\) is smaller than \\(30\\), and \\(80\\) is greater than \\(70\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "8. الـtree traversal",
+   "text_en": "8. Tree traversal"
+  },
+  {
+   "type": "table",
+   "title_ar": "أنواع الـtraversal الثلاثة",
+   "title_en": "The three traversals",
+   "columns_ar": [
+    "النوع",
+    "الترتيب",
+    "مكان العلامة الصغيرة"
+   ],
+   "columns_en": [
+    "Type",
+    "Order",
+    "Small mark position"
+   ],
+   "rows_ar": [
+    [
+     "pre-order",
+     "\\(P\\ L\\ R\\) (root ثم left ثم right)",
+     "على شمال الـnode"
+    ],
+    [
+     "in-order",
+     "\\(L\\ P\\ R\\) (left ثم root ثم right)",
+     "تحت الـnode"
+    ],
+    [
+     "post-order",
+     "\\(L\\ R\\ P\\) (left ثم right ثم root)",
+     "على يمين الـnode"
+    ]
+   ],
+   "rows_en": [
+    [
+     "pre-order",
+     "\\(P\\ L\\ R\\) (root, left, right)",
+     "on the left of the node"
+    ],
+    [
+     "in-order",
+     "\\(L\\ P\\ R\\) (left, root, right)",
+     "below the node"
+    ],
+    [
+     "post-order",
+     "\\(L\\ R\\ P\\) (left, right, root)",
+     "on the right of the node"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text_ar": "هنا \\(P\\) تعني الـparent أو الـroot، و\\(L\\) الشجرة الفرعية الشمال، و\\(R\\) الشجرة الفرعية اليمين، ويُطبَّق الترتيب نفسه داخل كل شجرة فرعية. وبدل تتبّع القاعدة كل مرة، ارسم خطًا صغيرًا على كل node في المكان الموضّح بالجدول ثم امشِ حول الشجرة واقرأ الـnodes بترتيب مرورك بعلاماتها.",
+   "text_en": "Here \\(P\\) is the parent or root, \\(L\\) the left subtree and \\(R\\) the right subtree, and the same order is applied inside every subtree. Instead of re-applying the rule each time, draw a small mark on each node in the position shown in the table, walk around the tree, and read the nodes in the order you pass their marks."
+  },
+  {
+   "type": "heading",
+   "text_ar": "من المحاضرة الرابعة: شجرة 50/30/70/20/40/60/80/45",
+   "text_en": "From lecture 4: the tree 50/30/70/20/40/60/80/45"
+  },
+  {
+   "type": "text",
+   "text_ar": "هذه الشجرة هي التي تتبعها المحاضرة بالترتيب الثلاثة. الـroot هو 50، والـleaves هي 20 و45 و60 و80، والـdepth تصل إلى 3.",
+   "text_en": "This is the tree the lecture traces in all three orders. The root is 50, the leaves are 20, 45, 60 and 80, and the depth reaches 3."
+  },
+  {
+   "type": "steps",
+   "title_ar": "الترتيب الثلاثة على شجرته",
+   "title_en": "The three orders on his tree",
+   "steps_ar": [
+    "preorder = root ثم left ثم right: \\(50, 30, 20, 40, 45, 70, 60, 80\\)",
+    "inorder = left ثم root ثم right: \\(20, 30, 40, 45, 50, 60, 70, 80\\)",
+    "postorder = left ثم right ثم root: \\(20, 45, 40, 30, 60, 80, 70, 50\\)",
+    "لاحظ أن الـinorder خرجت مرتبة تصاعديًا، وهذا لأن الشجرة BST."
+   ],
+   "steps_en": [
+    "preorder = root, then left, then right: \\(50, 30, 20, 40, 45, 70, 60, 80\\)",
+    "inorder = left, then root, then right: \\(20, 30, 40, 45, 50, 60, 70, 80\\)",
+    "postorder = left, then right, then root: \\(20, 45, 40, 30, 60, 80, 70, 50\\)",
+    "The inorder comes out sorted, which is what a BST gives."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "مثال 1 على الـtraversal",
+   "text_en": "Traversal example 1"
+  },
+  {
+   "type": "diagram",
+   "kind": "tree",
+   "title_ar": "شجرة المثال الأول",
+   "title_en": "Example 1 tree",
+   "caption_ar": "\\(F\\) هي الابن اليمين لـ\\(E\\). النتائج: pre-order هي \\(ABCDEF\\)، وin-order هي \\(CBDAEF\\)، وpost-order هي \\(CDBFEA\\). ترتيب الأبناء من الشمال لليمين هو نفس ترتيب الـedges.",
+   "caption_en": "\\(F\\) is the right child of \\(E\\). Results: pre-order is \\(ABCDEF\\), in-order is \\(CBDAEF\\), and post-order is \\(CDBFEA\\). Left-to-right child order follows the edge order.",
+   "nodes": [
+    {
+     "id": "A",
+     "label_ar": "A",
+     "label_en": "A"
+    },
+    {
+     "id": "B",
+     "label_ar": "B",
+     "label_en": "B"
+    },
+    {
+     "id": "E",
+     "label_ar": "E",
+     "label_en": "E"
+    },
+    {
+     "id": "C",
+     "label_ar": "C",
+     "label_en": "C"
+    },
+    {
+     "id": "D",
+     "label_ar": "D",
+     "label_en": "D"
+    },
+    {
+     "id": "F",
+     "label_ar": "F",
+     "label_en": "F"
+    }
+   ],
+   "edges": [
+    {
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "from": "E",
+     "to": "F"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "pre-order تبدأ بالـroot: \\(A\\) ثم شجرة \\(B\\) الفرعية \\(BCD\\) ثم \\(EF\\)، فتكون \\(ABCDEF\\).",
+    "in-order: شجرة \\(B\\) تعطي \\(CBD\\)، ثم \\(A\\)، ثم \\(E\\) قبل ابنها اليمين \\(F\\)، فتكون \\(CBDAEF\\).",
+    "post-order: الأبناء قبل الأب، فتكون \\(CDB\\) ثم \\(FE\\) ثم الـroot أخيرًا: \\(CDBFEA\\)."
+   ],
+   "items_en": [
+    "Pre-order starts at the root: \\(A\\), then the \\(B\\) subtree \\(BCD\\), then \\(EF\\), giving \\(ABCDEF\\).",
+    "In-order: the \\(B\\) subtree gives \\(CBD\\), then \\(A\\), then \\(E\\) before its right child \\(F\\), giving \\(CBDAEF\\).",
+    "Post-order: children before parent, so \\(CDB\\), then \\(FE\\), then the root last: \\(CDBFEA\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "مثال 2 على الـtraversal",
+   "text_en": "Traversal example 2"
+  },
+  {
+   "type": "diagram",
+   "kind": "tree",
+   "title_ar": "شجرة المثال الثاني",
+   "title_en": "Example 2 tree",
+   "caption_ar": "\\(G\\) هي الابن الشمال لـ\\(E\\)، و\\(F\\) هي الابن اليمين لـ\\(C\\). النتائج: in-order هي \\(DBGEACHFI\\)، وpre-order هي \\(ABDEGCFHI\\)، وpost-order هي \\(DGEBHIFCA\\). ترتيب الأبناء من الشمال لليمين هو نفس ترتيب الـedges.",
+   "caption_en": "\\(G\\) is the left child of \\(E\\), and \\(F\\) is the right child of \\(C\\). Results: in-order is \\(DBGEACHFI\\), pre-order is \\(ABDEGCFHI\\), and post-order is \\(DGEBHIFCA\\). Left-to-right child order follows the edge order.",
+   "nodes": [
+    {
+     "id": "A",
+     "label_ar": "A",
+     "label_en": "A"
+    },
+    {
+     "id": "B",
+     "label_ar": "B",
+     "label_en": "B"
+    },
+    {
+     "id": "C",
+     "label_ar": "C",
+     "label_en": "C"
+    },
+    {
+     "id": "D",
+     "label_ar": "D",
+     "label_en": "D"
+    },
+    {
+     "id": "E",
+     "label_ar": "E",
+     "label_en": "E"
+    },
+    {
+     "id": "F",
+     "label_ar": "F",
+     "label_en": "F"
+    },
+    {
+     "id": "G",
+     "label_ar": "G",
+     "label_en": "G"
+    },
+    {
+     "id": "H",
+     "label_ar": "H",
+     "label_en": "H"
+    },
+    {
+     "id": "I",
+     "label_ar": "I",
+     "label_en": "I"
+    }
+   ],
+   "edges": [
+    {
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "from": "C",
+     "to": "F"
+    },
+    {
+     "from": "E",
+     "to": "G"
+    },
+    {
+     "from": "F",
+     "to": "H"
+    },
+    {
+     "from": "F",
+     "to": "I"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "جهة الابن الوحيد تغيّر النتيجة: \\(G\\) شمال \\(E\\) فتأتي قبلها في in-order، و\\(F\\) يمين \\(C\\) فتأتي بعدها.",
+    "in-order: \\(DBGE\\) ثم \\(A\\) ثم \\(CHFI\\)، أي \\(DBGEACHFI\\).",
+    "pre-order: \\(ABDEG\\) ثم \\(CFHI\\)، أي \\(ABDEGCFHI\\). وpost-order: \\(DGEB\\) ثم \\(HIFC\\) ثم \\(A\\)، أي \\(DGEBHIFCA\\)."
+   ],
+   "items_en": [
+    "The side of a single child changes the result: \\(G\\) is left of \\(E\\) so it comes before it in in-order, while \\(F\\) is right of \\(C\\) so it comes after it.",
+    "In-order: \\(DBGE\\), then \\(A\\), then \\(CHFI\\), that is \\(DBGEACHFI\\).",
+    "Pre-order: \\(ABDEG\\) then \\(CFHI\\), that is \\(ABDEGCFHI\\). Post-order: \\(DGEB\\), then \\(HIFC\\), then \\(A\\), that is \\(DGEBHIFCA\\)."
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "exam",
+   "text_ar": "فحص سريع قبل تسليم أي traversal: الـpre-order تبدأ بالـroot، والـpost-order تنتهي بالـroot، وكل node تظهر مرة واحدة بالضبط في كل ترتيب.",
+   "text_en": "Quick check before handing in any traversal: pre-order starts with the root, post-order ends with the root, and every node appears exactly once in each order."
+  },
+  {
+   "type": "heading",
+   "text_ar": "3.9 الـuninformed (blind) search",
+   "text_en": "3.9 Uninformed (blind) search"
+  },
+  {
+   "type": "text",
+   "text_ar": "الـuninformed strategies تستخدم تعريف المسألة فقط: تعرف تكلفة الخطوة واختبار الهدف، لكنها لا تعرف كم الباقي على الهدف.",
+   "text_en": "Uninformed strategies use only the problem definition: they know the step costs and the goal test, but have no idea how close a state is to the goal."
+  },
+  {
+   "type": "heading",
+   "text_ar": "3.9.1 Breadth-First Search (BFS)",
+   "text_en": "3.9.1 Breadth-First Search (BFS)"
+  },
+  {
+   "type": "steps",
+   "title_ar": "BFS — الأضلاع الأقل، مش الأرخص",
+   "title_en": "BFS — fewest edges, not cheapest",
+   "steps_ar": [
+    "توسّع أضلع عقدة أولًا باستخدام queue من نوع FIFO، وهي مكافئة للـlevel-order traversal.",
+    "على المثال: تُوسّع S ثم A ثم B ثم C ثم D ثم G، والـfrontier يصبح \\([S]\\) ثم \\([A,B]\\) ثم \\([B,C,D]\\) ثم \\([C,D,G]\\).",
+    "الحل: \\(S\\rightarrow B\\rightarrow G\\) بضلعين وتكلفة \\(3+6=9\\).",
+    "إذن BFS تجد المسار الأقل عددًا من الأضلاع، وهذا ليس الأرخص هنا."
+   ],
+   "steps_en": [
+    "It expands the shallowest node first with a FIFO queue; it is the search-tree version of level-order traversal.",
+    "On the example it expands S, A, B, C, D, G, with the frontier going \\([S]\\), \\([A,B]\\), \\([B,C,D]\\), \\([C,D,G]\\).",
+    "Solution: \\(S\\rightarrow B\\rightarrow G\\), 2 edges, cost \\(3+6=9\\).",
+    "So BFS finds the path with the fewest edges, which is not the cheapest here."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "3.9.2 Depth-First Search (DFS)",
+   "text_en": "3.9.2 Depth-First Search (DFS)"
+  },
+  {
+   "type": "steps",
+   "title_ar": "DFS — أعمق عقدة أولًا",
+   "title_en": "DFS — deepest node first",
+   "steps_ar": [
+    "تستخدم stack من نوع LIFO، وتكافئ الـpreorder traversal لشجرة البحث.",
+    "على المثال: تدفع S ثم B وA، ثم تدفع D وC من A، ثم G من C.",
+    "الحل: \\(S\\rightarrow A\\rightarrow C\\rightarrow G\\) بتكلفة \\(1+2+6=9\\)، بعد توسيع 4 عقد فقط.",
+    "لكن المسار ليس الأمثل، وDFS قد تدور للأبد على شجرة لا نهائية."
+   ],
+   "steps_en": [
+    "It uses a LIFO stack and corresponds to preorder traversal of the search tree.",
+    "On the example: push S, then B and A; from A push D and C; from C push G.",
+    "Solution: \\(S\\rightarrow A\\rightarrow C\\rightarrow G\\), cost \\(1+2+6=9\\), after expanding only 4 nodes.",
+    "The path is not optimal, and DFS can loop forever on an infinite tree."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "3.9.3 Depth-Limited وIterative Deepening",
+   "text_en": "3.9.3 Depth-limited and iterative deepening search"
+  },
+  {
+   "type": "text",
+   "text_ar": "الـdepth-limited هي DFS تقف عند حد عمق \\(L\\). والـiterative deepening تشغلها بـ\\(L=0,1,2,\\dots\\) حتى تجد الهدف، فتجمع ذاكرة DFS الصغيرة مع اكتمال BFS. على المثال: \\(L=2\\) تعطي \\(S\\rightarrow B\\rightarrow G\\) بنفس المسار الأقل عمقًا، وتكرار المستويات الضحلة رخيص لأن معظم العقد في أعمق مستوى.",
+   "text_en": "Depth-limited search is DFS that stops at depth limit \\(L\\); iterative deepening runs it with \\(L=0,1,2,\\dots\\) until a goal is found, combining the low memory of DFS with the completeness of BFS. On the example \\(L=2\\) gives \\(S\\rightarrow B\\rightarrow G\\), the same shallowest path, and repeating the shallow levels costs little because most nodes are at the deepest level."
+  },
+  {
+   "type": "heading",
+   "text_ar": "3.9.4 Uniform-Cost Search (UCS)",
+   "text_en": "3.9.4 Uniform-Cost Search (UCS)"
+  },
+  {
+   "type": "steps",
+   "title_ar": "UCS — أرخص \\(g(n)\\) أولًا",
+   "title_en": "UCS — lowest \\(g(n)\\) first",
+   "steps_ar": [
+    "توسّع العقدة الأقل تكلفة \\(g(n)\\) باستخدام priority queue، وهي خوارزمية Dijkstra نفسها.",
+    "اختبار الهدف يُطبَّق عند توسيع العقدة لا عند توليدها، وهذا ما يضمن الأمثلية.",
+    "على المثال: التكلفة تتحسن \\(D\\) من 6 إلى 5 ثم \\(G\\) من 9 إلى 8.",
+    "الحل: \\(S\\rightarrow B\\rightarrow D\\rightarrow G\\) بتكلفة 8، وهو الأمثل."
+   ],
+   "steps_en": [
+    "It expands the node with the lowest path cost \\(g(n)\\) using a priority queue; this is Dijkstra's algorithm.",
+    "The goal test is applied when a node is expanded, not when it is generated, which guarantees optimality.",
+    "On the example the cost of D improves from 6 to 5 and of G from 9 to 8.",
+    "Solution: \\(S\\rightarrow B\\rightarrow D\\rightarrow G\\), cost 8, optimal."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "3.9.5 Bidirectional Search",
+   "text_en": "3.9.5 Bidirectional search"
+  },
+  {
+   "type": "text",
+   "text_ar": "تشغّل بحثين معًا، واحد من البداية وواحد من الهدف، وتقف عندما يتقابلان. وبما أن كل بحث يذهب إلى عمق \\(\\frac{d}{2}\\)، فالشغل يقرب من \\(2b^{\\frac{d}{2}}\\) بدل \\(b^{d}\\). مثال: مع \\(b=10\\) و\\(d=6\\) يولّد BFS نحو \\(10^{6}\\) عقدة، والبحث ثنائي الاتجاه نحو \\(2\\cdot 10^{3}\\).",
+   "text_en": "It runs two searches, one forward from the start and one backward from the goal, and stops when they meet. Since each goes only to depth \\(\\frac{d}{2}\\), the work is about \\(2b^{\\frac{d}{2}}\\) instead of \\(b^{d}\\). Example: with \\(b=10\\) and \\(d=6\\), BFS generates about \\(10^{6}\\) nodes and bidirectional search about \\(2\\cdot 10^{3}\\)."
+  },
+  {
+   "type": "heading",
+   "text_ar": "3.10 الـinformed (heuristic) search",
+   "text_en": "3.10 Informed (heuristic) search"
+  },
+  {
+   "type": "text",
+   "text_ar": "الـinformed strategies تستخدم دالة heuristic \\(h(n)\\) تقدّر التكلفة من \\(n\\) إلى أقرب هدف، مثل المسافة المستقيمة على الخريطة، أو عدد البلاطات في غير مكانها، أو مسافة Manhattan في أحجية 8-puzzle.",
+   "text_en": "Informed strategies use a heuristic function \\(h(n)\\) that estimates the cost from \\(n\\) to the nearest goal: straight-line distance on a map, the number of misplaced tiles, or the Manhattan distance in the 8-puzzle."
+  },
+  {
+   "type": "heading",
+   "text_ar": "3.10.1 Greedy Best-First Search",
+   "text_en": "3.10.1 Greedy best-first search"
+  },
+  {
+   "type": "steps",
+   "title_ar": "Greedy — \\(f(n)=h(n)\\)",
+   "title_en": "Greedy — \\(f(n)=h(n)\\)",
+   "steps_ar": [
+    "توسّع العقدة الأصغر \\(h(n)\\)، أي التي تبدو أقرب للهدف.",
+    "على المثال: \\(S:7\\) ثم \\(B:4\\) ثم \\(G:0\\).",
+    "الحل: \\(S\\rightarrow B\\rightarrow G\\) بتكلفة 9، سريع جدًا (3 توسيعات) لكنه ليس الأمثل، لأنه يتجاهل التكلفة المدفوعة."
+   ],
+   "steps_en": [
+    "It expands the node with the smallest \\(h(n)\\), the one that looks closest to the goal.",
+    "On the example: \\(S:7\\), then \\(B:4\\), then \\(G:0\\).",
+    "Solution: \\(S\\rightarrow B\\rightarrow G\\), cost 9, very fast (3 expansions) but not optimal, because it ignores the cost already paid."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "3.10.2 A* Search",
+   "text_en": "3.10.2 A* search"
+  },
+  {
+   "type": "steps",
+   "title_ar": "A* — \\(f(n)=g(n)+h(n)\\)",
+   "title_en": "A* — \\(f(n)=g(n)+h(n)\\)",
+   "steps_ar": [
+    "توسّع العقدة الأصغر \\(f(n)=g(n)+h(n)\\)، أي التكلفة حتى الآن زائد التقدير الباقي.",
+    "A* كاملة، وهي أمثل عندما تكون \\(h\\) admissible في search الشجرة، أو consistent في search الرسم البياني.",
+    "على المثال: تبدأ من \\(S:0+7=7\\)، ثم \\(A:7\\) ثم \\(B:7\\) ثم \\(D:7\\) ثم \\(C:8\\) ثم \\(G:8\\).",
+    "الحل: \\(S\\rightarrow B\\rightarrow D\\rightarrow G\\) بتكلفة 8، نفس إجابة UCS لكن بعدد توسيعات أقل."
+   ],
+   "steps_en": [
+    "It expands the node with the smallest \\(f(n)=g(n)+h(n)\\): cost so far plus estimated cost to go.",
+    "A* is complete, and optimal when \\(h\\) is admissible for tree search or consistent for graph search.",
+    "On the example it starts at \\(S:0+7=7\\), then \\(A:7\\), \\(B:7\\), \\(D:7\\), \\(C:8\\), \\(G:8\\).",
+    "Solution: \\(S\\rightarrow B\\rightarrow D\\rightarrow G\\), cost 8, the same answer as UCS with far fewer expansions."
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "note",
+   "text_ar": "الـtrace الكامل لـA* على الرسم نفسه موجود في الفصل السادس مع Dijkstra، لأن الاثنين خوارزميتا shortest path. هنا يكفي الفرق: \\(f=g+h\\) مع heuristic مقابل \\(g\\) وحدها.",
+   "text_en": "The full A* trace on the same graph sits in chapter 6 with Dijkstra, because both are shortest-path algorithms. What matters here is the difference: \\(f=g+h\\) with a heuristic against \\(g\\) alone."
+  },
+  {
+   "type": "heading",
+   "text_ar": "3.10.3 Hill Climbing",
+   "text_en": "3.10.3 Hill climbing"
+  },
+  {
+   "type": "text",
+   "text_ar": "بحث محلي يحتفظ بالحالة الحالية فقط وينتقل إلى الجار الأفضل قيمة heuristic، ويتوقف عندما لا يوجد جار أفضل. ذاكرته شبه معدومة، لكنه قد يعلق في local maximum أو plateau أو ridge. على المثال: من \\(S\\) ينتقل إلى \\(B\\) (\\(h=4<6\\)) ثم إلى \\(G\\) (\\(h=0\\))، أي نفس مسار greedy غير الأمثل.",
+   "text_en": "A local search that keeps only the current state and moves to the neighbour with the best heuristic value, stopping when no neighbour is better. It uses almost no memory but can get stuck at a local maximum, a plateau or a ridge. On the example it moves from \\(S\\) to \\(B\\) (\\(h=4<6\\)) then to \\(G\\) (\\(h=0\\)), the same non-optimal path as greedy search."
+  },
+  {
+   "type": "heading",
+   "text_ar": "3.11 مقارنة استراتيجيات البحث",
+   "text_en": "3.11 Comparison of search strategies"
+  },
+  {
+   "type": "table",
+   "title_ar": "الأكتمال والأمثلية والزمن والذاكرة",
+   "title_en": "Complete, optimal, time and memory",
+   "columns_ar": [
+    "الاستراتيجية",
+    "كاملة؟",
+    "أمثل؟",
+    "الزمن",
+    "النتيجة على المثال"
+   ],
+   "columns_en": [
+    "Strategy",
+    "Complete?",
+    "Optimal?",
+    "Time",
+    "Result on the example"
+   ],
+   "rows_ar": [
+    [
+     "BFS",
+     "نعم (b محدودة)",
+     "فقط لو تكاليف الخطوات متساوية",
+     "\\(O(b^{d})\\)",
+     "\\(S\\rightarrow B\\rightarrow G\\)، 9"
+    ],
+    [
+     "DFS",
+     "لا",
+     "لا",
+     "\\(O(b^{m})\\)",
+     "\\(S\\rightarrow A\\rightarrow C\\rightarrow G\\)، 9"
+    ],
+    [
+     "Depth-limited",
+     "لا (لو \\(L<d\\))",
+     "لا",
+     "\\(O(b^{L})\\)",
+     "—"
+    ],
+    [
+     "Iterative deepening",
+     "نعم",
+     "فقط لو التكاليف متساوية",
+     "\\(O(b^{d})\\)",
+     "\\(S\\rightarrow B\\rightarrow G\\)، 9"
+    ],
+    [
+     "Uniform-cost",
+     "نعم",
+     "نعم",
+     "\\(O(b^{1+\\frac{C^{*}}{\\epsilon}})\\)",
+     "\\(S\\rightarrow B\\rightarrow D\\rightarrow G\\)، 8"
+    ],
+    [
+     "Bidirectional",
+     "نعم",
+     "نعم مع BFS/UCS",
+     "\\(O(b^{\\frac{d}{2}})\\)",
+     "—"
+    ],
+    [
+     "Greedy best-first",
+     "لا",
+     "لا",
+     "\\(O(b^{m})\\)",
+     "\\(S\\rightarrow B\\rightarrow G\\)، 9"
+    ],
+    [
+     "A*",
+     "نعم",
+     "نعم لو \\(h\\) admissible",
+     "حسب \\(h\\)",
+     "\\(S\\rightarrow B\\rightarrow D\\rightarrow G\\)، 8"
+    ]
+   ],
+   "rows_en": [
+    [
+     "BFS",
+     "Yes (finite b)",
+     "Only if step costs are equal",
+     "\\(O(b^{d})\\)",
+     "\\(S\\rightarrow B\\rightarrow G\\), 9"
+    ],
+    [
+     "DFS",
+     "No",
+     "No",
+     "\\(O(b^{m})\\)",
+     "\\(S\\rightarrow A\\rightarrow C\\rightarrow G\\), 9"
+    ],
+    [
+     "Depth-limited",
+     "No (if \\(L<d\\))",
+     "No",
+     "\\(O(b^{L})\\)",
+     "—"
+    ],
+    [
+     "Iterative deepening",
+     "Yes",
+     "Only if costs are equal",
+     "\\(O(b^{d})\\)",
+     "\\(S\\rightarrow B\\rightarrow G\\), 9"
+    ],
+    [
+     "Uniform-cost",
+     "Yes",
+     "Yes",
+     "\\(O(b^{1+\\frac{C^{*}}{\\epsilon}})\\)",
+     "\\(S\\rightarrow B\\rightarrow D\\rightarrow G\\), 8"
+    ],
+    [
+     "Bidirectional",
+     "Yes",
+     "Yes with BFS/UCS",
+     "\\(O(b^{\\frac{d}{2}})\\)",
+     "—"
+    ],
+    [
+     "Greedy best-first",
+     "No",
+     "No",
+     "\\(O(b^{m})\\)",
+     "\\(S\\rightarrow B\\rightarrow G\\), 9"
+    ],
+    [
+     "A*",
+     "Yes",
+     "Yes if \\(h\\) is admissible",
+     "depends on \\(h\\)",
+     "\\(S\\rightarrow B\\rightarrow D\\rightarrow G\\), 8"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "مراجعة سريعة",
+   "text_en": "Quick recap"
+  },
+  {
+   "type": "table",
+   "title_ar": "اختبار كل نوع",
+   "title_en": "Test for each type",
+   "columns_ar": [
+    "النوع",
+    "الشرط"
+   ],
+   "columns_en": [
+    "Type",
+    "Condition"
+   ],
+   "rows_ar": [
+    [
+     "binary",
+     "كل node لها \\(0\\) أو \\(1\\) أو \\(2\\) من الأبناء"
+    ],
+    [
+     "full",
+     "كل node لها \\(0\\) أو \\(2\\) فقط"
+    ],
+    [
+     "complete",
+     "المستويات ممتلئة عدا الأخير، ويُملأ من الشمال بلا فراغ"
+    ],
+    [
+     "perfect",
+     "كل المستويات ممتلئة والـleaves في مستوى واحد"
+    ],
+    [
+     "BST",
+     "الأصغر شمالًا والأكبر يمينًا في كل شجرة فرعية"
+    ]
+   ],
+   "rows_en": [
+    [
+     "binary",
+     "every node has \\(0\\), \\(1\\) or \\(2\\) children"
+    ],
+    [
+     "full",
+     "every node has \\(0\\) or \\(2\\) children only"
+    ],
+    [
+     "complete",
+     "levels full except the last, filled from the left with no gap"
+    ],
+    [
+     "perfect",
+     "all levels filled, leaves on one level"
+    ],
+    [
+     "BST",
+     "smaller on the left, larger on the right, in every subtree"
+    ]
+   ]
+  }
+ ],
+ "image": null
+}

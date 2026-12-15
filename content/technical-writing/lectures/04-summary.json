@@ -1,0 +1,1143 @@
+{
+  "schema_version": 4,
+  "subject": "technical-writing",
+  "lecture": 4,
+  "title_en": "Research Paper Preparation",
+  "title_ar": "إعداد الورقة البحثية",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "ما الورقة البحثية؟",
+      "text_en": "What Is a Research Paper?"
+    },
+    {
+      "type": "text",
+      "text_ar": "الورقة البحثية كتابة أكاديمية مبنية على البحث الأصلي لكاتبها في موضوع معين، وعلى تحليل نتائج البحث وتفسيرها. وهي مقال موسّع يقدّم تفسيرك أو تقييمك أو حجّتك الخاصة.",
+      "text_en": "A research paper is a piece of academic writing based on its author's original research work on a particular topic and the analysis and interpretation of research findings. It is an expanded essay that presents your own interpretation, evaluation, or argument."
+    },
+    {
+      "type": "table",
+      "title_ar": "المقال مقابل الورقة البحثية",
+      "title_en": "Essay vs. Research Paper",
+      "columns_ar": [
+        "وجه المقارنة",
+        "المقال",
+        "الورقة البحثية"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Essay",
+        "Research paper"
+      ],
+      "rows_ar": [
+        [
+          "مصدر المادة",
+          "تستخدم كل ما تعرفه شخصيًا وفكّرت فيه عن الموضوع.",
+          "تبني على ما تعرفه وتبذل محاولة مقصودة لمعرفة ما يعرفه الخبراء."
+        ],
+        [
+          "الهدف",
+          "عرض معرفتك وأفكارك الشخصية.",
+          "مسح مجال معرفي للوصول إلى أفضل معلومة ممكنة فيه."
+        ]
+      ],
+      "rows_en": [
+        [
+          "Source of material",
+          "You use everything you personally know and have thought about a subject.",
+          "You build upon what you know about the subject and make a deliberate attempt to find out what experts know."
+        ],
+        [
+          "Aim",
+          "To present your personal knowledge and thoughts.",
+          "To survey a field of knowledge in order to find the best possible information in that field."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "كيف تبدأ ورقة بحثية؟",
+      "text_en": "How to Start a Research Paper?"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "اختر موضوعًا يهمّك ويتحدّاك؛ فموقفك من الموضوع يحدّد بدرجة كبيرة مقدار الجهد والحماس الذي تبذله في البحث.",
+        "ركّز على جانب محدود وضيّق نطاق الموضوع، مثل التضييق من «التنوع البيولوجي» إلى «التنوع البيولوجي في Bengaluru».",
+        "أهم شيء أن تختار موضوعًا تستطيع التعامل معه؛ تجنّب الموضوعات شديدة التقنية أو العلمية أو المتخصصة.",
+        "تجنّب الموضوعات التي يكون الوصول إلى بياناتها محدودًا.",
+        "لا تختر موضوعًا مثيرًا للجدل، مثل التعدّي الديني أو فساد الأحزاب السياسية."
+      ],
+      "items_en": [
+        "Choose a topic which interests and challenges you; your attitude towards the topic will largely determine the amount of effort and enthusiasm you put into research.",
+        "Focus on a limited aspect and narrow the topic down, for example from “biodiversity” to “biodiversity in Bengaluru”.",
+        "The most important thing is to select a subject that you can manage; avoid subjects that are very technical, learned, or specialized.",
+        "Avoid subjects which have limited access to data.",
+        "Do not go for a controversial topic, for example religious encroachment or political parties' corruption."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "خطوات كتابة ورقة بحثية",
+      "text_en": "Steps to Write a Research Paper"
+    },
+    {
+      "type": "text",
+      "text_ar": "الكتابة بتنظيم جيد وتركيز ذهني تجعل العملية أسهل؛ فالورقة لن تكتب نفسها، لكن بالتخطيط والإعداد الجيدين تأتي الكتابة في مكانها عمليًا. وقد يختلف عدد الصفحات بحسب موضوع البحث، لكن الورقة تتكوّن عمومًا من 8 إلى 10 صفحات.",
+      "text_en": "Research paper writing with good organization and focus of mind can make the process easier; the paper won't write itself, but by planning and preparing well, the writing practically falls into place. The number of pages may vary depending upon the topic of research work, but it generally comprises up to 8 to 10 pages."
+    },
+    {
+      "type": "steps",
+      "title_ar": "المراحل الأربع الرئيسية",
+      "title_en": "The four main stages",
+      "steps_ar": [
+        "اختيار الموضوع",
+        "بحث الموضوع",
+        "عمل مخطط تفصيلي (outline)",
+        "الكتابة الفعلية"
+      ],
+      "steps_en": [
+        "Choosing a topic",
+        "Researching your topic",
+        "Making an outline",
+        "Doing the actual writing"
+      ]
+    },
+    {
+      "type": "steps",
+      "title_ar": "الأقسام العشرة الرئيسية لورقة بحثية ضيّقة النطاق",
+      "title_en": "The ten major sections of a narrower research paper",
+      "steps_ar": [
+        "الملخص (Abstract)",
+        "المقدمة (Introduction)",
+        "مراجعة الأدبيات (Review of Literature)",
+        "الأهداف (Objectives)",
+        "المنهجية وقاعدة البيانات المستخدمة (Methodology and database used)",
+        "التحليل البحثي أو المناقشة البحثية (Research Analysis or Research Discussion)",
+        "النتائج أو الاستنتاجات المستخلصة (Results or Finding)",
+        "التوصيات/المقترحات (Recommendations/suggestions)",
+        "الخلاصات (Conclusions)",
+        "المراجع/الاستشهادات (References/Citations)"
+      ],
+      "steps_en": [
+        "Abstract",
+        "Introduction",
+        "Review of Literature",
+        "Objectives",
+        "Methodology and database used",
+        "Research Analysis or Research Discussion",
+        "Results or Finding",
+        "Recommendations/suggestions",
+        "Conclusions",
+        "References/Citations"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "1. الملخص (Abstract)",
+      "text_en": "1. Abstract"
+    },
+    {
+      "type": "text",
+      "text_ar": "الملخص موجز قصير لمقال بحثي أو رسالة علمية أو مراجعة أو وقائع مؤتمر أو أي تحليل معمّق لموضوع أو تخصص معين، ويُستخدم غالبًا لمساعدة القارئ على معرفة غرض الورقة بسرعة. وعند استخدامه يظهر دائمًا في بداية المخطوطة، بوصفه نقطة الدخول لأي ورقة علمية أو طلب براءة اختراع؛ فبقراءته يحصل القارئ على فكرة عن الورقة البحثية.",
+      "text_en": "An abstract is a brief summary of a research article, thesis, review, conference proceeding, or any in-depth analysis of a particular subject or discipline, and is often used to help the reader quickly ascertain the paper's purpose. When used, an abstract always appears at the beginning of a manuscript, acting as the point-of-entry for any given scientific paper or patent application; by reading it, the reader gets some idea about the research paper."
+    },
+    {
+      "type": "steps",
+      "title_ar": "أنواع المعلومات المعتادة في معظم الملخصات",
+      "title_en": "The typical kinds of information found in most abstracts",
+      "steps_ar": [
+        "السياق أو معلومات الخلفية لبحثك: الموضوع العام قيد الدراسة، والموضوع المحدد لبحثك.",
+        "الأسئلة المركزية أو بيان المشكلة الذي يعالجه بحثك.",
+        "ما هو معروف بالفعل عن هذا السؤال، وما فعلته الأبحاث السابقة أو أظهرته.",
+        "الأسباب الرئيسية، والحاجة الملحّة، والمبرّر، وأهداف بحثك: لماذا يستحق هذا الموضوع الدراسة؟ هل تسدّ فجوة في بحث سابق؟ هل تطبّق أساليب جديدة لإلقاء نظرة جديدة على أفكار أو بيانات موجودة؟ هل تحسم خلافًا داخل أدبيات مجالك؟ ويشمل ذلك أساليبك البحثية و/أو التحليلية.",
+        "نتائجك أو استخلاصاتك أو حججك الرئيسية.",
+        "أهمية نتائجك أو حججك أو آثارها."
+      ],
+      "steps_en": [
+        "The context or background information for your research; the general topic under study; the specific topic of your research.",
+        "The central questions or statement of the problem your research addresses.",
+        "What's already known about this question, what previous research has done or shown.",
+        "The main reason(s), the exigency, the rationale, the goals for your research — why is that topic worth examining? Are you filling a gap in previous research? Applying new methods to take a fresh look at existing ideas or data? Resolving a dispute within the literature in your field? — together with your research and/or analytical methods.",
+        "Your main findings, results, or arguments.",
+        "The significance or implications of your findings or arguments."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "2. المقدمة (Introduction)",
+      "text_en": "2. Introduction"
+    },
+    {
+      "type": "text",
+      "text_ar": "المقدمة هي الخطوة التمهيدية الأولى للبدء في كتابة أي عمل بحثي؛ ففي هذا القسم تُشرح تفاصيل الموضوعات ويُذكر سبب اختيار هذا الموضوع. مثال: إذا كان موضوع الورقة «أهمية E-Banking لخدمات البنوك التقليدية»، نكتب في المقدمة عن العوامل المؤثرة في خدمات البنوك عبر الإنترنت وأنواع E-Banking بصورة عامة.",
+      "text_en": "The introduction is the foremost preliminary step for proceeding with any research work writing; in this section details about the topics are elaborated and the reason for choosing this topic is also mentioned. Example: if the topic of the research paper is “Importance of E-Banking on Traditional Banking Services”, then in the introduction section we write about factors affecting online banking services and types of E-Banking in a general view."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "التحقق من جدوى الموضوع",
+      "title_en": "Checking the viability of the topic",
+      "items_ar": [
+        "اقرأ الأعمال المنشورة بالفعل في المجال نفسه.",
+        "ابحث على الإنترنت (Googling) عن موضوع عملك البحثي.",
+        "احضر المؤتمرات وورش العمل والندوات في المجالات نفسها أو المجالات المرتبطة بها.",
+        "افهم المصطلحات العلمية والمصطلحات الخاصة (jargon) المرتبطة بعملك البحثي."
+      ],
+      "items_en": [
+        "Read already published work in the same field.",
+        "Google (search online for) the topic of your research work.",
+        "Attend conferences, workshops, and symposiums on the same fields or on related counterparts.",
+        "Understand the scientific terms and jargon related to your research work."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "3. منطقة الدراسة (Study area) و4. الأهداف (Objectives)",
+      "text_en": "3. Study Area and 4. Objectives"
+    },
+    {
+      "type": "text",
+      "text_ar": "**منطقة الدراسة:** مكوّن حيوي في البحث، لأن تحديد منطقة الدراسة يجعل البحث أضيق نطاقًا؛ ففي هذا القسم تُكتب تفاصيل منطقة الدراسة، مثل معاملات الأموال في البنك، والأهم من ذلك العملاء.\n\n**الأهداف:** تتناول سبب كتابتنا لهذه المجلة البحثية، مثل: اتخاذ الخطوات اللازمة لتثقيف العملاء بشأن التقنية الجديدة، والاحتفاظ بالعملاء الحاليين وجذب عملاء جدد.",
+      "text_en": "**Study area:** a vital component in research, as taking a study area makes a research narrower; in this section details about the study area are written, like money transaction in a bank and, most importantly, customers.\n\n**Objectives:** this deals with why we are writing this research journal, for example: to take necessary steps to educate the customers regarding the new technology, and to retain the existing customers and attract new customers."
+    },
+    {
+      "type": "heading",
+      "text_ar": "5. المنهجية وقاعدة البيانات المستخدمة",
+      "text_en": "5. Methodology and Database Used"
+    },
+    {
+      "type": "text",
+      "text_ar": "في هذا القسم يُكتب الأسلوب الذي نستخدمه في كتابة بحثنا. مثال: إذا كان البحث عن مزايا E-Banking على الأسلوب التقليدي، يمكن عرض مقارنة لوسائل الدفع عبر السنوات بخطوط اتجاه ومخطط علاقات، ومعرفة خلفية التقنية ومعايير الأمان والمخاطر وغيرها.",
+      "text_en": "In this section, which method we are using for writing our research is written. Example: if the research is advantages of e-banking over the traditional method, then comparison on payment modes over the years can be presented with trend lines and a relationship diagram, and the background of technology and security standards, risk, etc. can be known."
+    },
+    {
+      "type": "table",
+      "title_ar": "الأساليب الأولية والثانوية",
+      "title_en": "Primary and secondary methods",
+      "columns_ar": [
+        "الأسلوب",
+        "كيف تُجمع المادة"
+      ],
+      "columns_en": [
+        "Method",
+        "How the material is gathered"
+      ],
+      "rows_ar": [
+        [
+          "الأسلوب الأولي (Primary)",
+          "الذهاب شخصيًا إلى الميدان، أو أسلوب الاستبيان."
+        ],
+        [
+          "الأسلوب الثانوي (Secondary)",
+          "من التعداد والكتب والمجلات والصحف والأدبيات الرمادية (grey literature) ورسائل Ph.D. والإنترنت وغيرها."
+        ]
+      ],
+      "rows_en": [
+        [
+          "Primary method",
+          "Personally going to the field, or through the questionnaire method."
+        ],
+        [
+          "Secondary method",
+          "From census, books, journals, newspapers, grey literature, Ph.D. theses, the Internet, etc."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "6. الإسهاب البحثي (Research Elaboration)",
+      "text_en": "6. Research Elaboration"
+    },
+    {
+      "type": "text",
+      "text_ar": "هنا تُصاغ المادة البحثية بالأفكار المجموعة في الخطوات السابقة، باعتماد أي من الأساليب المناسبة التالية:",
+      "text_en": "Now it is to articulate the research work with ideas gathered in the above steps by adopting any of the suitable approaches below:"
+    },
+    {
+      "type": "terms",
+      "title_ar": "أساليب الإسهاب البحثي",
+      "title_en": "Approaches to research elaboration",
+      "items": [
+        {
+          "term_ar": "تجميع الأجزاء معًا (Bits and Pieces together)",
+          "term_en": "Bits and Pieces together",
+          "definition_ar": "دمج كل معلوماتك المبحوثة في صورة مجلة أو ورقة بحثية؛ ويمكن للباحث الاستعانة بعمل منجز بالفعل بوصفه لبنة بداية لورقته.",
+          "definition_en": "Combine all your researched information in the form of a journal or research paper; the researcher can take the reference of already accomplished work as a starting building block of its paper."
+        },
+        {
+          "term_ar": "الانطلاقة السريعة (Jump Start)",
+          "term_en": "Jump Start",
+          "definition_ar": "ينجح هذا الأسلوب أكثر بتوجيه باحثين زملاء، إذ يتلقى الكتّاب مدخلات من زملائهم أو يطلبونها باستمرار؛ فيغتني مخزون معلومات الورقة بتعليقات الخبراء أو التحديثات، ويشعر الباحث بالثقة في عمله وينطلق في بدء كتابة الورقة.",
+          "definition_en": "This approach works best in the guidance of fellow researchers: the authors continuously receive or ask inputs from their fellows. It enriches the information pool of your paper with expert comments or upgradations, and the researcher feels confident about their work and takes a jump to start the paper writing."
+        },
+        {
+          "term_ar": "استخدام برامج المحاكاة (Simulation software)",
+          "term_en": "Use of Simulation software",
+          "definition_ar": "توجد برامج كثيرة تحاكي العملية المتضمنة في عملك البحثي وتنتج النتيجة الممكنة؛ فيمكن الحصول على النتائج المحاكاة للورقة مما يسهّل عملية كتابتها، مثل Cesim Bank simulation وSimarch، وهو حل للتعلم من خلال محاكاة البنوك.",
+          "definition_en": "There are numbers of software available which can mimic the process involved in your research work and can produce the possible result; the simulated results of your paper can be obtained and it eases the process of paper writing. Some processing software are Cesim Bank simulation and Simarch, which is the solution for learning through banking simulation."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "7. المقترحات والتوصيات و8. النتائج أو الاستخلاصات",
+      "text_en": "7. Suggestions and Recommendations and 8. Results or Finding"
+    },
+    {
+      "type": "text",
+      "text_ar": "**المقترحات والتوصيات:** يمكن تقديم مقترحات لدراسات مستقبلية وتوصيات بحيث تُحل المشكلة بواسطة أي حكومة أو منظمة غير حكومية (NGO). مثال: للبنوك عبر الإنترنت مزايا كثيرة ويستحق الأمر على الأقل إتاحة خيار التعامل المصرفي عبر الإنترنت، لكنك قد تفضّل أيضًا بعض خصائص البنوك التقليدية والاتحادات الائتمانية، وإذا لم تكن مرتاحًا للتقنية فقد تكون البنوك عبر الإنترنت متاعب أكثر مما تستحق.\n\n**النتائج أو الاستخلاصات:** قسم فيه تفاصيل أكثر عن بحثك استمرارًا للقسم السابق، وتُلخّص فيه كل المادة البحثية في نقاط حتى يفهم القارئ بسهولة.",
+      "text_en": "**Suggestions and Recommendations:** suggestions for future studies and recommendations can be given so that the problem is solved by any government or NGO. Example: there are numerous benefits to online banking and it's worth at least having the option to bank online, but you might also prefer some features of traditional banks and credit unions, and if you're not comfortable with technology, online banking may be more trouble than it's worth.\n\n**Results or Finding:** this section also has more details about your research in continuation with the above section; in this section all the research matter will be summed up into points so that the reader can understand easily."
+    },
+    {
+      "type": "heading",
+      "text_ar": "9. الخلاصات (Conclusions) و10. المراجع (References)",
+      "text_en": "9. Conclusions and 10. References"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "الخلاصات",
+      "title_en": "Conclusions",
+      "items_ar": [
+        "يحتوي هذا القسم على خلاصات بحثك؛ فباعتماد الممارسات السابقة يمكن كتابة كل البنى الرئيسية لورقة بحثية وتجميعها معًا لتكوين بحث كامل جاهز لمراجعة الأقران (Peer review).",
+        "تختتم معظم الأوراق البحثية بإعادة صياغة عبارة الأطروحة (thesis statement): اعرض أطروحتك مرة أخرى لكن أعد صياغتها.",
+        "لخّص باختصار النقاط التي طرحتها، وخصّص وقتًا لشرح سبب اعتقادك أن هذه النقاط تدعم قضيتك.",
+        "إذا كان بحثك غير حاسم، فخصّص وقتًا لبيان سبب اعتقادك أن هذا الموضوع يستحق مزيدًا من البحث."
+      ],
+      "items_en": [
+        "This section will have conclusions about your research; by adopting the above practices all major constructs of a research paper can be written and together compiled to form a complete research ready for peer review.",
+        "Most research papers conclude with a restated thesis statement: present your thesis again, but reword it.",
+        "Briefly summarize the points you've made, and take a moment to explain why you believe those points support your case.",
+        "If your research is inconclusive, take a moment to point out why you believe this topic bears further research."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "**المراجع:** يحتوي هذا القسم على كل الاستشهادات التي استخدمناها في كتابة بحثنا.",
+      "text_en": "**References:** this section will have all the citations which we have used in writing our research."
+    },
+    {
+      "type": "heading",
+      "text_ar": "أنواع الاستشهاد الرئيسية",
+      "text_en": "The Major Citation Types"
+    },
+    {
+      "type": "table",
+      "title_ar": "أنواع الاستشهاد المستخدمة في الأوراق البحثية",
+      "title_en": "Citation types used in research papers",
+      "columns_ar": [
+        "الأسلوب",
+        "يُستخدم في / صورته"
+      ],
+      "columns_en": [
+        "Style",
+        "Used for / its form"
+      ],
+      "rows_ar": [
+        [
+          "APA: American Psychological Association",
+          "دراسات العلوم الاجتماعية؛ الاستشهادات داخل النص تستخدم اسم عائلة المؤلف وسنة النشر بين قوسين."
+        ],
+        [
+          "MLA: Modern Language Association",
+          "العلوم الإنسانية واللغات الأجنبية والإنجليزية ودراسات البلاغة؛ الاستشهادات داخل النص تستخدم اسم المؤلف ورقم الصفحة، وتُدرج معلومات المصدر كاملة في صفحة Works Cited في نهاية الورقة."
+        ],
+        [
+          "Chicago: مبني على The Chicago Manual of Style (CMOS)",
+          "بعض الدراسات؛ أوراق Chicago بمسافة مزدوجة بين السطور ومحاذاة لليسار، ولها متطلبات محددة لصفحة العنوان والببليوغرافيا."
+        ],
+        [
+          "Author-date",
+          "أسلوب استشهاد يستخدم استشهادات داخل النص وقائمة مراجع لذكر المؤلف والتاريخ ورقم صفحة المصادر؛ يُستخدم للعلوم والعلوم الاجتماعية، وتقدَّم الاستشهادات في قائمة مراجع في نهاية الفصل أو الكتاب، ولا يستخدم أرقامًا علوية (superscripts) فلا تتطلب إعادة ترتيب النص إعادة ترقيم الحواشي."
+        ],
+        [
+          "IEEE: The Institute of Electrical and Electronics Engineers",
+          "IEEE Transactions والمجلات والرسائل (Letters)؛ يقدّم هذا الدليل إرشادات لتقسيم أجزاء الورقة والاستشهاد بالأشكال والجداول وقواعد النحو."
+        ]
+      ],
+      "rows_en": [
+        [
+          "APA: American Psychological Association",
+          "Used for social science studies; APA in-text citations use the author's last name and the year of publication in parentheses."
+        ],
+        [
+          "MLA: Modern Language Association",
+          "Used for humanities, foreign language, English, and rhetoric studies; MLA in-text citations use the author's name and the page number, and the entire source information is included in a Works Cited page at the end of the paper."
+        ],
+        [
+          "Chicago: based on The Chicago Manual of Style (CMOS)",
+          "Used for some studies; Chicago format papers are double-spaced, left-aligned, and have specific requirements for the title page and bibliography."
+        ],
+        [
+          "Author-date",
+          "A citation style that uses in-text citations and a reference list to note the author, date, and page number of sources; used for sciences and social sciences, it provides citations in a reference list at the end of the chapter or book, and it doesn't use superscripts, so reordering the text doesn't require renumbering notes."
+        ],
+        [
+          "IEEE: The Institute of Electrical and Electronics Engineers",
+          "Used for IEEE Transactions, Journals, and Letters; this style manual provides guidance for dividing the parts of a paper, citing figures and tables, and grammar rules."
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "أمثلة على المصدر نفسه بثلاثة أساليب:\n\n1. **MLA:** Kamal, M, and Siva Prathaap. “HOW TO AVOID REJECTION OF RESEARCH PAPER BY JOURNALS.” International Journal of Research and Analytical Reviews (IJRAR (2019): n. pag. Print.\n2. **APA:** Kamal, M., & Prathaap, S. (2019). HOW TO AVOID REJECTION OF RESEARCH PAPER BY JOURNALS. International Journal of Research and Analytical Reviews (IJRAR)\n3. **CHICAGO:** Kamal, M, and Siva Prathaap. “HOW TO AVOID REJECTION OF RESEARCH PAPER BY JOURNALS.” International Journal of Research and Analytical Reviews (IJRAR, 2019)",
+      "text_en": "Examples of the same source in three styles:\n\n1. **MLA:** Kamal, M, and Siva Prathaap. “HOW TO AVOID REJECTION OF RESEARCH PAPER BY JOURNALS.” International Journal of Research and Analytical Reviews (IJRAR (2019): n. pag. Print.\n2. **APA:** Kamal, M., & Prathaap, S. (2019). HOW TO AVOID REJECTION OF RESEARCH PAPER BY JOURNALS. International Journal of Research and Analytical Reviews (IJRAR)\n3. **CHICAGO:** Kamal, M, and Siva Prathaap. “HOW TO AVOID REJECTION OF RESEARCH PAPER BY JOURNALS.” International Journal of Research and Analytical Reviews (IJRAR, 2019)"
+    },
+    {
+      "type": "heading",
+      "text_ar": "كتابة تقرير الرسالة العلمية (Thesis Report Writing)",
+      "text_en": "Thesis Report Writing"
+    },
+    {
+      "type": "heading",
+      "text_ar": "ما الرسالة العلمية (Thesis)؟",
+      "text_en": "What Is a Thesis?"
+    },
+    {
+      "type": "text",
+      "text_ar": "الرسالة العلمية ورقة كبيرة أو عمل متعدد الفصول مبني على موضوع يتعلق بمجال دراستك، وهي عمل بحثي علمي مكتوب بنقد. وتُقدَّم عادة من طلاب يتخرجون في برنامج ماجستير، والغرض منها إتاحة الفرصة للطلاب لإظهار معرفتهم وخبرتهم في المادة التي درسوها ضمن البرنامج.",
+      "text_en": "A thesis is a large paper, or multi-chapter work, based on a topic relating to your field of study; it is a critically written scholarly piece of research work. Typically, it is submitted by students graduating from a master's program, and its purpose is to allow students to showcase their knowledge and expertise within the subject matter they have been studying as part of the program."
+    },
+    {
+      "type": "heading",
+      "text_ar": "ما الأطروحة (Dissertation)؟",
+      "text_en": "What Is a Dissertation?"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "الأطروحة كتابة علمية أطول نسبيًا تسرد عملك البحثي طوال برنامج الدكتوراه.",
+        "يحصل الباحث على Ph.D. بعد تقديم أطروحته والدفاع عنها.",
+        "تشمل كل المعلومات عن البحث الأصلي أو البحث الموسّع في موضوع جديد أو موجود أجراه مرشح Ph.D."
+      ],
+      "items_en": [
+        "A dissertation is a comparatively lengthier piece of scholarly writing that accounts for your research work throughout the doctoral program.",
+        "A researcher earns the Ph.D. after submitting and defending his/her dissertation.",
+        "It includes all information about the original research or expanded research on a new or existing topic conducted by the Ph.D. candidate."
+      ]
+    },
+    {
+      "type": "table",
+      "title_ar": "الفرق بين الأطروحة والرسالة العلمية",
+      "title_en": "Dissertation vs. Thesis: Differences",
+      "columns_ar": [
+        "وجه الفرق",
+        "الرسالة العلمية (Thesis)",
+        "الأطروحة (Dissertation)"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Thesis",
+        "Dissertation"
+      ],
+      "rows_ar": [
+        [
+          "وقت الإنجاز",
+          "تُقدَّم في ختام برنامج ماجستير.",
+          "تُقدَّم للحصول على Ph.D."
+        ],
+        [
+          "الغرض",
+          "تجميع بحثي يضمن أن الباحث مطّلع جيدًا ولديه معرفة بموضوع البحث الذي تعلّمه في برنامج الدراسة.",
+          "تتيح للباحث المساهمة بنظريات ومعلومات جديدة في الأدبيات الموجودة في مجال البحث."
+        ]
+      ],
+      "rows_en": [
+        [
+          "When completed",
+          "Presented at the culmination of a master's program.",
+          "Presented to earn a Ph.D."
+        ],
+        [
+          "Purpose",
+          "A compilation of research ensuring that the researcher is well-informed and has knowledge about the research topic learned in the study program.",
+          "Provides an opportunity for the researcher to contribute new theories and information to the existing literature in the research field."
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title_ar": "تسلسل ملف الرسالة العلمية",
+      "title_en": "Sequence of the thesis file",
+      "steps_ar": [
+        "صفحة العنوان (Title page)",
+        "إقرار الطالب وشهادته (Student's Declaration and Certificate)",
+        "الشكر والتقدير (Acknowledgements)",
+        "جدول المحتويات (Table of Contents)",
+        "قائمة الأشكال (List of Figures)",
+        "قائمة الجداول (List of Tables)",
+        "الملخص (Abstract)",
+        "الفصول (Chapters)",
+        "الخلاصة والنطاق المستقبلي (Conclusion and Future Scope)",
+        "المراجع والببليوغرافيا (References and Bibliography)",
+        "الملحق إن وُجد (Appendix)"
+      ],
+      "steps_en": [
+        "Title page",
+        "Student's Declaration and Certificate",
+        "Acknowledgements",
+        "Table of Contents",
+        "List of Figures",
+        "List of Tables",
+        "Abstract",
+        "Chapters",
+        "Conclusion and Future Scope",
+        "References and Bibliography",
+        "Appendix (if any)"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "إرشادات كتابة تقرير ما قبل الرسالة / الرسالة النهائية",
+      "text_en": "Guidelines for Pre-thesis / Final Thesis Report Writing"
+    },
+    {
+      "type": "table",
+      "title_ar": "أحجام الخطوط",
+      "title_en": "Font sizes",
+      "columns_ar": [
+        "العنصر",
+        "الحجم والتنسيق"
+      ],
+      "columns_en": [
+        "Element",
+        "Size and formatting"
+      ],
+      "rows_ar": [
+        [
+          "عنوان الفصل",
+          "16 (عريض Bold) بأحرف كبيرة (uppercase)"
+        ],
+        [
+          "العنوان الفرعي، مثل 1.1",
+          "14 (عريض) بأحرف كبيرة"
+        ],
+        [
+          "العناوين الفرعية، مثل 1.1.1",
+          "12 (عريض) بأحرف كبيرة"
+        ],
+        [
+          "العناوين الفرعية، مثل 1.1.1.1",
+          "12 (عريض) بحالة العنوان (titlecase)"
+        ],
+        [
+          "النص (script)",
+          "12"
+        ],
+        [
+          "تعليقات الأشكال والجداول",
+          "12، عريض، وبحالة العنوان"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Chapter heading",
+          "Size 16 (Bold), uppercase"
+        ],
+        [
+          "Sub heading, e.g. 1.1",
+          "14 (Bold), uppercase"
+        ],
+        [
+          "Subtitles, e.g. 1.1.1",
+          "12 (Bold), uppercase"
+        ],
+        [
+          "Subtitles, e.g. 1.1.1.1",
+          "12 (Bold), titlecase"
+        ],
+        [
+          "Text (script)",
+          "12"
+        ],
+        [
+          "Figure captions and table captions",
+          "12 size, bold, and title case"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "الخط Times New Roman، وتباعد السطور 1½.",
+        "يجب أن يكون هناك اتساق في كتابة العناوين والعناوين الفرعية في كل الفصول؛ فإذا وُضع عنوان الفصل في منتصف الصفحة وجب أن يكون في المنتصف في كل الفصول، ولا يُسطَّر تحته.",
+        "تجنّب التسطير والنقطتين الرأسيتين (:).",
+        "للإشارة إلى شكل، اكتب أسفل الشكل بالصيغة Fig.1.5؛ وللإشارة إلى جدول، اكتب أعلى الجدول بالصيغة Table 1.5.",
+        "يجب ذكر كل الأشكال والجداول والإشارة إليها وشرحها في الفقرات المجاورة.",
+        "لا تكتب التقرير أبدًا بصيغة المتكلم (first person)، بل اكتب author…….",
+        "في المسح الأدبي لا تذكر الورقة ذكرًا كاملًا، بل اكتب مثل: Chatterji et al in [1], have discussed/concluded/suggested/reported ………… حيث [1] رقم الورقة المذكورة في المراجع والببليوغرافيا.",
+        "في المراجع والببليوغرافيا تكون صيغة ذكر الورقة: [1] Chatterji S. (أسماء كل المؤلفين)، “Title”، مجلات أو وقائع المؤتمر، مكان المؤتمر، Vol 5.No.2, pp 365-370، الشهر، سنة النشر.",
+        "توضع المراجع في الفصول بالصورة [1]، بترتيب ورودها.",
+        "يجب أن توجد فقرة ختامية في نهاية كل فصل، تكون خلاصة ذلك الفصل ومقدمة للفصل التالي، ولا يُعطى لها عنوان «خلاصة».",
+        "في تقرير ما قبل الرسالة: صفحة عنوان، ثم جدول محتويات، ثم تبدأ الفصول؛ ولا يوجد شكر وتقدير أو شهادة أو قائمة أشكال وغيرها.",
+        "تحقق من الإملاء.",
+        "يجب أن يطابق جدول المحتويات العناوين وأرقام الصفحات في متن النص تمامًا، ويُتّبع نموذج كتابته بدقة في كل فصل."
+      ],
+      "items_en": [
+        "Font: Times New Roman; line spacing: 1½.",
+        "There should be uniformity in writing headings and sub-headings in all chapters; if the chapter title is placed at the center of the page, then it should be at the centre in all the chapters, and do not underline it.",
+        "Avoid underlines and colon, i.e. :",
+        "To indicate a figure, write below the figure and the format should be Fig.1.5; to indicate a table, write above the table and the format should be Table 1.5.",
+        "All the figures and tables should be mentioned/referred/explained in the adjoining paragraphs.",
+        "Never write the report in first person, instead write author…….",
+        "In literature survey, do not give full mention of the paper; instead write like this: Chatterji et al in [1], have discussed/concluded/suggested/reported ……….. Here [1] is the number of the paper mentioned in References and Bibliography.",
+        "In References and Bibliography, the mention of a paper should be: [1] Chatterji S. (the names of all authors), “Title”, Journals or proceedings of the conference, Place of the Conference, Vol 5.No.2, pp 365-370, month, year of publication.",
+        "The references should be placed in the chapters in the form as [1], in the order of occurrence.",
+        "There should be a concluding paragraph at the end of each chapter; this paragraph should be the conclusion of that chapter and an introduction to the next chapter, and no heading as conclusion is to be given.",
+        "In a pre-thesis report there should be a title page, then Table of Contents, and then chapters should start; there should not be any acknowledgment, certificate, list of figures, etc.",
+        "Check the spellings.",
+        "The table of contents should exactly match the headings and the page numbers in the text matter, and its sample writing should be strictly followed in every chapter."
+      ]
+    },
+    {
+      "type": "steps",
+      "title_ar": "تسلسل الفصول",
+      "title_en": "Sequence of chapters",
+      "steps_ar": [
+        "الفصل 1: المقدمة (Introduction)",
+        "الفصل 2: مراجعة الأدبيات (Literature Review) — 2.1 المقدمة، 2.2 مراجعة الأدبيات، 2.3 الاستنتاجات المستخلصة من مراجعة الأدبيات، 2.4 نطاق العمل",
+        "الفصل 3: العمل المقترح (Proposed Work) — 3.1 تعريف المشكلة، 3.2 العمل المقترح",
+        "الفصل 4: المنهجية (Methodology)، ثم النتيجة المتوقعة (Expected Outcome)",
+        "المراجع والببليوغرافيا في النهاية — لا تكون فصلًا"
+      ],
+      "steps_en": [
+        "Chapter 1 Introduction",
+        "Chapter 2 Literature Review — 2.1 Introduction, 2.2 Literature Review, 2.3 Inferences Drawn out of Literature Review, 2.4 Scope of the Work",
+        "Chapter 3 Proposed Work — 3.1 Problem Definition, 3.2 Proposed Work",
+        "Chapter 4 Methodology, then Expected Outcome",
+        "References and Bibliography at the end — it should not be a chapter"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "عملية مراجعة المجلات (Journal Reviewing Process)",
+      "text_en": "Journal Reviewing Process"
+    },
+    {
+      "type": "text",
+      "text_ar": "تشمل العملية محرري المجلة ومراجعين خبراء مستقلين يقيّمون المقالات المقدّمة، ويمكن لمراجعي الأقران أن يوصوا بما إذا كانوا يعتقدون أن المقال يجب قبوله أو رفضه من المجلة.",
+      "text_en": "The process involves both the journal editors and independent expert reviewers, who evaluate the submitted articles; peer reviewers can recommend whether or not they believe an article should be accepted or rejected by the journal."
+    },
+    {
+      "type": "steps",
+      "title_ar": "مخطط تدفق المراجعة: المؤلف والمحرر والمراجع",
+      "title_en": "Review flowchart: author, editor, and reviewer",
+      "steps_ar": [
+        "المؤلف يقدّم الورقة (Submit paper).",
+        "المحرر يجري اختيارًا تحريريًا أوليًا (Editorial pre-selection): عند الرفض [Reject] يقرر ويُعلم المؤلف، وعند القبول [OK] يعيّن مراجعين (Assign reviewers).",
+        "المراجع يراجع ويقترح قرارًا (Review and suggest decision).",
+        "المحرر يقرر ويُعلم المؤلف (Decide and notify author): [Reject] ينتهي الأمر، [Accept] يجهّز المؤلف المخطوطة النهائية الجاهزة للتصوير (camera ready manuscript)، [Revision required] يراجع المؤلف الورقة ويعيد تقديمها.",
+        "المحرر يتحقق من التعديلات (Check revisions): إن لم تلزم مراجعة [No review required] عاد إلى القرار وإعلام المؤلف، وإن لزمت مراجعة [Review required] عاد إلى تعيين المراجعين.",
+        "المحرر يقدّم المخطوطة النهائية إلى الناشر (Submit to publisher)."
+      ],
+      "steps_en": [
+        "The author submits the paper.",
+        "The editor makes an editorial pre-selection: on [Reject] the editor decides and notifies the author; on [OK] the editor assigns reviewers.",
+        "The reviewer reviews and suggests a decision.",
+        "The editor decides and notifies the author: [Reject] ends the process, [Accept] the author prepares the camera ready manuscript, [Revision required] the author revises and re-submits the paper.",
+        "The editor checks revisions: if [No review required] it returns to decide and notify author; if [Review required] it returns to assign reviewers.",
+        "The editor submits the camera ready manuscript to the publisher."
+      ]
+    },
+    {
+      "type": "steps",
+      "title_ar": "مخطط تدفق ثانٍ: فحص الانتحال حتى النشر",
+      "title_en": "Second flowchart: plagiarism checking through to publication",
+      "steps_ar": [
+        "المؤلف يقدّم المقالات إلى المكتب التحريري (Editorial Office) لفحص الجودة والانتحال (Plagiarism).",
+        "إذا كان المقال منتحلًا/منسوخًا (Plagiarized/Copied): نعم (Yes) يُرفض (Reject)؛ لا (No) يُقبل للمراجعة (Accepted for Review) ويعود إلى المكتب التحريري.",
+        "المقالات المقبولة تذهب إلى هيئة التحرير (Editorial Board) للمراجعة والتعليقات، ثم إلى المراجعين (Reviewers) للمراجعة والتعليقات.",
+        "قرار القبول (Accepted): نعم (Yes) يُعدّ المقال بصيغة نشر المجلة ويُنشر في العدد التالي؛ لا (No) يُرسل إشعار إلى المؤلف بتعليقات المراجعين المعدّلة عبر هيئة التحرير، ويعود إلى المكتب التحريري."
+      ],
+      "steps_en": [
+        "The author submits articles to the Editorial Office for quality and plagiarism checking.",
+        "If the article is plagiarized (copied): Yes — Reject; No — Accepted for Review, returning to the Editorial Office.",
+        "Accepted articles go to the Editorial Board for review and comments, then to the Reviewers for review and comments.",
+        "Accepted decision: Yes — the article is set up in journal publication format and published in the next issue; No — notification to the author with the revised reviewers' comments through the editorial board, returning to the Editorial Office."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الفحص الأولي (Initial screening)",
+      "text_en": "Initial Screening"
+    },
+    {
+      "type": "text",
+      "text_ar": "بعد تقديم مقال إلى مجلة، يفحص محرر المجلة المخطوطة ويقرر ما إذا كان سيرسلها إلى مراجعة أقران كاملة؛ ولا تُرسل إلا بعد اجتياز الفحص الأولي إلى مراجعَين مستقلين أو أكثر من مراجعي الأقران. وقد تُرفض المقالات غير المناسبة دون مراجعة أقران بتقدير المحرر، أما إذا اجتاز المقال هذه الفحوص الأولية فيُرسل إلى مراجعة الأقران.",
+      "text_en": "After an article is submitted to a journal, a journal editor screens the manuscript and decides whether or not to send it for full peer review; only after clearing the initial screening is the article sent to two or more independent peer reviewers. Unsuitable articles may be rejected without peer review at the editor's discretion, and if the article passes these initial checks, it will be sent for peer review."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "ما ينظر فيه المحررون",
+      "title_en": "What editors will consider",
+      "items_ar": [
+        "هل المخطوطة بجودة كافية لإرسالها إلى مراجعة الأقران؟",
+        "هل تتوافق مع أهداف المجلة ونطاقها، وهل اتّبعت إرشادات الأسلوب وتعليمات المؤلفين؟",
+        "هل تقدّم مساهمة مهمة في الأدبيات الموجودة؟"
+      ],
+      "items_en": [
+        "Is the manuscript good enough quality to be sent for peer review?",
+        "Does it conform to the aims and scope of the journal and has it followed the style guidelines and instructions for authors?",
+        "Does it make a significant contribution to the existing literature?"
+      ]
+    },
+    {
+      "type": "bullets",
+      "title_ar": "فوائد الفحص الأولي",
+      "title_en": "Benefits of initial screening",
+      "items_ar": [
+        "قرار سريع للمؤلفين: إذا كانت المخطوطة خارج نطاق المجلة بوضوح، فالرفض السريع يتيح للمؤلف تقديم مقاله إلى مجلة أخرى بسرعة أكبر.",
+        "لا يُهدَر وقت مراجعي الأقران في تقييم مخطوطة رديئة الجودة بوضوح وتقديم ملاحظات عليها."
+      ],
+      "items_en": [
+        "A quick decision for authors — if the manuscript clearly lies outside the scope of the journal, then a rapid rejection allows the author to submit their article to another journal more quickly.",
+        "Peer reviewers' time is not wasted evaluating and giving feedback on a manuscript of clearly inferior quality."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "لماذا مراجعة الأقران مهمة؟ وكم تستغرق؟",
+      "text_en": "Why Is Peer Review Important? How Long Does It Take?"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "مراجعة الأقران مهمة جدًا للحفاظ على المعايير العالية للاتصالات العلمية وجودة المجلات الفردية، وهي أيضًا دعم مهم للباحثين مؤلفي الأوراق.",
+        "تعتمد كل مجلة على العمل الجاد للمراجعين في مقدمة عملية مراجعة الأقران؛ فهم من يختبرون كل مقال وينقّحونه قبل النشر.",
+        "عمليًا، يمكن لعملية مراجعة الأقران أن تنبّهك إلى أي أخطاء في عملك أو فجوات في الأدبيات ربما غفلت عنها."
+      ],
+      "items_en": [
+        "Peer review is vitally important to uphold the high standards of scholarly communications and maintain the quality of individual journals, and it is also an important support for the researchers who author the papers.",
+        "Every journal depends on the hard work of reviewers who are at the forefront of the peer review process; the reviewers are the ones who test and refine each article before publication.",
+        "Practically, the peer review process can alert you, the author, to any errors in your work or gaps in the literature you may have overlooked."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title_ar": "مدة مراجعة الأقران",
+      "title_en": "How long peer review takes",
+      "items_ar": [
+        "تطلب المجلات عادة من المراجعين إكمال مراجعاتهم خلال 3-4 أسابيع.",
+        "لكن قليلًا من المجلات لديه آلية لفرض الموعد النهائي، ولذلك يصعب التنبؤ بمدة عملية مراجعة الأقران.",
+        "قد تستغرق الأوراق شديدة التقنية أو من مجالات متخصصة ضيقة وقتًا أطول، لأن المحررين يحتاجون عادة وقتًا أكثر لإيجاد مراجعين مناسبين."
+      ],
+      "items_en": [
+        "Journals usually ask reviewers to complete their reviews within 3-4 weeks.",
+        "However, few journals have a mechanism to enforce the deadline, which is why it can be hard to predict how long the peer review process will take.",
+        "Highly technical papers or papers from niche subject areas could take longer to review because it often takes editors more time to find appropriate reviewers."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "كيف تجد مراجعي الأقران؟",
+      "text_en": "How to Find Peer Reviewers?"
+    },
+    {
+      "type": "steps",
+      "steps_ar": [
+        "افحص مراجع المقال: قسم المراجع في المقال المقدّم مكان ممتاز للبدء في البحث عن مراجعي أقران.",
+        "استخدم أدوات البحث وقواعد البيانات لإيجاد باحثين يعملون في موضوعات مشابهة، مثل Publons' Reviewer Connect وأدوات Taylor & Francis reviewer locator وJANE وWeb of Science.",
+        "استخدم هيئة التحرير (editorial board).",
+        "انظر في المؤلفين السابقين والمحررين الضيوف: مؤلفو المقالات المنشورة سابقًا ومحررو المجلة الضيوف قد يكونون بالضبط من تبحث عنهم كمراجع.",
+        "اسأل المراجعين الذين يعتذرون عن اقتراحات.",
+        "استخدم كلمات مفتاحية محددة مسبقًا (predefined keywords).",
+        "استخدم مراجعين سابقين.",
+        "استخدم شبكة المحرر الشخصية.",
+        "انظر في استخدام باحثين في بداية مسيرتهم المهنية أو زملاء أصغر."
+      ],
+      "steps_en": [
+        "Check the references in the article: the reference section of a submitted article is an excellent place to start when looking for peer reviewers.",
+        "Use search tools and databases to find researchers working on similar topics, including Publons' Reviewer Connect, Taylor & Francis reviewer locator tools, JANE, and Web of Science.",
+        "Use the editorial board.",
+        "Consider previous authors and guest editors: authors of previously published articles and journal guest editors could be just what you're looking for in a reviewer.",
+        "Ask reviewers who decline for suggestions.",
+        "Use predefined keywords.",
+        "Use previous reviewers.",
+        "Use the editor's personal network.",
+        "Consider using early career researchers or junior colleagues."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "عملية اختيار المجلة (Journal Selection Process)",
+      "text_en": "Journal Selection Process"
+    },
+    {
+      "type": "text",
+      "text_ar": "النشر يضيف إلى الأداء الأكاديمي للسنة، ورغبة كل باحث أن ينشر مقاله البحثي في مجلات مرموقة لضمان أكبر عدد من القراء؛ وتحليل معايير مختلفة قد يساعد على تقرير المجلة.",
+      "text_en": "Publishing adds to academic performance of the year, and every researcher's desire is to publish their research article in reputed journals to ensure maximum readers; analyzing various parameters may help to decide the journal."
+    },
+    {
+      "type": "steps",
+      "title_ar": "معايير اختيار المجلة",
+      "title_en": "Journal selection criteria",
+      "steps_ar": [
+        "تحديد نطاق البحث والجمهور (Define Research Scope and Audience)",
+        "النطاق والتوافق (Scope and matches)",
+        "عامل التأثير والسمعة (Impact Factor and Reputation)",
+        "عملية مراجعة الأقران والممارسات التحريرية (Peer Review Process and Editorial Practices)",
+        "متطلبات المحتوى وبنية المقال (Content Requirements and Article Structure)",
+        "الوصول والرسوم وخيارات الوصول المفتوح (Access, Fees, and Open Access Options)",
+        "الجدول الزمني للنشر ومعدل القبول (Publishing Timeline and Acceptance Rate)"
+      ],
+      "steps_en": [
+        "Define Research Scope and Audience",
+        "Scope and matches",
+        "Impact Factor and Reputation",
+        "Peer Review Process and Editorial Practices",
+        "Content Requirements and Article Structure",
+        "Access, Fees, and Open Access Options",
+        "Publishing Timeline and Acceptance Rate"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الصرامة العلمية والجودة التحريرية",
+      "text_en": "Scientific Rigor and Editorial Quality"
+    },
+    {
+      "type": "text",
+      "text_ar": "**الصرامة العلمية:** مؤشر رئيسي لجودة المجلة هو الصرامة العلمية للمنشورات المنشورة فيها. عند التفكير في النشر في مجلة جديدة أو غير مألوفة، ابدأ بمراجعة منشورات السنوات القليلة الماضية لتقييم تفاصيل مثل غرض البحث وتصميمه ومنهجيته وتحليل البيانات والنتائج والمناقشة، وكلها قد تعطي فكرة عن الجودة العلمية؛ ويجب أن تكون الجداول والأشكال موسومة بوضوح ومقروءة ومناسبة للبيانات، وأن تكون المراجع شاملة وحديثة.",
+      "text_en": "**Scientific rigor:** a key indicator of journal quality is the scientific rigor of the publications published in the journal. When considering publishing in a new or unfamiliar journal, begin with a review of publications published over the past few years to assess details such as the purpose of the research, design and methodology, data analysis, results, and discussion, all of which can lend insight as to scientific quality; tables and figures should be clearly marked, legible, and appropriate for the data, and references should be comprehensive and current."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "الجودة التحريرية",
+      "title_en": "Editorial quality",
+      "items_ar": [
+        "الجودة التحريرية الملحوظة في المنشورات، بما فيها الافتتاحيات، قد تعطي دلائل على جودة المجلة.",
+        "الأخطاء الإملائية وأخطاء النحو وعلامات الترقيم، أو غياب الوضوح والتماسك في الكتابة، تدل على غياب الإشراف التحريري والتزام المراجعين، وقد تشير إلى مجلة غير مناسبة للنشر.",
+        "العناوين والملخصات نفسها قد تكشف الجودة التحريرية: عنوان غير وصفي أو ملخص يحتاج قراءته أكثر من مرة قد يكون علامة تحذير."
+      ],
+      "items_en": [
+        "Editorial quality noted in publications, including editorials, can provide clues as to journal quality.",
+        "Misspellings, grammar and punctuation errors, or lack of clarity and cohesiveness in writing is indicative of lack of editorial oversight and reviewer commitment, and may signal a journal that is not appropriate for publication.",
+        "Titles and abstracts themselves can also be revealing as to editorial quality — a title that is not descriptive or an abstract that needs to be read more than once may be a warning sign."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "شفافية مراجعة الأقران والأخلاقيات",
+      "text_en": "Peer Review Transparency and Ethics"
+    },
+    {
+      "type": "text",
+      "text_ar": "**عملية مراجعة الأقران:** الشفافية بشأنها معيار لجودة المجلة؛ فالمجلة المرموقة تفصح إفصاحًا كاملًا عن عملية مراجعة الأقران، بما يشمل معايير المراجعة واختيار المراجعين ونوع المراجعة والأطر الزمنية وكيفية تعامل هيئة التحرير مع العملية، ويجب أن تتوفر أيضًا على موقع المجلة تفاصيل مثل كيفية التعامل مع تضارب المصالح والسرية والمعايير الأخلاقية الأخرى لمراجعي الأقران.",
+      "text_en": "**Peer review process:** transparency as to the peer review process is a benchmark of journal quality; a reputable journal will fully disclose the peer review process including criteria used for peer review, selection of reviewers, the type of peer review, timeframes for the peer review, and how the peer review process is handled by the editorial board, and details such as how conflicts of interest are handled, confidentiality, and other ethical standards for peer reviewers should also be available from the journal website."
+    },
+    {
+      "type": "text",
+      "text_ar": "**الأخلاقيات:** المجلة الجيدة تتضمن معلومات عن قضايا مثل الانتحال وتضارب المصالح وموافقة مجلس المراجعة الداخلية والموافقة المستنيرة وبحث البشر والحيوانات والسرية والاحتيال والمنشورات المجزأة والتلاعب بالبيانات والصور واعتبارات أخلاقية أخرى، وتتضمن معلومات عن الأخلاقيات على موقعها وتوقعاتها من المؤلفين وكيفية معالجتها هذه القضايا. والمجلات المرموقة تؤيد إرشادات وممارسات فضلى للناشرين مثل International Committee of Medical Journal Editors (ICMJE) وCommittee on Publication Ethics (COPE) وWorld Association of Medical Editors (WAME).",
+      "text_en": "**Ethics:** a quality journal will include information as to issues such as plagiarism, conflicts of interest, internal review board approval, informed consent, human and animal subject research, confidentiality, fraud, segmented publications, data and image manipulation, and other ethical considerations, and will include information as to ethics on the journal website, what their expectations are of authors, and how they address these issues. Reputable journals endorse guidelines and best practices for publishers such as the International Committee of Medical Journal Editors (ICMJE), Committee on Publication Ethics (COPE), and the World Association of Medical Editors (WAME)."
+    },
+    {
+      "type": "heading",
+      "text_ar": "هيئة التحرير وسمعة المجلة ونموذج عملها",
+      "text_en": "Editorial Board Members and Journal Reputation/Business Model"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "أعضاء هيئة التحرير",
+      "title_en": "Editorial board members",
+      "items_ar": [
+        "مراجعة هيئة تحرير المجلة قد تكشف رؤى قيمة عن جودة المجلة.",
+        "يجب أن يكون أعضاء هيئة التحرير خبراء راسخين معروفين في المجال المرتبط بهدف المجلة ونطاقها، ومنتسبين إلى مؤسسات معروفة، وحاصلين على مؤهلات أكاديمية مناسبة."
+      ],
+      "items_en": [
+        "A review of the journal editorial board can reveal valuable insights as to the quality of a journal.",
+        "Editorial board members should be known as established experts in the field related to the aim and scope of the journal, affiliated with known institutions, and hold appropriate academic credentials."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title_ar": "سمعة المجلة / نموذج العمل",
+      "title_en": "Journal reputation / business model",
+      "items_ar": [
+        "سمعة المجلة تشمل ناشر المجلة والمنظمة المجتمعية الراعية لها والهدف والنطاق وبيان المهمة، ضمن معايير أخرى.",
+        "ناشر المجلة أو الجمعية الراعية قد يمنح مصداقية قوية لجودة المجلة.",
+        "يجب أن يكون الهدف والنطاق مذكورين بوضوح، ومعلومات أخرى مثل بيان المهمة أو المنظمات الراعية تساعد على تقييم سمعة المجلة."
+      ],
+      "items_en": [
+        "The reputation of a journal includes the publisher of the journal, the societal organization that sponsors the journal, aim and scope, mission statement, among other criteria.",
+        "The publisher of a journal or the sponsoring society can lend strong credence to the quality of a journal.",
+        "The aim and scope should be clearly stated, and other information such as a mission statement or sponsoring organizations helps to assess the reputation of the journal."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "حقوق المؤلف وحقوق النشر",
+      "text_en": "Author Rights and Copyright"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "سياسة المجلة بشأن حقوق المؤلف وحقوق النشر معيار آخر للمجلة الجيدة.",
+        "حقوق النشر حزمة حقوق تتيح للمؤلفين استخدام العمل أو نشره أو عرضه أو تعديله في أي وسيط.",
+        "حتى قبل 20 سنة، كان المؤلفون ينقلون عادة كل حقوق عملهم إلى ناشر المجلة عند النشر.",
+        "يُنصح المؤلفون بتوقّع أي إعادة استخدام مستقبلية لمنشوراتهم قبل اختيار مجلة وتوقيع نموذج اتفاق حقوق النشر.",
+        "بعض المؤلفين مطالبون بالامتثال لتكليفات الوصول العام من منظمات مثل National Institutes of Health (NIH) أو National Science Foundation (NSF)؛ فإذا لم تسمح مجلة بالامتثال للوصول العام، احتاج المؤلفون إلى النظر في مجلة أخرى."
+      ],
+      "items_en": [
+        "The journal policy as to author rights and copyright is another benchmark of a quality journal.",
+        "Copyright is a bundle of rights that allows authors to use, disseminate, display, or modify the work in any medium.",
+        "Up until 20 years ago, authors routinely transferred all rights to their work to the journal publisher upon publication.",
+        "Authors are advised to anticipate any future re-uses of their publications before selecting a journal and signing a copyright agreement form.",
+        "Some authors are required to comply with public access mandates from organizations such as the National Institutes of Health (NIH) or the National Science Foundation (NSF); if a journal does not allow for compliance with public access, authors will need to consider another journal."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "حالة الفهرسة (Indexing Status)",
+      "text_en": "Indexing Status"
+    },
+    {
+      "type": "text",
+      "text_ar": "يريد المؤلفون أن يكون بحثهم قابلًا للاكتشاف وأن يقرأه الآخرون؛ والمجلة الجيدة تكون مفهرسة في قواعد بيانات ببليوغرافية واستشهادية رئيسية مثل MEDLINE® وElsevier Scopus وEMBASE وClarivate Analytics Web of Science وCumulative Index for Allied and Health Literature (CINAHL) وغيرها. وتنتج National Library of Medicine (NLM) قاعدة MEDLINE®، ولديها معايير علمية وتحريرية صارمة للمجلات المختارة للفهرسة فيها.",
+      "text_en": "Authors want their research to be discoverable and read by others; a quality journal will be indexed by major bibliographic and citation databases such as MEDLINE®, Elsevier Scopus and EMBASE, Clarivate Analytics Web of Science, Cumulative Index for Allied and Health Literature (CINAHL), and others. MEDLINE® is produced by the National Library of Medicine (NLM) and has rigorous scientific and editorial criteria for journals selected for indexing in MEDLINE®."
+    },
+    {
+      "type": "heading",
+      "text_ar": "درجات عامل التأثير (Impact Factor Scores)",
+      "text_en": "Impact Factor Scores"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "يستخدم المؤلفون غالبًا درجات عامل تأثير مختلفة للمجلات كمعايير لاختيار مجلة.",
+        "طُوّرت درجة Journal Citation Reports Journal (JCR) Impact Factor في أوائل الستينيات لاختيار المجلات في قاعدة بيانات Web of Science للاستشهادات وكأداة اقتناء للمكتبات، ثم تطورت عبر السنوات لترتبط بتحديد المجلات «عالية التأثير» للنشر.",
+        "أُطلقت درجات تأثير أخرى حديثًا، منها Eigenfactor الذي قُدّم عام 2008 وCiteScore الذي أُطلق عام 2016.",
+        "تُحسب درجات عامل التأثير للمجلات المفهرسة في قاعدتي Web of Science وScopus، وتعتمد الحسابات عمومًا على عدد الاستشهادات خلال إطار زمني محدد التي حصلت عليها منشورات المجلات؛ فهي تعرض إجمالي الاستشهادات الداعمة لمقالات المجلة، وتتناسب مع نشرها لمقالات الاستشهاد في السنوات الخمس الأخيرة.",
+        "لا يزال JIF عاملًا يحظى بتقدير كبير لدى المؤلفين والمؤسسات وأصحاب العمل حول العالم، ومن الأسهل الحصول على وظائف ومنح وغيرها عندما يكون للباحثين أوراق منشورة في مجلات ذات عامل تأثير مرتفع."
+      ],
+      "items_en": [
+        "Authors often use various journal impact factor scores as criteria for selecting a journal.",
+        "The Journal Citation Reports Journal (JCR) Impact Factor score was developed in the early 1960s for selection of journals in the Web of Science citation database and as an acquisitions tool for libraries, and evolved over the years to be associated with identifying “high impact” journals for publication.",
+        "Other journal impact scores have been launched recently, including the Eigenfactor, introduced in 2008, and CiteScore, launched in 2016.",
+        "Impact factor scores are calculated for indexed journals in the Web of Science and Scopus databases, and broadly the calculations are based on the number of citations within a specific timeframe garnered by publications from journals; it displays the total citations which came in support of the journal articles and is in proportion to its publication of citation articles in the last five years.",
+        "JIF is the factor which is still considered in high esteem by authors, institutions, and employers around the world, and it is easier to get jobs, grants, and others when researchers have to their credit papers published in journals with high impact factor."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "عمليات المجلة (Journal Operations)",
+      "text_en": "Journal Operations"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "تشمل عمليات المجلة ممارسات الأرشفة للمقالات باستخدام منصات مثل PORTICO (https://www.portico.org/) أو JSTOR (https://www.jstor.org/)، وما إذا كان يُعيَّن Digital Object Identifier (DOI) للمقالات أو International Standard Serial Number (ISSN) للمجلة، وجدول النشر.",
+        "جدول نشر غير منتظم وإعلانات مفرطة وأعداد مفقودة أو متقطعة تدل على إدارة مجلة غير مستقرة.",
+        "يجب أن تكون أهداف المجلة ونطاقها وهيئة تحريرها وتعليمات المؤلفين ومعلومات الاتصال بالمجلة متاحة وسهلة الإيجاد."
+      ],
+      "items_en": [
+        "Journal operations include archival practices for articles using platforms such as PORTICO (https://www.portico.org/) or JSTOR (https://www.jstor.org/), whether a Digital Object Identifier (DOI) is assigned to articles or an International Standard Serial Number (ISSN) is assigned to the journal, and the publication schedule.",
+        "An irregular publication schedule, excessive advertising, and missing or sporadic issues are indicative of unstable journal management.",
+        "The aim and scope, editorial board, instructions for authors, and journal contact information should be available and easy to find."
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text_ar": "احذر دعوات النشر المضللة: توجد دعوات كثيرة بالبريد الإلكتروني للنشر في مجلات أو لتقديم ملخص لمؤتمر، وفي بعض الحالات دعوات للتحدث في مؤتمرات. هذه الرسائل عادة عامة وتحتوي لغة متكلّفة أو قديمة، وتقدّم وعودًا غير واقعية مثل قبول النشر خلال ساعات والنشر خلال أيام، وبعضها يتضمن عبارات مثل «أخبرنا كم تستطيع أن تدفع مقابل رسوم معالجة المقال».",
+      "text_en": "Beware misleading publication invitations: there are many email solicitations for journal publication or invitations to submit an abstract for a conference, and in some cases invitations to speak at conferences. These emails are usually generic in nature and contain stilted or archaic language, unrealistic promises are made such as acceptance of publication within hours and publication within days, and some emails include phrases such as “let us know how much you can afford towards the article processing charges”."
+    },
+    {
+      "type": "heading",
+      "text_ar": "ملء قالب المجلة (Journal Template)",
+      "text_en": "Filling About Journal Template"
+    },
+    {
+      "type": "steps",
+      "title_ar": "كيف تنسّق ورقتك البحثية؟",
+      "title_en": "How to format your research paper?",
+      "steps_ar": [
+        "اذهب إلى Taylor & Francis Online وابحث عن عنوان مجلتك المختارة باستخدام شريط البحث.",
+        "اختر المجلة ذات الصلة وانقر تبويب تعليمات المؤلفين (instructions for authors).",
+        "اقرأ تعليمات المؤلفين في مجلتك المستهدفة واعرف إرشادات التنسيق الخاصة بها.",
+        "نزّل قالب Word ذا الصلة من قائمة القوالب التي يمكن استخدامها لكثير من المجلات، وطبّقه على تنسيق ورقتك البحثية.",
+        "لكل إصدار من القالب ملف تعليمات خاص؛ اقرأ التعليمات لتعرف كيفية حفظ القالب واستخدامه."
+      ],
+      "steps_en": [
+        "Go to Taylor & Francis Online and search for the title of your chosen journal using the search bar.",
+        "Select the relevant journal and click on the instructions for authors tab.",
+        "Read your target journal's instructions for authors, and find out about its formatting guidelines.",
+        "Download the relevant Word template from the list of templates which can be used for many journals, and apply it to your research paper format.",
+        "Each version of the template has its own instructions file; read the instructions to learn how to save and use the template."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "Taylor & Francis Online قاعدة بيانات توفر الوصول إلى البحث العلمي ومقالات المجلات المحكّمة بالأقران في مجالات موضوعية متنوعة: العلوم الإنسانية والاجتماعية، والعلوم والتقنية، والهندسة، والطب والرعاية الصحية، والفنون بما فيها السينما والتلفزيون والصحافة والأداء والموسيقى الشعبية والفنون البصرية. وتشمل الوصول إلى مجلات تنشرها Taylor & Francis وRoutledge، ومقالات من أكثر من 200 سنة مضت إضافة إلى أحدث الاكتشافات، وأداة بحث قوية للعثور على البحث ذي الصلة، وخيار وصول مفتوح يتيح للمستخدمين مشاركة عملهم مع أي شخص. ولها أيضًا تطبيق جوال يتيح الوصول إلى المحتوى على iPhone وAndroid وBlackberry والأجهزة اللوحية، وربط محتوى مؤسسة، وواجهة محسّنة للتصفح والقراءة والبحث، وتسجيل الدخول ومشاركة الروابط عبر الشبكات الاجتماعية والبريد الإلكتروني، وإنشاء قائمة مفضلة.",
+      "text_en": "Taylor & Francis Online is a database that provides access to scholarly research and peer-reviewed journal articles in a variety of subject areas: humanities and social sciences, science and technology, engineering, medicine and healthcare, and arts including film, television, journalism, performance, popular music, and visual arts. It includes access to journals published by Taylor & Francis and Routledge, articles from over 200 years ago as well as the latest discoveries, a powerful search tool to help readers find relevant research, and an open access option that allows users to share their work with anyone. It also has a mobile app that allows users to access content on their iPhone, Android, Blackberry, and tablet devices, with the ability to link to an institution's content, an optimized interface for browsing, reading, and searching, the ability to log in and share links to content via social networks and email, and the ability to create a favourites list."
+    },
+    {
+      "type": "heading",
+      "text_ar": "تطوير مقترح بحثي فعّال",
+      "text_en": "Developing Effective Research Proposal"
+    },
+    {
+      "type": "text",
+      "text_ar": "المقترح البحثي يصف ما ستبحثه ولماذا هو مهم وكيف ستجري بحثك. وكتابة مقترح بحثي علم وفن معًا: فالمقترح الجيد مبني على حقائق علمية وعلى فن التواصل الواضح، وينبغي بدء كتابة مقترح بحثي رسمي بحلول وقت اتخاذ قرار موضوع الدراسة. ويعمل المقترح البحثي كمخطط ودليل لخطة بحثك، فيساعدك على التنظيم والشعور بالثقة في الطريق الذي تختاره.",
+      "text_en": "A research proposal describes what you will investigate, why it's important, and how you will conduct your research. Writing a research proposal is both science and art: a good research proposal is based on scientific facts and on the art of clear communication, and writing a formal research proposal should be started by the time one has decided on the topic for the study. A research proposal serves as a blueprint and guide for your research plan, helping you get organized and feel confident in the path forward you choose to take."
+    },
+    {
+      "type": "text",
+      "text_ar": "المقترح البحثي الفعّال خطة واضحة جيدة البنية تحدد غرض مشروع البحث وأهميته ومنهجيته، ومصممة لإقناع المراجعين بقيمته وجدواه؛ وتطويره يشمل خطوات ومكونات رئيسية عدة تهدف إلى توصيل فكرة البحث وأهميتها وكيفية إجرائه بوضوح.",
+      "text_en": "An effective research proposal is a clear, well-structured plan that outlines the purpose, significance, and methodology of a research project, designed to convince reviewers of its value and feasibility; developing one involves several key steps and components aimed at clearly communicating the research idea, its significance, and how it will be conducted."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "ما يتضمنه المقترح الفعّال عادة",
+      "title_en": "An effective proposal typically includes",
+      "items_ar": [
+        "**صفحة العنوان (Title Page):** عنوان موجز ووصفي يعكس تركيز البحث.",
+        "**المقدمة ومراجعة الأدبيات:** تحديد مشكلة البحث وأهميتها؛ نظرة عامة على ما هو معروف من البحث الموجود والفجوات التي ستعالجها الدراسة المقترحة؛ بيان أسئلة البحث أو فرضياته.",
+        "**المنهجية (Methodology):** وصف تصميم البحث (كيفي أو كمي أو مختلط) ومبرّره؛ أساليب جمع البيانات وتحليلها؛ وصف العينة والإجراءات والاعتبارات الأخلاقية بما فيها الموافقة المستنيرة؛ أدوات أو وسائل القياس المستخدمة بما فيها صدقها وثباتها؛ خطة تحليل البيانات ومناقشة القيود المحتملة.",
+        "**المراجع والملاحق:** استشهادات كاملة بكل المصادر المشار إليها؛ ومواد تكميلية مثل نماذج الموافقة أو الاستبيانات."
+      ],
+      "items_en": [
+        "**Title Page:** concise and descriptive title reflecting the research focus.",
+        "**Introduction and Literature Review:** identification of the research problem and its significance; overview of what is known from existing research and gaps that the proposed study will address; statement of research questions or hypotheses.",
+        "**Methodology:** description of research design (qualitative, quantitative, or mixed) and rationale; methods of data collection and analysis; description of the sample, procedures, and ethical considerations including informed consent; measurement tools or instruments used, including their validity and reliability; plan for data analysis and discussion of potential limitations.",
+        "**References and Appendices:** complete citations for all sources referenced; supplementary materials like consent forms or questionnaires."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الانتحال (Plagiarism)",
+      "text_en": "Plagiarism"
+    },
+    {
+      "type": "text",
+      "text_ar": "الانتحال فعل تقديم عمل شخص آخر أو أفكاره على أنها عملك؛ وكلمة plagiarism تأتي من اللاتينية plagiarus بمعنى «خاطف». وبحسب Merriam-Webster Online Dictionary، أن تنتحل يعني: بالمعنى المتعدي أن تسرق أفكار شخص آخر أو كلماته وتنسبها إلى نفسك، أو تستخدم إنتاج شخص آخر دون نسبته إلى مصدره؛ وبالمعنى اللازم أن ترتكب سرقة أدبية، أو تقدّم كجديد وأصلي فكرة أو منتجًا مشتقًا من مصدر موجود.",
+      "text_en": "Plagiarism is the act of presenting another's work or ideas as your own; the word “plagiarism” comes from the Latin plagiarus meaning “kidnapper”. According to the Merriam-Webster Online Dictionary, to plagiarize means: transitive senses — to steal and pass off (the ideas or words of another) as one's own, to use (another's production) without crediting the source; intransitive senses — to commit literary theft, to present as new and original an idea or product derived from an existing source."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "لماذا الانتحال مهم؟",
+      "title_en": "Why is plagiarism important?",
+      "items_ar": [
+        "الانتحال سرقة للملكية الفكرية، وهو غش.",
+        "إذا ترجمت شيئًا أو أعدت صياغته، وجب عليك مع ذلك تقديم استشهاد.",
+        "إذا استخدمت صورة من الإنترنت، وجب عليك الاستشهاد بالمصدر."
+      ],
+      "items_en": [
+        "Plagiarism is theft of intellectual property, and plagiarism is cheating.",
+        "If you translate or paraphrase something, you must still give a citation.",
+        "If you use a picture from the Internet, you must cite the source."
+      ]
+    },
+    {
+      "type": "table",
+      "title_ar": "نوعا الانتحال",
+      "title_en": "Two types of plagiarism",
+      "columns_ar": [
+        "النوع",
+        "أمثلة"
+      ],
+      "columns_en": [
+        "Type",
+        "Examples"
+      ],
+      "rows_ar": [
+        [
+          "المتعمّد (Intentional)",
+          "نسخ عمل صديق؛ شراء الأوراق أو استعارتها؛ قص ولصق كتل نصية من مصادر إلكترونية دون توثيق؛ «استعارة» وسائط دون توثيق؛ النشر على الويب دون أذونات المنشئين."
+        ],
+        [
+          "غير المتعمّد (Unintentional)",
+          "إعادة صياغة مهملة؛ توثيق ضعيف؛ اقتباس مفرط؛ الفشل في استخدام «صوتك» الخاص."
+        ]
+      ],
+      "rows_en": [
+        [
+          "Intentional",
+          "Copying a friend's work; buying or borrowing papers; cutting and pasting blocks of text from electronic sources without documenting; media “borrowing” without documentation; web publishing without permissions of creators."
+        ],
+        [
+          "Unintentional",
+          "Careless paraphrasing; poor documentation; quoting excessively; failure to use your own “voice”."
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "بعض ما تظن أنك تعرفه عن الانتحال قد يكون خطأ: فلا يهم ما إذا كان الشخص الذي استشهدت بعمله حيًا أو ميتًا؛ إذا لم تكن الفكرة فكرتك، وجب عليك الاستشهاد بمصدرك!",
+      "text_en": "Some of the things that you think you know about plagiarism may be wrong: it does not matter if the person whose work you have cited is alive or dead — if it is not your own idea, you must cite your source!"
+    },
+    {
+      "type": "heading",
+      "text_ar": "الاقتباس وإعادة الصياغة والتلخيص",
+      "text_en": "Quoting, Paraphrasing and Summarizing"
+    },
+    {
+      "type": "text",
+      "text_ar": "الاقتباس وإعادة الصياغة والتلخيص تساعدك على تجنّب الانتحال، وتُستخدم هذه التقنيات الكتابية الثلاث غالبًا لدعم كتابتك بطرق تدعم حجة.",
+      "text_en": "Quoting, paraphrasing, and summarizing help you avoid plagiarism, and these three writing techniques are often used to provide support to your writing in ways that support an argument."
+    },
+    {
+      "type": "text",
+      "text_ar": "**الاقتباسات (Quotations)** هي الكلمات الدقيقة لمؤلف، منسوخة مباشرة من مصدر كلمة بكلمة، ويجب الاستشهاد بها!",
+      "text_en": "**Quotations** are the exact words of an author, copied directly from a source, word for word, and quotations must be cited!"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "استخدم الاقتباسات عندما",
+      "title_en": "Use quotations when",
+      "items_ar": [
+        "تريد إضافة قوة كلمات مؤلف لدعم حجتك.",
+        "تريد الاختلاف مع حجة مؤلف.",
+        "تريد إبراز عبارات أو مقاطع بليغة أو قوية بشكل خاص.",
+        "تقارن نقاط نظر محددة وتقابل بينها.",
+        "تريد ملاحظة البحث المهم الذي يسبق بحثك."
+      ],
+      "items_en": [
+        "You want to add the power of an author's words to support your argument.",
+        "You want to disagree with an author's argument.",
+        "You want to highlight particularly eloquent or powerful phrases or passages.",
+        "You are comparing and contrasting specific points of view.",
+        "You want to note the important research that precedes your own."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "**إعادة الصياغة (Paraphrasing)** تعني إعادة صياغة كلمات مؤلف، ووضع أفكاره بكلماتك الخاصة؛ فعند إعادة الصياغة تعيد تشكيل أفكار المصدر وكلماته وعباراته وبنى جمله بكلماتك. وكالاقتباسات، يجب أن تتبع المادة المعاد صياغتها توثيقًا داخل النص وأن يُستشهد بها في صفحة Works-Cited.",
+      "text_en": "**Paraphrasing** means rephrasing the words of an author, putting his/her thoughts in your own words; when you paraphrase, you rework the source's ideas, words, phrases, and sentence structures with your own. Like quotations, paraphrased material must be followed with in-text documentation and cited on your Works-Cited page."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "أعد الصياغة عندما",
+      "title_en": "Paraphrase when",
+      "items_ar": [
+        "تخطط لاستخدام معلومات في بطاقات ملاحظاتك وتريد تجنّب الانتحال.",
+        "تريد تجنّب الإفراط في استخدام الاقتباسات.",
+        "تريد استخدام صوتك الخاص في تقديم المعلومات."
+      ],
+      "items_en": [
+        "You plan to use information on your note cards and wish to avoid plagiarizing.",
+        "You want to avoid overusing quotations.",
+        "You want to use your own voice to present information."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "**التلخيص (Summarizing)** يشمل وضع الفكرة أو الأفكار الرئيسية لكاتب واحد أو عدة كتّاب بكلماتك الخاصة، متضمنًا النقطة أو النقاط الرئيسية فقط؛ فالملخصات أقصر بكثير من الأصل وتأخذ نظرة عامة واسعة على مادة المصدر، ومن الضروري أيضًا نسبة الأفكار الملخّصة إلى مصادرها الأصلية.",
+      "text_en": "**Summarizing** involves putting the main idea(s) of one or several writers into your own words, including only the main point(s); summaries are significantly shorter than the original and take a broad overview of the source material, and again it is necessary to attribute summarized ideas to their original sources."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "لخّص عندما",
+      "title_en": "Summarize when",
+      "items_ar": [
+        "تريد تأسيس خلفية أو تقديم نظرة عامة على موضوع.",
+        "تريد وصف المعرفة (من مصادر عدة) عن موضوع.",
+        "تريد تحديد الأفكار الرئيسية لمصدر واحد."
+      ],
+      "items_en": [
+        "You want to establish background or offer an overview of a topic.",
+        "You want to describe knowledge (from several sources) about a topic.",
+        "You want to determine the main ideas of a single source."
+      ]
+    }
+  ],
+  "image": null
+}

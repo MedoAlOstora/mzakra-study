@@ -1,0 +1,927 @@
+{
+  "schema_version": 4,
+  "subject": "information-systems",
+  "lecture": 1,
+  "title_en": "Introduction and Components of Information Systems",
+  "title_ar": "مقدمة ومكونات نظم المعلومات",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "ما هو النظام؟",
+      "text_en": "What is a system?"
+    },
+    {
+      "type": "text",
+      "text_ar": "**النظام هو مجموعة من المكونات المترابطة التي تعمل معًا نحو هدف مشترك.**",
+      "text_en": "**A system is a set of interrelated components that work together toward a common purpose.**"
+    },
+    {
+      "type": "steps",
+      "title_ar": "كيف يعمل النظام: input وprocess وoutput وfeedback",
+      "title_en": "How a system works: input, process, output and feedback",
+      "steps_ar": [
+        "input — تدخل البيانات والمواد والموارد.",
+        "process — تُحوَّل المدخلات.",
+        "output — تُسلَّم نتيجة إلى المستخدم.",
+        "feedback — تُقاس المخرجات وتُعاد للتحكم في العملية وتحسينها."
+      ],
+      "steps_en": [
+        "Input — data, materials and resources go in.",
+        "Process — the input is transformed.",
+        "Output — a result is delivered to the user.",
+        "Feedback — the output is measured and fed back to control and improve the process."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "**boundary** — تفصل النظام عن بيئته.",
+      "text_en": "**Boundary** — separates the system from its environment."
+    },
+    {
+      "type": "heading",
+      "text_ar": "البيانات (data) والمعلومات (information) والمعرفة (knowledge) والحكمة (wisdom)",
+      "text_en": "Data, information, knowledge and wisdom"
+    },
+    {
+      "type": "table",
+      "title_ar": "البيانات مقابل المعلومات",
+      "title_en": "Data vs information",
+      "columns_ar": [
+        "وجه المقارنة",
+        "البيانات (data)",
+        "المعلومات (information)"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Data",
+        "Information"
+      ],
+      "rows_ar": [
+        [
+          "الطبيعة",
+          "حقائق وأرقام خام غير منظمة",
+          "بيانات تمت معالجتها وإعطاؤها سياقًا"
+        ],
+        [
+          "السياق والمعنى",
+          "بلا سياق ولا معنى بمفردها",
+          "ذات معنى وملاءمة وقابلة للاستخدام لغرض ما، وتدعم قرارًا أو إجراءً"
+        ],
+        [
+          "مثال",
+          "الأرقام 42 و78 و91 و55 و63",
+          "متوسط فصل دراسي 65.8 مع طالبين معرضين للخطر"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Nature",
+          "Raw, unorganised facts and figures",
+          "Data that has been processed and given context"
+        ],
+        [
+          "Context and meaning",
+          "No context and no meaning on their own",
+          "Meaningful, relevant and usable for a purpose, and supports a decision or an action"
+        ],
+        [
+          "Example",
+          "The numbers 42, 78, 91, 55 and 63",
+          "A class average of 65.8 with two students at risk"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "تشمل عمليات المعالجة التي تحوّل البيانات إلى معلومات: التجميع والتصنيف والترتيب والحساب والتلخيص والعرض المرئي. والمعلومات توجد دائمًا لشخص ما ولغرض ما.",
+      "text_en": "The processing that turns data into information includes aggregating, classifying, sorting, calculating, summarising and visualising. Information always exists for someone and for a purpose."
+    },
+    {
+      "type": "steps",
+      "title_ar": "هرم DIKW: البيانات والمعلومات والمعرفة والحكمة (من الأسفل إلى الأعلى)",
+      "title_en": "The DIKW hierarchy (bottom to top)",
+      "steps_ar": [
+        "البيانات (data) — حقائق ورموز خام.",
+        "المعلومات (information) — من وماذا ومتى وأين.",
+        "المعرفة (knowledge) — الأنماط والخبرة: كيف يعمل الأمر؟",
+        "الحكمة (wisdom) — تطبيق الحكم: ماذا يجب أن نفعل؟"
+      ],
+      "steps_en": [
+        "Data — raw facts and symbols.",
+        "Information — who, what, when, where.",
+        "Knowledge — patterns and experience: how does it work?",
+        "Wisdom — applying judgement: what should we do?"
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "كلما صعدنا في الهرم ازدادت القيمة والسياق، بينما يقل الحجم.",
+      "text_en": "As you move up the hierarchy, value and context increase, while volume decreases."
+    },
+    {
+      "type": "heading",
+      "text_ar": "ما هو نظام المعلومات؟",
+      "text_en": "What is an information system?"
+    },
+    {
+      "type": "text",
+      "text_ar": "**نظام المعلومات هو مجموعة من المكونات المترابطة التي تجمع البيانات وتعالجها وتخزنها وتوزعها لدعم اتخاذ القرار والتنسيق والتحكم والتحليل والعرض المرئي داخل المنظمة.**",
+      "text_en": "**An information system is a set of interrelated components that collect, process, store and distribute information to support decision making, coordination, control, analysis and visualisation in an organisation.**"
+    },
+    {
+      "type": "steps",
+      "title_ar": "الوظائف الأربع لنظام المعلومات",
+      "title_en": "The four jobs of an information system",
+      "steps_ar": [
+        "collect — التقاط البيانات من مصدرها.",
+        "process — التحويل والحساب.",
+        "store — الاحتفاظ بها لاسترجاعها لاحقًا.",
+        "distribute — توصيلها إلى الشخص المناسب."
+      ],
+      "steps_en": [
+        "Collect — capture data at its source.",
+        "Process — transform and compute.",
+        "Store — keep it for later retrieval.",
+        "Distribute — deliver it to the right person."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title_ar": "نظام تنظيمي وليس تقنيًا فقط",
+      "title_en": "An organisational system, not just a technical one",
+      "items_ar": [
+        "يخدم دائمًا غرضًا تجاريًا.",
+        "يتعامل مع المعلومات كمورد مُدار، تمامًا مثل المال والأفراد والمعدات.",
+        "يوجد على كل المستويات، من spreadsheet واحد إلى application لقسم إلى platform وطنية."
+      ],
+      "items_en": [
+        "It always serves a business purpose.",
+        "It treats information as a managed resource, exactly like money, people or equipment.",
+        "It exists at every scale, from a single spreadsheet to a department application to a national platform."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "نظام المعلومات (IS) مقابل تكنولوجيا المعلومات (IT)",
+      "text_en": "Information system vs information technology"
+    },
+    {
+      "type": "table",
+      "title_ar": "نظام المعلومات (IS) مقابل تكنولوجيا المعلومات (IT)",
+      "title_en": "Information system vs information technology",
+      "columns_ar": [
+        "وجه المقارنة",
+        "تكنولوجيا المعلومات (IT)",
+        "نظام المعلومات (IS)"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Information technology (IT)",
+        "Information system (IS)"
+      ],
+      "rows_ar": [
+        [
+          "ما هو",
+          "التكنولوجيا نفسها: hardware وsoftware وnetworks",
+          "التكنولوجيا مضافًا إليها الأفراد والعمليات والبيانات، يُبنى ويُشغَّل ويُحسَّن داخل المنظمة"
+        ],
+        [
+          "هل يمكن شراؤه؟",
+          "منتجات يمكن شراؤها من مورّد، ولا تستطيع فعل أي شيء بمفردها",
+          "لا يمكنك شراء IS — فالأفراد والعمليات جزء منه دائمًا"
+        ],
+        [
+          "مثال",
+          "database server ورخصة SQL Server هما IT",
+          "نظام سجلات الطلاب في الجامعة هو IS"
+        ]
+      ],
+      "rows_en": [
+        [
+          "What it is",
+          "The technology itself: hardware, software and networks",
+          "Technology plus people, process and data, built, operated and improved inside an organisation"
+        ],
+        [
+          "Can you buy it?",
+          "Products you can buy from a vendor, which cannot do anything on their own",
+          "You cannot buy an IS — the people and the process are always part of it"
+        ],
+        [
+          "Example",
+          "A database server and an SQL Server licence are IT",
+          "The university student-records system is an IS"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "كل نظام معلومات (IS) يحتوي على IT، لكن الـtechnology وحدها ليست نظامًا أبدًا: فالـIS ينتج نتيجة يهتم بها شخص ما.",
+      "text_en": "Every information system contains information technology, but technology alone is never a system: an IS produces an outcome someone cares about."
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "**افتكرها كده:** الـIT هي الأدوات في الصندوق؛ والـIS هو الأدوات مع الأفراد والعمليات وهي تؤدي العمل.",
+      "text_en": "**Remember it like this:** IT is the tools in the box; an IS is the tools plus the people and process doing the job."
+    },
+    {
+      "type": "heading",
+      "text_ar": "المكونات الخمسة",
+      "text_en": "The five components"
+    },
+    {
+      "type": "text",
+      "text_ar": "المكونات الخمسة لنظام المعلومات هي: **hardware، وsoftware، والبيانات (data)، والإجراءات (procedures)، والأفراد (people)**.",
+      "text_en": "The five components of an information system are **hardware, software, data, procedures and people**."
+    },
+    {
+      "type": "text",
+      "text_ar": "**hardware** — الأجهزة المادية التي تُدخل البيانات وتعالجها وتخزنها وتُخرجها: أي الجزء من النظام الذي يمكن لمسه.",
+      "text_en": "**Hardware** — the physical devices that input, process, store and output data: the part of the system you can touch."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "hardware",
+      "title_en": "Hardware",
+      "items_ar": [
+        "input devices: scanners وsensors وterminals.",
+        "processing: CPU وGPU وservers.",
+        "storage: SSD وNAS وcloud storage.",
+        "output: screens وprinters وactuators.",
+        "deployment يتراوح بين on-premises data centre وcloud infrastructure (IaaS) وedge devices وmobile devices وembedded devices وأجهزة IoT."
+      ],
+      "items_en": [
+        "Input devices: scanners, sensors and terminals.",
+        "Processing: CPU, GPU and servers.",
+        "Storage: SSD, NAS and cloud storage.",
+        "Output: screens, printers and actuators.",
+        "Deployment ranges from an on-premises data centre to cloud infrastructure (IaaS), edge and mobile devices, and embedded and IoT devices."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "الـhardware هو أسهل مكون في التغيير، وهو الذي يركز عليه المديرون أولًا في الغالب. لكن أسئلة التصميم الحقيقية هي capacity وavailability وlatency والتكلفة، وليس العلامة التجارية — كما أن اعتماد cloud يحوّل قرار شراء hardware إلى قرار operating cost.",
+      "text_en": "Hardware is the easiest component to change, and the one managers most often focus on first. But the real design questions are capacity, availability, latency and cost, not brand — and cloud adoption turns a hardware purchase decision into an operating-cost decision."
+    },
+    {
+      "type": "text",
+      "text_ar": "**software** — ينقسم إلى نوعين: system software وapplication software.",
+      "text_en": "**Software** — divided into two kinds: system software and application software."
+    },
+    {
+      "type": "table",
+      "title_ar": "system software مقابل application software",
+      "title_en": "System software vs application software",
+      "columns_ar": [
+        "وجه المقارنة",
+        "system software",
+        "application software"
+      ],
+      "columns_en": [
+        "Aspect",
+        "System software",
+        "Application software"
+      ],
+      "rows_ar": [
+        [
+          "الدور",
+          "يدير hardware حتى تعمل applications",
+          "يؤدي المهمة التجارية الفعلية"
+        ],
+        [
+          "أمثلة",
+          "operating systems (Windows وLinux وAndroid) وDBMS وutilities وdrivers وvirtualisation وcontainers",
+          "horizontal software مثل office suites والبريد الإلكتروني والمتصفحات؛ وvertical software مثل أنظمة المستشفيات والبنوك والجامعات؛ وcustom-developed software لمنظمة واحدة"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Role",
+          "Manages the hardware so applications can run",
+          "Performs the actual business task"
+        ],
+        [
+          "Examples",
+          "Operating systems (Windows, Linux, Android), database management systems, utilities, drivers, virtualisation and containers",
+          "Horizontal software such as office suites, e-mail and browsers; vertical software such as hospital, banking and university systems; and custom-developed software for one organisation"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title_ar": "أربع طرق تحصل بها المنظمات على software",
+      "title_en": "Four ways organisations obtain software",
+      "items_ar": [
+        "off-the-shelf — سريع ورخيص وجامد.",
+        "off-the-shelf مع configuration — نموذج ERP.",
+        "custom-developed — ملاءمة تامة وتكلفة عالية.",
+        "SaaS (Software as a Service) — اشتراك، دون hardware."
+      ],
+      "items_en": [
+        "Off the shelf — fast, cheap, rigid.",
+        "Off the shelf with configuration — the ERP model.",
+        "Custom developed — exact fit, high cost.",
+        "Software as a Service — subscription, no hardware."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "**data** — المكون الوحيد الفريد في المنظمة؛ فكل شيء آخر يمكن أن يشتريه منافس.",
+      "text_en": "**Data** — the only component that is unique to the organisation; everything else can be bought by a competitor."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "data",
+      "title_en": "Data",
+      "items_ar": [
+        "الأشكال: structured (جداول وسجلات)، وsemi-structured (JSON وXML وlogs)، وunstructured (نص وصورة وصوت وفيديو).",
+        "الاهتمامات: الدقة والاكتمال؛ والحداثة والاتساق؛ والأمن والخصوصية والاحتفاظ.",
+        "تعيش في operational databases وdata warehouses وdata lakes ومصادر خارجية وthird-party feeds."
+      ],
+      "items_en": [
+        "Forms: structured (tables, records), semi-structured (JSON, XML, logs) and unstructured (text, image, audio, video).",
+        "Concerns: accuracy and completeness; timeliness and consistency; security, privacy and retention.",
+        "It lives in operational databases, data warehouses and lakes, and external and third-party feeds."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "جودة data تحدد سقف كل ما يُبنى عليها: reports والتحليلات وAI models. والـdata السيئة لا تبقى في مكان واحد — بل تنتشر في كل قرار يستخدمها. وتعود المحاضرة إلى قيمة المعلومات وجودتها في المحاضرة الثالثة.",
+      "text_en": "Data quality determines the ceiling of everything built on top of it: reports, analytics and AI models alike. Bad data does not stay in one place — it propagates into every decision that uses it. The lecture returns to the value and quality of information in Lecture 3."
+    },
+    {
+      "type": "text",
+      "text_ar": "**procedures وprocesses** — التعليمات الموثقة التي تخبر الأفراد بكيفية استخدام النظام: كيفية تسجيل عملية بيع أو اعتماد طلب أو التعافي من عطل أو تصعيد حادث.",
+      "text_en": "**Procedures and processes** — the documented instructions that tell people how to use the system: how to record a sale, approve a request, recover from a failure or escalate an incident."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "procedures وprocesses",
+      "title_en": "Procedures and processes",
+      "items_ar": [
+        "الاستخدام العادي: data entry rules وapproval steps وreporting cycles.",
+        "معالجة الأعطال: backup وrecovery وescalation manuals.",
+        "التغيير والتدريب: onboarding وuser manuals وrefresher training."
+      ],
+      "items_en": [
+        "Normal use: data entry rules, approval steps, reporting cycles.",
+        "Failure handling: backup, recovery, escalation manuals.",
+        "Change and training: onboarding, user manuals, refresher training."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "الـsoftware نفسه ينتج نتائج مختلفة في منظمتين لأن procedures المحيطة به تختلف: فالـprocedures ترمّز قواعد المنظمة.",
+      "text_en": "The same software produces different results in two organisations because the procedures around it differ: procedures encode the organisation's rules."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "الأفراد — أربع مجموعات",
+      "title_en": "People — four groups",
+      "items_ar": [
+        "**المستخدمون (users)** الذين يُدخلون البيانات ويستهلكون المخرجات: موظفون وأطباء وطلاب ومديرون.",
+        "**متخصصو IS** الذين يبنون النظام ويشغلونه: analysts وdevelopers وDBAs وadministrators.",
+        "**الإدارة (management)** التي تموّل النظام وتحدد أولوياته وتحكمه، وتملك النتيجة التجارية.",
+        "**أطراف خارجية (external actors)** مثل customers وsuppliers والجهات التنظيمية (regulators)."
+      ],
+      "items_en": [
+        "**Users** who enter data and consume the output: clerks, doctors, students, managers.",
+        "**IS professionals** who build and run the system: analysts, developers, DBAs, administrators.",
+        "**Management** who fund, prioritise and govern the system, and own the business outcome.",
+        "**External actors** such as customers, suppliers and regulators."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "الأفراد هم أصعب مكون في التغيير، ولهذا فإن معظم إخفاقات الأنظمة بشرية وليست تقنية.",
+      "text_en": "People are the hardest component to change, which is why most system failures are human, not technical."
+    },
+    {
+      "type": "heading",
+      "text_ar": "كيف تترابط المكونات",
+      "text_en": "How the components fit together"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**technology side:** hardware وsoftware وdata.",
+        "**human side:** procedures وpeople.",
+        "**data هي الجسر:** ينتجها technology side ويستهلكها human side."
+      ],
+      "items_en": [
+        "**Technology side:** hardware, software, data.",
+        "**Human side:** procedures, people.",
+        "**Data is the bridge:** produced by the technology side, consumed by the human side."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "كلما قرأنا المكونات من اليسار إلى اليمين تصبح أصعب وأبطأ وأغلى في التغيير. وأي تغيير في مكون واحد يفرض تغييرًا في المكونات الأخرى؛ فهي ليست مستقلة أبدًا.",
+      "text_en": "Reading left to right, the components become harder, slower and more expensive to change. A change to any one component forces a change in the others; they are never independent."
+    },
+    {
+      "type": "text",
+      "text_ar": "وتفصل كثير من الكتب المرجعية **communications وnetworks** كمكون سادس، لأن connectivity أصبحت تحدد ما يستطيع النظام فعله:",
+      "text_en": "Many textbooks separate **communications and networks** out as a sixth component, because connectivity now defines what a system can do:"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "communications وnetworks",
+      "title_en": "Communications and networks",
+      "items_ar": [
+        "**LAN** — داخل مبنى أو حرم جامعي واحد.",
+        "**WAN** — عبر المدن والدول.",
+        "**الإنترنت (Internet)** — اتصال عام عالمي.",
+        "**intranet وextranet** — وصول داخلي خاص ووصول للشركاء.",
+        "**cloud** — بنية تحتية مشتركة عند الطلب.",
+        "**mobile وIoT** — أجهزة متصلة من أي مكان."
+      ],
+      "items_en": [
+        "**LAN** — within one building or campus.",
+        "**WAN** — across cities and countries.",
+        "**The Internet** — public global connectivity.",
+        "**Intranet and extranet** — private internal and partner access.",
+        "**Cloud** — on-demand shared infrastructure.",
+        "**Mobile and IoT** — devices connected anywhere."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "والـconnectivity هي أيضًا attack surface الرئيسي، وستتناولها المحاضرة الثامنة مجددًا.",
+      "text_en": "Connectivity is also the main attack surface, taken up again in Lecture 8."
+    },
+    {
+      "type": "heading",
+      "text_ar": "مثال تطبيقي: التسجيل في المقررات",
+      "text_en": "Worked example: course registration"
+    },
+    {
+      "type": "table",
+      "title_ar": "التسجيل في المقررات: المكونات الخمسة",
+      "title_en": "Course registration: the five components",
+      "columns_ar": [
+        "المكون",
+        "التسجيل في المقررات"
+      ],
+      "columns_en": [
+        "Component",
+        "Course registration"
+      ],
+      "rows_ar": [
+        [
+          "hardware",
+          "laptop الطالب وweb servers بالجامعة وdatabase server"
+        ],
+        [
+          "software",
+          "browser وتطبيق التسجيل على الويب وDBMS"
+        ],
+        [
+          "data",
+          "سجلات الطلاب ودليل المقررات وprerequisites وcapacity"
+        ],
+        [
+          "procedures",
+          "registration window وقواعد prerequisites وسياسة add/drop"
+        ],
+        [
+          "people",
+          "الطالب والمرشد الأكاديمي وregistrar وsystem administrator"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Hardware",
+          "Student laptop, university web servers, database server"
+        ],
+        [
+          "Software",
+          "Browser, registration web application, DBMS"
+        ],
+        [
+          "Data",
+          "Student records, course catalogue, prerequisites, capacity"
+        ],
+        [
+          "Procedures",
+          "Registration window, prerequisite rules, add/drop policy"
+        ],
+        [
+          "People",
+          "Student, academic advisor, registrar, system administrator"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "إزالة أي صف من هذه الصفوف توقف النظام عن تحقيق نتيجته.",
+      "text_en": "Removing any one row stops the system delivering its outcome."
+    },
+    {
+      "type": "heading",
+      "text_ar": "automation boundary — حد الأتمتة",
+      "text_en": "The automation boundary"
+    },
+    {
+      "type": "text",
+      "text_ar": "**automation boundary هو القرار التصميمي حول مكان رسم الخط بين computer side (hardware وsoftware وdata) وhuman side (people وprocedures).**",
+      "text_en": "**The automation boundary is the design decision about where to draw the line between the computer side (hardware, software and data) and the human side (people and procedures).**"
+    },
+    {
+      "type": "table",
+      "title_ar": "computer side مقابل human side في automation boundary",
+      "title_en": "Computer side vs human side of the automation boundary",
+      "columns_ar": [
+        "وجه المقارنة",
+        "computer side",
+        "human side"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Computer side",
+        "Human side"
+      ],
+      "rows_ar": [
+        [
+          "نقاط القوة",
+          "سريع ومتسق ورخيص على نطاق واسع",
+          "مرن ويتعامل مع الاستثناءات والحكم"
+        ],
+        [
+          "القيود",
+          "جامد: لا يفعل إلا ما صُمم ليفعله",
+          "أبطأ وأغلى ويحتاج إلى تدريب"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Strengths",
+          "Fast, consistent and cheap at scale",
+          "Flexible, handles exceptions and judgement"
+        ],
+        [
+          "Limitations",
+          "Rigid: it only does what it was built to do",
+          "Slower, costlier and needs training"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "تحريك الـboundary إلى اليمين يرفع القدرة والتكلفة؛ وتحريكه إلى اليسار يحافظ على المرونة لكنه يضيف جهدًا يدويًا. وأفضل فهم للذكاء الاصطناعي (AI) أنه أتمتة تدفع هذا الـboundary أكثر إلى اليمين، نحو مهام كانت تحتاج يومًا إلى الحكم البشري.",
+      "text_en": "Moving the boundary right raises capability and cost; moving it left keeps flexibility but adds manual effort. Artificial intelligence is best understood as automation that pushes this boundary further right, into tasks that once needed human judgement."
+    },
+    {
+      "type": "heading",
+      "text_ar": "تصنيف الأنظمة حسب scope",
+      "text_en": "Classifying systems by scope"
+    },
+    {
+      "type": "table",
+      "title_ar": "تصنيف الأنظمة حسب scope",
+      "title_en": "Classifying systems by scope",
+      "columns_ar": [
+        "scope",
+        "من يغطي",
+        "مثال"
+      ],
+      "columns_en": [
+        "Scope",
+        "Who it covers",
+        "Example"
+      ],
+      "rows_ar": [
+        [
+          "Personal",
+          "مستخدم واحد",
+          "spreadsheet واحد أو task manager شخصي"
+        ],
+        [
+          "Workgroup",
+          "قسم واحد",
+          "نظام مواعيد عيادة أو مخزون مختبر"
+        ],
+        [
+          "Enterprise",
+          "المنظمة كلها",
+          "نظام ERP أو student information system"
+        ],
+        [
+          "Inter-enterprise",
+          "منظمات متعددة",
+          "بوابة سلسلة توريد أو شبكة مدفوعات وطنية"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Personal",
+          "One user",
+          "A single spreadsheet or personal task manager"
+        ],
+        [
+          "Workgroup",
+          "One department",
+          "A clinic appointment system or lab inventory"
+        ],
+        [
+          "Enterprise",
+          "The whole organisation",
+          "An ERP or student information system"
+        ],
+        [
+          "Inter-enterprise",
+          "Multiple organisations",
+          "A supply-chain portal or national payment network"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "كلما اتسع الـscope زاد عدد المستخدمين وحجم البيانات وصعوبة التغيير. وتُعد المتطلبات المتعارضة بين الأقسام العقبة الرئيسية على enterprise scope.",
+      "text_en": "As scope widens, the number of users, the data volume and the difficulty of change all grow. Conflicting requirements between departments are the main obstacle at enterprise scope."
+    },
+    {
+      "type": "heading",
+      "text_ar": "تصنيف الأنظمة حسب management level",
+      "text_en": "Classifying systems by management level"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**strategic level** — المديرون التنفيذيون، قرارات طويلة الأجل غير منظمة.",
+        "**managerial level** — مديرو الوسط، التخطيط والتحكم.",
+        "**operational level** — المشرفون والموظفون، المعاملات اليومية."
+      ],
+      "items_en": [
+        "**Strategic level** — executives, long-term unstructured decisions.",
+        "**Managerial level** — middle managers, planning and control.",
+        "**Operational level** — supervisors and staff, daily transactions."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "قراءة الهرم إلى الأعلى تعني تفاصيل أقل وملخصات أكثر، ومستخدمين أقل ونطاقًا أوسع، وقرارات أقل structured. وقراءته إلى الأسفل تعني حجم data أكبر. وكل مستوى يحتاج نوعًا مختلفًا من الأنظمة، وهو موضوع المحاضرة الثانية.",
+      "text_en": "Reading the pyramid upward means less detail and more summary, fewer users and wider scope, and less structured decisions. Reading it downward means a higher volume of data. Each level needs a different kind of system, the subject of Lecture 2."
+    },
+    {
+      "type": "heading",
+      "text_ar": "استعراض المحاضرة الثانية: أربعة أنواع من الأنظمة",
+      "text_en": "Preview of Lecture 2: four system types"
+    },
+    {
+      "type": "table",
+      "title_ar": "أربعة أنواع من الأنظمة: TPS وMIS وDSS وEIS",
+      "title_en": "Four system types: TPS, MIS, DSS and EIS",
+      "columns_ar": [
+        "النظام",
+        "ماذا يفعل"
+      ],
+      "columns_en": [
+        "System",
+        "What it does"
+      ],
+      "rows_ar": [
+        [
+          "TPS (transaction processing system)",
+          "يسجل العمليات اليومية مثل المبيعات والتسجيلات والمدفوعات بحجم كبير ودقة عالية"
+        ],
+        [
+          "MIS (management information system)",
+          "ينتج تقارير ملخصة دورية لمديري الوسط من data الـTPS"
+        ],
+        [
+          "DSS (decision support system)",
+          "نماذج تفاعلية وwhat-if analysis للقرارات semi-structured"
+        ],
+        [
+          "EIS (executive information system)",
+          "dashboards ملخصة جدًا ومؤشرات خارجية للإدارة العليا"
+        ]
+      ],
+      "rows_en": [
+        [
+          "TPS (transaction processing system)",
+          "Records daily operations such as sales, registrations and payments, with high volume and high accuracy"
+        ],
+        [
+          "MIS (management information system)",
+          "Produces periodic summary reports for middle managers from TPS data"
+        ],
+        [
+          "DSS (decision support system)",
+          "Interactive models and what-if analysis for semi-structured decisions"
+        ],
+        [
+          "EIS (executive information system)",
+          "Highly summarised dashboards and external indicators for top management"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الأنظمة عبر functional areas",
+      "text_en": "Systems across functional areas"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**المالية والمحاسبة** — دفتر الأستاذ العام والرواتب والميزانية وaudit trails.",
+        "**الموارد البشرية (HR)** — recruitment والحضور والتدريب والأداء.",
+        "**التسويق والمبيعات** — إدارة علاقات العملاء CRM وcampaigns وpricing وcustomer analytics.",
+        "**العمليات وسلسلة التوريد** — inventory وتخطيط الإنتاج وlogistics وprocurement."
+      ],
+      "items_en": [
+        "**Finance and accounting** — general ledger, payroll, budgeting, audit trails.",
+        "**Human resources** — recruitment, attendance, training, performance.",
+        "**Marketing and sales** — CRM, campaigns, pricing, customer analytics.",
+        "**Operations and supply chain** — inventory, production planning, logistics, procurement."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "ودمج هذه الـsilos في قاعدة بيانات واحدة مشتركة هو بالضبط ما يفعله ERP system (المحاضرة السادسة).",
+      "text_en": "Integrating these silos into one shared database is exactly what an ERP system does (Lecture 6)."
+    },
+    {
+      "type": "heading",
+      "text_ar": "Digitisation مقابل Digitalisation مقابل Digital transformation",
+      "text_en": "Digitisation vs digitalisation vs digital transformation"
+    },
+    {
+      "type": "table",
+      "title_ar": "Digitisation مقابل Digitalisation مقابل Digital transformation",
+      "title_en": "Digitisation vs digitalisation vs digital transformation",
+      "columns_ar": [
+        "وجه المقارنة",
+        "Digitisation",
+        "Digitalisation",
+        "Digital transformation"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Digitisation",
+        "Digitalisation",
+        "Digital transformation"
+      ],
+      "rows_ar": [
+        [
+          "ما الذي يتغير",
+          "تحويل analogue records إلى digital form",
+          "استخدام digital technology لتغيير طريقة سير العملية",
+          "إعادة التفكير في business model حول digital capability"
+        ],
+        [
+          "مثال",
+          "scanning لملفات الطلاب الورقية إلى ملفات PDF",
+          "استبدال online registration بالنموذج الورقي",
+          "تقديم الجامعة برامج كاملة online"
+        ]
+      ],
+      "rows_en": [
+        [
+          "What changes",
+          "Converting analogue records into digital form",
+          "Using digital technology to change how a process runs",
+          "Rethinking the business model around digital capability"
+        ],
+        [
+          "Example",
+          "Scanning paper student files into PDFs",
+          "Online registration replacing the paper form",
+          "The university offering fully online programmes"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "المستوى الثالث وحده هو الذي يغيّر ما تبيعه المنظمة فعلًا أو كيف تقدّم قيمتها. ومعظم مشاريع transformation الفاشلة توقفت عند المستوى الأول وسمّت ذلك transformation.",
+      "text_en": "Only the third level changes what the organisation actually sells or how it delivers value. Most failed transformation projects stopped at the first level and called it a transformation."
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "**افتكرها كده:** امسحها، غيّر العملية، أعد التفكير في العمل.",
+      "text_en": "**Remember it like this:** scan it, change the process, rethink the business."
+    },
+    {
+      "type": "heading",
+      "text_ar": "ست قوى تقود التغيير الآن",
+      "text_en": "Six forces driving change now"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**cloud computing** — البنية التحتية تصبح operating cost والسعة مرنة.",
+        "**mobile وalways-on users** — يجب أن تصل الأنظمة إلى المستخدمين أينما كانوا وعلى أي جهاز.",
+        "**وفرة البيانات (data abundance)** — المنظمات تسجل أكثر بكثير مما تستطيع استخدامه حاليًا.",
+        "**الذكاء الاصطناعي (AI)** — المهام التي تحتاج حكمًا تنتقل إلى computer side من الـboundary.",
+        "**platform business models** — القيمة تأتي من ربط الأطراف لا من امتلاك الأصول.",
+        "**التنظيم والخصوصية (regulation وprivacy)** — قواعد data protection تشكل تصميم النظام منذ البداية."
+      ],
+      "items_en": [
+        "**Cloud computing** — infrastructure becomes an operating cost and capacity is elastic.",
+        "**Mobile and always-on users** — systems must reach users wherever they are, on any device.",
+        "**Data abundance** — organisations record far more than they can currently use.",
+        "**Artificial intelligence** — judgement-heavy tasks move to the computer side of the boundary.",
+        "**Platform business models** — value comes from connecting parties, not from owning assets.",
+        "**Regulation and privacy** — data protection rules now shape system design from the start."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "مثال عام: شركة توزيع",
+      "text_en": "General example: a distribution company"
+    },
+    {
+      "type": "text",
+      "text_ar": "تخيّل شركة توزيع تصلها الطلبات عبر الهاتف ورسائل المحادثة، ويُتتبَّع المخزون في spreadsheets، ولكل فرع قائمة أسعار خاصة به.",
+      "text_en": "Imagine a distribution company where orders arrive by phone and chat messages, stock is tracked in spreadsheets, and each branch keeps its own price list."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "أعراض نظام مجزأ",
+      "title_en": "Symptoms of a fragmented system",
+      "items_ar": [
+        "طلبات تضيع أو تُدخل مرتين.",
+        "نفاد مخزون بجانب مخزون منتهي الصلاحية.",
+        "لا توجد رؤية موحدة للعميل.",
+        "تقارير تستغرق أيامًا لإعدادها."
+      ],
+      "items_en": [
+        "Orders lost or entered twice.",
+        "Stock-outs beside expiring stock.",
+        "No single view of a customer.",
+        "Reports that take days to prepare."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "والأسئلة العامة التي يطرحها مثال كهذا هي: ما النظام الذي يجب أن تبنيه الشركة؟ وهل الاستثمار مبرر؟ وكيف نؤمّنه؟ وما القرارات التي يمكن أن يدعمها؟",
+      "text_en": "The general questions an example like this raises: what system should the company build, is the investment justified, how do we secure it, and what decisions can it support?"
+    },
+    {
+      "type": "table",
+      "title_ar": "تطبيق المكونات الخمسة على شركة توزيع",
+      "title_en": "Applying the five components to a distribution company",
+      "columns_ar": [
+        "المكون",
+        "شركة توزيع"
+      ],
+      "columns_en": [
+        "Component",
+        "Distribution company"
+      ],
+      "rows_ar": [
+        [
+          "hardware",
+          "barcode scanners في المستودعات وdelivery tablets وcloud servers"
+        ],
+        [
+          "software",
+          "order management application وقاعدة بيانات مشتركة وreporting tool"
+        ],
+        [
+          "data",
+          "product catalogue واحد وقائمة أسعار واحدة وcustomer record واحد وlive stock levels"
+        ],
+        [
+          "procedures",
+          "كيف يُؤخذ الطلب ويُعتمد ويُجهَّز ويُسلَّم ويُرجع"
+        ],
+        [
+          "people",
+          "call centre staff ومشغلو المستودعات والسائقون وsales managers"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Hardware",
+          "Warehouse barcode scanners, delivery tablets, cloud servers"
+        ],
+        [
+          "Software",
+          "Order management application, shared database, reporting tool"
+        ],
+        [
+          "Data",
+          "One product catalogue, one price list, one customer record, live stock levels"
+        ],
+        [
+          "Procedures",
+          "How an order is taken, approved, picked, delivered and returned"
+        ],
+        [
+          "People",
+          "Call centre staff, warehouse operators, drivers, sales managers"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "والصفان الأولان فقط يمكن شراؤهما؛ أما الثلاثة الأخرى فيجب تصميمها.",
+      "text_en": "Only the first two rows can be bought; the other three have to be designed."
+    }
+  ],
+  "image": null
+}

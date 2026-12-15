@@ -1,0 +1,232 @@
+{
+  "schema_version": 4,
+  "subject": "math-3",
+  "lecture": 4,
+  "title_en": "Fourier Series and the Expansion of \\(f(x)=x\\)",
+  "title_ar": "متسلسلة فورييه ومفكوك الدالة \\(f(x)=x\\)",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "صورة متسلسلة فورييه",
+      "text_en": "The form of the Fourier series"
+    },
+    {
+      "type": "text",
+      "text_ar": "تُكتب الدالة في صورة حد ثابت زائد حدود فيها \\(\\cos\\) و\\(\\sin\\): \\[f(x)\\sim a_{0}+a_{1}\\cos(x)+b_{1}\\sin(x)+a_{2}\\cos(2x)+b_{2}\\sin(2x)+\\cdots\\] وبصورة المجموع: \\[f(x)\\sim a_{0}+\\sum_{n=1}^{\\infty}\\left[a_{n}\\cos(nx)+b_{n}\\sin(nx)\\right]\\]",
+      "text_en": "The function is written as a constant term plus terms in \\(\\cos\\) and \\(\\sin\\): \\[f(x)\\sim a_{0}+a_{1}\\cos(x)+b_{1}\\sin(x)+a_{2}\\cos(2x)+b_{2}\\sin(2x)+\\cdots\\] In summation form: \\[f(x)\\sim a_{0}+\\sum_{n=1}^{\\infty}\\left[a_{n}\\cos(nx)+b_{n}\\sin(nx)\\right]\\]"
+    },
+    {
+      "type": "terms",
+      "items": [
+        {
+          "term_ar": "معاملات فورييه (Fourier coefficients)",
+          "term_en": "Fourier coefficients",
+          "definition_ar": "الثوابت \\(a_{0},a_{1},a_{2},\\ldots\\) و\\(b_{1},b_{2},\\ldots\\) في المتسلسلة.",
+          "definition_en": "The constants \\(a_{0},a_{1},a_{2},\\ldots\\) and \\(b_{1},b_{2},\\ldots\\) in the series."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text_ar": "عنوان المحاضرة مكتوب Fourier Transforms، لكن المحتوى كله عن متسلسلة فورييه (Fourier series). وكمان حد الجيب في صورة المجموع هو \\(b_{n}\\sin(nx)\\) وليس \\(b_{n}\\sin(2x)\\).",
+      "text_en": "The lecture is headed Fourier Transforms, but all of its content is the Fourier series. Also, the sine term in the summation form is \\(b_{n}\\sin(nx)\\), not \\(b_{n}\\sin(2x)\\)."
+    },
+    {
+      "type": "heading",
+      "text_ar": "القوانين",
+      "text_en": "The laws"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "متطابقات حاصل الضرب",
+      "title_en": "Product identities",
+      "items_ar": [
+        "\\(\\sin(mx)\\cos(nx)=\\frac{\\sin((m+n)x)+\\sin((m-n)x)}{2}\\)",
+        "\\(\\sin(mx)\\sin(nx)=\\frac{\\cos((m-n)x)-\\cos((m+n)x)}{2}\\)",
+        "\\(\\cos(mx)\\cos(nx)=\\frac{\\cos((m+n)x)+\\cos((m-n)x)}{2}\\)"
+      ],
+      "items_en": [
+        "\\(\\sin(mx)\\cos(nx)=\\frac{\\sin((m+n)x)+\\sin((m-n)x)}{2}\\)",
+        "\\(\\sin(mx)\\sin(nx)=\\frac{\\cos((m-n)x)-\\cos((m+n)x)}{2}\\)",
+        "\\(\\cos(mx)\\cos(nx)=\\frac{\\cos((m+n)x)+\\cos((m-n)x)}{2}\\)"
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text_ar": "انتبه للمتطابقة الثانية: مكتوبة في المحاضرة بحدود \\(\\sin\\) في الطرف الأيمن، وده غلط؛ حاصل ضرب جيبين يعطي حدود \\(\\cos\\) كما هو مكتوب فوق.",
+      "text_en": "Careful with the second identity: the notes write it with \\(\\sin\\) terms on the right-hand side, which is wrong; the product of two sines gives \\(\\cos\\) terms, as written above."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "تكاملات من \\(-\\pi\\) إلى \\(\\pi\\)",
+      "title_en": "Integrals from \\(-\\pi\\) to \\(\\pi\\)",
+      "items_ar": [
+        "عندما \\(n\\ne 0\\): \\(\\int_{-\\pi}^{\\pi}\\sin(nx)\\,dx=\\int_{-\\pi}^{\\pi}\\cos(nx)\\,dx=0\\).",
+        "عندما \\(m\\ne n\\): \\(\\int_{-\\pi}^{\\pi}\\sin(mx)\\sin(nx)\\,dx=\\int_{-\\pi}^{\\pi}\\sin(mx)\\cos(nx)\\,dx=\\int_{-\\pi}^{\\pi}\\cos(mx)\\cos(nx)\\,dx=0\\).",
+        "عندما \\(n\\ge 1\\): \\(\\int_{-\\pi}^{\\pi}\\sin^{2}(nx)\\,dx=\\int_{-\\pi}^{\\pi}\\cos^{2}(nx)\\,dx=\\pi\\)."
+      ],
+      "items_en": [
+        "For \\(n\\ne 0\\): \\(\\int_{-\\pi}^{\\pi}\\sin(nx)\\,dx=\\int_{-\\pi}^{\\pi}\\cos(nx)\\,dx=0\\).",
+        "For \\(m\\ne n\\): \\(\\int_{-\\pi}^{\\pi}\\sin(mx)\\sin(nx)\\,dx=\\int_{-\\pi}^{\\pi}\\sin(mx)\\cos(nx)\\,dx=\\int_{-\\pi}^{\\pi}\\cos(mx)\\cos(nx)\\,dx=0\\).",
+        "For \\(n\\ge 1\\): \\(\\int_{-\\pi}^{\\pi}\\sin^{2}(nx)\\,dx=\\int_{-\\pi}^{\\pi}\\cos^{2}(nx)\\,dx=\\pi\\)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "إثباتات",
+      "text_en": "Proofs"
+    },
+    {
+      "type": "steps",
+      "title_ar": "إثبات أن \\(\\int_{-\\pi}^{\\pi}\\sin(nx)\\,dx=0\\)",
+      "title_en": "Prove that \\(\\int_{-\\pi}^{\\pi}\\sin(nx)\\,dx=0\\)",
+      "steps_ar": [
+        "\\(\\int_{-\\pi}^{\\pi}\\sin(nx)\\,dx=\\left[-\\frac{\\cos(nx)}{n}\\right]_{-\\pi}^{\\pi}\\)",
+        "\\(=-\\frac{1}{n}\\left[\\cos(n\\pi)-\\cos(-n\\pi)\\right]\\)",
+        "بما أن \\(\\cos(n\\pi)=\\cos(-n\\pi)\\)، فالناتج يساوي \\(0\\)."
+      ],
+      "steps_en": [
+        "\\(\\int_{-\\pi}^{\\pi}\\sin(nx)\\,dx=\\left[-\\frac{\\cos(nx)}{n}\\right]_{-\\pi}^{\\pi}\\)",
+        "\\(=-\\frac{1}{n}\\left[\\cos(n\\pi)-\\cos(-n\\pi)\\right]\\)",
+        "Since \\(\\cos(n\\pi)=\\cos(-n\\pi)\\), the result is \\(0\\)."
+      ]
+    },
+    {
+      "type": "steps",
+      "title_ar": "إثبات أن \\(\\int_{-\\pi}^{\\pi}\\cos^{2}(nx)\\,dx=\\pi\\) عندما \\(n\\ge 1\\)",
+      "title_en": "Prove that \\(\\int_{-\\pi}^{\\pi}\\cos^{2}(nx)\\,dx=\\pi\\) for \\(n\\ge 1\\)",
+      "steps_ar": [
+        "من \\(\\cos(2\\theta)=2\\cos^{2}\\theta-1\\) نحصل على \\(\\cos(2nx)=2\\cos^{2}(nx)-1\\).",
+        "إذن \\(2\\cos^{2}(nx)=1+\\cos(2nx)\\)، أي \\(\\cos^{2}(nx)=\\frac{1}{2}\\left(1+\\cos(2nx)\\right)\\).",
+        "\\(\\int_{-\\pi}^{\\pi}\\cos^{2}(nx)\\,dx=\\frac{1}{2}\\int_{-\\pi}^{\\pi}1\\,dx+\\frac{1}{2}\\int_{-\\pi}^{\\pi}\\cos(2nx)\\,dx\\)",
+        "\\(=\\frac{1}{2}\\left[\\pi-(-\\pi)+\\frac{1}{2n}\\left(\\sin(2n\\pi)-\\sin(-2n\\pi)\\right)\\right]\\)",
+        "\\(=\\frac{1}{2}\\left[\\pi+\\pi+0\\right]=\\frac{1}{2}(2\\pi)=\\pi\\)."
+      ],
+      "steps_en": [
+        "From \\(\\cos(2\\theta)=2\\cos^{2}\\theta-1\\) we get \\(\\cos(2nx)=2\\cos^{2}(nx)-1\\).",
+        "Hence \\(2\\cos^{2}(nx)=1+\\cos(2nx)\\), that is \\(\\cos^{2}(nx)=\\frac{1}{2}\\left(1+\\cos(2nx)\\right)\\).",
+        "\\(\\int_{-\\pi}^{\\pi}\\cos^{2}(nx)\\,dx=\\frac{1}{2}\\int_{-\\pi}^{\\pi}1\\,dx+\\frac{1}{2}\\int_{-\\pi}^{\\pi}\\cos(2nx)\\,dx\\)",
+        "\\(=\\frac{1}{2}\\left[\\pi-(-\\pi)+\\frac{1}{2n}\\left(\\sin(2n\\pi)-\\sin(-2n\\pi)\\right)\\right]\\)",
+        "\\(=\\frac{1}{2}\\left[\\pi+\\pi+0\\right]=\\frac{1}{2}(2\\pi)=\\pi\\)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "صيغ المعاملات",
+      "text_en": "The coefficient formulas"
+    },
+    {
+      "type": "table",
+      "title_ar": "المعامل وصيغته",
+      "title_en": "Each coefficient and its formula",
+      "columns_ar": [
+        "المعامل",
+        "الصيغة"
+      ],
+      "columns_en": [
+        "Coefficient",
+        "Formula"
+      ],
+      "rows_ar": [
+        [
+          "\\(a_{0}\\)",
+          "\\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)"
+        ],
+        [
+          "\\(a_{n}\\)",
+          "\\(a_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\cos(nx)\\,dx\\)"
+        ],
+        [
+          "\\(b_{n}\\)",
+          "\\(b_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\sin(nx)\\,dx\\)"
+        ]
+      ],
+      "rows_en": [
+        [
+          "\\(a_{0}\\)",
+          "\\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)"
+        ],
+        [
+          "\\(a_{n}\\)",
+          "\\(a_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\cos(nx)\\,dx\\)"
+        ],
+        [
+          "\\(b_{n}\\)",
+          "\\(b_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\sin(nx)\\,dx\\)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text_ar": "خد بالك من المقامات: صيغة \\(a_{0}\\) فيها \\(2\\pi\\)، أما صيغتا \\(a_{n}\\) و\\(b_{n}\\) ففيهما \\(\\pi\\) فقط.",
+      "text_en": "Watch the denominators: the formula for \\(a_{0}\\) has \\(2\\pi\\), while the formulas for \\(a_{n}\\) and \\(b_{n}\\) have only \\(\\pi\\)."
+    },
+    {
+      "type": "steps",
+      "title_ar": "إثبات أن \\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)",
+      "title_en": "Prove that \\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)",
+      "steps_ar": [
+        "ابدأ من الصيغة العامة لمتسلسلة فورييه وكامل الطرفين من \\(-\\pi\\) إلى \\(\\pi\\).",
+        "\\(\\int_{-\\pi}^{\\pi}f(x)\\,dx=a_{0}\\int_{-\\pi}^{\\pi}dx+\\sum_{n=1}^{\\infty}a_{n}\\int_{-\\pi}^{\\pi}\\cos(nx)\\,dx+\\sum_{n=1}^{\\infty}b_{n}\\int_{-\\pi}^{\\pi}\\sin(nx)\\,dx\\)",
+        "تكاملات \\(\\cos(nx)\\) و\\(\\sin(nx)\\) كلها تساوي \\(0\\) بالقوانين، فيتبقى \\(\\int_{-\\pi}^{\\pi}f(x)\\,dx=a_{0}\\left[x\\right]_{-\\pi}^{\\pi}\\).",
+        "\\(\\int_{-\\pi}^{\\pi}f(x)\\,dx=a_{0}\\left[\\pi-(-\\pi)\\right]=a_{0}(2\\pi)=2\\pi a_{0}\\)",
+        "إذن \\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)."
+      ],
+      "steps_en": [
+        "Start from the general form of the Fourier series and integrate both sides from \\(-\\pi\\) to \\(\\pi\\).",
+        "\\(\\int_{-\\pi}^{\\pi}f(x)\\,dx=a_{0}\\int_{-\\pi}^{\\pi}dx+\\sum_{n=1}^{\\infty}a_{n}\\int_{-\\pi}^{\\pi}\\cos(nx)\\,dx+\\sum_{n=1}^{\\infty}b_{n}\\int_{-\\pi}^{\\pi}\\sin(nx)\\,dx\\)",
+        "The integrals of \\(\\cos(nx)\\) and \\(\\sin(nx)\\) are all \\(0\\) by the laws, leaving \\(\\int_{-\\pi}^{\\pi}f(x)\\,dx=a_{0}\\left[x\\right]_{-\\pi}^{\\pi}\\).",
+        "\\(\\int_{-\\pi}^{\\pi}f(x)\\,dx=a_{0}\\left[\\pi-(-\\pi)\\right]=a_{0}(2\\pi)=2\\pi a_{0}\\)",
+        "Hence \\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx\\)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "مثال: أوجد متسلسلة فورييه للدالة \\(f(x)=x\\) عندما \\(-\\pi\\le x<\\pi\\)",
+      "text_en": "Example: find the Fourier series of \\(f(x)=x\\) for \\(-\\pi\\le x<\\pi\\)"
+    },
+    {
+      "type": "steps",
+      "title_ar": "حساب \\(a_{0}\\) و\\(a_{n}\\)",
+      "title_en": "Computing \\(a_{0}\\) and \\(a_{n}\\)",
+      "steps_ar": [
+        "\\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}x\\,dx=\\frac{1}{2\\pi}\\left[\\frac{x^{2}}{2}\\right]_{-\\pi}^{\\pi}=\\frac{1}{4\\pi}\\left[(\\pi)^{2}-(-\\pi)^{2}\\right]=0\\)",
+        "\\(a_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}x\\cos(nx)\\,dx\\)، والتكامل \\(\\int_{-\\pi}^{\\pi}x\\cos(nx)\\,dx=0\\).",
+        "إذن \\(a_{n}=\\frac{1}{\\pi}\\times 0=0\\)."
+      ],
+      "steps_en": [
+        "\\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}x\\,dx=\\frac{1}{2\\pi}\\left[\\frac{x^{2}}{2}\\right]_{-\\pi}^{\\pi}=\\frac{1}{4\\pi}\\left[(\\pi)^{2}-(-\\pi)^{2}\\right]=0\\)",
+        "\\(a_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}x\\cos(nx)\\,dx\\), and the integral \\(\\int_{-\\pi}^{\\pi}x\\cos(nx)\\,dx=0\\).",
+        "Hence \\(a_{n}=\\frac{1}{\\pi}\\times 0=0\\)."
+      ]
+    },
+    {
+      "type": "steps",
+      "title_ar": "حساب \\(b_{n}\\) بالتكامل بالتجزئة",
+      "title_en": "Computing \\(b_{n}\\) by integration by parts",
+      "steps_ar": [
+        "\\(b_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}x\\sin(nx)\\,dx\\)، ونستخدم \\(\\int u\\,dv=uv-\\int v\\,du\\).",
+        "خذ \\(u=x\\) فيكون \\(du=dx\\)، وخذ \\(dv=\\sin(nx)\\,dx\\) فيكون \\(v=-\\frac{\\cos(nx)}{n}\\).",
+        "\\(b_{n}=\\frac{1}{\\pi}\\left[\\left[-\\frac{x\\cos(nx)}{n}\\right]_{-\\pi}^{\\pi}+\\int_{-\\pi}^{\\pi}\\frac{\\cos(nx)}{n}\\,dx\\right]\\)",
+        "\\(b_{n}=\\frac{1}{n\\pi}\\left[-\\left(\\pi\\cos(n\\pi)+\\pi\\cos(-n\\pi)\\right)\\right]=-\\frac{2}{n}\\cos(n\\pi)\\)",
+        "وبما أن \\(\\cos(n\\pi)=(-1)^{n}\\)، يكون \\(b_{n}=\\frac{2}{n}(-1)^{n+1}\\)."
+      ],
+      "steps_en": [
+        "\\(b_{n}=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}x\\sin(nx)\\,dx\\), using \\(\\int u\\,dv=uv-\\int v\\,du\\).",
+        "Take \\(u=x\\), so \\(du=dx\\), and \\(dv=\\sin(nx)\\,dx\\), so \\(v=-\\frac{\\cos(nx)}{n}\\).",
+        "\\(b_{n}=\\frac{1}{\\pi}\\left[\\left[-\\frac{x\\cos(nx)}{n}\\right]_{-\\pi}^{\\pi}+\\int_{-\\pi}^{\\pi}\\frac{\\cos(nx)}{n}\\,dx\\right]\\)",
+        "\\(b_{n}=\\frac{1}{n\\pi}\\left[-\\left(\\pi\\cos(n\\pi)+\\pi\\cos(-n\\pi)\\right)\\right]=-\\frac{2}{n}\\cos(n\\pi)\\)",
+        "Since \\(\\cos(n\\pi)=(-1)^{n}\\), we get \\(b_{n}=\\frac{2}{n}(-1)^{n+1}\\)."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "بالتعويض عن \\(a_{0}=0\\) و\\(a_{n}=0\\) و\\(b_{n}=\\frac{2}{n}(-1)^{n+1}\\) في الصيغة العامة: \\[f(x)\\sim\\sum_{n=1}^{\\infty}\\frac{2}{n}(-1)^{n+1}\\sin(nx)\\] أي \\[f(x)\\sim 2\\left(\\sin(x)-\\frac{\\sin(2x)}{2}+\\frac{\\sin(3x)}{3}-\\frac{\\sin(4x)}{4}+\\cdots\\right)\\]",
+      "text_en": "Substituting \\(a_{0}=0\\), \\(a_{n}=0\\) and \\(b_{n}=\\frac{2}{n}(-1)^{n+1}\\) into the general form: \\[f(x)\\sim\\sum_{n=1}^{\\infty}\\frac{2}{n}(-1)^{n+1}\\sin(nx)\\] that is \\[f(x)\\sim 2\\left(\\sin(x)-\\frac{\\sin(2x)}{2}+\\frac{\\sin(3x)}{3}-\\frac{\\sin(4x)}{4}+\\cdots\\right)\\]"
+    }
+  ],
+  "image": null
+}

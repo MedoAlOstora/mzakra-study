@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "subject": "information-systems",
+  "lecture": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "information-systems/8/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "According to the lecture, which three forces make information systems vulnerable?",
+      "question_ar": "وفقًا للمحاضرة، ما القوى الثلاث التي تجعل نظم المعلومات معرضة للخطر؟",
+      "image": null,
+      "choices_en": [
+        "Speed, cost and size",
+        "Complexity, secrecy and age",
+        "Concentration, connectivity and complexity",
+        "Concentration, encryption and automation"
+      ],
+      "choices_ar": [
+        "السرعة والتكلفة والحجم",
+        "التعقيد والسرية والقدم",
+        "التركيز والاتصال والتعقيد",
+        "التركيز وencryption والأتمتة"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The lecture names concentration (valuable data in one database), connectivity (internet access lets attackers reach you from anywhere) and complexity (millions of lines of code and thousands of users).",
+      "explanation_ar": "تذكر المحاضرة التركيز (بيانات قيّمة في قاعدة بيانات واحدة)، والاتصال (الوصول إلى الإنترنت يتيح للمهاجمين الوصول إليك من أي مكان)، والتعقيد (ملايين الأسطر من الشيفرة وآلاف المستخدمين)."
+    },
+    {
+      "id": "q2",
+      "key": "information-systems/8/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A customer list is leaked to the public. Which part of the CIA triad has been breached?",
+      "question_ar": "تم تسريب قائمة عملاء إلى العامة. أي جزء من CIA triad تم خرقه؟",
+      "image": null,
+      "choices_en": [
+        "Confidentiality",
+        "Integrity",
+        "Availability",
+        "Accountability"
+      ],
+      "choices_ar": [
+        "السرية",
+        "السلامة",
+        "التوافر",
+        "المساءلة"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Confidentiality means only authorised people see information, and the lecture gives a leaked customer list as its breach example.",
+      "explanation_ar": "السرية تعني أن الأشخاص المصرّح لهم فقط يرون المعلومات، وتذكر المحاضرة تسريب قائمة عملاء كمثال على خرقها."
+    },
+    {
+      "id": "q3",
+      "key": "information-systems/8/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "An attacker changes the prices in a company's ordering system without authorisation. Which part of the CIA triad has been breached?",
+      "question_ar": "غيّر مهاجم الأسعار في نظام طلبات شركة دون إذن. أي جزء من CIA triad تم خرقه؟",
+      "image": null,
+      "choices_en": [
+        "Confidentiality",
+        "Availability",
+        "Accountability",
+        "Integrity"
+      ],
+      "choices_ar": [
+        "السرية",
+        "التوافر",
+        "المساءلة",
+        "السلامة"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Integrity means information is accurate and unaltered; the lecture gives prices changed by an attacker as its breach example.",
+      "explanation_ar": "السلامة تعني أن المعلومات دقيقة وغير معدَّلة؛ وتذكر المحاضرة تغيير الأسعار من قبل مهاجم كمثال على خرقها."
+    },
+    {
+      "id": "q4",
+      "key": "information-systems/8/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which type of malware spreads by itself across networks and causes very fast outbreaks?",
+      "question_ar": "أي نوع من malware ينتشر بنفسه عبر الشبكات ويسبب تفشيًا سريعًا جدًا؟",
+      "image": null,
+      "choices_en": [
+        "Spyware",
+        "Worm",
+        "Trojan horse",
+        "Ransomware"
+      ],
+      "choices_ar": [
+        "spyware",
+        "worm",
+        "Trojan horse",
+        "ransomware"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "A worm spreads by itself across networks, causing very fast outbreaks. A virus needs files to be run, a Trojan hides in useful-looking software, and ransomware encrypts files for payment.",
+      "explanation_ar": "worm تنتشر بنفسها عبر الشبكات فتسبب تفشيًا سريعًا جدًا. أما virus فيحتاج تشغيل الملفات، وTrojan horse يختبئ في برنامج يبدو مفيدًا، وransomware تشفّر الملفات مقابل دفع."
+    },
+    {
+      "id": "q5",
+      "key": "information-systems/8/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A staff member receives a message saying \"I am from IT, I need your password\" from an invented story. What is this attack called?",
+      "question_ar": "تلقى موظف رسالة تقول «أنا من قسم IT، أحتاج كلمة مرورك» ضمن قصة مختلقة. ما اسم هذا الهجوم؟",
+      "image": null,
+      "choices_en": [
+        "Phishing",
+        "Denial of service",
+        "Pretexting",
+        "Ransomware"
+      ],
+      "choices_ar": [
+        "phishing",
+        "denial of service",
+        "pretexting",
+        "ransomware"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Pretexting uses an invented story, such as pretending to be from IT and asking for a password. Phishing uses fake e-mails or messages imitating banks, couriers or IT.",
+      "explanation_ar": "pretexting يستخدم قصة مختلقة، مثل التظاهر بأن المرسل من قسم IT وطلب كلمة المرور. أما phishing فيستخدم رسائل بريد إلكتروني أو رسائل مزيفة تنتحل البنوك أو شركات التوصيل أو قسم IT."
+    },
+    {
+      "id": "q6",
+      "key": "information-systems/8/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In the Target case of 2013, how did the attackers reach the payment systems?",
+      "question_ar": "في قضية Target عام 2013، كيف وصل المهاجمون إلى أنظمة الدفع؟",
+      "image": null,
+      "choices_en": [
+        "By bribing a store manager",
+        "By breaking the store's front doors",
+        "By guessing the CEO's password",
+        "By stealing login details from a small heating and ventilation supplier with network access"
+      ],
+      "choices_ar": [
+        "برشوة مدير متجر",
+        "بكسر أبواب المتجر الأمامية",
+        "بتخمين كلمة مرور الرئيس التنفيذي",
+        "بسرقة بيانات تسجيل دخول من مورّد صغير للتدفئة والتهوية لديه وصول إلى الشبكة"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Attackers stole login details from a small heating and ventilation supplier with access to the retailer's network, then reached the payment systems and stole data from about 40 million cards. The lesson is to limit and monitor every partner's access.",
+      "explanation_ar": "سرق المهاجمون بيانات تسجيل دخول من مورّد صغير للتدفئة والتهوية كان لديه وصول إلى شبكة المتجر، ثم وصلوا إلى أنظمة الدفع وسرقوا بيانات حوالي 40 مليون بطاقة. والدرس هو تقييد وصول كل شريك ومراقبته."
+    },
+    {
+      "id": "q7",
+      "key": "information-systems/8/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following is a detection safeguard, rather than a prevention or recovery safeguard?",
+      "question_ar": "أي مما يلي يُعد ضابط كشف وليس ضابط وقاية أو استرداد؟",
+      "image": null,
+      "choices_en": [
+        "Monitoring and logging",
+        "Encryption",
+        "Backups",
+        "Firewalls"
+      ],
+      "choices_ar": [
+        "المراقبة والسجلات",
+        "encryption",
+        "النسخ الاحتياطي",
+        "firewalls"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Detection notices incidents: antivirus alerts and monitoring. Encryption and firewalls prevent incidents, while backups and redundancy recover service.",
+      "explanation_ar": "الكشف يلاحظ الحوادث: تنبيهات antivirus والمراقبة. أما encryption وfirewalls فتمنع الحوادث، بينما يعيد النسخ الاحتياطي والتكرار الخدمة."
+    },
+    {
+      "id": "q8",
+      "key": "information-systems/8/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "According to the 3-2-1 backup rule in the lecture, what does the \"1\" stand for?",
+      "question_ar": "وفقًا لقاعدة النسخ الاحتياطي 3-2-1 في المحاضرة، ماذا يمثل الرقم «1»؟",
+      "image": null,
+      "choices_en": [
+        "One backup per day",
+        "One copy off-site, and one offline against ransomware",
+        "One backup administrator",
+        "One backup per server"
+      ],
+      "choices_ar": [
+        "نسخة احتياطية واحدة يوميًا",
+        "نسخة واحدة خارج الموقع، ونسخة دون اتصال ضد ransomware",
+        "مسؤول نسخ احتياطي واحد",
+        "نسخة احتياطية واحدة لكل خادم"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "The rule is three copies, two media, one off-site, and one offline against ransomware. A backup never restored is only a hope, so test restores matter too.",
+      "explanation_ar": "القاعدة هي ثلاث نسخ، ووسيطان، ونسخة خارج الموقع، ونسخة دون اتصال ضد ransomware. والنسخة الاحتياطية التي لم تُستعد أبدًا هي مجرد أمل، لذلك يهم اختبار الاستعادة أيضًا."
+    },
+    {
+      "id": "q9",
+      "key": "information-systems/8/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Under the shared responsibility model, which of the following is the customer's job in the cloud, not the provider's?",
+      "question_ar": "بموجب نموذج المسؤولية المشتركة، أي مما يلي من مهمة العميل في السحابة وليس المزود؟",
+      "image": null,
+      "choices_en": [
+        "Physical data centres",
+        "Underlying hardware and network",
+        "User accounts and passwords, data, configuration and access rights",
+        "Cooling the data centre"
+      ],
+      "choices_ar": [
+        "مراكز البيانات المادية",
+        "العتاد والشبكة الأساسية",
+        "حسابات المستخدمين وكلمات المرور والبيانات والإعدادات وحقوق الوصول",
+        "تبريد مركز البيانات"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The provider handles physical data centres and the underlying hardware and network; the customer handles user accounts and passwords, data, configuration and access rights. Assuming the provider protects everything is the common mistake, and many cloud breaches are misconfigurations.",
+      "explanation_ar": "يتولى المزود مراكز البيانات المادية والعتاد والشبكة الأساسية؛ ويتولى العميل حسابات المستخدمين وكلمات المرور والبيانات والإعدادات وحقوق الوصول. وافتراض أن المزود يحمي كل شيء هو الخطأ الشائع، وكثير من خروقات السحابة هي سوء إعداد."
+    },
+    {
+      "id": "q10",
+      "key": "information-systems/8/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which Egyptian law requires organisations to secure personal data and report breaches?",
+      "question_ar": "أي قانون مصري يلزم المنظمات بتأمين البيانات الشخصية والإبلاغ عن الخروقات؟",
+      "image": null,
+      "choices_en": [
+        "Law 151 of 2020, the Personal Data Protection Law",
+        "Law 175 of 2018, the Anti-Cyber and IT Crimes Law",
+        "The Companies Law",
+        "The Labour Law"
+      ],
+      "choices_ar": [
+        "القانون 151 لسنة 2020، قانون حماية البيانات الشخصية",
+        "القانون 175 لسنة 2018، قانون مكافحة جرائم تقنية المعلومات",
+        "قانون الشركات",
+        "قانون العمل"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Law 151 of 2020, the Personal Data Protection Law, requires organisations to secure personal data and report breaches. Law 175 of 2018 criminalises attacks and sets duties for service providers.",
+      "explanation_ar": "القانون 151 لسنة 2020، قانون حماية البيانات الشخصية، يلزم المنظمات بتأمين البيانات الشخصية والإبلاغ عن الخروقات. أما القانون 175 لسنة 2018 فيجرّم الهجمات ويحدد واجبات لمقدمي الخدمات."
+    }
+  ]
+}

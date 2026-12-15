@@ -1,0 +1,928 @@
+{
+  "schema_version": 4,
+  "subject": "technical-writing",
+  "lecture": 5,
+  "title_en": "Writing a Dissertation",
+  "title_ar": "كتابة الـ dissertation",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "كتابة الـ dissertation — مقدمة",
+      "text_en": "Writing a Dissertation — Introduction"
+    },
+    {
+      "type": "text",
+      "text_ar": "يقدّم هذا الدليل نظرة عامة على عملية إنجاز عمل مطوّل — أطروحة دكتوراه، أو research proposal، أو **dissertation**، أو مشروع، أو مقال مطوّل. وتُستخدم كلمة **dissertation** للدلالة على العمل طوال الدليل، ويلعب المشرف دورًا أساسيًا في دعمك خلال عملية البحث.",
+      "text_en": "This guide gives an overview of the process of undertaking an extended piece of work — a doctoral thesis, research proposal, **dissertation**, project or extended essay. The word **dissertation** is used for the work throughout, and your supervisor plays a key role in supporting you through the research process."
+    },
+    {
+      "type": "heading",
+      "text_ar": "عناصر الـ dissertation الجيدة",
+      "text_en": "Elements of a Good Dissertation"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "يجب أن تُظهر الـ dissertation الجيدة",
+      "title_en": "A good dissertation should demonstrate",
+      "items_ar": [
+        "القدرة على إجراء **بحث مستقل وأصيل** — فرصة لمتابعة شيء يهمّك فعلًا.",
+        "الإلمام بالأدبيات الأكاديمية ذات الصلة بموضوعك، بما فيها القضايا الرئيسية ومنهجيات البحث المستخدمة.",
+        "القدرة على **نقد وتقييم** كلٍّ من الأعمال الواردة في الأدبيات وعملك أنت كما تعرضه في الـ dissertation.",
+        "القدرة على كتابة **تقرير موجز ومركّز** عن بحثك بلغة إنجليزية سليمة، وبترتيب منطقي، وبأسلوبك الخاص."
+      ],
+      "items_en": [
+        "An ability to carry out **independent, original research** — an opportunity to pursue something that genuinely interests you.",
+        "Familiarity with the related academic literature in your subject, including the main issues and the research methodologies used.",
+        "An ability to **criticise and evaluate** both the work described in the literature and your own work as reported in the dissertation.",
+        "An ability to write a **concise, focused report** of your research in good English, in a logical order and in your own words."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "بمجرد أن تتكوّن لديك فكرة عمّا ستفعله، ارجع إلى كتب مناهج البحث المتعمقة ذات الصلة، واسترشد بمشرفك في جميع مراحل العملية.",
+      "text_en": "Once you have an idea of what you are doing, refer to relevant in-depth research methods texts and be guided by your supervisor at all stages of the process."
+    },
+    {
+      "type": "heading",
+      "text_ar": "المشرف",
+      "text_en": "Your Supervisor"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**مسؤوليتك أنت** أن تتواصل مع مشرفك؛ فالطلاب يحققون نتائج أفضل عمومًا إذا حافظوا على تواصل منتظم وأطلعوا المشرف على تقدّمهم.",
+        "**تواصل مبكرًا.** لا ترسل العمل قبل الموعد النهائي مباشرة — فلن يتبقّى لك وقت لإجراء تعديلات بناءً على الاقتراحات، مثل مقابلة عيّنة أكبر.",
+        "دور المشرف هو **النصح والإرشاد**، لا أن يملي عليك ما تفعله فحسب: ابدأ النقاش باقتراحاتك أنت.",
+        "مشرفك **ليس محرّرك أو مدقّقك اللغوي**، ولن يصحّح العمل مسبقًا أو يخبرك أنه جيد بما يكفي."
+      ],
+      "items_en": [
+        "It is **your responsibility** to communicate with your supervisor; students generally do better if they maintain regular contact and keep the supervisor informed of progress.",
+        "**Communicate early.** Do not send work just before your deadline — you will have no time to make adjustments based on suggestions, such as interviewing a bigger sample.",
+        "The supervisor's role is to **advise and guide**, not simply to tell you what to do: start the discussion with your own suggestions.",
+        "Your supervisor is **not your editor or proof-reader**, and will not pre-mark the work or tell you it is good enough."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "كيف يجب أن تبدو الـ dissertation؟",
+      "text_en": "What Should My Dissertation Look Like?"
+    },
+    {
+      "type": "text",
+      "text_ar": "اطّلع على أمثلة جيدة من dissertations سابقة لترى ما هو متوقّع. يجب أن **تذكر الـ dissertation أهداف** بحثك، و**تصف طرق البحث** التي استخدمتها، و**تعرض نتائجك وتناقشها**. أما التنسيق وعدد الكلمات والبنية فتتبع المتطلبات المعطاة لك — تحقّق منها دائمًا مع مشرفك.",
+      "text_en": "Look at good examples of previous dissertations/theses to see what is expected. Your dissertation should **state the objectives** of your investigation, **describe your research methods**, and **present and discuss your results**. Layout, word count and structure follow the requirements given to you — always check them with your supervisor."
+    },
+    {
+      "type": "heading",
+      "text_ar": "بنية الـ dissertation",
+      "text_en": "Structure of a Dissertation"
+    },
+    {
+      "type": "text",
+      "text_ar": "تتكوّن الـ dissertation من الأجزاء التالية، بهذا الترتيب. بعض التخصصات تتطلب اعتماد **research proposal** قبل بدء جمع البيانات؛ فإذا لم يُطلب منك واحد، تجاهل هذا الجزء — واسأل مشرفك إن لم تكن متأكدًا.",
+      "text_en": "A dissertation is built from the parts below, in this order. Some subjects require a **research proposal** to be approved before data collection begins; if you have not been asked for one, ignore that part — check with your supervisor if unsure."
+    },
+    {
+      "type": "terms",
+      "title_ar": "أجزاء الـ dissertation بالترتيب",
+      "title_en": "The parts of a dissertation, in order",
+      "items": [
+        {
+          "term_ar": "1. Research Proposal",
+          "term_en": "1. Research Proposal",
+          "definition_ar": "فقط إذا طُلب منك. يشبه كتابة الـ dissertation كاملة باستثناء تنفيذ البحث فعليًا: يتحقق من أن العمل المقترح صحيح ودقيق وقابل للتحقيق في أهدافه وتصميمه البحثي. صِف باختصار ما تريد فعله، وبيّن كيف تنوي فعله، واعرض ما تأمل تحقيقه؛ ومرّ على الأقسام التالية باستثناء النتائج والمناقشة. وبعد قبوله يمكنك بدء جمع البيانات.",
+          "definition_en": "Only if asked for. Like writing the full dissertation except actually carrying out the research: it checks the proposed work is valid, rigorous and achievable in its aims, objectives and research design. Briefly describe what you want to do, show how you intend to do it, and outline what you hope to achieve; work through the sections below except Results and Discussion. Once accepted, you can begin collecting data."
+        },
+        {
+          "term_ar": "2. العنوان (صفحة العنوان)",
+          "term_en": "2. Title (title page)",
+          "definition_ar": "اذكر عنوان الـ dissertation، واسمك الكامل وأي مؤهلات أكاديمية لديك، وعبارة تفيد أنها مقدَّمة استيفاءً جزئيًا لمتطلبات الدرجة العلمية، والمؤسسة والمكان، وتاريخ التقديم، واسم المشرف إن كان مطلوبًا. لا تضع رسومًا على الصفحة الأولى إلا إذا ناسبت الموضوع — فالإفراط في التفاصيل قد يُضعف الطابع الأكاديمي للعمل.",
+          "definition_en": "State the dissertation title, your full name and any academic qualifications, a statement that it is submitted in partial fulfilment of the requirements for the degree, the institution and place, the date submitted, and the supervisor's name if required. Graphics on the front page only if appropriate to the subject — too much detail may trivialise the academic nature of the work."
+        },
+        {
+          "term_ar": "3. Abstract",
+          "term_en": "3. Abstract",
+          "definition_ar": "ملخّص للأطروحة مضغوط في فقرة قصيرة: القضايا التي بحثتها ولماذا، وطرق البحث المختارة ولماذا، ونتائجك، واستنتاجاتك. لا يهم أن تبدو الاستنتاجات بديهية منذ البداية — فالمهم هو الدقة التي طبّقتها في الوصول إليها.",
+          "definition_en": "A summary of the thesis condensed into a short paragraph: the issues you researched and why, the research methods chosen and why, your results, and your conclusions. It does not matter if the conclusions seem obvious from the beginning — the rigour you applied in reaching them is what matters."
+        },
+        {
+          "term_ar": "4. الشكر والتقدير",
+          "term_en": "4. Acknowledgements",
+          "definition_ar": "اشكر كل من ساعدك أثناء البحث — موظفي المكتبة الذين ساعدوك في البحث، والمحاضرين، والزملاء، أو الخبراء الذين أرسلوا مواد أو أجروا مقابلات.",
+          "definition_en": "Acknowledge anyone who helped during the research — library staff who helped you search, lecturers, colleagues, or experts who sent material or gave interviews."
+        },
+        {
+          "term_ar": "5. المقدمة",
+          "term_en": "5. Introduction",
+          "definition_ar": "قدّم الموضوع وصِف أهدافك العامة والخاصة: أهمية ما تحاول إثباته وصلته، وكيف ستثبته، والطرق التي ستستخدمها. واعرض محتوى كل فصل بالترتيب. هذه فرصتك لإظهار إتقانك للغة الأكاديمية وأسلوبها وقواعدها وترك انطباع أول إيجابي.",
+          "definition_en": "Introduce the subject and describe your aims and objectives: the significance and relevance of what you are trying to prove, how you will prove it, and the methods you will use. Outline the content of each chapter in turn. This is your chance to show a grasp of academic language, style and grammar and create a positive first impression."
+        },
+        {
+          "term_ar": "6. Literature Review",
+          "term_en": "6. Literature Review",
+          "definition_ar": "راجع الأبحاث السابقة ذات الصلة مراجعة نقدية — فسرد ملخصات المقالات بترتيب زمني غير مناسب. حدّد موضوعات بحثية، أو حلّل الأوراق وفق منهجيات بديلة للمقارنة. والمراجعة الجيدة شاملة ونقدية ومفيدة، وتنتهي بتحديد إسهامك المقصود في الأدبيات الحالية.",
+          "definition_en": "Critically review relevant past research — listing summaries of articles in chronological order is not appropriate. Identify research themes, or analyse papers by alternative methodologies for comparison. A good review is comprehensive, critical and informative, and ends by identifying your intended contribution to the current literature."
+        },
+        {
+          "term_ar": "7. Methodology",
+          "term_en": "7. Methodology",
+          "definition_ar": "تطوير إطارك البحثي ووصفه: صِف طرق البحث وجمع البيانات وتحليلها التي اخترتها، واشرح لماذا هي مناسبة لبحثك. ويختلف المحتوى باختلاف البحث المُجرى.",
+          "definition_en": "Development and description of your research framework: describe the research methods, data collection and data analysis methods you chose, and explain why they are appropriate for your research. Content differs with the particular research undertaken."
+        },
+        {
+          "term_ar": "8. النتائج والمناقشة",
+          "term_en": "8. Results & Discussion",
+          "definition_ar": "صِف نتائجك واعرضها وفسّرها وقيّمها؛ وحدّد أي قيود وناقش نقاط قوة البحث المعروض وضعفه.",
+          "definition_en": "Describe, display, interpret and evaluate your results; identify any limitations and discuss the strengths and weaknesses of the reported research."
+        },
+        {
+          "term_ar": "9. الخاتمة",
+          "term_en": "9. Conclusion",
+          "definition_ar": "اجمع كل خيوط حجّتك في إجابة مقنعة عن السؤال الذي طرحته أصلًا؛ وبرّر الاستنتاج وبيّن كيف ترتبط مراحل الاستدلال. وحدّد التطورات المستقبلية المحتملة للموضوع وأي آثار عملية على الإدارة أو السياسات الحكومية.",
+          "definition_en": "Combine all the strands of your argument into a convincing answer to the question you originally posed; justify the conclusion and show how the stages of reasoning connect. Identify potential future developments of the topic and any practical implications for management or government policy."
+        },
+        {
+          "term_ar": "10. Bibliography والمراجع",
+          "term_en": "10. Bibliography & References",
+          "definition_ar": "ضمّن bibliography، أو bibliography وقائمة مراجع، حسب المطلوب. فعدم توثيق مصادرك بشكل صحيح قد يؤدي إلى اتهامات بالانتحال ورسوب الـ dissertation.",
+          "definition_en": "Include a bibliography, or a bibliography and a reference list, as required. Failing to cite your sources correctly could lead to accusations of plagiarism and failure of the dissertation."
+        },
+        {
+          "term_ar": "11. الملاحق",
+          "term_en": "11. Appendices",
+          "definition_ar": "أمثلة على الأدوات المستخدمة لجمع الأدلة — الاستبيانات، والمسوح، والخطابات، والمواد التوضيحية، والجداول الإحصائية. والمواد المتشابهة توضع في الملحق نفسه وتُرقَّم تبعًا لذلك (مثل استبيانين برقمي 1a و1b).",
+          "definition_en": "Examples of items used to gather evidence — questionnaires, surveys, letters, illustrative material, statistical tables. Similar materials go in the same appendix, numbered accordingly (e.g. two questionnaires as 1a and 1b)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text_ar": "يجب إدراج الرسوم التوضيحية فقط **لنقل المعلومات**، لا لمجرد التأثير الفني — وينطبق هذا المبدأ على المستند كله.",
+      "text_en": "Illustrations should only be included to **convey information**, not just for artistic effect — this principle applies throughout the document."
+    },
+    {
+      "type": "heading",
+      "text_ar": "البدء في الكتابة",
+      "text_en": "Starting to Write"
+    },
+    {
+      "type": "text",
+      "text_ar": "بمجرد أن تتكوّن لديك فكرة عن البنية الموصى بها، ابدأ الكتابة. **اذكر دائمًا «لماذا»**: فلن تكون حاضرًا عندما يقرأها القارئ، لذا يجب أن تكون مفهومة لمن يطّلع عليها دون أي معرفة سابقة.",
+      "text_en": "Once you have an idea of the recommended structure, start writing. **Always say 'why'**: you will not be there when the reader reads it, so it must be understandable by someone who comes to it with no previous knowledge."
+    },
+    {
+      "type": "heading",
+      "text_ar": "التخطيط",
+      "text_en": "Planning"
+    },
+    {
+      "type": "text",
+      "text_ar": "إنجاز الـ dissertation يستغرق وقتًا طويلًا — قد يستغرق مئات الساعات وينتج مستندًا كبيرًا، فلا يمكن تركه للحظة الأخيرة. والتنظيم وتخطيط أنشطتك يساعدانك على تضمين كل ما يلزم وتجنّب الاندفاع في اللحظة الأخيرة الذي يضر بالجودة. ومن أدوات التنظيم **log book** و**Gantt chart**. وتذكّر أنك تعتمد على عوامل خارجية: فالأشخاص الذين تريد مقابلتهم لن يكونوا متحمسين مثلك، فتكيّف مع جداولهم منذ البداية.",
+      "text_en": "Completing a dissertation is time-consuming — it may take hundreds of hours and produce a large document, so it cannot be left to the last minute. Being organised and planning your activities helps you include everything needed and avoid a last-minute rush that harms quality. Organisational tools include a **log book** and a **Gantt chart**. Remember you rely on external factors: people you want to interview will not be as motivated as you, so fit in with their timescales from the very beginning."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "Log book — سجل شخصي للتقدم (حتى لو لم يكن مطلوبًا)",
+      "title_en": "Log book — a personal record of progress (even if not required)",
+      "items_ar": [
+        "يوميات بما فعلته ومتى؛ والتواريخ المستهدفة والمواعيد النهائية.",
+        "الأفكار (متى خطرت)، وتنبيهات المتابعة، والمشكلات المحتملة وحلولها الممكنة.",
+        "مصطلحات البحث المستخدمة؛ والمصادر التي راجعتها أو تنوي مراجعتها؛ ومراجع الـ bibliography.",
+        "استفسارات لمشرفك وأسئلة لأمين المكتبة.",
+        "أسماء الأشخاص ذوي الصلة وبيانات الاتصال بهم؛ وعناوين المواقع؛ والمصروفات إن وجدت."
+      ],
+      "items_en": [
+        "Diary of what you did and when; target dates and deadlines.",
+        "Ideas (whenever they occur), current-awareness alerts, potential problems and possible solutions.",
+        "Search terms used; sources consulted or to consult; references for your bibliography.",
+        "Queries for your supervisor and questions for the librarian.",
+        "Names and contact details of relevant people; web addresses; expenses, if applicable."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "**Gantt chart:** أداة أبسط — هي في الأساس جدول زمني. قدّر الوقت اللازم لكل قسم ومتى ستكتمل المراحل؛ وارسم شبكة بالمهام في العمود الأيسر والأشهر أو الأسابيع في الأعلى. يساعدك على الالتزام بالمواعيد وتجنّب انسياب الوقت والحكم على ما إذا كانت خطتك قابلة للتنفيذ — لكن فقط إذا استخدمته فعلًا كأداة لإدارة المشروع، لا أن تنتجه لمجرد أنه مطلوب. ويمكن أن يفي خط زمني أو قائمة مهام بالغرض نفسه.",
+      "text_en": "**Gantt chart:** a simpler tool — essentially a timetable. Estimate the time for each section and when milestones will be completed; draw a grid with tasks down the left column and months or weeks across the top. It helps you meet deadlines, avoid time drifting and judge whether your plan is feasible — but only if you actually use it as a project-management tool, not just produce it because it was required. A timeline or to-do list can serve the same purpose."
+    },
+    {
+      "type": "heading",
+      "text_ar": "اختيار الموضوع",
+      "text_en": "Choosing Your Topic"
+    },
+    {
+      "type": "steps",
+      "title_ar": "إذا كنت تجد صعوبة في إيجاد فكرة، اسأل نفسك بالترتيب",
+      "title_en": "If you are struggling for an idea, ask yourself in sequence",
+      "steps_ar": [
+        "أي جزء من دراستك يهمّك أكثر، ولماذا؟ (مثل التاريخ المحلي، لأنك تشعر بقربك من أهل منطقتك.)",
+        "بعد تحديد المجال، هل يمكنك التفكير في قضية يمكن استكشافها بفعالية؟ (مثل دور المرأة في نمو النقابات العمالية في مصانع القطن المحلية.)",
+        "هل ستكون القضية أكاديمية بما يكفي لتشدّك أنت والممتحِن؟ ضمّن أدلة من مصادر أولية ذات صلة، وفكّر في literature review أولية للأعمال الموجودة.",
+        "هل يمكنك الآن صياغة سؤال بناءً على ما سبق؟ سيكون هذا أساس عنوان الـ dissertation (مثل: ما مدى فعالية المرأة في التأثير على نمو الحركة النقابية قبل الحرب العالمية الأولى؟)."
+      ],
+      "steps_en": [
+        "Which part of your degree interests you most, and why? (E.g. local history, because you feel close to the people of your area.)",
+        "Having identified the subject area, can you think of an issue that can be explored effectively? (E.g. the role of women in the growth of trade unions in local cotton mills.)",
+        "Will the issue be sufficiently academic to engage both you and your examiner? Include evidence from relevant primary sources, and consider a preliminary literature review of existing work.",
+        "Can you now pose a question based on the above? This becomes the basis of your dissertation title (e.g. how effective were women in influencing the growth of the trade-union movement before the Great War?)."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title_ar": "ما زلت غير متأكد؟ جرّب هذه المداخل",
+      "title_en": "Still unsure? Try these approaches",
+      "items_ar": [
+        "**اختر نظرية** ذات صلة بموضوعك واستكشف أهميتها (مثل: هل ما تزال نظريات عالم اجتماع كلاسيكي عن الأسرة ذات صلة في القرن الحادي والعشرين؟).",
+        "**قارن** موضوعك بشيء يحدث في الوقت نفسه أو مشابه في طبيعته (مثل: أيّهما حسّن حياة عمال المصانع اليومية أكثر: الحركة النقابية أم الحركة التعاونية؟).",
+        "**أعد تقييم بحث موجود** (مثل: هل اقترب المجتمع من نمط أسري وُصف سابقًا خلال الثلاثين سنة الماضية؟).",
+        "**تناول قضية أو مشكلة راهنة** وناقش آثارها أو كيفية حلّها."
+      ],
+      "items_en": [
+        "**Choose a theory** relevant to your subject and explore its significance (e.g. are a classic sociologist's theories of the family still relevant in the 21st century?).",
+        "**Compare** your subject with something happening at the same time or similar in nature (e.g. which most improved mill workers' daily lives: the trade-union movement or the co-operative movement?).",
+        "**Re-evaluate existing research** (e.g. has society moved closer to a previously described family pattern in the last thirty years?).",
+        "**Address a topical issue or problem** and discuss its implications or how it can be resolved."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "تحديد الأهداف العامة والخاصة",
+      "text_en": "Setting Aims and Objectives"
+    },
+    {
+      "type": "text",
+      "text_ar": "متطلبات الأهداف العامة والخاصة — ومكان عرضها (research proposal أو المقدمة أو قبل الموافقة على البدء) — تختلف باختلاف التخصص؛ فاتبع متطلبات مشرفك. وكثيرًا ما يحدث خلط بين الاثنين:",
+      "text_en": "Requirements for aims and objectives — and where you present them (research proposal, introduction, or before approval to begin) — vary by discipline; follow your supervisor's requirements. The two are often confused:"
+    },
+    {
+      "type": "table",
+      "title_ar": "الأهداف العامة مقابل الخاصة",
+      "title_en": "Aims vs objectives",
+      "columns_ar": [
+        "الجانب",
+        "Aims (الأهداف العامة)",
+        "Objectives (الأهداف الخاصة)"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Aims",
+        "Objectives"
+      ],
+      "rows_ar": [
+        [
+          "ما هي",
+          "ما تأمل تحقيقه بنهاية الـ dissertation",
+          "كيف تنوي تحقيق تلك الأهداف العامة"
+        ],
+        [
+          "كيف تُصاغ",
+          "عبارات واضحة وموجزة بعبارات عامة",
+          "الوسائل المحددة للإجابة عن سؤالك البحثي، وتفاصيل القضايا الرئيسية المعنية"
+        ]
+      ],
+      "rows_en": [
+        [
+          "What they are",
+          "What you hope to achieve by the end of the dissertation",
+          "How you intend to achieve those aims"
+        ],
+        [
+          "How expressed",
+          "Clear, concise statements in general terms",
+          "The specific means of answering your research question, and details of the key issues involved"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "وضع أهداف S.M.A.R.T.",
+      "text_en": "Setting S.M.A.R.T. Objectives"
+    },
+    {
+      "type": "text",
+      "text_ar": "من الصعب وضع أهداف واقعية. ومن المزالق الشائعة: نطاق واسع جدًا، أو تفاصيل غير كافية، أو تبسيط مفرط، أو طموح مفرط. استخدم إرشادات **S.M.A.R.T.**:",
+      "text_en": "Realistic objectives are hard to develop. Common pitfalls: scope too broad, not enough detail, too simplistic, or too ambitious. Use the **S.M.A.R.T.** guidelines:"
+    },
+    {
+      "type": "table",
+      "title_ar": "إرشادات S.M.A.R.T.",
+      "title_en": "The S.M.A.R.T. guidelines",
+      "columns_ar": [
+        "الحرف",
+        "الإرشاد"
+      ],
+      "columns_en": [
+        "Letter",
+        "Guideline"
+      ],
+      "rows_ar": [
+        [
+          "S — Specific (محدد)",
+          "تجنّب العبارات العامة؛ وضمّن تفاصيل عمّا ستفعله"
+        ],
+        [
+          "M — Measurable (قابل للقياس)",
+          "يجب أن تكون هناك نتيجة قابلة للتحديد"
+        ],
+        [
+          "A — Achievable (قابل للتحقيق)",
+          "كن واقعيًا؛ لا تحاول أكثر مما ينبغي — فهدف أقل طموحًا لكنه مكتمل أفضل من هدف مفرط الطموح لا يمكنك تحقيقه"
+        ],
+        [
+          "R — Realistic (واقعي)",
+          "فكّر في اللوجستيات: الوقت، والتكلفة، والمهارات، والوصول إلى معلومات حساسة، وموافقة المشاركين"
+        ],
+        [
+          "T — Time constrained (مقيّد بالوقت)",
+          "كن واعيًا بالإطار الزمني للمشروع"
+        ]
+      ],
+      "rows_en": [
+        [
+          "S — Specific",
+          "Avoid general statements; include detail about what you are going to do"
+        ],
+        [
+          "M — Measurable",
+          "There should be a definable outcome"
+        ],
+        [
+          "A — Achievable",
+          "Be realistic; do not attempt too much — a less ambitious but completed objective beats an over-ambitious one you cannot achieve"
+        ],
+        [
+          "R — Realistic",
+          "Think about logistics: time, expense, skills, access to sensitive information, participants' consent"
+        ],
+        [
+          "T — Time constrained",
+          "Be aware of the time-frame of the project"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "**مثال على الترابط:** عنوان يبحث استخدام الطلاب للكتب الإلكترونية؛ وهدف عام يلاحظ أن المكتبات وسّعت توفير الكتب الإلكترونية لكن المعروف عن تصورات الطلاب قليل، لذا سيضيّق البحث هذه الفجوة ويوصي بتحسينات؛ وأهداف خاصة تتدرج عبر مراجعة الأدبيات، وبحث التصورات والاستخدام، ومقارنة الاستخدام بين مجموعات المستخدمين، وتحديد التحسينات اللازمة. هكذا يجب أن يترابط العنوان والأهداف العامة والخاصة.",
+      "text_en": "**Example of fit:** a title investigating student use of e-books; an aim noting that libraries have expanded e-book provision yet little is known about student perceptions, so the research will narrow that gap and recommend improvements; and objectives that step through reviewing the literature, investigating perceptions and usage, comparing usage between user groups, and identifying needed improvements. Title, aims and objectives must fit together like this."
+    },
+    {
+      "type": "heading",
+      "text_ar": "Literature Review",
+      "text_en": "Literature Review"
+    },
+    {
+      "type": "text",
+      "text_ar": "قبل أي بحث جاد يجب أن تجري literature review: ابحث عن الأبحاث الموجودة حول موضوعك و**قيّمها**. وما هو مطلوب يختلف باختلاف التخصص وطول المشروع — فاطلب إرشاد مدرّسك. أنت لا تبدأ من لا شيء؛ ولهذا توجد literature review.",
+      "text_en": "Before any serious research you must undertake a literature review: seek out existing research on your topic and **evaluate** it. What is required varies by subject and project length — seek guidance from your tutor. You do not start from nothing; that is why there is a literature review."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "ماذا تفعل الـ literature review",
+      "title_en": "What the literature review does",
+      "items_ar": [
+        "توفّر **السياق الأكاديمي** لبحثك المقترح.",
+        "تضمن ألا **تكرّر** بحثًا سابقًا — فعملك يجب أن يكون أصيلًا.",
+        "تزيد معرفتك بالموضوع وتقترح مسارات جديدة لاستكشافها.",
+        "تمنح إسهامك **مصداقية ومضمونًا** بالإشارة إلى مراجع معترف بها في المجال.",
+        "تتيح لك فحص **منهجيات البحث** المستخدمة سابقًا."
+      ],
+      "items_en": [
+        "Provides the **academic context** for your proposed research.",
+        "Ensures you do not **replicate** previous research — your work needs to be original.",
+        "Increases your knowledge of the subject and suggests new avenues to explore.",
+        "Lends **validity and substance** to your contribution by referencing recognised authorities in the field.",
+        "Allows you to examine previously used **research methodologies**."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title_ar": "نقدية، لا وصفية",
+      "title_en": "Critical, not descriptive",
+      "items_ar": [
+        "ليست **مجرد وصف** للأبحاث السابقة — بل يجب أن تكون تقييمًا نقديًا: رأيك في الأبحاث السابقة وكيف ترتبط بمقترحك.",
+        "أظهر فهمًا **للحجج والمنهجيات المختلفة**؛ وحدّد موضوعات بحثية أو حلّل الأوراق وفق منهجيات بديلة.",
+        "اسأل: ما **نقاط قوة وضعف** الأبحاث المراجَعة، وأين **الفجوات**؟",
+        "المراجعة الجيدة **شاملة ونقدية ومفيدة**؛ وراجع **المصادر الأولية** حيثما أمكن.",
+        "اختم بإظهار كيف ستسهم دراستك المقترحة في **الأدبيات الحالية**."
+      ],
+      "items_en": [
+        "It is **not merely a description** of past research — it must be a critical evaluation: your view of past research and how it relates to your proposal.",
+        "Show insight into **differing arguments and methodologies**; identify research themes or analyse papers by alternative methodologies.",
+        "Ask: what are the **strengths and weaknesses** of the research reviewed, and where are the **gaps**?",
+        "A good review is **comprehensive, critical and informative**; consult **primary sources** where possible.",
+        "Conclude by demonstrating how your proposed study will **contribute** to the current literature."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "راجع مصادر كثيرة، لكن تأكد أنها **صحيحة أكاديميًا وذات صلة**. وأدِر المعلومات بشكل سليم لتجنّب الانتحال وإضاعة الوقت في البحث عن أوراق ضائعة: ابدأ البحث في قواعد البيانات الأكاديمية، واحصل على الكتب أو المقالات غير المتوفرة عبر الإعارة بين المكتبات حيثما توفرت.",
+      "text_en": "Consult many sources, but make sure they are **academically valid and relevant**. Manage information properly to avoid plagiarism and wasted time hunting misplaced papers: start searching in academic databases, and obtain books or articles not in stock through inter-library loan where available."
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "**احتفظ بمراجعك أولًا بأول.** كل شخص فقد مرجعًا رائعًا لم يستطع العثور عليه مجددًا؛ فتسجيل المراجع أثناء العمل يجعل فترة ما قبل الموعد النهائي أسهل وأقل توترًا.",
+      "text_en": "**Keep your references as you go.** Everyone has lost a fantastic reference they could not find again; recording references along the way makes the run-up to the deadline easier and less stressful."
+    },
+    {
+      "type": "heading",
+      "text_ar": "بنية الـ literature review",
+      "text_en": "Structure of a Literature Review"
+    },
+    {
+      "type": "steps",
+      "title_ar": "ثلاثة أجزاء، ثم فحص أخير",
+      "title_en": "Three parts, then a final check",
+      "steps_ar": [
+        "**المقدمة** — الغرض من المراجعة (الموضوع ولماذا)، وبنيتها/ترتيب موضوعاتها الرئيسية، والمعايير المستخدمة لتحليل الأدبيات ومقارنتها، وسبب استبعاد أي فئات (مثل الروايات القصصية، أو المقالات بلغة أجنبية، أو النتائج غير العلمية).",
+        "**القسم الرئيسي** — ناقش النقاط الرئيسية؛ واجمع المؤلفين ذوي النتائج/المنهجيات المتشابهة وقارنهم بمن يختلفون؛ وحلّل كل عمل نقديًا وأهميته؛ واربط كل نقطة بحجج بحثك. واستخدم الجملة الأولى من كل فقرة للإشارة إلى محتواها و«علامات إرشادية» لبناء مسار منطقي نحو الخاتمة.",
+        "**الخاتمة** — لخّص كيف أسهمت القراءة في الموضوع، مع إبراز أهم الدراسات والربط بالمقدمة؛ وقيّم الحالة الراهنة للموضوع، مشيرًا إلى الفجوات الكبرى والعيوب المنهجية والتناقضات في النظريات والنتائج؛ واذكر مجالات للدراسة المستقبلية؛ واربط الموضوع بالتخصص الأكاديمي الأوسع."
+      ],
+      "steps_en": [
+        "**Introduction** — the purpose of the review (subject and why), its structure/order of main topics, the criteria used to analyse and compare the literature, and why any categories were excluded (e.g. anecdotal accounts, foreign-language articles, unscientific findings).",
+        "**Main section** — discuss the main points; group authors with similar findings/methodologies and compare and contrast with those that differ; critically analyse each piece and its significance; relate each point to your own research arguments. Use each paragraph's first sentence to signal its content and 'signposts' to create a logical path to the conclusion.",
+        "**Conclusion** — summarise how the reading contributed to the topic, highlighting the most significant studies and relating back to the introduction; evaluate the current state of the topic, pointing out major gaps, methodological flaws and inconsistencies in theories and findings; note areas for future study; relate the topic to the larger academic discipline."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title_ar": "الفحص الأخير — اسأل نفسك وعدّل حسب الحاجة",
+      "title_en": "Final check — ask yourself and amend as appropriate",
+      "items_ar": [
+        "هل ضمّنت أدلة كافية لدعم آرائك، وهل تتدفق الحجة منطقيًا عبر النقاط الرئيسية؟",
+        "هل تربط النقاط بحججك وبحثك المقترح؟",
+        "هل اللغة الإنجليزية وقواعدها مناسبة وصحيحة؟"
+      ],
+      "items_en": [
+        "Have you included sufficient evidence to support your views, and does the argument flow logically through the main points?",
+        "Do you relate the points to your own arguments and proposed research?",
+        "Is the English and grammar appropriate and correct?"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "تصميم البحث",
+      "text_en": "Research Design"
+    },
+    {
+      "type": "text",
+      "text_ar": "تصميم البحث يضع استراتيجياتك موضع التنفيذ لتتمكن من الإجابة عن الأسئلة التي طرحتها؛ فاختر طريقة **مناسبة وقابلة للتحقيق والإدارة**. ويجب أن يقدّم قسم الـ methodology **مبررات** منهجيتك وجمع البيانات وتحليلها، ويناقش البدائل المستخدمة في دراسات ذات صلة ولماذا لم تستخدمها، ويبرّر تقنيات المعاينة والتحليل لديك — مع الاستشهاد بدراسة ذات صلة استخدمت تقنيات مشابهة إن أمكن. **الوصف وحده لا يكفي: لا بد من تبرير وشرح لسبب قيامك بما فعلته.**",
+      "text_en": "Research design puts your strategies into action so you can answer the questions you raised; choose a method that is **appropriate, achievable and manageable**. Your methodology section should give the **rationale** for your methodology, data collection and analysis, discuss alternatives used in related studies and why you did not use them, and justify your sampling and analysis techniques — citing a relevant study that used similar techniques if possible. **Description is not enough: there must be justification and explanation of why you did something.**"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "أسئلة مفيدة للنظر فيها",
+      "title_en": "Useful questions to consider",
+      "items_ar": [
+        "ما فلسفتك البحثية — مثل positivist أو interpretivist؟",
+        "ما طرق البحث التي ستستخدمها، ولماذا؟",
+        "متى وكيف ستجمع بياناتك، وكم مرة؟",
+        "من أو ما موضوع بحثك، وكيف ستختارهم؟",
+        "كيف ستحلّل بياناتك؟",
+        "كيف يحقق بحثك أهدافك العامة والخاصة؟",
+        "كيف ينسجم تصميم بحثك مع الأدبيات الموجودة؟",
+        "هل خططت جدولًا زمنيًا، مع وقت لمقابلة مدرّسك والقراءة والكتابة؟",
+        "هل لديك مال كافٍ لتغطية المصروفات المحتملة؟",
+        "ما قيود منهجيتك؟"
+      ],
+      "items_en": [
+        "What is your research philosophy — e.g. positivist or interpretivist?",
+        "Which research methods will you use, and why?",
+        "When and how will you collect your data, and on how many occasions?",
+        "Who or what is the subject of your research, and how will you select them?",
+        "How will you analyse your data?",
+        "How does your research fulfil your aims and objectives?",
+        "How does your research design fit with the existing literature?",
+        "Have you planned a schedule, with time for seeing your tutor, reading and writing up?",
+        "Have you got enough money to cover potential expenses?",
+        "What are the limitations of your methodology?"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "طرق البحث",
+      "text_en": "Research Methods"
+    },
+    {
+      "type": "text",
+      "text_ar": "منهجيات البحث الأولي عمومًا **كمّية (quantitative)** أو **نوعية (qualitative)**، وأحيانًا بمدخل **مختلط (mixed-method)**. افهم الفرق والمزايا والعيوب ومتى يناسب كلٌّ منها. ويجب أن **تبرّر اختيارك** للطريقة (أو الطرق) وتشرح علاقته بالأدبيات التي راجعتها: فقد تعيد استخدام تقنية نجحت في دراسات ذات صلة لتسهيل مقارنة النتائج، أو تجادل بأن موضوعًا دُرس نوعيًا فقط فيه ضعف أو فجوة يمكن لدراسة كمّية سدّها.",
+      "text_en": "Primary research methodologies are generally **quantitative** or **qualitative**, sometimes with a **mixed-method** approach. Understand the difference, the advantages and disadvantages, and when each is appropriate. You must **justify your choice** of method(s) and explain how it relates to the literature you reviewed: you might reuse a technique that worked in related studies so findings compare easily, or argue that a topic studied only qualitatively has a weakness or gap that a quantitative study can fill."
+    },
+    {
+      "type": "heading",
+      "text_ar": "فلسفة البحث",
+      "text_en": "Research Philosophy"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "فلسفتك (نظرية المعرفة) تشير إلى مدخلك",
+      "title_en": "Your philosophy (epistemology) points to your approach",
+      "items_ar": [
+        "**Positivist** — منظور واقعي/حقائقي؛ ويرجَّح أن تختار مدخلًا **كمّيًا**.",
+        "**Interpretivist** — تحديد الموضوعات ومناقشتها؛ ويرجَّح أن تختار مدخلًا **نوعيًا**."
+      ],
+      "items_en": [
+        "**Positivist** — a factual perspective; you are more likely to select a **quantitative** approach.",
+        "**Interpretivist** — identifying and discussing themes; you are more likely to select a **qualitative** approach."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "قبل التقنيات، فكّر في **عيّنتك** المقصودة: موضوع بحثك — أشخاص أو نباتات أو حيوانات أو أحداث أو عمليات — وأي تقنية تجيب عن سؤالك على أفضل وجه؛ ثم فكّر في كيفية اختيار العيّنة.",
+      "text_en": "Before techniques, consider your intended **sample**: the subject of your research — people, plants, animals, events, processes — and which technique best answers your question; then think about how you will select the sample."
+    },
+    {
+      "type": "heading",
+      "text_ar": "طرق البحث الكمّية",
+      "text_en": "Quantitative Research Methods"
+    },
+    {
+      "type": "text",
+      "text_ar": "التقنيات الكمّية معنية أساسًا **بالأرقام**، إذ تولّد مجموعة بيانات يمكن تحليلها للوصول إلى استنتاجات قاطعة و**إثبات فرضية أو دحضها**. ويمكن تحليل البيانات الرقمية ببرامج مثل **SPSS** (اختبارات التكرار، والارتباطات، والرسوم الدائرية والأعمدة) أو **Excel**. والأوصاف التالية موجزة لمساعدتك على الاختيار؛ وبعد أن تختار، راجع كتب مناهج البحث للتعمق.",
+      "text_en": "Quantitative techniques are primarily concerned with **numbers**, generating a dataset that can be analysed to give definitive conclusions and to **prove or disprove a hypothesis**. Numeric data may be analysed with software such as **SPSS** (frequency tests, correlations, pie and bar charts) or **Excel**. The descriptions below are brief, to help you select; once you have chosen, consult research methods texts for depth."
+    },
+    {
+      "type": "heading",
+      "text_ar": "الطريقة التجريبية",
+      "text_en": "Experimental Method"
+    },
+    {
+      "type": "text",
+      "text_ar": "طريقة كمّية تستخدم التجارب لجمع بيانات قابلة للقياس، بموضوعية تامة (مثل ما إذا كان تناول الشوكولاتة يقلل التوتر، أو أفضل طريقة لتعليم شخص القراءة). أثبت **السبب والنتيجة** بين المتغيرات التابعة والمستقلة، عادة في بيئة مضبوطة، وحدّد أي **متغيرات دخيلة** واعترف بها. وراعِ المعاينة والأخلاقيات حسبما يتطلب موضوعك؛ وخطط للتحليل كجزء من تصميم التجربة، وانتبه إلى أنك ستحتاج معرفة إحصائية لتحليل البيانات ومعالجتها بفعالية.",
+      "text_en": "A quantitative method using experiments to collect measurable data, totally objectively (e.g. whether eating chocolate decreases stress, or the best method of teaching someone to read). Establish **cause and effect** between dependent and independent variables, usually in a controlled environment, and identify and acknowledge any **extraneous variables**. Consider sampling and ethics as your subject requires; plan the analysis as part of the experiment design, and note you will need statistical knowledge to analyse and manipulate the data effectively."
+    },
+    {
+      "type": "heading",
+      "text_ar": "المسوح والاستبيانات",
+      "text_en": "Surveys and Questionnaires"
+    },
+    {
+      "type": "text",
+      "text_ar": "تسعى **المسوح** إلى حقيقة عامة بتحديد عيّنة صغيرة نسبيًا لتمثيل **مجتمع الدراسة (population)** ككل (مجموعة الأشخاص أو الأشياء المطابقة للمعايير التي تريد دراستها). وفي البحث الاجتماعي تستخدم المسوح عادة الاستبيانات؛ وفي التخصصات العلمية قد تمسح النباتات أو الحيوانات باستخدام عدّ المربعات. و**الاستبيان** — مجموعة أسئلة مكتوبة محددة مسبقًا تُعطى لمجموعة العيّنة لإكمالها، دون أسئلة إضافية أو توضيح أو تبادل آراء أثناء الإكمال — هو على الأرجح أكثر طرق جمع البيانات الكمّية استخدامًا.",
+      "text_en": "**Surveys** seek a universal truth by identifying a relatively small sample to represent a **population** as a whole (the group of people or things fitting the criteria you want to study). In social research surveys usually use questionnaires; in scientific subjects you may survey flora or fauna using quadrant counts. The **questionnaire** — a set of written questions decided in advance, given to the sample group to complete, with no additional questions, clarification or exchange of views during completion — is probably the most frequently used quantitative data-collection method."
+    },
+    {
+      "type": "table",
+      "title_ar": "الاستبيانات — المزايا والعيوب",
+      "title_en": "Questionnaires — advantages and disadvantages",
+      "columns_ar": [
+        "المزايا",
+        "العيوب"
+      ],
+      "columns_en": [
+        "Advantages",
+        "Disadvantages"
+      ],
+      "rows_ar": [
+        [
+          "رخيصة وفعّالة؛ لا تتطلب ظروفًا أو معدات خاصة",
+          "معدلات الاستجابة غالبًا منخفضة، خاصة بالبريد"
+        ],
+        [
+          "معلومات من مجموعة كبيرة، بسرعة معقولة",
+          "لا فرصة لتوضيح معنى السؤال"
+        ],
+        [
+          "يمكن أن تكون البيانات مجهولة الهوية، مما قد يحسّن معدل الاستجابة",
+          "قد تكون خيارات الإجابة مقيّدة، فلا تنعكس آراء المستجيبين بدقة"
+        ],
+        [
+          "الأسئلة موحّدة لجميع المستجيبين، فتسهل مقارنة الإجابات",
+          "—"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Cheap and efficient; no special conditions or equipment required",
+          "Response rates often low, particularly by post"
+        ],
+        [
+          "Information from a large group, fairly quickly",
+          "No opportunity to clarify what a question means"
+        ],
+        [
+          "Data can be anonymous, which may improve the response rate",
+          "Choice of answers may be restricted, so respondents' views may not be reflected accurately"
+        ],
+        [
+          "Questions standardised for all respondents, so answers compare more easily",
+          "—"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "title_ar": "تصميم استبيان فعّال يتطلب تخطيطًا كبيرًا",
+      "title_en": "Designing an effective questionnaire takes a lot of planning",
+      "items_ar": [
+        "كيف سيُوزَّع — بالبريد، أو شخصيًا، أو بوسيلة أخرى؟",
+        "هل الأسئلة ذات صلة وواضحة بذاتها وموجزة وخالية من المصطلحات المتخصصة؟",
+        "هل ستحتاج مقابلات متابعة للتوسع في المعلومات المستلمة؟",
+        "هل توجد مخاوف أخلاقية — هل يجب ضمان عدم كشف هوية المشاركين؟",
+        "كم من الوقت والجهد يمكن للمشاركين بذله بشكل معقول؟",
+        "هل ستوفّر الأسئلة بيانات كافية للإجابة عن أهدافك البحثية؟",
+        "هل ضمّنت كل خيارات الإجابة الممكنة للأسئلة المغلقة، بما فيها «لا أعرف» و«لا ينطبق»؟",
+        "هل ضمّنت أي **أسئلة موجِّهة** تدفع المشاركين للإجابة بطريقة معينة؟"
+      ],
+      "items_en": [
+        "How will it be distributed — by post, personally, or some other means?",
+        "Are the questions relevant, self-explanatory, concise and jargon-free?",
+        "Will you need follow-up interviews to expand on the information received?",
+        "Are there ethical concerns — must participant anonymity be ensured?",
+        "How much time and effort can participants reasonably spend?",
+        "Will the questions provide enough data to answer your research objectives?",
+        "Have you included all possible response options to closed questions, including 'don't know' and 'not applicable'?",
+        "Have you included any **leading questions** that direct participants to answer in a particular way?"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "طرق البحث النوعية",
+      "text_en": "Qualitative Research Methods"
+    },
+    {
+      "type": "text",
+      "text_ar": "تساعد الطرق النوعية الباحثين على فهم الناس والمجتمع والثقافة التي يعيشون فيها، وتتعامل مع جوانب ذاتية مثل الإدراك والعاطفة والدافعية. والبحث ليس إحصائيًا؛ بل يسعى إلى تحديد **لماذا** تحدث أنواع من السلوك البشري. وتشمل تقنيات التحليل تحليل المحتوى والتحليل الموضوعي — عادة بالبحث عن موضوعات مشتركة وجوانب تشابه وجوانب اختلاف؛ وراجع كتابًا ذا صلة لمعرفة أي تقنية تناسب طريقتك ولماذا.",
+      "text_en": "Qualitative methods help researchers understand people and the society and culture they live in, dealing with subjective concerns such as perception, emotion and motivation. The research is not statistical; it seeks to identify **why** types of human behaviour occur. Analysis techniques include content analysis and thematic analysis — typically looking for common themes, areas of commonality and areas of difference; consult a relevant text for which technique fits your method and why."
+    },
+    {
+      "type": "heading",
+      "text_ar": "Action Research",
+      "text_en": "Action Research"
+    },
+    {
+      "type": "text",
+      "text_ar": "مفيد بشكل خاص في الصحة والعلوم الاجتماعية والتعليم: فحص مشكلات حقيقية وإيجاد حلول لها، عادة بمشاركة أشخاص، عند ظهورها؛ وتُراقب التغييرات الناتجة وتُقيَّم وتُعدَّل حسب الحاجة. يُطبَّق على موقف عملي لا نظري — إذ يعمل الباحث مثلًا كممرض أو زائر صحي أو معلّم — ويُشجَّع الأشخاص موضوع البحث على المشاركة بنشاط، لمنفعة متبادلة للباحث والمبحوثين.",
+      "text_en": "Particularly useful in health, social sciences and education: examining and finding answers to real problems, usually involving people, as they arise; the resulting changes are monitored, evaluated and amended as appropriate. It is applied to a practical rather than theoretical situation — the researcher works, e.g., as a nurse, health visitor or teacher — and the people who are the object of the research are actively encouraged to take part, to the mutual benefit of researcher and researched."
+    },
+    {
+      "type": "heading",
+      "text_ar": "Case Study (دراسة الحالة)",
+      "text_en": "Case Study"
+    },
+    {
+      "type": "text",
+      "text_ar": "تُستخدم غالبًا في العلوم الاجتماعية: التركيز على **قضية واحدة في بيئتها الطبيعية**، غالبًا مثال يمثّل الموضوع (مثل مدينة جديدة واحدة تمثّل كل المدن الجديدة في دراسة عن الإفراط في الشرب). يُدرس الموضوع في سياقه على مدى طويل دون تدخل من الباحث، بعمق كبير لا بسطحية. ويجب أن تقدّم نتائج حالة واحدة نموذجًا قابلًا للتطبيق على الموضوع ككل، لكن هناك علامات استفهام حول مدى إمكانية **تعميم** سيناريو واحد. ويستخدم جمع البيانات عادة المقابلات أو الملاحظات، ويجب أن يتحقق triangulation من النتائج. وكثيرًا ما تُختار الحالات لعملية أو ملاءمة، وهو مقبول مع وجود أسباب وجيهة.",
+      "text_en": "Used most often in the social sciences: concentrating on a **single issue in its natural environment**, often an example that typifies the subject (e.g. one new town standing for all new towns in a study of binge drinking). The subject is studied in context over a long period with no manipulation by the researcher, in great depth rather than superficially. Findings from a single case should provide a model applicable to the subject as a whole, but there are question marks over how far one scenario can be **generalised**. Data collection typically uses interviews or observations, and triangulation should validate the results. Cases are often chosen for practicality or convenience, which is acceptable with valid reasons."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "قبل بدء case study، فكّر في",
+      "title_en": "Before beginning a case study, consider",
+      "items_ar": [
+        "هل يمكنك اختيار مثال نموذجي يتيح التعميم من نتائجك؟",
+        "قد يؤثر حضورك على سلوك الموضوع — كن غير ملحوظ.",
+        "لا تتلاعب بالأحداث أو تفرض سيطرة على المشاركين.",
+        "هل توجد اعتبارات أخلاقية — هل تحتاج إذن المشاركين؟"
+      ],
+      "items_en": [
+        "Can you choose a typical example that allows generalisation from your findings?",
+        "Your presence may affect the subject's behaviour — be inconspicuous.",
+        "Do not manipulate events or impose control on participants.",
+        "Are there ethical considerations — do you need participants' permission?"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "Ethnography",
+      "text_en": "Ethnography"
+    },
+    {
+      "type": "text",
+      "text_ar": "بحث نوعي يهدف إلى فهم ثقافة أخرى في بيئتها الطبيعية، عادة بالمشاركة في أسلوب حياة الأشخاص المدروسين — يستخدمه علماء الأنثروبولوجيا لمجتمعات كاملة أو مجموعات فرعية مثل عادات المتسوقين. وتأتي البيانات أساسًا من الملاحظة أو المحادثات غير الرسمية أو ربما المقابلات الرسمية، وقد يؤثر حضور الباحث على البيانات. ومن الطرق الشائعة **participant observation (الملاحظة بالمشاركة)**: الانغماس في الموقف لتطوير فهم عميق للدوافع والأفعال، وربما كشف منظورات غير متوقعة؛ وقد تكون الملاحظة علنية أو سرية.",
+      "text_en": "Qualitative research aiming to understand another culture in its natural setting, usually by participating in the way of life of the people studied — used by anthropologists for entire populations or sub-groups such as shoppers' habits. Data come mainly from observation, informal conversations or possibly formal interviews, and the researcher's presence may influence the data. A common method is **participant observation**: immersing yourself in the situation to develop a deep understanding of motives and actions, possibly revealing unpredicted perspectives; observation may be overt or covert."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "فكّر قبل بدء ethnography",
+      "title_en": "Consider before beginning ethnography",
+      "items_ar": [
+        "يلزم فهم الثقافة الكامنة — حتى لمجتمع تظن أنك تعرفه.",
+        "قد يلزم وقت كبير للاندماج في المجموعة وبناء خبرة كافية لاستنتاجات ذات معنى.",
+        "قد تؤثر تحيّزاتك الشخصية على البيانات وتفسيرها — كيف ستبقى النتائج موضوعية؟",
+        "كن «ملاحِظًا» و«مشاركًا» معًا: احصل على نظرة من الداخل، ثم ضعها في سياق أوسع.",
+        "يجب أن تكون مجموعة الدراسة ممثّلة للمجموعة/المجتمع ككل لتحقيق الصدق.",
+        "قضايا أخلاقية، خاصة إذا كانت الملاحظة سرية.",
+        "قد تؤثر الملاحظة العلنية على السلوك وتحرّف النتائج.",
+        "قد تكون الموثوقية منخفضة: فالملاحظات غالبًا شخصية وغير قابلة للتكرار."
+      ],
+      "items_en": [
+        "An understanding of the underlying culture is required — even for a society you think you know.",
+        "Considerable time may be needed to integrate into the group and build enough experience for meaningful conclusions.",
+        "Your personal prejudices may influence data and interpretation — how will findings stay objective?",
+        "Be an 'observer' as well as a 'participant': gain an insider's view, then put it in a wider context.",
+        "The study group must be representative of the whole group/population for validity.",
+        "Ethical issues, particularly if observation is covert.",
+        "Overt observation may influence behaviour and skew outcomes.",
+        "Reliability can be low: observations are often personal and non-repeatable."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "المقابلات وfocus groups",
+      "text_en": "Interviews and Focus Groups"
+    },
+    {
+      "type": "text",
+      "text_ar": "قد تكون المقابلات فردية أو جماعية — والمقابلة الجماعية هي **focus group**. وييسّر مدير الجلسة (ربما أنت) النقاش بأقل تدخل ممكن: يقدّم موضوعات أو أسئلة من الأهداف البحثية دون التأثير على الإجابات، ويترك المشاركين يتحدثون معظم الوقت، عادة من مخطط معدّ مسبقًا. ويعتمد الاختيار على تقنية المعاينة لديك؛ وعادة تُسجَّل المقابلات المعمقة وfocus groups صوتيًا أو بالفيديو. وقد تكون **مقننة (structured)** (أسئلة محددة جدًا)، أو **شبه مقننة**، أو **غير مقننة** (تتطور المحادثات، فتعطي إجابات أكثر أصالة وتفصيلًا وربما تكشف قضايا لم تُعتبر).",
+      "text_en": "Interviews may be one-to-one or in groups — a group interview is a **focus group**. A moderator (possibly you) facilitates, intervening as little as possible: introducing topics or questions from the research objectives without influencing answers, letting participants do most of the talking, usually from a pre-prepared outline. Selection depends on your sampling technique; in-depth interviews and focus groups are usually audio- or video-recorded. They can be **structured** (very specific questions), **semi-structured**, or **unstructured** (conversations develop, giving more original, detailed answers and possibly revealing unconsidered issues)."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "فكّر قبل اختيار هذه الطريقة",
+      "title_en": "Consider before selecting this method",
+      "items_ar": [
+        "هل لديك (أو لدى شخص مستعد) مهارات تيسير مقابلة معمقة/focus group؟",
+        "هل لديك إمكانية الوصول إلى معدات تسجيل؟",
+        "هل ستوفّر معلومات/أدلة كافية لنظريتك — وكم تحتاج منها؟",
+        "هل الأسئلة ذات صلة ومباشرة وخالية من المصطلحات وبلغة مناسبة للجمهور؟",
+        "هل توجد أسئلة موجِّهة تدفع المستجيبين للإجابة التي تريدها؟",
+        "هل لديك مكان مناسب — مهم بشكل خاص لـ focus groups؟",
+        "هل خصصت وقتًا كافيًا لإكمال كل المقابلات وتفريغها نصيًا؟"
+      ],
+      "items_en": [
+        "Do you (or someone willing) have the skills to facilitate an in-depth interview/focus group?",
+        "Do you have access to recording equipment?",
+        "Will they provide enough information/evidence for your theory — how many do you need?",
+        "Are questions relevant, straightforward, jargon-free and in language appropriate to the audience?",
+        "Any leading questions directing respondents to the answer you want?",
+        "Do you have a suitable venue — especially important for focus groups?",
+        "Have you allowed enough time to complete all interviews and transcribe them?"
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "بمجرد رضاك عن التصميم، **جرّب (pilot)** مقابلتك مع شخص أو اثنين وعدّل إذا لزم، واختر تقنية معاينة مناسبة قبل المقابلات/focus groups الرئيسية.",
+      "text_en": "Once happy with the design, **pilot** your interview with one or two people and adjust if necessary, and choose an appropriate sampling technique before the main interviews/focus groups."
+    },
+    {
+      "type": "heading",
+      "text_ar": "تقنيات المعاينة (Sampling)",
+      "text_en": "Sampling Techniques"
+    },
+    {
+      "type": "text",
+      "text_ar": "يجب أن تكون العيّنات **ممثّلة لمجتمع الدراسة** — المجموعة الكاملة أو الفرعية من الأشخاص أو النباتات أو الحيوانات أو الأشياء التي تنوي دراستها. ومسح المجتمع كله عادة غير واقعي ويستغرق وقتًا طويلًا، لكن نسبة صغيرة جدًا قد لا تكون ممثّلة بما يكفي؛ ويعتمد حجم العيّنة اللازم على السياق — راجع الكتب والأبحاث السابقة، أو اطلب مشورة مشرفك.",
+      "text_en": "Samples should be **representative of the population** — the entire group or sub-group of people, plants, animals or things you intend to study. Surveying the whole population is usually unrealistic and too time-consuming, but too small a proportion may be insufficiently representative; how big the sample must be depends on context — consult textbooks and past research, or seek your supervisor's advice."
+    },
+    {
+      "type": "heading",
+      "text_ar": "Random Sampling (المعاينة العشوائية)",
+      "text_en": "Random Sampling"
+    },
+    {
+      "type": "steps",
+      "title_ar": "على الأرجح الطريقة الأكثر شيوعًا — بأقل تحيّز",
+      "title_en": "Probably the most common method — minimum bias",
+      "steps_ar": [
+        "حدّد **إطار المعاينة (sampling frame)**: قائمة كاملة (قدر الإمكان) بالمجتمع بحيث تتساوى فرصة اختيار كل فرد — مثل قائمة بكل الطلاب الدوليين، أو دليل هاتف لمنطقة جغرافية، أو شبكة فوق حقل أو غابة للنباتات/الحيوانات.",
+        "حدّد **حجم العيّنة** المطلوب واختر بموضوعية بطرق احتمالية: أسماء/أرقام شبكة من قبعة، أو كل اسم ثانٍ في قائمة، أو جدول أرقام عشوائية.",
+        "عند الحاجة، استخدم **stratified random sampling** للتمثيل: قسّم الإطار أولًا إلى فئات فرعية (مثل الجنسيات)، ثم خذ عيّنة عشوائية بعدد متساوٍ من كل مجموعة."
+      ],
+      "steps_en": [
+        "Determine the **sampling frame**: a complete (as possible) list of the population so every subject has an equal chance of selection — e.g. a list of all international students, a telephone directory for a geographic area, or a grid over a field or wood for flora/fauna.",
+        "Decide the required **sample size** and select objectively by probability methods: names/grid numbers from a hat, every second name on a list, or a random number table.",
+        "If applicable, use **stratified random sampling** for representativeness: subdivide the frame into sub-categories first (e.g. nationalities), then take a random sample of equal number from each group."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "Quota Sampling",
+      "text_en": "Quota Sampling"
+    },
+    {
+      "type": "text",
+      "text_ar": "طريقة **قصدية (purposive)**: تختار عمدًا أشخاصًا يمتلكون خاصية معينة؛ ومفيدة بشكل خاص للبحث صغير النطاق. حدّد الخصائص التي تريدها، ثم اعثر على عيّنة تطابقها بالاقتراب عشوائيًا من أفراد قد يناسبون، مستخدمًا معرفتك أو خبرتك (مثل الطالبات الناضجات فقد يسهل التعرف عليهن). واختر حصة من الأفراد متناسبة تقريبًا مع المجتمع ككل. ولكونها أكثر ذاتية من المعاينة العشوائية، يجب دائمًا الاعتراف بنقاط ضعفها المحتملة في تقريرك.",
+      "text_en": "A **purposive** method: you purposely choose people possessing a particular characteristic; particularly useful for small-scale research. Decide the characteristics you want, then find a sample meeting them by randomly approaching individuals who may fit, using your own knowledge or experience (e.g. female mature students may be easy to identify). Choose a quota of subjects roughly proportionate to the population as a whole. Being more subjective than random sampling, its potential weaknesses must always be acknowledged in your report."
+    },
+    {
+      "type": "heading",
+      "text_ar": "Triangulation",
+      "text_en": "Triangulation"
+    },
+    {
+      "type": "text",
+      "text_ar": "يضمن triangulation **صدق** النتائج باستخدام مجموعة متنوعة من طرق البحث ومداخله، متغلبًا على ضعف وتحيّز استخدام طريقة واحدة فقط. فمثلًا، ابدأ بمقابلة غير مقننة لتحديد القضايا الرئيسية والمصطلحات المناسبة، ثم استخدمها أساسًا لمقابلات رسمية أو استبيانات. كما يتيح جمع بيانات كمّية ونوعية معًا من مصادر أولية وثانوية.",
+      "text_en": "Triangulation assures the **validity** of results by using a variety of research methods and approaches, overcoming the weakness and bias of using only one method. For example, begin with an unstructured interview to identify key issues and appropriate terms, then use them as a basis for formal interviews or questionnaires. It also lets you collect both quantitative and qualitative data from primary and secondary sources."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "أربعة أنواع من triangulation",
+      "title_en": "Four types of triangulation",
+      "items_ar": [
+        "**Data triangulation** — الوقت والمكان والأشخاص: بحث في فترات زمنية مختلفة، وعبر ثقافات مختلفة، باستخدام عدد من الأشخاص المختلفين.",
+        "**Investigator triangulation** — ملاحِظون متعددون لا واحد يسجّلون الحدث نفسه.",
+        "**Theory triangulation** — عدد من النظريات المختلفة لتفسير الاستنتاجات.",
+        "**Methodological triangulation** — مزيج من أيٍّ من هذه الطرق."
+      ],
+      "items_en": [
+        "**Data triangulation** — time, space and persons: research at different time periods, across different cultures, using a number of different people.",
+        "**Investigator triangulation** — multiple rather than single observers recording the same event.",
+        "**Theory triangulation** — a number of different theories to explain the conclusions.",
+        "**Methodological triangulation** — a combination of any of these methods."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "Pilot Study (الدراسة الاستطلاعية)",
+      "text_en": "Pilot Study"
+    },
+    {
+      "type": "text",
+      "text_ar": "بمجرد تحديد الطرق وجمع البيانات والمعاينة والتحليل، اختبرها على **عيّنة صغيرة**. فالـ pilot يكشف نقاط الضعف — مثل اختبار استبيان على مجموعة صغيرة يُظهر جودة الأسئلة أو صلتها، فتتمكن من تعديلها.",
+      "text_en": "Once methods, data collection, sampling and analysis are decided, test them on a **small sample**. A pilot identifies weaknesses — e.g. testing a questionnaire on a small group shows the quality or relevance of questions, so you can adjust them."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "قواعد تترتب على التجربة الاستطلاعية",
+      "title_en": "Rules that follow from piloting",
+      "items_ar": [
+        "إذا أجريت تغييرات بعد الـ pilot، **لا يمكنك استخدام نتائج الـ pilot** كجزء من البحث اللاحق.",
+        "استخدم **عيّنة مختلفة** للبحث الحقيقي — فلا تستخدم نسبة كبيرة جدًا من عيّنتك الأصلية في الـ pilot.",
+        "خصّص **وقتًا إضافيًا** في جدولك لإجراء pilot."
+      ],
+      "items_en": [
+        "If you make changes after the pilot, you **cannot use the pilot results** as part of the subsequent research.",
+        "Use a **different sample** for the real research — so do not use too large a proportion of your original sample for the pilot.",
+        "Allow **additional time** in your schedule for conducting a pilot."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الاعتبارات الأخلاقية",
+      "text_en": "Ethical Considerations"
+    },
+    {
+      "type": "text",
+      "text_ar": "البحث الذي يتضمن جمع بيانات يتطلب عادة **موافقة أخلاقية مسبقة**، لضمان سلامة المشارك والباحث وحقوقهما وكرامتهما ورفاههما. صرّح بما إذا كان هذا ينطبق على الـ dissertation الخاصة بك، وإذا كان كذلك، كيف ستعالج القضايا — مثل كيفية ضمان عدم كشف هوية الأفراد وإبلاغهم بذلك. والموافقة الأخلاقية ليست عقبة بيروقراطية؛ بل تُظهر أن تصميمك يحترم حقوق المشاركين.",
+      "text_en": "Research involving data collection usually requires **prior ethical approval**, to ensure the safety, rights, dignity and well-being of both participant and researcher. Declare whether this applies to your dissertation and, if so, how the issues will be addressed — e.g. how you will ensure subjects' anonymity and communicate this to them. Ethical approval is not a bureaucratic obstacle; it demonstrates that your design respects participants' rights."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "أمثلة على أنشطة تتطلب موافقة",
+      "title_en": "Examples of activities requiring approval",
+      "items_ar": [
+        "البحث القائم على الاستبيانات والمقابلات والذي يتضمن قضايا حساسة أو سرية.",
+        "المقابلات الهاتفية، أو التسجيل الصوتي أو بالفيديو.",
+        "التواصل مع مشاركين أطفال أو بالغين قد يكونون عرضة للضعف."
+      ],
+      "items_en": [
+        "Questionnaire- and interview-based research involving sensitive or confidential issues.",
+        "Telephone interviewing, or recording by audio or video.",
+        "Contact with participants who are children or potentially vulnerable adults."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "النتائج والمناقشة",
+      "text_en": "Results and Discussion"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "بمجرد اكتمال جمع البيانات وتحليلها، اعرض النتائج كمزيج من",
+      "title_en": "Once data collection and analysis are complete, report findings as a combination of",
+      "items_ar": [
+        "**الوصف** — ماذا وجدت؟",
+        "**التفسير** — ماذا تعني النتائج، وما أسبابها؟",
+        "**التقييم** — ما مدى موثوقية النتائج أو معناها؟"
+      ],
+      "items_en": [
+        "**Description** — what did you find?",
+        "**Interpretation** — what do the results mean, and what are the reasons for them?",
+        "**Evaluation** — how reliable or meaningful are the results?"
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "ما إذا كانت المناقشة قسمًا منفصلًا أو مدمجة أثناء وصف النتائج يعتمد على المتطلب المعطى لك. اربط النتائج بسؤالك البحثي الأصلي وموضوعات literature review: هل تؤكد فرضيتك والأبحاث الموجودة، أم تقترح نظرية بديلة؟ وحدّد القيود وناقش نقاط القوة والضعف. وللبيانات الكمّية المحللة في SPSS أو Excel، أنشئ رسومًا مثل الدائرية والأعمدة؛ وللبيانات النوعية، ادعم التفسير باقتباسات مباشرة ذات صلة بالموضوع.",
+      "text_en": "Whether discussion is a separate section or integrated as you describe results depends on the requirement given to you. Relate results back to your original research question and the themes of your literature review: do they confirm your hypothesis and existing research, or suggest an alternative theory? Identify limitations and discuss strengths and weaknesses. For quantitative data analysed in SPSS or Excel, generate graphics such as pie and bar charts; for qualitative data, support interpretation with direct quotes relating to the topic."
+    },
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text_ar": "لا تقلق إذا لم تدعم النتائج نظريتك الأصلية. فالأهم أن تُظهر أن طرقك كانت مناسبة ونُفّذت بفعالية من أن **تتلاعب بالبيانات لتناسب افتراضاتك**.",
+      "text_en": "Do not worry if findings do not support your original theory. It is more important to show your methods were appropriate and carried out effectively than to **manipulate data to fit your assumptions**."
+    },
+    {
+      "type": "heading",
+      "text_ar": "الخاتمة",
+      "text_en": "Conclusion"
+    },
+    {
+      "type": "text",
+      "text_ar": "اجمع كل خيوط حجّتك في إجابة قصيرة نسبيًا ومقنعة عن السؤال الذي طرحته أصلًا. يمكنك تلخيص نتائج قسم النتائج والمناقشة، لكن يجب ألا يكون ذلك **مجرد تكرار**: فالخاتمة تقيّم البحث ككل. برّرها، وبيّن كيف ترتبط مراحل الاستدلال، وحدّد كيف يمكن تطوير البحث أكثر، واذكر أي آثار عملية على الإدارة أو السياسات الحكومية.",
+      "text_en": "Combine all the strands of your argument into a relatively short, convincing answer to the question you originally posed. You may summarise findings from results and discussion, but it must **not be merely repetition**: the conclusion evaluates the research as a whole. Justify it, show how the stages of reasoning connect, identify how the research could be developed further, and note any practical implications for management or government policy."
+    },
+    {
+      "type": "heading",
+      "text_ar": "التقديم — المراجعة قبل التقديم",
+      "text_en": "Submission — Revising Before You Submit"
+    },
+    {
+      "type": "text",
+      "text_ar": "بعد إكمال الأقسام، اجمع ملاحقك وقدّم — لكن راجع الـ dissertation أولًا مراجعة شاملة عبر **عدة مسودات**. راجع النص والإملاء والقواعد والتدفق المنطقي واتساق الأسلوب، وتأكد من صحة الاستشهاد والتوثيق.",
+      "text_en": "After completing the sections, compile your appendices and submit — but first revise the dissertation thoroughly through **several drafts**. Review the text, spelling, grammar, logical flow and style consistency, and ensure citation and referencing are correct."
+    }
+  ],
+  "image": null
+}

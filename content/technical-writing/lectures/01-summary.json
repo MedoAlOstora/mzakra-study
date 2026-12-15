@@ -1,0 +1,237 @@
+{
+  "schema_version": 4,
+  "subject": "technical-writing",
+  "lecture": 1,
+  "title_en": "General Principles of Good Writing — Definition, Goal, Technical Documents and Tools",
+  "title_ar": "المبادئ العامة للكتابة الجيدة — التعريف والهدف والمستندات التقنية والأدوات",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "ما هي الكتابة التقنية؟ (Technical Writing)",
+      "text_en": "What is Technical Writing?"
+    },
+    {
+      "type": "text",
+      "text_ar": "**الكتابة التقنية (technical writing) هي أي شكل مكتوب من كتابة أو صياغة التواصل التقني (technical communication)**، وتُستخدم في مجالات تقنية متنوعة مثل الهندسة والكيمياء والتقنية الحيوية (biotechnology).",
+      "text_en": "**Technical writing is any written form of writing or drafting technical communication**, used in a variety of technical fields such as engineering, chemistry, and biotechnology."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "تعريف الجمعية (Society Definition): أي شكل من التواصل تظهر فيه خاصية واحدة أو أكثر مما يلي",
+      "title_en": "Society Definition: any form of communication that exhibits one or more of the following characteristics",
+      "items_ar": [
+        "التواصل حول موضوعات تقنية أو متخصصة، مثل تطبيقات الحاسوب أو التعليمات الطبية أو اللوائح البيئية.",
+        "التواصل من خلال التقنية، مثل صفحات الويب (web pages) أو ملفات المساعدة (help files) أو مواقع التواصل الاجتماعي (social media sites).",
+        "تقديم تعليمات حول كيفية القيام بشيء ما، بغض النظر عن الطبيعة التقنية للمهمة."
+      ],
+      "items_en": [
+        "Communicating about technical or specialized topics, such as computer applications, medical instructions, or environmental regulations.",
+        "Communicating through technology, such as web pages, help files, or social media sites.",
+        "Providing instructions about how to do something, regardless of the task's technical nature."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الكاتب التقني (Technical Writer)",
+      "text_en": "Technical Writer"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "يقوم بالكتابة التقنية كاتب تقني (technical writer)، وهو من يقوم بعملية كتابة المعلومات ومشاركتها في بيئة مهنية.",
+        "مهمته الرئيسية هي نقل المعلومات بأوضح طريقة وأكثرها فاعلية ممكنة.",
+        "المعلومات التي ينقلها الكتّاب التقنيون تكون غالبًا معقدة، فيحلّلونها ويعرضونها بصيغة سهلة القراءة والفهم.",
+        "يحتاج إلى مهارات قوية في الكتابة والتواصل.",
+        "لا ينقل المعلومات بالنص فقط، ويجب أن يكون متمكنًا من الحاسوب أيضًا."
+      ],
+      "items_en": [
+        "Technical writing is performed by a technical writer, who does the process of writing and sharing information in a professional setting.",
+        "A technical writer's main task is to transfer information in the most clear and effective manner possible.",
+        "The information that technical writers convey is often complex, so they analyze the information and present it in a format that is easy to read and understand.",
+        "A technical writer needs strong writing and communication skills.",
+        "A technical writer does not only convey information through text, and must be proficient with computers as well."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "هدف الكتابة التقنية (The Goal of Technical Writing)",
+      "text_en": "The Goal of Technical Writing"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "تقديم معلومات ذات صلة ومفيدة ودقيقة، موجّهة إلى جماهير مستهدفة على وجه التحديد.",
+        "تمكين الجمهور من القيام بمجموعة من الإجراءات سعيًا نحو هدف محدد."
+      ],
+      "items_en": [
+        "Relevant, useful and accurate information geared to specifically targeted audiences.",
+        "Enable a set of actions on the part of the audience in pursuit of a defined goal."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "قد يكون الهدف استخدام تطبيق برمجي، أو تشغيل معدات صناعية، أو منع الحوادث، أو تقييم حالة طبية، أو الالتزام بقانون، أو تدريب فريق رياضي، أو أي نشاط من نطاق لا نهائي من الأنشطة الممكنة. وتقدّم الشركات والمؤسسات كميات ضخمة من الكتابة التقنية لشرح التعليمات الداخلية، وتصميم المنتجات وإنتاجها، وتنفيذ العمليات، وبيع المنتجات والخدمات لشركات أخرى، أو تحديد السياسات.",
+      "text_en": "The goal may be using a software application, operating industrial equipment, preventing accidents, assessing a medical condition, complying with a law, coaching a sports team, or any of an infinite range of possible activities. Businesses and organizations deliver vast amounts of technical writing to explain internal instructions, design and produce products, implement processes, sell products and services to other businesses, or define policies."
+    },
+    {
+      "type": "heading",
+      "text_ar": "المستندات التقنية (Technical Documents)",
+      "text_en": "Technical Documents"
+    },
+    {
+      "type": "terms",
+      "title_ar": "أنواع المستندات التقنية وأمثلتها",
+      "title_en": "Types of technical documents and their examples",
+      "items": [
+        {
+          "term_ar": "التعليمات (Instructions)",
+          "term_en": "1. Instructions",
+          "definition_ar": "مستندات تساعد المطوّرين أو المستخدمين النهائيين على تشغيل جهاز أو برنامج أو ضبط إعداداته. ومن أمثلتها أدلة المستخدم (User Manuals) وأدلة استكشاف الأخطاء وإصلاحها (Troubleshooting Guides) لبرامج الحاسوب والمنتجات المنزلية والمعدات الطبية والسيارات.",
+          "definition_en": "Documents that help either developers or end users operate or configure a device or program. Examples of instructional documents include User Manuals and Troubleshooting Guides for computer programs, household products, medical equipment, and automobiles."
+        },
+        {
+          "term_ar": "المقترحات (Proposals)",
+          "term_en": "2. Proposals",
+          "definition_ar": "مستند يصف الغرض من مشروع، والمهام التي ستُنفَّذ فيه، والأساليب المستخدمة لإنجازه، وأخيرًا تكلفة المشروع. مثال: التقديم على مشروع بحثي.",
+          "definition_en": "A document that describes the purpose of a project, the tasks that will be performed in the project, the methods used to complete the project, and finally the cost of the project. For example, applying to a research project."
+        },
+        {
+          "term_ar": "رسائل البريد الإلكتروني والخطابات والمذكرات (Emails, Letters, and Memoranda)",
+          "term_en": "3. Emails, Letters, and Memoranda",
+          "definition_ar": "من أكثر المستندات كتابةً في الأعمال. بعضها يهدف ببساطة إلى توصيل المعلومات، وبعضها مصمم لإقناع المتلقي بإنجاز مهمة معينة. تُكتب الخطابات (letters) عادةً لأشخاص خارج الشركة، بينما المذكرات (memoranda / memos) مستندات تُكتب لموظفين آخرين داخل الشركة.",
+          "definition_en": "Some of the most frequently written documents in a business. Some are aimed at simply communicating information while others are designed to persuade the recipient to accomplish a certain task. Letters are usually written to people outside of a company, while memoranda (memos) are documents written to other employees within the business."
+        },
+        {
+          "term_ar": "البيانات الصحفية (Press Releases)",
+          "term_en": "4. Press Releases",
+          "definition_ar": "عندما تريد شركة أن تعلن علنًا عن منتج أو خدمة جديدة، تجعل كاتبًا تقنيًا يكتب بيانًا صحفيًا، وهو مستند يصف وظائف المنتج وقيمته للجمهور.",
+          "definition_en": "When a company wants to publicly reveal a new product or service, it will have a technical writer author a press release, a document that describes the product's functions and value to the public."
+        },
+        {
+          "term_ar": "المواصفات (Specifications)",
+          "term_en": "5. Specifications",
+          "definition_ar": "تصف بنية شيء أو عملية وأجزاءه وتغليفه وتسليمه بتفصيل كافٍ لكي يتمكن طرف آخر من إعادة بنائه. مثال: قد يرسم الكاتب التقني مخططًا ويكتب مواصفات هاتف ذكي لكي يتمكن مصنّع من إنتاج الجهاز.",
+          "definition_en": "Describe the structure, parts, packaging, and delivery of an object or process in enough detail that another party can reconstruct it. For example, a technical writer might diagram and write the specifications for a smartphone so that a manufacturer can produce the object."
+        },
+        {
+          "term_ar": "الأوصاف (Descriptions)",
+          "term_en": "6. Descriptions",
+          "definition_ar": "شروح أقصر للتعليمات والعمليات تساعد القرّاء على فهم كيفية عمل شيء ما. مثال: مستند يوضح آثار غازات الاحتباس الحراري (greenhouse gases).",
+          "definition_en": "Shorter explanations of instructions and processes that help readers understand how something works. For example, a document that shows the effects of greenhouse gases."
+        },
+        {
+          "term_ar": "السيرة الذاتية وطلبات التوظيف (Resume and Job Applications)",
+          "term_en": "7. Resume and Job Applications",
+          "definition_ar": "مستند يستخدمه الشخص لعرض خلفيته ومهاراته، ويُستخدم في بيئة مهنية لإعلام القرّاء بمؤهلات الكاتب وكفاءته.",
+          "definition_en": "A document used by a person to present their background and skills. They are documents used in a professional setting to inform readers of the author's credentials and qualification."
+        },
+        {
+          "term_ar": "التقارير التقنية (Technical Reports)",
+          "term_en": "8. Technical Reports",
+          "definition_ar": "تُكتب لتزويد القرّاء بالمعلومات والتعليمات والتحليل حول المهام. وتوفر التقارير طريقة لعرض المعلومات وتنسيقها وتلخيصها، وتشمل أساسيات إنشاء تقرير واستخدام خيارات مثل الفرز (sorting) والتجميع (grouping) وتلخيص البيانات، وكيفية معاينة التقرير وطباعته.",
+          "definition_en": "Written to provide readers with information, instructions, and analysis on tasks. Reports offer a way to view, format, and summarize the information, and include the basics of creating a report, using options like sorting, grouping, and summarizing the data, and how to preview and print the report."
+        },
+        {
+          "term_ar": "دراسة الحالة (Case Study)",
+          "term_en": "9. Case Study",
+          "definition_ar": "تقرير منشور عن شخص أو مجموعة أو موقف تمت دراسته على مدار الوقت؛ وأيضًا موقف في الحياة الواقعية يمكن النظر إليه أو دراسته لتعلم شيء ما.",
+          "definition_en": "A published report about a person, group, or situation that has been studied over time; also, a situation in real life that can be looked at or studied to learn about something."
+        },
+        {
+          "term_ar": "الأوراق البيضاء (White Papers)",
+          "term_en": "10. White Papers",
+          "definition_ar": "مستندات تُكتب للخبراء في مجال ما، وتصف عادةً حلًا لتحدٍّ أو مشكلة تقنية أو في الأعمال. مثالان: كيفية جعل شركة تبرز في السوق، أو شرح كيفية منع الهجمات الإلكترونية (cyber-attacks) على الشركات.",
+          "definition_en": "Documents that are written for experts in a field and typically describe a solution to a technological or business challenge or problem. Examples: how to make a business stand out in the market, or explaining how to prevent cyber-attacks on businesses."
+        },
+        {
+          "term_ar": "مواقع الويب (Web Sites)",
+          "term_en": "11. Web Sites",
+          "definition_ar": "غيّر ظهور النص التشعبي (hypertext) الطريقة التي تُقرأ بها المستندات وتُنظَّم ويُوصَل إليها. والنص التشعبي (hypertext) مستند ينقل المستخدم إلى موقع آخر أو إلى جزء آخر من المستند نفسه عندما ينقر المستخدم على مكان معين في المستند.",
+          "definition_en": "The advent of hypertext has changed the way documents are read, organized, and accessed. Hypertext is a document which leads a user to another site or to another part of the same document when the user clicks on a certain place in the document."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "أدوات الكتابة التقنية (Tools of Technical Writing)",
+      "text_en": "Tools of Technical Writing"
+    },
+    {
+      "type": "terms",
+      "title_ar": "أنواع أدوات الكتابة التقنية",
+      "title_en": "Types of technical writing tools",
+      "items": [
+        {
+          "term_ar": "أدوات النشر المكتبي أو معالجات النصوص (Desktop Publishing Tools or Word Processors)",
+          "term_en": "1. Desktop Publishing Tools or Word Processors",
+          "definition_ar": "من معالجات النصوص: Scrivener وMicrosoft Word وApple Pages وOpen Office Writer. والنشر المكتبي (desktop publishing) هو إنشاء المستندات باستخدام مهارات تخطيط الصفحة على حاسوب شخصي، وPowerPoint برنامج معالجة نصوص يتيح للمستخدم تنظيم المستندات بما فيها النص المنسّق والصور وPDF والصوت والفيديو وصفحات الويب وغيرها. يستخدمها الكتّاب التقنيون لتأليف المستندات وتحريرها وتصميمها وطباعتها؛ وتعمل هذه البرامج بشكل مشابه لمعالجات النصوص لكنها توفر للمستخدمين خيارات وميزات أكثر لتصميم المستند وتؤتمت كثيرًا من التنسيق.",
+          "definition_en": "Word processors such as Scrivener, Microsoft Word, Apple Pages, and Open Office Writer. Desktop publishing is the creation of documents using page layout skills on a personal computer, and PowerPoint is a word-processing program that allows the user to organize documents including rich text, images, PDF, audio, video, web pages, etc. These tools are used by technical writers to author, edit, design, and print documents; they function similarly to word processors but provide users with more options and features for the document's design and automate much of the formatting."
+        },
+        {
+          "term_ar": "أدوات تأليف المساعدة (Help Authoring Tools — HAT)",
+          "term_en": "2. Help Authoring Tools (HAT)",
+          "definition_ar": "أدوات يستخدمها الكتّاب التقنيون لإنشاء أنظمة المساعدة (help systems) التي تُرفق مع المنتجات البرمجية، أو تُسلَّم عبر متصفحات الويب، أو تُقدَّم كملفات للمستخدمين. أمثلة: Adobe RoboHelp وMadCap Flare وHelpNDoc.",
+          "definition_en": "Tools used by technical writers to create the help systems that are packaged with software products, delivered through web browsers, or provided as files to users. Examples of Help Authoring Tools: Adobe RoboHelp, MadCap Flare, and HelpNDoc."
+        },
+        {
+          "term_ar": "البرمجيات التعاونية (Collaborative Software)",
+          "term_en": "4. Collaborative Software",
+          "definition_ar": "لأن الكتابة التقنية تتضمن تواصلًا بين أفراد متعددين يعملون في شركات مختلفة، فقد تكون عملًا تعاونيًا. لذلك يستخدم الكتّاب التقنيون أنظمة Wiki مثل LaTeX وMediaWiki وeXo Platform وAtlassian Confluence، ومساحات عمل المستندات المشتركة مثل Microsoft SharePoint وGoogle Docs، للعمل مع كتّاب وأطراف أخرى على إنشاء المستندات التقنية.",
+          "definition_en": "Because technical writing involves communication between multiple individuals who work for different companies, it can be a collaborative affair. Thus, technical writers use Wiki systems like LaTeX, MediaWiki, eXo Platform, and Atlassian Confluence, and shared document workspaces like Microsoft SharePoint and Google Docs, to work with other writers and parties to construct technical documents."
+        },
+        {
+          "term_ar": "أدوات تطوير الويب (Web Development Tools)",
+          "term_en": "5. Web Development Tools",
+          "definition_ar": "ينتج الكتّاب التقنيون أيضًا محتوى لموقع الشركة المعلوماتي على الويب ولمواقع مهنية أخرى، باستخدام أدوات تطوير ويب مثل Asp.net وPhp.net وHTML وCSS وJavaScript.",
+          "definition_en": "Technical writers also produce content for a company's corporate (informational) website and other professional web sites, using web development tools like Asp.net, Php.net, HTML, CSS, and JavaScript."
+        },
+        {
+          "term_ar": "برمجيات الرسوم البيانية (Graphing Software)",
+          "term_en": "6. Graphing Software",
+          "definition_ar": "لعرض المعلومات الإحصائية، مثل عدد زيارات مطعم أو مقدار المال الذي تنفقه جامعة على برامجها الرياضية. وتُنتج الرسوم البيانية والمخططات الانسيابية (graphs and flowcharts) باستخدام Microsoft Excel وWord رسومًا معقدة ومفصلة للغاية تتطلب وظائف غير متوفرة في هذه البرامج.",
+          "definition_en": "To portray statistical information, like the number of visits to a restaurant or the amount of money a university spends on its sporting programs. Graphs and flowcharts using Microsoft Excel and Word produce incredibly complex and detailed graphs that require functions not available in these programs."
+        },
+        {
+          "term_ar": "أدوات التقاط الشاشة (Screen Capture Tools)",
+          "term_en": "7. Screen Capture Tools",
+          "definition_ar": "تُستخدم لإنشاء تعليمات لبرمجيات الحاسوب، إذ إن تسجيل إتمام مهمة أسهل بكثير من كتابة سلسلة طويلة من التعليمات تصف كيفية تنفيذ المهمة. وتُستخدم أيضًا لالتقاط لقطات شاشة (screenshots) للبرامج أثناء تشغيلها. أمثلة: Camtasia Studio وSnagit.",
+          "definition_en": "Used for creating instructions for computer software, since it is much easier to simply record completing a task than to write a lengthy series of instructions that describe how the task must be performed. Screen capture tools are also used to take screenshots of programs and software running. Examples: Camtasia Studio and Snagit."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "ما يُتوقع أن يكون الكاتب التقني قادرًا عليه",
+      "text_en": "What a Technical Writer Is Expected to Be Able to Do"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "تحديد احتياجات الجمهور.",
+        "تنظيم بنية المستندات التقنية.",
+        "كتابة معلومات تلبي احتياجات الجمهور.",
+        "استخدام عناصر الصفحة مثل الجداول والقوائم والعناوين بشكل مناسب.",
+        "التحرير والتدقيق لإنتاج مستندات بلا أخطاء نحوية أو مطبعية."
+      ],
+      "items_en": [
+        "Determine the needs of the audience.",
+        "Organize the structure of technical documents.",
+        "Write information that meets the needs of the audience.",
+        "Use page elements such as tables, lists, and headings appropriately.",
+        "Edit and proofread to produce documents without grammar or typographical errors."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الكاتب التقني «المفسِّر» (Technical Writer as “Interpreter”)",
+      "text_en": "Technical Writer as “Interpreter”"
+    },
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text_ar": "يجب أن يكون الكاتب التقني «المفسِّر» دقيقًا، لأن الأخطاء قد تكون مكلفة أو حتى خطيرة.",
+      "text_en": "The technical writer as “interpreter” must be accurate, since mistakes can be costly or even dangerous."
+    }
+  ],
+  "image": null
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": 4,
+  "subject": "math-3",
+  "lecture": 8,
+  "title_en": "Z-Transform",
+  "title_ar": "تحويل Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "تعريف تحويل Z",
+      "text_en": "Definition of the Z-transform"
+    },
+    {
+      "type": "text",
+      "text_ar": "للمتتابعة \\(x(nT)\\) يُعرَّف تحويل Z بالعلاقة \\[Z[x(nT)]=\\sum_{n=0}^{\\infty}x(nT)z^{-n}.\\] وتذكر المحاضرة أيضًا العلاقة بينه وبين تحويل Laplace: \\[\\mathcal{L}\\{x(nT)\\}=\\left.TZ[x(nT)]\\right|_{z=e^{sT}}.\\] أي نضرب تحويل Z في \\(T\\) ثم نعوّض عن \\(z\\) بالقيمة \\(e^{sT}\\).",
+      "text_en": "For the sequence \\(x(nT)\\), the Z-transform is defined by \\[Z[x(nT)]=\\sum_{n=0}^{\\infty}x(nT)z^{-n}.\\] The lecture also states its relation with the Laplace transform: \\[\\mathcal{L}\\{x(nT)\\}=\\left.TZ[x(nT)]\\right|_{z=e^{sT}}.\\] That is, multiply the Z-transform by \\(T\\) and then substitute \\(z=e^{sT}\\)."
+    },
+    {
+      "type": "heading",
+      "text_ar": "مثال: تحويل Z للمتتابعة الأسية",
+      "text_en": "Example: Z-transform of the exponential sequence"
+    },
+    {
+      "type": "steps",
+      "title_ar": "حساب تحويل \\(e^{-at}\\) عند لحظات أخذ العينات",
+      "title_en": "Transforming \\(e^{-at}\\) at the sampling instants",
+      "steps_ar": [
+        "عند \\(t=nT\\) تصبح الدالة \\(x(nT)=e^{-anT}=\\left(e^{-aT}\\right)^{n}\\).",
+        "ضع \\(k=e^{-aT}\\)، فيصبح \\(x(nT)=k^{n}\\).",
+        "عوّض في تعريف تحويل Z: \\[Z[x(nT)]=\\sum_{n=0}^{\\infty}k^{n}z^{-n}.\\]",
+        "افرد المجموع: \\(1+kz^{-1}+k^{2}z^{-2}+k^{3}z^{-3}+\\cdots\\).",
+        "هذا مجموع متسلسلة هندسية نسبتها \\(kz^{-1}\\)، ومجموعها \\(\\dfrac{1}{1-kz^{-1}}\\)."
+      ],
+      "steps_en": [
+        "At \\(t=nT\\) the function becomes \\(x(nT)=e^{-anT}=\\left(e^{-aT}\\right)^{n}\\).",
+        "Put \\(k=e^{-aT}\\), so that \\(x(nT)=k^{n}\\).",
+        "Substitute in the definition of the Z-transform: \\[Z[x(nT)]=\\sum_{n=0}^{\\infty}k^{n}z^{-n}.\\]",
+        "Expand the sum: \\(1+kz^{-1}+k^{2}z^{-2}+k^{3}z^{-3}+\\cdots\\).",
+        "This is a geometric series with ratio \\(kz^{-1}\\), whose sum is \\(\\dfrac{1}{1-kz^{-1}}\\)."
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "بالتعويض عن \\(k=e^{-aT}\\) نحصل على النتيجة (1): \\[Z[x(nT)]=\\dfrac{1}{1-e^{-aT}z^{-1}}.\\]",
+      "text_en": "Substituting \\(k=e^{-aT}\\) gives result (1): \\[Z[x(nT)]=\\dfrac{1}{1-e^{-aT}z^{-1}}.\\]"
+    },
+    {
+      "type": "heading",
+      "text_ar": "التحقق من العلاقة مع تحويل Laplace",
+      "text_en": "Checking the relation with the Laplace transform"
+    },
+    {
+      "type": "steps",
+      "title_ar": "من النتيجة (1) إلى تحويل Laplace",
+      "title_en": "From result (1) to the Laplace transform",
+      "steps_ar": [
+        "تحويل Laplace المعروف هو \\(\\mathcal{L}\\{e^{-at}\\}=\\dfrac{1}{s+a}\\)، وهي العلاقة (2).",
+        "عوّض \\(z=e^{sT}\\) في \\(T\\) مضروبًا في النتيجة (1)، مع ملاحظة أن \\(z^{-1}=e^{-sT}\\): \\[\\left.TZ[x(nT)]\\right|_{z=e^{sT}}=\\dfrac{T}{1-e^{-aT}e^{-sT}}.\\]",
+        "اجمع الأسس في المقام: \\(\\dfrac{T}{1-e^{-(s+a)T}}\\).",
+        "خذ النهاية عندما \\(T\\to0\\)؛ فبقسمة البسط والمقام على \\(T\\) يؤول المقام إلى \\(s+a\\): \\[\\lim_{T\\to0}\\dfrac{T}{1-e^{-(s+a)T}}=\\dfrac{1}{s+a},\\] وهي العلاقة (3).",
+        "من (2) و(3) تستنتج المحاضرة أن العلاقة المذكورة في البداية بين تحويل Laplace وتحويل Z متحققة."
+      ],
+      "steps_en": [
+        "The known Laplace transform is \\(\\mathcal{L}\\{e^{-at}\\}=\\dfrac{1}{s+a}\\), which is relation (2).",
+        "Substitute \\(z=e^{sT}\\) into \\(T\\) times result (1), noting that \\(z^{-1}=e^{-sT}\\): \\[\\left.TZ[x(nT)]\\right|_{z=e^{sT}}=\\dfrac{T}{1-e^{-aT}e^{-sT}}.\\]",
+        "Combine the exponents in the denominator: \\(\\dfrac{T}{1-e^{-(s+a)T}}\\).",
+        "Take the limit as \\(T\\to0\\); dividing numerator and denominator by \\(T\\), the denominator tends to \\(s+a\\): \\[\\lim_{T\\to0}\\dfrac{T}{1-e^{-(s+a)T}}=\\dfrac{1}{s+a},\\] which is relation (3).",
+        "From (2) and (3) the lecture concludes that the relation stated at the start between the Laplace transform and the Z-transform holds."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "مثال: تحويل Z للدالة \\(a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\)",
+      "text_en": "Example: Z-transform of \\(a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\)"
+    },
+    {
+      "type": "text",
+      "text_ar": "المطلوب إيجاد تحويل Z للمتتابعة \\(x(nT)=a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\). نبدأ بفحص عامل \\(\\cos\\) بحسب كون \\(n\\) فرديًا أو زوجيًا.",
+      "text_en": "Find the Z-transform of the sequence \\(x(nT)=a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\). Start by examining the \\(\\cos\\) factor according as \\(n\\) is odd or even."
+    },
+    {
+      "type": "table",
+      "title_ar": "قيمة \\(\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\) بحسب زوجية \\(n\\)",
+      "title_en": "Value of \\(\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\) according to the parity of \\(n\\)",
+      "columns_ar": [
+        "الحالة",
+        "صورة \\(n\\)",
+        "\\(\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\)"
+      ],
+      "columns_en": [
+        "Case",
+        "Form of \\(n\\)",
+        "\\(\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\)"
+      ],
+      "rows_ar": [
+        [
+          "\\(n\\) فردي",
+          "\\(n=2k+1\\)",
+          "\\(\\cos\\left(k\\pi+\\dfrac{\\pi}{2}\\right)=0\\)"
+        ],
+        [
+          "\\(n\\) زوجي",
+          "\\(n=2k\\)",
+          "\\(\\cos(k\\pi)=(-1)^{k}\\)، أي \\(1\\) إذا كان \\(k\\) زوجيًا و\\(-1\\) إذا كان \\(k\\) فرديًا"
+        ]
+      ],
+      "rows_en": [
+        [
+          "\\(n\\) odd",
+          "\\(n=2k+1\\)",
+          "\\(\\cos\\left(k\\pi+\\dfrac{\\pi}{2}\\right)=0\\)"
+        ],
+        [
+          "\\(n\\) even",
+          "\\(n=2k\\)",
+          "\\(\\cos(k\\pi)=(-1)^{k}\\), that is \\(1\\) if \\(k\\) is even and \\(-1\\) if \\(k\\) is odd"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title_ar": "جمع الحدود الباقية وتبسيطها",
+      "title_en": "Summing and simplifying the remaining terms",
+      "steps_ar": [
+        "الحدود ذات \\(n\\) الفردي تنعدم، فلا يبقى إلا \\(n=2k\\): \\[Z[x(nT)]=\\sum_{k=0}^{\\infty}a^{2k}\\cos(k\\pi)z^{-2k}.\\]",
+        "افصل الحدود الموجبة، حيث \\(k\\) زوجي، عن الحدود السالبة، حيث \\(k\\) فردي: \\[\\left(1+a^{4}z^{-4}+a^{8}z^{-8}+\\cdots\\right)-\\left(a^{2}z^{-2}+a^{6}z^{-6}+a^{10}z^{-10}+\\cdots\\right).\\]",
+        "كل قوس متسلسلة هندسية نسبتها \\(a^{4}z^{-4}\\)، فيصبح المجموع \\(\\dfrac{1}{1-a^{4}z^{-4}}-\\dfrac{a^{2}z^{-2}}{1-a^{4}z^{-4}}\\).",
+        "اجمع على مقام واحد وحلّل المقام \\(1-a^{4}z^{-4}=\\left(1-a^{2}z^{-2}\\right)\\left(1+a^{2}z^{-2}\\right)\\)، ثم اختصر العامل \\(1-a^{2}z^{-2}\\) مع البسط."
+      ],
+      "steps_en": [
+        "The terms with \\(n\\) odd vanish, so only \\(n=2k\\) remains: \\[Z[x(nT)]=\\sum_{k=0}^{\\infty}a^{2k}\\cos(k\\pi)z^{-2k}.\\]",
+        "Separate the positive terms, where \\(k\\) is even, from the negative terms, where \\(k\\) is odd: \\[\\left(1+a^{4}z^{-4}+a^{8}z^{-8}+\\cdots\\right)-\\left(a^{2}z^{-2}+a^{6}z^{-6}+a^{10}z^{-10}+\\cdots\\right).\\]",
+        "Each bracket is a geometric series with ratio \\(a^{4}z^{-4}\\), so the sum becomes \\(\\dfrac{1}{1-a^{4}z^{-4}}-\\dfrac{a^{2}z^{-2}}{1-a^{4}z^{-4}}\\).",
+        "Combine over one denominator and factor \\(1-a^{4}z^{-4}=\\left(1-a^{2}z^{-2}\\right)\\left(1+a^{2}z^{-2}\\right)\\), then cancel the factor \\(1-a^{2}z^{-2}\\) with the numerator."
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "النتيجة النهائية: \\[Z\\left[a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\right]=\\dfrac{1}{1+a^{2}z^{-2}}.\\]",
+      "text_en": "The final result is \\[Z\\left[a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\right]=\\dfrac{1}{1+a^{2}z^{-2}}.\\]"
+    }
+  ],
+  "image": null
+}

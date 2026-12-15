@@ -1,0 +1,275 @@
+{
+  "schema_version": 4,
+  "subject": "math-3",
+  "lecture": 6,
+  "title_en": "The Complex Fourier Transform",
+  "title_ar": "تحويل Fourier المركّب",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_en": "1. Transform of Cosine",
+      "text_ar": "1. تحويل Cosine"
+    },
+    {
+      "type": "text",
+      "text_en": "The lecture starts with a pure Cosine of frequency \\(k_{0}\\). Its transform is written with the kernel \\(e^{-2\\pi ikx}\\) integrated over the whole line: \\[F_{x}\\left[\\cos 2\\pi k_{0}x\\right](k)=\\int_{-\\infty}^{\\infty}e^{-2\\pi ikx}\\cos 2\\pi k_{0}x\\,dx.\\] The Cosine is first written in complex exponential form, \\(\\cos 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}+e^{-2\\pi ik_{0}x}}{2}\\), a sum divided by \\(2\\).",
+      "text_ar": "تبدأ المحاضرة بـCosine نقي بتردد \\(k_{0}\\). ويُكتب تحويله بالنواة \\(e^{-2\\pi ikx}\\) مع التكامل على الخط كله: \\[F_{x}\\left[\\cos 2\\pi k_{0}x\\right](k)=\\int_{-\\infty}^{\\infty}e^{-2\\pi ikx}\\cos 2\\pi k_{0}x\\,dx.\\] ويُكتب Cosine أولًا في الصورة الأسية المركّبة \\(\\cos 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}+e^{-2\\pi ik_{0}x}}{2}\\)، أي مجموع مقسوم على \\(2\\)."
+    },
+    {
+      "type": "steps",
+      "title_en": "Derivation",
+      "title_ar": "الاشتقاق",
+      "steps_en": [
+        "Substitute the exponential form: \\(F_{x}\\left[\\cos 2\\pi k_{0}x\\right](k)=\\int_{-\\infty}^{\\infty}e^{-2\\pi ikx}\\left[\\frac{e^{2\\pi ik_{0}x}+e^{-2\\pi ik_{0}x}}{2}\\right]dx\\).",
+        "Take \\(\\frac{1}{2}\\) outside the integral as a common factor, and inside combine the exponentials: \\(=\\frac{1}{2}\\int_{-\\infty}^{\\infty}\\left[e^{-2\\pi i(k-k_{0})x}+e^{-2\\pi i(k+k_{0})x}\\right]dx\\).",
+        "Split into two integrals: \\(=\\frac{1}{2}\\left[\\int_{-\\infty}^{\\infty}e^{-2\\pi i(k-k_{0})x}\\,dx+\\int_{-\\infty}^{\\infty}e^{-2\\pi i(k+k_{0})x}\\,dx\\right]\\).",
+        "Each integral is a Dirac delta, \\(\\int_{-\\infty}^{\\infty}e^{-2\\pi i(k-k_{0})x}\\,dx=\\delta(k-k_{0})\\), so \\[F_{x}\\left[\\cos 2\\pi k_{0}x\\right](k)=\\frac{1}{2}\\left[\\delta(k-k_{0})+\\delta(k+k_{0})\\right].\\] Two delta spikes of equal weight \\(\\frac{1}{2}\\), one at \\(k=k_{0}\\) and one at \\(k=-k_{0}\\)."
+      ],
+      "steps_ar": [
+        "عوّض بالصورة الأسية: \\(F_{x}\\left[\\cos 2\\pi k_{0}x\\right](k)=\\int_{-\\infty}^{\\infty}e^{-2\\pi ikx}\\left[\\frac{e^{2\\pi ik_{0}x}+e^{-2\\pi ik_{0}x}}{2}\\right]dx\\).",
+        "خذ \\(\\frac{1}{2}\\) عاملًا مشتركًا برا التكامل، وجوّا التكامل اجمع الأسس: \\(=\\frac{1}{2}\\int_{-\\infty}^{\\infty}\\left[e^{-2\\pi i(k-k_{0})x}+e^{-2\\pi i(k+k_{0})x}\\right]dx\\).",
+        "قسّم إلى تكاملين: \\(=\\frac{1}{2}\\left[\\int_{-\\infty}^{\\infty}e^{-2\\pi i(k-k_{0})x}\\,dx+\\int_{-\\infty}^{\\infty}e^{-2\\pi i(k+k_{0})x}\\,dx\\right]\\).",
+        "كل تكامل هو Dirac delta، أي \\(\\int_{-\\infty}^{\\infty}e^{-2\\pi i(k-k_{0})x}\\,dx=\\delta(k-k_{0})\\)، فيكون \\[F_{x}\\left[\\cos 2\\pi k_{0}x\\right](k)=\\frac{1}{2}\\left[\\delta(k-k_{0})+\\delta(k+k_{0})\\right].\\] أي قمتا delta بوزن متساوٍ \\(\\frac{1}{2}\\)، واحدة عند \\(k=k_{0}\\) والأخرى عند \\(k=-k_{0}\\)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "2. Transform of Sine",
+      "text_ar": "2. تحويل Sine"
+    },
+    {
+      "type": "steps",
+      "title_en": "Derivation",
+      "title_ar": "الاشتقاق",
+      "steps_en": [
+        "Same method, with \\(k_{0}\\) in place of \\(k\\) inside: \\(F_{x}\\left[\\sin 2\\pi k_{0}x\\right](k)=\\int_{-\\infty}^{\\infty}e^{-2\\pi ikx}\\sin 2\\pi k_{0}x\\,dx\\).",
+        "Write the Sine in exponential form, a difference divided by \\(2i\\): \\(\\sin 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}-e^{-2\\pi ik_{0}x}}{2i}\\).",
+        "Take \\(\\frac{1}{2i}\\) outside and split: \\(=\\frac{1}{2i}\\left[\\int_{-\\infty}^{\\infty}e^{-2\\pi i(k-k_{0})x}\\,dx-\\int_{-\\infty}^{\\infty}e^{-2\\pi i(k+k_{0})x}\\,dx\\right]\\).",
+        "Hence \\[F_{x}\\left[\\sin 2\\pi k_{0}x\\right](k)=\\frac{1}{2i}\\left[\\delta(k-k_{0})-\\delta(k+k_{0})\\right]=-\\frac{1}{2i}\\left[\\delta(k+k_{0})-\\delta(k-k_{0})\\right].\\] The difference from Cosine is exactly the difference of the exponential forms: sum over \\(2\\) for Cosine, difference over \\(2i\\) for Sine."
+      ],
+      "steps_ar": [
+        "نفس الطريقة، مع \\(k_{0}\\) بدل \\(k\\) في الداخل: \\(F_{x}\\left[\\sin 2\\pi k_{0}x\\right](k)=\\int_{-\\infty}^{\\infty}e^{-2\\pi ikx}\\sin 2\\pi k_{0}x\\,dx\\).",
+        "اكتب Sine في الصورة الأسية، أي فرق مقسوم على \\(2i\\): \\(\\sin 2\\pi k_{0}x=\\frac{e^{2\\pi ik_{0}x}-e^{-2\\pi ik_{0}x}}{2i}\\).",
+        "خذ \\(\\frac{1}{2i}\\) عاملًا مشتركًا وقسّم: \\(=\\frac{1}{2i}\\left[\\int_{-\\infty}^{\\infty}e^{-2\\pi i(k-k_{0})x}\\,dx-\\int_{-\\infty}^{\\infty}e^{-2\\pi i(k+k_{0})x}\\,dx\\right]\\).",
+        "إذن \\[F_{x}\\left[\\sin 2\\pi k_{0}x\\right](k)=\\frac{1}{2i}\\left[\\delta(k-k_{0})-\\delta(k+k_{0})\\right]=-\\frac{1}{2i}\\left[\\delta(k+k_{0})-\\delta(k-k_{0})\\right].\\] والفرق عن Cosine هو بالضبط فرق الصورتين الأسيتين: مجموع على \\(2\\) لـCosine، وفرق على \\(2i\\) لـSine."
+      ]
+    },
+    {
+      "type": "terms",
+      "items": [
+        {
+          "term_en": "Dirac delta function",
+          "term_ar": "Dirac delta",
+          "definition_en": "\\(\\delta(k-k_{0})\\), concentrated at \\(k=k_{0}\\); it is what \\(\\int_{-\\infty}^{\\infty}e^{-2\\pi i(k-k_{0})x}\\,dx\\) evaluates to.",
+          "definition_ar": "\\(\\delta(k-k_{0})\\)، مركّزة عند \\(k=k_{0}\\)؛ وهي قيمة \\(\\int_{-\\infty}^{\\infty}e^{-2\\pi i(k-k_{0})x}\\,dx\\)."
+        },
+        {
+          "term_en": "Pure frequency",
+          "term_ar": "التردد النقي",
+          "definition_en": "A single Cosine or Sine such as \\(\\cos 2\\pi k_{0}x\\) or \\(\\sin 2\\pi k_{0}x\\) with one frequency \\(k_{0}\\); its transform is concentrated at \\(k=\\pm k_{0}\\).",
+          "definition_ar": "Cosine واحد أو Sine واحد مثل \\(\\cos 2\\pi k_{0}x\\) أو \\(\\sin 2\\pi k_{0}x\\) بتردد واحد \\(k_{0}\\)؛ وتحويله مركّز عند \\(k=\\pm k_{0}\\)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Fourier Transform and its inverse",
+      "text_ar": "تحويل Fourier والعكسي بتاعه"
+    },
+    {
+      "type": "text",
+      "text_en": "The lecture then writes the two directions. The inverse recovers \\(f(x)\\) from \\(f(k)\\) with the plus sign, \\(f(x)=\\int_{-\\infty}^{\\infty}f(k)e^{2\\pi ikx}\\,dk\\), while the forward transform goes from \\(f(x)\\) to \\(f(k)\\) with the minus sign, \\(F_{x}\\left[f(x)\\right](k)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\). The transform is also written simply as \\(f(k)\\): \\(f(k)=F_{x}\\left[f(x)\\right](k)\\), and the inverse as \\(F_{x}^{-1}\\left[f(k)\\right](x)\\). The variable tells you which side you are on, \\(x\\) for the original function and \\(k\\) for its transform, and there is no extra normalising factor in either direction because the \\(2\\pi\\) is already inside the exponent.",
+      "text_ar": "بعد كده تكتب المحاضرة الاتجاهين. العكسي يستعيد \\(f(x)\\) من \\(f(k)\\) بإشارة الموجب، \\(f(x)=\\int_{-\\infty}^{\\infty}f(k)e^{2\\pi ikx}\\,dk\\)، بينما التحويل المباشر يروح من \\(f(x)\\) إلى \\(f(k)\\) بإشارة السالب، \\(F_{x}\\left[f(x)\\right](k)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\). ويُكتب التحويل ببساطة \\(f(k)\\)، أي \\(f(k)=F_{x}\\left[f(x)\\right](k)\\)، والعكسي \\(F_{x}^{-1}\\left[f(k)\\right](x)\\). والمتغير يقول لك أنت في أي جانب: \\(x\\) للدالة الأصلية و\\(k\\) لتحويلها، ولا يوجد عامل تطبيع إضافي في أي اتجاه لأن \\(2\\pi\\) موجودة أصلًا داخل الأس."
+    },
+    {
+      "type": "table",
+      "title_en": "Forward against inverse",
+      "title_ar": "المباشر مقابل العكسي",
+      "columns_en": [
+        "Aspect",
+        "Forward transform",
+        "Inverse transform"
+      ],
+      "columns_ar": [
+        "الجانب",
+        "التحويل المباشر",
+        "التحويل العكسي"
+      ],
+      "rows_en": [
+        [
+          "Goes from",
+          "\\(f(x)\\) to \\(f(k)\\)",
+          "\\(f(k)\\) back to \\(f(x)\\)"
+        ],
+        [
+          "Sign in the exponent",
+          "Minus: \\(e^{-2\\pi ikx}\\)",
+          "Plus: \\(e^{2\\pi ikx}\\)"
+        ],
+        [
+          "Integrated with respect to",
+          "\\(x\\)",
+          "\\(k\\)"
+        ],
+        [
+          "Formula",
+          "\\(F_{x}\\left[f(x)\\right](k)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\)",
+          "\\(f(x)=\\int_{-\\infty}^{\\infty}f(k)e^{2\\pi ikx}\\,dk\\)"
+        ]
+      ],
+      "rows_ar": [
+        [
+          "بيروح من",
+          "\\(f(x)\\) إلى \\(f(k)\\)",
+          "\\(f(k)\\) عودةً إلى \\(f(x)\\)"
+        ],
+        [
+          "الإشارة في الأس",
+          "سالب: \\(e^{-2\\pi ikx}\\)",
+          "موجب: \\(e^{2\\pi ikx}\\)"
+        ],
+        [
+          "التكامل بالنسبة إلى",
+          "\\(x\\)",
+          "\\(k\\)"
+        ],
+        [
+          "القانون",
+          "\\(F_{x}\\left[f(x)\\right](k)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\)",
+          "\\(f(x)=\\int_{-\\infty}^{\\infty}f(k)e^{2\\pi ikx}\\,dk\\)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_en": "**Sign rule:** if \\(f(x)\\) is inside the integral the exponent is negative; if \\(f(k)\\) is inside the integral, as in the inverse formula, the exponent is positive.",
+      "text_ar": "**قاعدة الإشارة:** لو جوّا التكامل \\(f(x)\\) يبقى الأس سالب، ولو جوّا التكامل \\(f(k)\\) زي قانون العكسي يبقى الأس موجب."
+    },
+    {
+      "type": "heading",
+      "text_en": "Even and odd parts of a function",
+      "text_ar": "الجزءان Even وOdd من الدالة"
+    },
+    {
+      "type": "steps",
+      "title_en": "Splitting \\(f(x)=E(x)+O(x)\\)",
+      "title_ar": "تقسيم \\(f(x)=E(x)+O(x)\\)",
+      "steps_en": [
+        "Add and subtract \\(f(-x)\\): \\(f(x)=\\frac{1}{2}\\left[f(x)+f(x)+f(-x)-f(-x)\\right]=\\frac{1}{2}\\left[f(x)+f(-x)+f(x)-f(-x)\\right]\\).",
+        "Group the sum and the difference: \\(f(x)=\\frac{1}{2}\\left[f(x)+f(-x)\\right]+\\frac{1}{2}\\left[f(x)-f(-x)\\right]\\).",
+        "The addition part is Even and the subtraction part is Odd: \\(f(x)=E(x)+O(x)\\) with \\(E(x)=\\frac{1}{2}\\left[f(x)+f(-x)\\right]\\) and \\(O(x)=\\frac{1}{2}\\left[f(x)-f(-x)\\right]\\)."
+      ],
+      "steps_ar": [
+        "اجمع واطرح \\(f(-x)\\): \\(f(x)=\\frac{1}{2}\\left[f(x)+f(x)+f(-x)-f(-x)\\right]=\\frac{1}{2}\\left[f(x)+f(-x)+f(x)-f(-x)\\right]\\).",
+        "جمّع الجمع والطرح: \\(f(x)=\\frac{1}{2}\\left[f(x)+f(-x)\\right]+\\frac{1}{2}\\left[f(x)-f(-x)\\right]\\).",
+        "عملية الجمع تدي Even وعملية الطرح تدي Odd: \\(f(x)=E(x)+O(x)\\) حيث \\(E(x)=\\frac{1}{2}\\left[f(x)+f(-x)\\right]\\) و\\(O(x)=\\frac{1}{2}\\left[f(x)-f(-x)\\right]\\)."
+      ]
+    },
+    {
+      "type": "steps",
+      "title_en": "Transform of the split",
+      "title_ar": "تحويل التقسيم",
+      "steps_en": [
+        "By Euler's formula \\(e^{\\pm i\\theta}=\\cos\\theta\\pm i\\sin\\theta\\), the kernel is \\(e^{-2\\pi ikx}=\\cos 2\\pi kx-i\\sin 2\\pi kx\\).",
+        "Substitute both splits: \\(F_{x}\\left[f(x)\\right](k)=\\int_{-\\infty}^{\\infty}\\left[E(x)+O(x)\\right]\\left[\\cos 2\\pi kx-i\\sin 2\\pi kx\\right]dx\\).",
+        "The two cross terms vanish, \\(+0+0\\), because their integrands are odd functions integrated over the symmetric interval \\((-\\infty,\\infty)\\).",
+        "What remains is \\[F_{x}\\left[f(x)\\right](k)=\\int_{-\\infty}^{\\infty}E(x)\\cos 2\\pi kx\\,dx-i\\int_{-\\infty}^{\\infty}O(x)\\sin 2\\pi kx\\,dx.\\] The Even part contributes the real Cosine part, and the Odd part the imaginary Sine part with the factor \\(-i\\) in front."
+      ],
+      "steps_ar": [
+        "بصيغة Euler، \\(e^{\\pm i\\theta}=\\cos\\theta\\pm i\\sin\\theta\\)، النواة هي \\(e^{-2\\pi ikx}=\\cos 2\\pi kx-i\\sin 2\\pi kx\\).",
+        "عوّض بالتقسيمين: \\(F_{x}\\left[f(x)\\right](k)=\\int_{-\\infty}^{\\infty}\\left[E(x)+O(x)\\right]\\left[\\cos 2\\pi kx-i\\sin 2\\pi kx\\right]dx\\).",
+        "ينعدم الحدان المتقاطعان، \\(+0+0\\)، لأن ما تحت التكامل فيهما دالتان Odd تُكامَلان على الفترة المتماثلة \\((-\\infty,\\infty)\\).",
+        "اللي يفضل هو \\[F_{x}\\left[f(x)\\right](k)=\\int_{-\\infty}^{\\infty}E(x)\\cos 2\\pi kx\\,dx-i\\int_{-\\infty}^{\\infty}O(x)\\sin 2\\pi kx\\,dx.\\] فالجزء Even يساهم بالجزء الحقيقي بتاع Cosine، والجزء Odd بالجزء التخيلي بتاع Sine مع العامل \\(-i\\) في المقدمة."
+      ]
+    },
+    {
+      "type": "terms",
+      "items": [
+        {
+          "term_en": "Even function",
+          "term_ar": "Even",
+          "definition_en": "\\(E(-x)=E(x)\\); the Even part of \\(f\\) is \\(E(x)=\\frac{1}{2}\\left[f(x)+f(-x)\\right]\\).",
+          "definition_ar": "\\(E(-x)=E(x)\\)؛ والجزء Even من \\(f\\) هو \\(E(x)=\\frac{1}{2}\\left[f(x)+f(-x)\\right]\\)."
+        },
+        {
+          "term_en": "Odd function",
+          "term_ar": "Odd",
+          "definition_en": "\\(O(-x)=-O(x)\\); the Odd part of \\(f\\) is \\(O(x)=\\frac{1}{2}\\left[f(x)-f(-x)\\right]\\).",
+          "definition_ar": "\\(O(-x)=-O(x)\\)؛ والجزء Odd من \\(f\\) هو \\(O(x)=\\frac{1}{2}\\left[f(x)-f(-x)\\right]\\)."
+        },
+        {
+          "term_en": "Euler's formula",
+          "term_ar": "صيغة Euler",
+          "definition_en": "\\(e^{\\pm i\\theta}=\\cos\\theta\\pm i\\sin\\theta\\).",
+          "definition_ar": "\\(e^{\\pm i\\theta}=\\cos\\theta\\pm i\\sin\\theta\\)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Prove 1: transform of a derivative",
+      "text_ar": "Prove 1: تحويل المشتقة"
+    },
+    {
+      "type": "text",
+      "text_en": "Prove that \\[F_{x}\\left[f^{(n)}(x)\\right](k)=(2\\pi ik)^{n}F_{x}\\left[f(x)\\right](k),\\] where \\(f^{(n)}\\) is the \\(n\\)-th derivative with respect to \\(x\\).",
+      "text_ar": "أثبت أن \\[F_{x}\\left[f^{(n)}(x)\\right](k)=(2\\pi ik)^{n}F_{x}\\left[f(x)\\right](k),\\] حيث \\(f^{(n)}\\) هي المشتقة رقم \\(n\\) بالنسبة إلى \\(x\\)."
+    },
+    {
+      "type": "steps",
+      "title_en": "The proof",
+      "title_ar": "البرهان",
+      "steps_en": [
+        "Start with the first derivative and integrate by parts, \\(\\int u\\,dv=uv-\\int v\\,du\\), with \\(u=e^{-2\\pi ikx}\\) and \\(dv=f'(x)\\,dx\\), so \\(du=(-2\\pi ik)e^{-2\\pi ikx}\\,dx\\) and \\(v=f(x)\\).",
+        "Then \\(F_{x}\\left[f'(x)\\right](k)=\\left[f(x)e^{-2\\pi ikx}\\right]_{-\\infty}^{\\infty}+2\\pi ik\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\). The boundary term vanishes, assuming \\(f(x)\\) vanishes at \\(\\pm\\infty\\).",
+        "The remaining integral is exactly \\(F_{x}\\left[f(x)\\right](k)\\), so substitute it back: \\(F_{x}\\left[f'(x)\\right](k)=(2\\pi ik)F_{x}\\left[f(x)\\right](k)\\).",
+        "Apply the same step again for the second derivative: \\(F_{x}\\left[f''(x)\\right](k)=(2\\pi ik)^{2}F_{x}\\left[f(x)\\right](k)\\).",
+        "Repeating \\(n\\) times gives \\(F_{x}\\left[f^{(n)}(x)\\right](k)=(2\\pi ik)^{n}F_{x}\\left[f(x)\\right](k)\\): differentiation in \\(x\\) becomes multiplication by \\(2\\pi ik\\) in \\(k\\), once for each derivative."
+      ],
+      "steps_ar": [
+        "ابدأ بالمشتقة الأولى وكامل بالتجزئة، \\(\\int u\\,dv=uv-\\int v\\,du\\)، بوضع \\(u=e^{-2\\pi ikx}\\) و\\(dv=f'(x)\\,dx\\)، فيكون \\(du=(-2\\pi ik)e^{-2\\pi ikx}\\,dx\\) و\\(v=f(x)\\).",
+        "إذن \\(F_{x}\\left[f'(x)\\right](k)=\\left[f(x)e^{-2\\pi ikx}\\right]_{-\\infty}^{\\infty}+2\\pi ik\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\). وحد الحدود يصفّر، بافتراض انعدام \\(f(x)\\) عند \\(\\pm\\infty\\).",
+        "التكامل اللي فاضل هو بالضبط \\(F_{x}\\left[f(x)\\right](k)\\)، فشيله من هنا وعوّض بيه: \\(F_{x}\\left[f'(x)\\right](k)=(2\\pi ik)F_{x}\\left[f(x)\\right](k)\\).",
+        "طبّق الخطوة نفسها مرة كمان للمشتقة التانية: \\(F_{x}\\left[f''(x)\\right](k)=(2\\pi ik)^{2}F_{x}\\left[f(x)\\right](k)\\).",
+        "وبالتكرار \\(n\\) مرة نحصل على \\(F_{x}\\left[f^{(n)}(x)\\right](k)=(2\\pi ik)^{n}F_{x}\\left[f(x)\\right](k)\\): التفاضل في \\(x\\) يبقى ضربًا في \\(2\\pi ik\\) في \\(k\\)، مرة لكل مشتقة."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Prove 2: the moment \\(U_{n}\\)",
+      "text_ar": "Prove 2: العزم \\(U_{n}\\)"
+    },
+    {
+      "type": "text",
+      "text_en": "Prove that \\[U_{n}=\\frac{f^{(n)}(0)}{(-2\\pi i)^{n}}\\qquad\\text{where}\\qquad U_{n}=\\int_{-\\infty}^{\\infty}x^{n}f(x)\\,dx.\\] Here \\(f^{(n)}(0)\\) is the \\(n\\)-th derivative of the transform \\(f(k)\\) with respect to \\(k\\), evaluated at \\(k=0\\).",
+      "text_ar": "أثبت أن \\[U_{n}=\\frac{f^{(n)}(0)}{(-2\\pi i)^{n}}\\qquad\\text{حيث}\\qquad U_{n}=\\int_{-\\infty}^{\\infty}x^{n}f(x)\\,dx.\\] وهنا \\(f^{(n)}(0)\\) هي المشتقة رقم \\(n\\) للتحويل \\(f(k)\\) بالنسبة إلى \\(k\\)، محسوبة عند \\(k=0\\)."
+    },
+    {
+      "type": "steps",
+      "title_en": "The proof",
+      "title_ar": "البرهان",
+      "steps_en": [
+        "Since \\(f(k)=F_{x}\\left[f(x)\\right](k)\\), differentiate with respect to \\(k\\): \\(f'(k)=\\frac{d}{dk}\\left[F_{x}\\left[f(x)\\right](k)\\right]\\), and substitute the definition \\(F_{x}\\left[f(x)\\right](k)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\).",
+        "Differentiating under the integral brings down \\(-2\\pi ix\\) from the exponent: \\(f'(k)=\\int_{-\\infty}^{\\infty}f(x)(-2\\pi ix)e^{-2\\pi ikx}\\,dx=-2\\pi i\\int_{-\\infty}^{\\infty}xf(x)e^{-2\\pi ikx}\\,dx\\).",
+        "Let \\(k=0\\): the exponential becomes \\(1\\), so \\(f'(0)=(-2\\pi i)\\int_{-\\infty}^{\\infty}xf(x)\\,dx\\).",
+        "In general, \\(f^{(n)}(0)=(-2\\pi i)^{n}\\int_{-\\infty}^{\\infty}x^{n}f(x)\\,dx\\).",
+        "That integral is \\(U_{n}\\), so \\(f^{(n)}(0)=(-2\\pi i)^{n}U_{n}\\) and therefore \\(U_{n}=\\frac{f^{(n)}(0)}{(-2\\pi i)^{n}}\\). The moments of \\(f\\) are read off from the derivatives of its transform at zero frequency."
+      ],
+      "steps_ar": [
+        "بما أن \\(f(k)=F_{x}\\left[f(x)\\right](k)\\)، فاضل بالنسبة إلى \\(k\\): \\(f'(k)=\\frac{d}{dk}\\left[F_{x}\\left[f(x)\\right](k)\\right]\\)، وعوّض بالتعريف \\(F_{x}\\left[f(x)\\right](k)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\).",
+        "التفاضل تحت التكامل ينزّل \\(-2\\pi ix\\) من الأس: \\(f'(k)=\\int_{-\\infty}^{\\infty}f(x)(-2\\pi ix)e^{-2\\pi ikx}\\,dx=-2\\pi i\\int_{-\\infty}^{\\infty}xf(x)e^{-2\\pi ikx}\\,dx\\).",
+        "خلّي \\(k=0\\): الأس يبقى \\(1\\)، فيكون \\(f'(0)=(-2\\pi i)\\int_{-\\infty}^{\\infty}xf(x)\\,dx\\).",
+        "وبوجه عام، \\(f^{(n)}(0)=(-2\\pi i)^{n}\\int_{-\\infty}^{\\infty}x^{n}f(x)\\,dx\\).",
+        "التكامل ده هو \\(U_{n}\\)، فيكون \\(f^{(n)}(0)=(-2\\pi i)^{n}U_{n}\\) وبالتالي \\(U_{n}=\\frac{f^{(n)}(0)}{(-2\\pi i)^{n}}\\). فعزوم \\(f\\) تتقرأ من مشتقات تحويلها عند التردد صفر."
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "exam",
+      "text_en": "**Exam tip:** the two prove questions above are the most important in this part, because they are the questions that come most often on it.",
+      "text_ar": "**نصيحة للامتحان:** أهم سؤالين هما الـprove دول، لأنهم أكتر أسئلة بتيجي على الجزء ده."
+    }
+  ],
+  "image": null
+}

@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "subject": "information-systems",
+  "lecture": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "information-systems/6/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A company lets individual customers book appointments and pay inside its app. Which e-business model is this?",
+      "question_ar": "تتيح شركة لعملائها الأفراد حجز المواعيد والدفع داخل تطبيقها. ما نموذج e-business هنا؟",
+      "image": null,
+      "choices_en": [
+        "B2C",
+        "B2B",
+        "B2G",
+        "Extranet"
+      ],
+      "choices_ar": [
+        "B2C",
+        "B2B",
+        "B2G",
+        "extranet"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Selling directly to individual customers is B2C. B2B is trade between businesses, and B2G is a business dealing with government.",
+      "explanation_ar": "البيع مباشرة للأفراد هو نموذج B2C. أما B2B فهو تعامل بين الشركات، وB2G تعامل شركة مع الحكومة."
+    },
+    {
+      "id": "q2",
+      "key": "information-systems/6/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A business orders supplies from its suppliers through an online portal. Which model is this?",
+      "question_ar": "تطلب شركة الإمدادات من مورديها عبر بوابة إلكترونية. ما نموذج e-business هنا؟",
+      "image": null,
+      "choices_en": [
+        "B2C",
+        "G2C",
+        "B2B",
+        "Intranet"
+      ],
+      "choices_ar": [
+        "B2C",
+        "G2C",
+        "B2B",
+        "intranet"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Trade between two businesses is B2B. B2C sells to consumers, and G2C is government delivering services to citizens.",
+      "explanation_ar": "التعامل بين شركتين هو نموذج B2B. أما B2C فيبيع للمستهلكين، وG2C حكومة تقدم خدمات للمواطنين."
+    },
+    {
+      "id": "q3",
+      "key": "information-systems/6/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the difference between an intranet and an extranet?",
+      "question_ar": "ما الفرق بين intranet وextranet؟",
+      "image": null,
+      "choices_en": [
+        "An intranet is faster than an extranet",
+        "An extranet is free, while an intranet is paid",
+        "An intranet is for citizens, while an extranet is for employees",
+        "An intranet serves employees only, while an extranet opens selected systems to outside partners"
+      ],
+      "choices_ar": [
+        "intranet أسرع من extranet",
+        "extranet مجانية بينما intranet مدفوعة",
+        "intranet للمواطنين بينما extranet للموظفين",
+        "intranet تخدم الموظفين فقط، بينما extranet تفتح أنظمة مختارة لشركاء خارجيين"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "The test is who is allowed in: employees only (intranet) or outside partners too (extranet), for example insurers checking claim status.",
+      "explanation_ar": "المعيار هو من يحق له الدخول: الموظفون فقط (intranet) أم شركاء خارجيون أيضًا (extranet)، مثل شركات التأمين التي تتحقق من حالة المطالبات."
+    },
+    {
+      "id": "q4",
+      "key": "information-systems/6/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Citizens use a government portal online to obtain a public service. Which model is this?",
+      "question_ar": "يستخدم المواطنون بوابة حكومية عبر الإنترنت للحصول على خدمة عامة. ما النموذج هنا؟",
+      "image": null,
+      "choices_en": [
+        "B2C",
+        "G2C",
+        "B2B",
+        "B2G"
+      ],
+      "choices_ar": [
+        "B2C",
+        "G2C",
+        "B2B",
+        "B2G"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Government delivering services to citizens online is G2C. B2G is the other direction: a business dealing with government.",
+      "explanation_ar": "تقديم الحكومة خدمات للمواطنين عبر الإنترنت هو نموذج G2C. أما B2G فهو الاتجاه الآخر: شركة تتعامل مع الحكومة."
+    },
+    {
+      "id": "q5",
+      "key": "information-systems/6/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A website form validates mobile numbers with the regex pattern ^01[0125][0-9]{8}$. Which number would the form accept?",
+      "question_ar": "يتحقق نموذج على موقع إلكتروني من أرقام الهواتف المحمولة باستخدام regex بالنمط ‎^01[0125][0-9]{8}$‎. أي رقم سيقبله النموذج؟",
+      "image": null,
+      "choices_en": [
+        "01112345678",
+        "01912345678",
+        "0101234567",
+        "010123456789"
+      ],
+      "choices_ar": [
+        "01112345678",
+        "01912345678",
+        "0101234567",
+        "010123456789"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The pattern needs 01, then 0, 1, 2 or 5, then exactly eight digits — 11 digits in total. 01112345678 fits; 019... has a 9 in the third place, 0101234567 is one digit short, and 010123456789 is one digit too long.",
+      "explanation_ar": "يتطلب هذا الـ regex أن يبدأ الرقم بـ 01، ثم 0 أو 1 أو 2 أو 5، ثم ثمانية أرقام بالضبط — 11 رقمًا في المجمل. والرقم 01112345678 يناسب النمط؛ أما 019... ففيه 9 في الخانة الثالثة، و0101234567 ينقصه رقم، و010123456789 يزيد رقمًا."
+    },
+    {
+      "id": "q6",
+      "key": "information-systems/6/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A booking form is linked to a spreadsheet. What is the spreadsheet's role?",
+      "question_ar": "نموذج حجز مرتبط بـ spreadsheet. ما دور الـ spreadsheet؟",
+      "image": null,
+      "choices_en": [
+        "A backup copy of the website",
+        "A list of the company's employees",
+        "A public page listing prices",
+        "The booking database — every submission becomes a row"
+      ],
+      "choices_ar": [
+        "نسخة احتياطية من الموقع",
+        "قائمة بموظفي الشركة",
+        "صفحة عامة تعرض الأسعار",
+        "قاعدة بيانات الحجوزات — كل إرسال يصبح صفًا"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "The linked sheet is the booking database: every form submission becomes a row in it, so bookings can be tracked and checked.",
+      "explanation_ar": "الـ spreadsheet المرتبط هو قاعدة بيانات الحجوزات: كل إرسال للنموذج يصبح صفًا فيه، فيمكن تتبع الحجوزات وفحصها."
+    },
+    {
+      "id": "q7",
+      "key": "information-systems/6/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which is a benefit of e-government for citizens?",
+      "question_ar": "ما فائدة من فوائد e-government للمواطنين؟",
+      "image": null,
+      "choices_en": [
+        "Services become more expensive",
+        "Citizens must visit offices more often",
+        "Services are faster and available from anywhere, with no queues",
+        "The government earns less money"
+      ],
+      "choices_ar": [
+        "تصبح الخدمات أغلى",
+        "يجب على المواطنين زيارة المكاتب أكثر",
+        "الخدمات أسرع ومتاحة من أي مكان، بلا طوابير",
+        "الحكومة تكسب مالًا أقل"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "For citizens, online government services are faster and available from anywhere, with no queues and no repeated visits.",
+      "explanation_ar": "بالنسبة للمواطنين، خدمات e-government عبر الإنترنت أسرع ومتاحة من أي مكان، بلا طوابير ولا زيارات متكررة."
+    },
+    {
+      "id": "q8",
+      "key": "information-systems/6/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "An e-government portal is evaluated on six criteria. Which of the following is NOT one of them?",
+      "question_ar": "تُقيَّم بوابة e-government وفق ستة معايير. أي مما يلي ليس واحدًا منها؟",
+      "image": null,
+      "choices_en": [
+        "Number of employees",
+        "Findability",
+        "Clarity",
+        "Security indicators"
+      ],
+      "choices_ar": [
+        "عدد الموظفين",
+        "سهولة الوصول",
+        "الوضوح",
+        "مؤشرات الأمان"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "The six criteria are findability, clarity, mobile use, language, security indicators, and completing a service. The number of employees is not a criterion.",
+      "explanation_ar": "المعايير الستة هي سهولة الوصول والوضوح واستخدام الهاتف واللغة ومؤشرات الأمان وإتمام الخدمة. وعدد الموظفين ليس معيارًا."
+    },
+    {
+      "id": "q9",
+      "key": "information-systems/6/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "A review of a website says only: \"The site is bad.\" Why is this not a proper evaluation?",
+      "question_ar": "يقول تقييم لموقع إلكتروني فقط: «الموقع سيئ». لماذا لا يُعد هذا تقييمًا سليمًا؟",
+      "image": null,
+      "choices_en": [
+        "Because the site is actually good",
+        "Because it is an opinion, not an evaluation scored against criteria with evidence",
+        "Because evaluations must be in English",
+        "Because the site has no mobile version"
+      ],
+      "choices_ar": [
+        "لأن الموقع جيد في الحقيقة",
+        "لأنه مجرد رأي، لا تقييم مبني على معايير ودرجات وأدلة",
+        "لأن التقييمات يجب أن تكون بالإنجليزية",
+        "لأن الموقع بلا نسخة للهاتف"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "A proper evaluation scores explicit criteria and supports each score with evidence. \"The site is bad\" is only an opinion.",
+      "explanation_ar": "التقييم السليم يقدّر معايير صريحة ويدعم كل درجة بدليل. أما «الموقع سيئ» فهو مجرد رأي."
+    },
+    {
+      "id": "q10",
+      "key": "information-systems/6/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "In a business-model canvas, which element describes how the business earns money?",
+      "question_ar": "في business-model canvas، أي عنصر يصف كيف يحقق العمل إيراداته؟",
+      "image": null,
+      "choices_en": [
+        "Customer segments",
+        "Channels",
+        "Revenue streams",
+        "Key costs"
+      ],
+      "choices_ar": [
+        "customer segments",
+        "channels",
+        "revenue streams",
+        "key costs"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Revenue streams are the ways a business earns money, for example booking fees or in-app payments. Customer segments are who it serves, and key costs are what it spends.",
+      "explanation_ar": "revenue streams هي الطرق التي يحقق بها العمل إيراداته، مثل رسوم الحجز أو المدفوعات داخل التطبيق. أما customer segments فهم من يخدمهم العمل، وkey costs ما ينفقه."
+    }
+  ]
+}

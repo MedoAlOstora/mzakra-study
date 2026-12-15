@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "subjects": [
+    {
+      "id": "information-systems",
+      "name_en": "Fundamentals of Information Systems",
+      "name_ar": "أساسيات نظم المعلومات",
+      "lectures": 7
+    },
+    {
+      "id": "technical-writing",
+      "name_en": "Technical Writing",
+      "name_ar": "الكتابة التقنية",
+      "lectures": 5
+    },
+    {
+      "id": "math-3",
+      "name_en": "Mathematics 3",
+      "name_ar": "رياضيات 3",
+      "lectures": 8
+    },
+    {
+      "id": "discrete-structure",
+      "name_en": "Discrete Structure",
+      "name_ar": "هياكل متقطعة",
+      "lectures": 8
+    }
+  ]
+}

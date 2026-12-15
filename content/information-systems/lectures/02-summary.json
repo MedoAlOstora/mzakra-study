@@ -1,0 +1,767 @@
+{
+  "schema_version": 4,
+  "subject": "information-systems",
+  "lecture": 2,
+  "title_en": "Information Systems in Organisations",
+  "title_ar": "نظم المعلومات في المنظمات",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "نظم المعلومات من منظور المنظمة",
+      "text_en": "Information systems through the organisation"
+    },
+    {
+      "type": "text",
+      "text_ar": "تنظر المحاضرة الثانية إلى نظم المعلومات من منظور المنظمة.\n\n**المنظمة هي مجموعة منظمة من الأفراد يعملون نحو أهداف مشتركة من خلال عمليات محددة.** ونظم المعلومات موجودة لدعم تلك العمليات والقرارات والأفراد؛ فهي ليست مستقلة عن المنظمة أبدًا.",
+      "text_en": "Lecture 2 looks at information systems through the lens of the organisation.\n\n**An organisation is a structured group of people working towards shared goals through defined processes.** Information systems exist to support those processes, decisions and people; they are never independent of the organisation."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "ثلاثة أشياء تعرّف المنظمة لهذا الغرض",
+      "title_en": "Three things define an organisation for this purpose",
+      "items_ar": [
+        "**البنية** — الأقسام والتسلسل الهرمي وخطوط التقارير.",
+        "**العمليات** — كيف يسير العمل فعليًا: الطلب والدفع والتوصيل.",
+        "**الثقافة والأفراد** — العادات والقيم والمهارات التي تحدد ما إذا كان النظام يُستخدم جيدًا."
+      ],
+      "items_en": [
+        "**Structure** — departments, hierarchy and reporting lines.",
+        "**Processes** — how work actually flows: ordering, paying, delivering.",
+        "**Culture and people** — the habits, values and skills that decide whether a system is used well."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "خمس طرق تغيّر بها نظم المعلومات المنظمات",
+      "text_en": "Five ways information systems change organisations"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**هياكل أكثر تسطحًا** — يستطيع المديرون الإشراف على عدد أكبر من الأفراد عندما تتدفق المعلومات تلقائيًا.",
+        "**قرارات أسرع** — بيانات real-time تحل محل انتظار التقارير الشهرية.",
+        "**عمليات معاد تصميمها** — الخطوات الورقية تختفي والاعتمادات تنتقل إلى الإنترنت.",
+        "**طرق عمل جديدة** — الفرق عن بُعد والأنظمة المشتركة تحل محل الحضور الفعلي.",
+        "**ثقافة data-driven** — تُتخذ القرارات بناءً على الأدلة لا على الحدس وحده."
+      ],
+      "items_en": [
+        "**Flatter structures** — managers can supervise more people when information flows automatically.",
+        "**Faster decisions** — real-time data replaces waiting for monthly reports.",
+        "**Redesigned processes** — paper steps disappear and approvals move online.",
+        "**New ways of working** — remote teams and shared systems replace physical presence.",
+        "**A data-driven culture** — decisions are based on evidence rather than intuition alone."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "ثلاث بنى تنظيمية",
+      "text_en": "Three organisational structures"
+    },
+    {
+      "type": "text",
+      "text_ar": "كل بنية تخلق احتياجات مختلفة للأنظمة:",
+      "text_en": "Each structure creates different system needs:"
+    },
+    {
+      "type": "table",
+      "title_ar": "ثلاث بنى تنظيمية",
+      "title_en": "Three organisational structures",
+      "columns_ar": [
+        "الجانب",
+        "functional structure (البنية الوظيفية)",
+        "divisional structure (البنية التقسيمية)",
+        "matrix structure (بنية المصفوفة)"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Functional structure",
+        "Divisional structure",
+        "Matrix structure"
+      ],
+      "rows_ar": [
+        [
+          "التنظيم حسب",
+          "الوظيفة، مثل المبيعات والمالية والموارد البشرية",
+          "المنتج أو المنطقة",
+          "وظيفة ومشروع معًا — يتبع الموظفون كليهما"
+        ],
+        [
+          "خطر الأنظمة / احتياجها",
+          "كل قسم يبني نظامه المعزول الخاص به",
+          "تكرار الأنظمة عبر الأقسام",
+          "تحتاج إلى أنظمة مشتركة للتنسيق"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Organised by",
+          "Function, such as sales, finance and HR",
+          "Product or region",
+          "Both a function and a project — staff report to both"
+        ],
+        [
+          "System risk / need",
+          "Each department builds its own isolated system",
+          "Duplicated systems across divisions",
+          "Needs shared systems for coordination"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "الأنظمة المتكاملة مثل ERP (المحاضرة السادسة) موجودة إلى حد كبير لكسر functional silos، أي الجزر الوظيفية المنعزلة.",
+      "text_en": "Integrated systems such as ERP (Lecture 6) exist largely to break down functional silos."
+    },
+    {
+      "type": "heading",
+      "text_ar": "أربعة مستويات للإدارة",
+      "text_en": "Four levels of management"
+    },
+    {
+      "type": "text",
+      "text_ar": "كل مستوى يحتاج إلى معلومات مختلفة، وبالتالي إلى نوع مختلف من نظم المعلومات.",
+      "text_en": "Each level needs different information, and therefore a different type of information system."
+    },
+    {
+      "type": "heading",
+      "text_ar": "القرارات والمعلومات حسب المستوى",
+      "text_en": "Decisions and information by level"
+    },
+    {
+      "type": "table",
+      "title_ar": "مستويات الإدارة: القرارات والمعلومات",
+      "title_en": "Management levels: decisions and information",
+      "columns_ar": [
+        "الجانب",
+        "الاستراتيجي",
+        "التكتيكي",
+        "التشغيلي",
+        "التعاملي"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Strategic",
+        "Tactical",
+        "Operational",
+        "Transactional"
+      ],
+      "rows_ar": [
+        [
+          "من",
+          "كبار المديرين الذين يقررون التوجه طويل الأجل",
+          "مديرو الوسط الذين يضعون الخطط والميزانيات وقرارات التحكم",
+          "المشرفون الذين يقومون بالجدولة والتحكم اليوميين",
+          "الموظفون الذين يسجلون المبيعات والطلبات والمدفوعات"
+        ],
+        [
+          "الأفق الزمني",
+          "سنوات قادمة",
+          "أشهر قادمة",
+          "أيام إلى أسابيع",
+          "دقائق"
+        ],
+        [
+          "نوع القرار",
+          "unstructured",
+          "semi-structured",
+          "structured",
+          "تتبع قواعد مبرمجة"
+        ],
+        [
+          "المعلومات المطلوبة",
+          "معلومات ملخصة وخارجية وتوقعات",
+          "ملخصات ومقارنات وتقارير استثناءات",
+          "معلومات مفصلة وداخلية وحديثة",
+          "سجلات فردية"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Who",
+          "Senior managers deciding long-term direction",
+          "Middle managers making plans, budgets and control decisions",
+          "Supervisors doing daily scheduling and control",
+          "Staff recording sales, orders and payments"
+        ],
+        [
+          "Time horizon",
+          "Years ahead",
+          "Months ahead",
+          "Days to weeks ahead",
+          "Minutes"
+        ],
+        [
+          "Decision type",
+          "Unstructured",
+          "Semi-structured",
+          "Structured",
+          "Follow programmed rules"
+        ],
+        [
+          "Information needed",
+          "Summarised, external information and forecasts",
+          "Summaries, comparisons and exception reports",
+          "Detailed, internal, current information",
+          "Individual records"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "**الفرق في سطر واحد:** القرارات structured تتبع قواعد واضحة ويمكن أتمتتها؛ والقرارات unstructured تحتاج إلى حكم بشري؛ والقرارات semi-structured تقع بينهما — جزء منها يتبع قواعد وجزء يحتاج إلى حكم.",
+      "text_en": "**The one-line difference:** structured decisions follow clear rules and can be automated; unstructured decisions need judgement; semi-structured decisions sit between the two — part follows rules and part needs judgement."
+    },
+    {
+      "type": "heading",
+      "text_ar": "TPS: نظام معالجة المعاملات",
+      "text_en": "TPS: Transaction Processing System"
+    },
+    {
+      "type": "text",
+      "text_ar": "**يسجل TPS المعاملات الروتينية التي تُبقي المنظمة عاملة، مثل المبيعات والطلبات والمدفوعات والتسجيلات.** وهو الأساس الذي تعتمد عليه كل الأنظمة الأخرى في بياناتها.",
+      "text_en": "**A TPS records the routine transactions that keep the organisation running, such as sales, orders, payments and registrations.** It is the foundation that every other system depends on for data."
+    },
+    {
+      "type": "steps",
+      "title_ar": "مراحل عمل TPS الثلاث",
+      "title_en": "The three stages of a TPS",
+      "steps_ar": [
+        "إدخال البيانات — التقاطها من المصدر بالماسحات الضوئية والنماذج والمحطات الطرفية",
+        "المعالجة والتخزين — التحقق والحساب وتحديث قواعد البيانات",
+        "المخرجات — الإيصالات والفواتير والتأكيدات، والبيانات التي تستخدمها الأنظمة الأعلى مستوى"
+      ],
+      "steps_en": [
+        "Data entry — capturing at the source with scanners, forms and terminals",
+        "Processing and storage — validating, calculating and updating databases",
+        "Outputs — receipts, invoices, confirmations, and the data that higher-level systems use"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "batch processing مقابل OLTP",
+      "text_en": "Batch processing vs OLTP"
+    },
+    {
+      "type": "table",
+      "title_ar": "batch processing مقابل OLTP",
+      "title_en": "Batch processing vs OLTP",
+      "columns_ar": [
+        "الجانب",
+        "batch processing",
+        "online transaction processing (OLTP)"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Batch processing",
+        "Online transaction processing (OLTP)"
+      ],
+      "rows_ar": [
+        [
+          "كيف تُعالج المعاملات",
+          "تُجمع وتُعالج معًا",
+          "تُعالج كل معاملة فورًا"
+        ],
+        [
+          "مثال",
+          "تشغيل الرواتب الشهرية",
+          "السحب من ATM"
+        ],
+        [
+          "الميزة",
+          "فعالة",
+          "البيانات حديثة دائمًا"
+        ],
+        [
+          "القيود",
+          "البيانات لا تكون حديثة",
+          "النظام يحتاج إلى توافر عالٍ"
+        ]
+      ],
+      "rows_en": [
+        [
+          "How transactions are processed",
+          "Collected and processed together",
+          "Each transaction is processed immediately"
+        ],
+        [
+          "Example",
+          "A monthly payroll run",
+          "An ATM withdrawal"
+        ],
+        [
+          "Advantage",
+          "Efficient",
+          "The data is always current"
+        ],
+        [
+          "Limitation",
+          "The data is not current",
+          "The system needs high availability"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "معظم المنظمات الحديثة تستخدم online processing، مع الإبقاء على batch processing للتقارير والرواتب.",
+      "text_en": "Most modern organisations use online processing, keeping batch processing for reports and payroll."
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "**افتكرها كده:** batch processing = اجمع ثم عالج؛ وOLTP = عالج الآن.",
+      "text_en": "**Remember it like this:** batch = collect then process; OLTP = process now."
+    },
+    {
+      "type": "heading",
+      "text_ar": "MIS: نظام المعلومات الإدارية",
+      "text_en": "MIS: Management Information System"
+    },
+    {
+      "type": "text",
+      "text_ar": "**يحوّل MIS بيانات TPS إلى structured reports لمديري الوسط.** وينتج أربعة أنواع من التقارير:",
+      "text_en": "**An MIS turns TPS data into structured reports for middle managers.** It produces four types of report:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**scheduled reports** — تُنتج بانتظام، مثل المبيعات الأسبوعية لكل فرع.",
+        "**exception reports** — تظهر فقط عند حدوث شيء غير عادي، مثل انخفاض المخزون عن حده الأدنى.",
+        "**on-demand reports** — تُنتج عندما يطلبها مدير، مثل طلبات اليوم حتى الآن.",
+        "**drill-down reports** — تبدأ بملخص وتتيح للمدير النقر للوصول إلى التفاصيل."
+      ],
+      "items_en": [
+        "**Scheduled reports** — produced regularly, such as weekly sales by branch.",
+        "**Exception reports** — appear only when something unusual happens, such as stock falling below its minimum.",
+        "**On-demand reports** — produced when a manager asks, such as today's orders so far.",
+        "**Drill-down reports** — start with a summary and let the manager click into the detail."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "DSS: نظام دعم القرار",
+      "text_en": "DSS: Decision Support System"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "يتكون DSS من ثلاثة مكونات",
+      "title_en": "A DSS has three components",
+      "items_ar": [
+        "**البيانات** — الداخلية والخارجية، وغالبًا من مستودع بيانات.",
+        "**النماذج** — مثل التنبؤ والتحسين والمحاكاة.",
+        "**واجهة المستخدم** — تفاعلية، بحيث يستكشف المدير الخيارات."
+      ],
+      "items_en": [
+        "**Data** — internal and external, often from a data warehouse.",
+        "**Models** — such as forecasting, optimisation and simulation.",
+        "**User interface** — interactive, so the manager explores options."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "أسلوباه المميزان هما **what-if analysis** و**goal-seeking analysis**. ومثال على ذلك: إذا ارتفعت أسعار الوقود 20%، فماذا يحدث لتكاليف التوصيل على كل مسار؟\n\nوDSS يدعم القرارات semi-structured والحكم البشري؛ ولا يحل محله.",
+      "text_en": "Its signature techniques are **what-if analysis** and **goal-seeking analysis**. For example: if fuel prices rise 20%, what happens to delivery costs on each route?\n\nA DSS supports semi-structured decisions and judgement; it does not replace it."
+    },
+    {
+      "type": "heading",
+      "text_ar": "EIS: نظام المعلومات التنفيذية",
+      "text_en": "EIS: Executive Information System"
+    },
+    {
+      "type": "text",
+      "text_ar": "**الهدف:** مساعدة كبار المديرين على مراقبة المنظمة كلها وبيئتها.",
+      "text_en": "**Purpose:** to help top managers monitor the whole organisation and its environment."
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**المحتوى** — مؤشرات الأداء الرئيسية (KPIs) والاتجاهات والبيانات الخارجية مثل الأسواق والمنافسين.",
+        "**الأسلوب** — dashboards وملخصات مرئية، مع drill-down فقط عند الحاجة."
+      ],
+      "items_en": [
+        "**Content** — key performance indicators (KPIs), trends and external data such as markets and competitors.",
+        "**Style** — dashboards and visual summaries, with drill-down only when needed."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "مقارنة الأنواع الأربعة للأنظمة",
+      "text_en": "Comparing the four system types"
+    },
+    {
+      "type": "text",
+      "text_ar": "تُقارن الأنواع الأربعة عبر أربعة صفوف: المستخدمون والمدخلات والمعالجة والمخرجات.",
+      "text_en": "The four types are compared across four rows: users, inputs, processing and outputs."
+    },
+    {
+      "type": "table",
+      "title_ar": "مقارنة الأنواع الأربعة للأنظمة",
+      "title_en": "Comparing the four system types",
+      "columns_ar": [
+        "الجانب",
+        "TPS",
+        "MIS",
+        "DSS",
+        "EIS"
+      ],
+      "columns_en": [
+        "Aspect",
+        "TPS",
+        "MIS",
+        "DSS",
+        "EIS"
+      ],
+      "rows_ar": [
+        [
+          "المستخدمون",
+          "الموظفون",
+          "مديرو الوسط",
+          "المحللون والمديرون",
+          "كبار المديرين"
+        ],
+        [
+          "المدخلات",
+          "المعاملات",
+          "بيانات TPS",
+          "البيانات والنماذج",
+          "الملخصات والبيانات الخارجية"
+        ],
+        [
+          "المعالجة",
+          "التسجيل والتحديث",
+          "التلخيص والتقارير",
+          "النمذجة والمحاكاة",
+          "التجميع والعرض المرئي"
+        ],
+        [
+          "المخرجات",
+          "الإيصالات والقوائم",
+          "التقارير الدورية",
+          "السيناريوهات والإجابات",
+          "dashboards وKPIs"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Users",
+          "Staff",
+          "Middle managers",
+          "Analysts and managers",
+          "Senior managers"
+        ],
+        [
+          "Inputs",
+          "Transactions",
+          "TPS data",
+          "Data and models",
+          "Summaries and external data"
+        ],
+        [
+          "Processing",
+          "Record and update",
+          "Summarise and report",
+          "Model and simulate",
+          "Aggregate and visualise"
+        ],
+        [
+          "Outputs",
+          "Receipts and lists",
+          "Regular reports",
+          "Scenarios and answers",
+          "Dashboards and KPIs"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "exam",
+      "text_ar": "**نصيحة للامتحان:** توقع سؤالًا يطلب مقارنة الأنواع الأربعة عبر هذه الصفوف بالضبط.",
+      "text_en": "**Exam tip:** expect a question asking you to compare the four types across exactly these rows."
+    },
+    {
+      "type": "heading",
+      "text_ar": "كيف تتدفق البيانات صعودًا",
+      "text_en": "How data flows upward"
+    },
+    {
+      "type": "text",
+      "text_ar": "تتدفق البيانات صعودًا من TPS عبر قاعدة البيانات إلى MIS ثم DSS ثم EIS. وكل dashboard تنفيذي جيد فقط بقدر جودة المعاملات المسجلة في الأسفل. وضعف إدخال البيانات على مستوى TPS يفسد القرارات على كل مستوى فوقه.",
+      "text_en": "Data flows upward from TPS through the database to MIS, DSS and EIS. Every executive dashboard is only as good as the transactions recorded at the bottom. Poor data entry at the TPS level corrupts decisions at every level above it."
+    },
+    {
+      "type": "heading",
+      "text_ar": "متخصصو نظم المعلومات",
+      "text_en": "IS professionals"
+    },
+    {
+      "type": "text",
+      "text_ar": "**متخصصو نظم المعلومات يصممون نظم المعلومات ويبنونها ويشغلونها ويحسّنونها.** وعلى عكس المبرمجين البحتين، فإنهم يعملون عند نقطة التقاء التكنولوجيا والأعمال، مترجمين احتياجات المنظمة إلى أنظمة عاملة.",
+      "text_en": "**IS professionals design, build, run and improve information systems.** Unlike pure programmers, they work at the meeting point of technology and business, translating organisational needs into working systems."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "ينقسم عملهم إلى ثلاث مجموعات",
+      "title_en": "Their work falls into three groups",
+      "items_ar": [
+        "**البناء** — المحللون والمطورون ومصممو قواعد البيانات.",
+        "**التشغيل** — المسؤولون والدعم والأمن.",
+        "**القيادة** — مديرو المشاريع ومديرو نظم المعلومات وCIO (مدير المعلومات)."
+      ],
+      "items_en": [
+        "**Build** — analysts, developers, database designers.",
+        "**Operate** — administrators, support, security.",
+        "**Lead** — project managers, IS managers, CIO."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title_ar": "ست خصائص تميّز متخصصي نظم المعلومات الناجحين",
+      "title_en": "Six characteristics mark successful IS professionals",
+      "items_ar": [
+        "**المهارة التقنية** — أساس متين في الأنظمة والبيانات والشبكات.",
+        "**فهم الأعمال** — معرفة كيف تجني المنظمة المال وتخدم الناس.",
+        "**التواصل** — شرح الأفكار التقنية لمديرين غير تقنيين.",
+        "**حل المشكلات** — تفكيك المشكلات الواقعية الفوضوية إلى أجزاء قابلة للحل.",
+        "**الأخلاق** — التعامل مع البيانات والسلطة بمسؤولية.",
+        "**التعلم المستمر** — لأن التكنولوجيا تتغير كل بضع سنوات."
+      ],
+      "items_en": [
+        "**Technical skill** — a solid foundation in systems, data and networks.",
+        "**Business understanding** — knowing how the organisation makes money and serves people.",
+        "**Communication** — explaining technical ideas to non-technical managers.",
+        "**Problem solving** — breaking messy real problems into solvable parts.",
+        "**Ethics** — handling data and power responsibly.",
+        "**Continuous learning** — because technology changes every few years."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "قسم نظم المعلومات: ستة أدوار",
+      "text_en": "The IS department: six roles"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**CIO (مدير المعلومات)** — يقود استراتيجية نظم المعلومات ويوائمها مع أهداف الأعمال.",
+        "**محلل النظم أو الأعمال** — يدرس الاحتياجات ويحدد الحلول.",
+        "**المطورون** — يبنون التطبيقات ويصونونها.",
+        "**مسؤول قاعدة البيانات** — يصمم قواعد البيانات ويؤمنها ويضبطها.",
+        "**موظفو الشبكات والأمن** — يُبقون البنية التحتية عاملة ومحمية.",
+        "**موظفو الدعم والعمليات** — يساعدون المستخدمين ويُبقون الخدمات متاحة."
+      ],
+      "items_en": [
+        "**CIO** — leads IS strategy and aligns it with business goals.",
+        "**Systems or business analyst** — studies needs and specifies solutions.",
+        "**Developers** — build and maintain applications.",
+        "**Database administrator** — designs, secures and tunes databases.",
+        "**Network and security staff** — keep the infrastructure running and protected.",
+        "**Support and operations staff** — help users and keep services available."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "CIO (مدير المعلومات) مقابل CTO (مدير التكنولوجيا)",
+      "text_en": "CIO vs CTO"
+    },
+    {
+      "type": "table",
+      "title_ar": "CIO (مدير المعلومات) مقابل CTO (مدير التكنولوجيا)",
+      "title_en": "CIO vs CTO",
+      "columns_ar": [
+        "الجانب",
+        "CIO (مدير المعلومات)",
+        "CTO (مدير التكنولوجيا)"
+      ],
+      "columns_en": [
+        "Aspect",
+        "Chief Information Officer (CIO)",
+        "Chief Technology Officer (CTO)"
+      ],
+      "rows_ar": [
+        [
+          "التركيز",
+          "الأنظمة الداخلية ومواءمة الأعمال",
+          "التكنولوجيا في المنتجات المباعة للعملاء"
+        ],
+        [
+          "السؤال الرئيسي",
+          "كيف يجعل IT المنظمة تعمل بشكل أفضل؟",
+          "ما التكنولوجيا التي يجب أن تبني عليها المنظمة؟"
+        ],
+        [
+          "شائع في",
+          "البنوك والمستشفيات والحكومة",
+          "شركات البرمجيات والتكنولوجيا"
+        ],
+        [
+          "الاتجاه",
+          "ينظر إلى الداخل، إلى كيفية سير المنظمة",
+          "ينظر إلى الخارج، إلى التكنولوجيا في منتجاتها"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Focus",
+          "Internal systems and business alignment",
+          "The technology in the products sold to customers"
+        ],
+        [
+          "Key question",
+          "How does IT make the organisation work better?",
+          "What technology should the organisation build on?"
+        ],
+        [
+          "Common in",
+          "Banks, hospitals and government",
+          "Software and tech companies"
+        ],
+        [
+          "Direction",
+          "Looks inward at how the organisation runs",
+          "Looks outward at the technology in its products"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وكثير من المنظمات لديها أيضًا مدير لأمن المعلومات (CISO) ومدير للبيانات (CDO)؛ فالقيادة تعكس ما يهم أكثر.",
+      "text_en": "Many organisations also have a CISO for security and a CDO for data; leadership reflects what matters most."
+    },
+    {
+      "type": "heading",
+      "text_ar": "ستة مسارات مهنية لنظم المعلومات",
+      "text_en": "Six IS career paths"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**محلل الأعمال أو النظم** — الجسر بين المستخدمين والمطورين.",
+        "**محلل البيانات وBI** — يحوّل البيانات إلى تقارير وdashboards ورؤى.",
+        "**استشاري ERP** — يضبط أنظمة المؤسسات وينفذها.",
+        "**محلل الأمن السيبراني** — يراقب ويحمي ويستجيب للحوادث.",
+        "**مهندس cloud وDevOps** — يبني البنية التحتية الحديثة ويؤتمتها.",
+        "**مدير مشاريع IT** — يسلّم الأنظمة في الوقت المحدد وضمن الميزانية."
+      ],
+      "items_en": [
+        "**Business or systems analyst** — the bridge between users and developers.",
+        "**Data and BI analyst** — turning data into reports, dashboards and insight.",
+        "**ERP consultant** — configuring and implementing enterprise systems.",
+        "**Cybersecurity analyst** — monitoring, protecting and responding to incidents.",
+        "**Cloud and DevOps engineer** — building and automating modern infrastructure.",
+        "**IT project manager** — delivering systems on time and on budget."
+      ]
+    },
+    {
+      "type": "steps",
+      "title_ar": "مثال لمسار مهني في نظم المعلومات",
+      "title_en": "An example IS career path",
+      "steps_ar": [
+        "خريج — مطور مبتدئ أو دور دعم",
+        "سنتان إلى أربع سنوات — محلل نظم أو أعمال",
+        "خمس إلى ثماني سنوات — محلل أول أو قائد فريق",
+        "ثماني إلى اثنتي عشرة سنة — مدير مشروع IT أو مدير نظم معلومات",
+        "ما بعد ذلك — Head of IS أو CIO"
+      ],
+      "steps_en": [
+        "Graduate — junior developer or support role",
+        "2 to 4 years — systems or business analyst",
+        "5 to 8 years — senior analyst or team lead",
+        "8 to 12 years — IT project or IS manager",
+        "Later — Head of IS or CIO"
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "المسارات ليست ثابتة: فكثيرون ينتقلون بين المسارين التقني والتجاري، وكل خطوة إلى الأعلى تتطلب مهارة أكبر في الأعمال والتواصل، وليس العمق التقني فقط.",
+      "text_en": "Paths are not fixed: many people move between technical and business tracks, and each step up requires more business and communication skill, not only technical depth."
+    },
+    {
+      "type": "heading",
+      "text_ar": "المهارات التي يبحث عنها أصحاب العمل",
+      "text_en": "Skills employers want"
+    },
+    {
+      "type": "text",
+      "text_ar": "يبحث أصحاب العمل عن **T-shaped profile**: مهارة عميقة في مجال واحد مع فهم واسع للأعمال المحيطة به.",
+      "text_en": "Employers look for a **T-shaped profile**: deep skill in one area with a broad understanding of the business around it."
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**مهارات البيانات** — SQL وأداة BI مثل Power BI متوقعة في معظم أدوار نظم المعلومات.",
+        "**التحليل** — نمذجة المتطلبات والعمليات، مع شهادة مثل CBAP.",
+        "**المشاريع** — أساليب Agile وإدارة المشاريع، مع شهادات مثل PMP أو Scrum.",
+        "**المنصات** — cloud مثل AWS وAzure، وERP مثل SAP وOdoo، والأمن مثل CompTIA Security+."
+      ],
+      "items_en": [
+        "**Data skills** — SQL and a BI tool such as Power BI are expected in most IS roles.",
+        "**Analysis** — requirements and process modelling, with certification such as CBAP.",
+        "**Projects** — Agile and project methods, with certifications such as PMP or Scrum.",
+        "**Platforms** — cloud such as AWS and Azure, ERP such as SAP and Odoo, and security such as CompTIA Security+."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title_ar": "في مصر يعمل خريجو نظم المعلومات في",
+      "title_en": "In Egypt, IS graduates work in",
+      "items_ar": [
+        "**البنوك وfintech** — core banking والمدفوعات والمحافظ المحمولة.",
+        "**شركات outsourcing والبرمجيات** — خدمة عملاء في الخليج وأوروبا والولايات المتحدة.",
+        "**الحكومة والاتصالات** — التحول الرقمي للخدمات العامة."
+      ],
+      "items_en": [
+        "**Banks and fintech** — core banking, payments, mobile wallets.",
+        "**Outsourcing and software firms** — serving clients in the Gulf, Europe and the US.",
+        "**Government and telecom** — digital transformation of public services."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "هناك طلب قوي على مهارات البيانات والأمن، ومعظم أصحاب العمل يقدّرون مشروعًا حقيقيًا واحدًا يستطيع الخريج شرحه أكثر من قائمة طويلة من المقررات.",
+      "text_en": "There is strong demand for data and security skills, and most employers value one real project the graduate can explain more than a long list of courses."
+    },
+    {
+      "type": "heading",
+      "text_ar": "أخلاقيات مهنة نظم المعلومات",
+      "text_en": "Ethics in the IS profession"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**السرية** — سيرى المتخصص الرواتب والسجلات الصحية وبيانات العملاء، والوصول ليس إذنًا للنظر.",
+        "**الصدق** — أبلغ عن المشكلات والتأخيرات بصراحة ولا تخفِ عيوبًا معروفة.",
+        "**المسؤولية** — الأنظمة تؤثر على أناس حقيقيين، فأثر المخاوف عندما يمكن أن يسبب نظام ما ضررًا."
+      ],
+      "items_en": [
+        "**Confidentiality** — the professional will see salaries, health records and customer data, and access is not permission to look.",
+        "**Honesty** — report problems and delays openly and do not hide known defects.",
+        "**Responsibility** — systems affect real people, so raise concerns when a system could cause harm."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الأنواع الأربعة للأنظمة تعمل معًا",
+      "text_en": "The four system types working together"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**TPS** — إدخال الطلبات من العملاء وحركات المخزون والفواتير والمدفوعات.",
+        "**MIS** — مبيعات أسبوعية لكل مستودع وexception report عندما ينخفض المخزون عن حده الأدنى.",
+        "**DSS** — نموذج إعادة طلب: كم يجب طلب كل صنف بالنظر إلى الطلب وتواريخ الانتهاء.",
+        "**EIS** — dashboard للإدارة يعرض الإيرادات ونفاد المخزون والمدفوعات المتأخرة عبر المستودعات."
+      ],
+      "items_en": [
+        "**TPS** — order entry from customers, stock movements, invoices and payments.",
+        "**MIS** — weekly sales per warehouse and an exception report when stock falls below its minimum.",
+        "**DSS** — a reorder model: how much of each item to order given demand and expiry dates.",
+        "**EIS** — a management dashboard showing revenue, stock-outs and overdue payments across warehouses."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "الفريق الصغير اللازم لبناء مثل هذه الأنظمة وتشغيلها يشمل عادة محلل أعمال ومطورًا وDBA ومحلل بيانات.",
+      "text_en": "A small team to build and run such systems typically includes a business analyst, a developer, a DBA and a data analyst."
+    }
+  ],
+  "image": null
+}

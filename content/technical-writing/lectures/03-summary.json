@@ -1,0 +1,223 @@
+{
+  "schema_version": 4,
+  "subject": "technical-writing",
+  "lecture": 3,
+  "title_en": "Design and Usability: Document Design Strategies",
+  "title_ar": "التصميم وقابلية الاستخدام: استراتيجيات تصميم المستندات",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "التصميم وقابلية الاستخدام",
+      "text_en": "Design and Usability"
+    },
+    {
+      "type": "bullets",
+      "title_ar": "الموضوعات المذكورة لهذا الجزء",
+      "title_en": "Topics listed for this part",
+      "items_ar": [
+        "تصميم المستندات",
+        "ما هو التصميم المتمحور حول المستخدم",
+        "مبادئ تطبيق تصميم المستندات والتصميم المتمحور حول المستخدم",
+        "المنهجية (دورة حياة تطوير المستندات)",
+        "التحضير لتقييمات قابلية استخدام التوثيق",
+        "heuristics لتقييم قابلية استخدام التوثيق",
+        "أنشطة قابلية الاستخدام",
+        "الكتابة التقنية وقابلية الاستخدام",
+        "الكاتب التقني بصفته مستشارًا لقابلية الاستخدام",
+        "التحضير لاختبار قابلية الاستخدام"
+      ],
+      "items_en": [
+        "Document design",
+        "What user-centred design is",
+        "Principles for implementing document design and user-centred design",
+        "Methodology (the document development life cycle)",
+        "Preparing for documentation usability evaluations",
+        "Heuristics for evaluating documentation usability",
+        "Usability activities",
+        "Technical writing and usability",
+        "The technical writer as a usability consultant",
+        "Preparing for usability testing"
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "الهدف هو إنتاج توثيق **مفيد للمستخدمين**: يجد المستخدمون الموضوعات الصحيحة ويستخدمونها لتحقيق أهدافهم.",
+      "text_en": "The aim is to produce documentation that is **useful to users**: users find the right topics and use them to achieve their goals."
+    },
+    {
+      "type": "text",
+      "text_ar": "توجد **عشر heuristics لقابلية استخدام التوثيق** — قواعد إرشادية عملية — لتصميم المحتوى التقني وتقييمه وتصحيح مساره. ويمكن أن تساعد المطوّرين على اكتشاف معظم الأخطاء الهيكلية، وأن تقدّم رؤية لتجربة المستخدم الفعلية مع التوثيق.",
+      "text_en": "There are **ten documentation usability heuristics** — rules of thumb — for designing, evaluating, and course-correcting technical content. They can help developers catch most structural errors and provide insight into the actual user experience with the documentation."
+    },
+    {
+      "type": "heading",
+      "text_ar": "تصميم المستندات",
+      "text_en": "Document Design"
+    },
+    {
+      "type": "text",
+      "text_ar": "يُصمَّم المستند لتحقيق **أفضل قابلية ممكنة للقراءة والاستخدام**. ويستخدم الكتّاب التقنيون **ست استراتيجيات للتصميم** لتخطيط الاتصال التقني وإنشائه:",
+      "text_en": "A document is designed for **optimal readability and usability**. Technical writers use **six design strategies** to plan and create technical communication:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "الترتيب والتنظيم (Arrangement)",
+        "الإبراز (Emphasis)",
+        "الوضوح (Clarity)",
+        "الإيجاز (Conciseness)",
+        "النبرة (Tone)",
+        "Ethos"
+      ],
+      "items_en": [
+        "Arrangement",
+        "Emphasis",
+        "Clarity",
+        "Conciseness",
+        "Tone",
+        "Ethos"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الترتيب والتنظيم (Arrangement)",
+      "text_en": "Arrangement"
+    },
+    {
+      "type": "text",
+      "text_ar": "**Arrangement** هو ترتيب العناصر البصرية وتنظيمها، بحيث يستطيع القرّاء رؤية بنيتها:",
+      "text_en": "**Arrangement** is the order and organization of visual elements, so that readers can see their structure:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "كيف تتماسك العناصر معًا في مجموعات.",
+        "كيف تختلف عن بعضها بعضًا.",
+        "كيف تُنشئ طبقات وتسلسلات هرمية.",
+        "تُستخدم العناوين والقوائم والرسوم البيانية والصور لزيادة قابلية الاستخدام."
+      ],
+      "items_en": [
+        "How the elements cohere in groups.",
+        "How they differ from one another.",
+        "How they create layers and hierarchies.",
+        "Headings, lists, charts, and images are used to increase usability."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الإبراز (Emphasis)",
+      "text_en": "Emphasis"
+    },
+    {
+      "type": "text",
+      "text_ar": "**Emphasis** هو الأهمية المُعطاة لشيء ما — أي التشديد أو التركيز الموضوع على كلمة أو كلمات. وهو الطريقة التي يعرض بها المستند الأقسام المهمة من خلال البروز أو الشدة، فيُظهر للقرّاء الأقسام المهمة والتحذيرات والنصائح المفيدة وما شابه.",
+      "text_en": "**Emphasis** is the importance attached to something — the accent or stress placed on a word or words. It is how a document displays important sections through prominence or intensity, showing readers important sections, warnings, useful tips, and the like."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "وسائل تحقيق الإبراز",
+      "title_en": "Ways of creating emphasis",
+      "items_ar": [
+        "الموضع",
+        "الخط العريض",
+        "اللون",
+        "حجم الخط"
+      ],
+      "items_en": [
+        "Placement",
+        "Bolding",
+        "Colour",
+        "Type size"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الوضوح (Clarity)",
+      "text_en": "Clarity"
+    },
+    {
+      "type": "text",
+      "text_ar": "**Clarity** يعني استخدام استراتيجيات تساعد المتلقي على فكّ ترميز الرسالة وفهمها بسرعة وبشكل كامل. وعند مراعاة الوضوح، يسعى الكاتب التقني إلى تقليل **الضوضاء البصرية** التي يمكن أن تعيق فهم القارئ، مثل:",
+      "text_en": "**Clarity** means using strategies that help the receiver decode the message and understand it quickly and completely. When considering clarity, the technical writer strives to reduce **visual noise**, which can hinder reader comprehension, such as:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "نسب التباين المنخفضة",
+        "الرسوم البيانية المعقدة أكثر من اللازم",
+        "الخط غير المقروء"
+      ],
+      "items_en": [
+        "Low contrast ratios",
+        "Overly complex charts or graphs",
+        "Illegible font"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الإيجاز (Conciseness)",
+      "text_en": "Conciseness"
+    },
+    {
+      "type": "text",
+      "text_ar": "**Conciseness** هو صفة الإيجاز مع الشمول. وفي التصميم يتعلق بـ**الحجم البصري وتعقيد** التصميم، على سبيل المثال:",
+      "text_en": "**Conciseness** is the quality of being brief and comprehensive. In design it concerns the **visual bulk and intricacy** of the design, for example:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "عدد العناوين والقوائم",
+        "الخطوط والمربعات",
+        "مستوى تفاصيل الرسومات وعروض البيانات",
+        "تنويعات الأحجام",
+        "الزخرفة",
+        "تباعد النص"
+      ],
+      "items_en": [
+        "The number of headings and lists",
+        "Lines and boxes",
+        "The detail of drawings and data displays",
+        "Size variations",
+        "Ornateness",
+        "Text spacing"
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "text_ar": "يجب على الكتّاب التقنيين مراعاة كل استراتيجيات التصميم هذه لضمان أن يستطيع الجمهور استخدام المستندات بسهولة.",
+      "text_en": "Technical writers must consider all of these design strategies to ensure the audience can easily use the documents."
+    },
+    {
+      "type": "heading",
+      "text_ar": "النبرة (Tone)",
+      "text_en": "Tone"
+    },
+    {
+      "type": "text",
+      "text_ar": "**Tone** هو صوت المستند أو إحساسه. ويحدّد نوع المستند والجمهور ما إذا كان الاتصال يجب أن يكون رسميًا ومهنيًا، أم خفيفًا ومرحًا.",
+      "text_en": "**Tone** is the sound or feel of a document. The document type and the audience dictate whether the communication should be formal and professional, or light-hearted and humorous."
+    },
+    {
+      "type": "text",
+      "text_ar": "وبالإضافة إلى اختيار اللغة، يضبط الكتّاب التقنيون نبرة الاتصال التقني من خلال استخدام التباعد والصور والخطوط وما إلى ذلك.",
+      "text_en": "In addition to language choice, technical writers set the tone of technical communication through the use of spacing, images, typefaces, and so on."
+    },
+    {
+      "type": "heading",
+      "text_ar": "Ethos (المصداقية)",
+      "text_en": "Ethos"
+    },
+    {
+      "type": "text",
+      "text_ar": "**Ethos** هو الطبيعة المميزة لشعب أو مجتمع. وفي المستند، هو درجة المصداقية التي تحققها اللغة البصرية.",
+      "text_en": "**Ethos** is the characteristic nature of a people or community. In a document, it is the degree of credibility that the visual language achieves."
+    },
+    {
+      "type": "text",
+      "text_ar": "يسعى الكتّاب التقنيون إلى إنشاء توثيق مهني خالٍ من الأخطاء لبناء المصداقية لدى الجمهور.",
+      "text_en": "Technical writers strive to create professional, error-free documentation to establish credibility with the audience."
+    }
+  ],
+  "image": null
+}

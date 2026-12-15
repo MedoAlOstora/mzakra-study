@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "subject": "technical-writing",
+  "lecture": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "technical-writing/1/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is technical writing?",
+      "question_ar": "ما هو technical writing؟",
+      "image": null,
+      "choices_en": [
+        "Writing fiction and poetry for entertainment",
+        "Writing only computer program code",
+        "Any written form of drafting technical communication used in technical fields such as engineering, chemistry, and biotechnology",
+        "Writing personal diaries and informal notes"
+      ],
+      "choices_ar": [
+        "كتابة القصص والشعر للترفيه",
+        "كتابة كود برامج الكمبيوتر فقط",
+        "أى شكل مكتوب لصياغة تواصل تقنى يُستخدم فى مجالات تقنية مثل الهندسة والكيمياء والتكنولوجيا الحيوية",
+        "كتابة اليوميات الشخصية والملاحظات غير الرسمية"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Technical writing is any written form of drafting technical communication used in technical fields such as engineering, chemistry, and biotechnology.",
+      "explanation_ar": "technical writing هو أى شكل مكتوب لصياغة تواصل تقنى يُستخدم فى مجالات تقنية مثل الهندسة والكيمياء والتكنولوجيا الحيوية."
+    },
+    {
+      "id": "q2",
+      "key": "technical-writing/1/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "According to the society definition, which of the following is one characteristic of technical writing?",
+      "question_ar": "حسب تعريف الجمعية، أي مما يلى يُعد إحدى خصائص technical writing؟",
+      "image": null,
+      "choices_en": [
+        "Communicating about technical or specialized topics, such as medical instructions or environmental regulations",
+        "Communicating only through printed books",
+        "Avoiding instructions about how to do something",
+        "Writing only for entertainment purposes"
+      ],
+      "choices_ar": [
+        "التواصل حول موضوعات تقنية أو متخصصة، مثل التعليمات الطبية أو اللوائح البيئية",
+        "التواصل من خلال الكتب المطبوعة فقط",
+        "تجنب التعليمات الخاصة بكيفية أداء شىء ما",
+        "الكتابة لأغراض الترفيه فقط"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "One characteristic in the society definition is communicating about technical or specialized topics. The other characteristics are communicating through technology and providing instructions.",
+      "explanation_ar": "إحدى الخصائص فى تعريف الجمعية هى التواصل حول موضوعات تقنية أو متخصصة. والخاصيتان الأخريان هما التواصل من خلال التكنولوجيا وتقديم التعليمات."
+    },
+    {
+      "id": "q3",
+      "key": "technical-writing/1/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is a technical writer's main task?",
+      "question_ar": "ما هى المهمة الرئيسية للكاتب التقنى؟",
+      "image": null,
+      "choices_en": [
+        "To design hardware components",
+        "To sell products directly to customers",
+        "To write program code for software",
+        "To transfer information in the most clear and effective manner possible"
+      ],
+      "choices_ar": [
+        "تصميم مكونات الأجهزة",
+        "بيع المنتجات مباشرة للعملاء",
+        "كتابة كود البرامج للبرمجيات",
+        "نقل المعلومات بأوضح وأكثر الطرق فعالية ممكنة"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "A technical writer's main task is to transfer information in the most clear and effective manner possible in a professional setting.",
+      "explanation_ar": "المهمة الرئيسية للكاتب التقنى هى نقل المعلومات بأوضح وأكثر الطرق فعالية ممكنة فى بيئة مهنية."
+    },
+    {
+      "id": "q4",
+      "key": "technical-writing/1/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the goal of technical writing?",
+      "question_ar": "ما هو هدف technical writing؟",
+      "image": null,
+      "choices_en": [
+        "To provide general information to any audience without enabling any particular action",
+        "To provide relevant, useful and accurate information geared to specifically targeted audiences and enable a set of actions toward a defined goal",
+        "To entertain a targeted audience with stories while avoiding useful or accurate information",
+        "To provide accurate information but keep it from enabling actions toward a defined goal"
+      ],
+      "choices_ar": [
+        "تقديم معلومات عامة لأى جمهور دون تمكين أى إجراء معين",
+        "تقديم معلومات ذات صلة ومفيدة ودقيقة موجهة لجمهور مستهدف بالتحديد وتمكين مجموعة من الإجراءات نحو هدف محدد",
+        "إمتاع جمهور مستهدف بالقصص مع تجنب المعلومات المفيدة أو الدقيقة",
+        "تقديم معلومات دقيقة لكن منعها من تمكين إجراءات نحو هدف محدد"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "The goal is relevant, useful and accurate information for specifically targeted audiences, enabling actions in pursuit of a defined goal.",
+      "explanation_ar": "الهدف هو معلومات ذات صلة ومفيدة ودقيقة لجمهور مستهدف بالتحديد، بما يمكّن من إجراءات لتحقيق هدف محدد."
+    },
+    {
+      "id": "q5",
+      "key": "technical-writing/1/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What are instructions as technical documents?",
+      "question_ar": "ما هى التعليمات (instructions) كوثائق تقنية؟",
+      "image": null,
+      "choices_en": [
+        "Documents that present a person's background and skills",
+        "Documents that publicly reveal a new product",
+        "Documents that help developers or end users operate or configure a device or program, such as user manuals and troubleshooting guides",
+        "Documents written only for experts describing a solution to a business challenge"
+      ],
+      "choices_ar": [
+        "وثائق تعرض خلفية الشخص ومهاراته",
+        "وثائق تكشف علنًا عن منتج جديد",
+        "وثائق تساعد المطورين أو المستخدمين النهائيين على تشغيل أو ضبط جهاز أو برنامج، مثل أدلة المستخدم وأدلة استكشاف الأخطاء وإصلاحها",
+        "وثائق مكتوبة للخبراء فقط تصف حلًا لتحدى أعمال"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Instructions help developers or end users operate or configure a device or program; examples include user manuals and troubleshooting guides.",
+      "explanation_ar": "التعليمات تساعد المطورين أو المستخدمين النهائيين على تشغيل أو ضبط جهاز أو برنامج؛ ومن أمثلتها أدلة المستخدم وأدلة استكشاف الأخطاء وإصلاحها."
+    },
+    {
+      "id": "q6",
+      "key": "technical-writing/1/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What does a proposal describe?",
+      "question_ar": "ماذا يصف المقترح (proposal)؟",
+      "image": null,
+      "choices_en": [
+        "The structure and packaging of an object so it can be reconstructed",
+        "The purpose of a project, the tasks to be performed, the methods used to complete it, and its cost",
+        "How something works in a short explanation",
+        "A situation studied over time"
+      ],
+      "choices_ar": [
+        "هيكل الشىء وتغليفه بحيث يمكن إعادة بنائه",
+        "الغرض من المشروع، والمهام التى سيتم تنفيذها، والطرق المستخدمة لإكماله، وتكلفته",
+        "كيفية عمل شىء ما فى شرح قصير",
+        "موقف تمت دراسته على مدار الوقت"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "A proposal describes a project's purpose, tasks, methods, and cost, for example when applying to a research project.",
+      "explanation_ar": "المقترح يصف غرض المشروع ومهامه وطرقه وتكلفته، مثلًا عند التقدم لمشروع بحثى."
+    },
+    {
+      "id": "q7",
+      "key": "technical-writing/1/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the purpose of specifications?",
+      "question_ar": "ما الغرض من المواصفات (specifications)؟",
+      "image": null,
+      "choices_en": [
+        "To describe the structure, parts, packaging, and delivery of an object or process in enough detail that another party can reconstruct it",
+        "To present the author's credentials and qualifications",
+        "To communicate with other employees within a business",
+        "To show the effects of a phenomenon in a short explanation"
+      ],
+      "choices_ar": [
+        "وصف هيكل الشىء أو العملية وأجزائه وتغليفه وتسليمه بتفاصيل كافية بحيث يستطيع طرف آخر إعادة بنائه",
+        "عرض مؤهلات الكاتب واعتماداته",
+        "التواصل مع موظفين آخرين داخل الشركة",
+        "إظهار تأثيرات ظاهرة ما فى شرح قصير"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Specifications describe structure, parts, packaging, and delivery in enough detail for another party to reconstruct the object or process.",
+      "explanation_ar": "المواصفات تصف الهيكل والأجزاء والتغليف والتسليم بتفاصيل كافية ليتمكن طرف آخر من إعادة بناء الشىء أو العملية."
+    },
+    {
+      "id": "q8",
+      "key": "technical-writing/1/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What are white papers?",
+      "question_ar": "ما هى white papers؟",
+      "image": null,
+      "choices_en": [
+        "Short explanations that help readers understand how something works",
+        "Documents used to present backgrounds and skills",
+        "Help systems packaged with software products",
+        "Documents written for experts in a field that typically describe a solution to a technological or business challenge or problem"
+      ],
+      "choices_ar": [
+        "شروح قصيرة تساعد القراء على فهم كيفية عمل شىء ما",
+        "وثائق تُستخدم لعرض الخلفيات والمهارات",
+        "أنظمة مساعدة مرفقة مع منتجات البرمجيات",
+        "وثائق مكتوبة لخبراء فى مجال ما تصف عادة حلًا لتحدى أو مشكلة تكنولوجية أو فى الأعمال"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "White papers are written for experts and typically describe a solution to a technological or business challenge, such as preventing cyber-attacks.",
+      "explanation_ar": "white papers مكتوبة للخبراء وتصف عادة حلًا لتحدى تكنولوجى أو فى الأعمال، مثل منع الهجمات السيبرانية."
+    },
+    {
+      "id": "q9",
+      "key": "technical-writing/1/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What are Help Authoring Tools (HAT) used for?",
+      "question_ar": "فيم تُستخدم Help Authoring Tools (HAT)؟",
+      "image": null,
+      "choices_en": [
+        "To portray statistical information in graphs",
+        "To create the help systems packaged with software products, delivered through web browsers or provided as files",
+        "To record screenshots of running software only",
+        "To write resumes and job applications"
+      ],
+      "choices_ar": [
+        "عرض المعلومات الإحصائية فى رسوم بيانية",
+        "إنشاء أنظمة المساعدة المرفقة مع منتجات البرمجيات، والتى تُقدَّم عبر متصفحات الويب أو كملفات",
+        "تسجيل لقطات شاشة للبرمجيات العاملة فقط",
+        "كتابة السير الذاتية وطلبات التوظيف"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "HAT tools such as Adobe RoboHelp, MadCap Flare and HelpNDoc create help systems for software products.",
+      "explanation_ar": "أدوات HAT مثل Adobe RoboHelp وMadCap Flare وHelpNDoc تنشئ أنظمة المساعدة لمنتجات البرمجيات."
+    },
+    {
+      "id": "q10",
+      "key": "technical-writing/1/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which ability is expected of a technical writer?",
+      "question_ar": "أى قدرة متوقعة من الكاتب التقنى؟",
+      "image": null,
+      "choices_en": [
+        "To determine the audience's needs but avoid tables, lists, and headings and skip proofreading",
+        "To organize document structure without considering the audience's needs or checking for errors",
+        "To determine the needs of the audience, organize the structure of documents, and edit and proofread to avoid grammar or typographical errors",
+        "To use page elements appropriately but leave grammar and typographical errors uncorrected"
+      ],
+      "choices_ar": [
+        "تحديد احتياجات الجمهور لكن تجنب الجداول والقوائم والعناوين وتخطى التدقيق",
+        "تنظيم هيكل الوثائق دون مراعاة احتياجات الجمهور أو التحقق من الأخطاء",
+        "تحديد احتياجات الجمهور، وتنظيم هيكل الوثائق، والتحرير والتدقيق لتجنب الأخطاء النحوية أو المطبعية",
+        "استخدام عناصر الصفحة بشكل مناسب لكن ترك الأخطاء النحوية والمطبعية دون تصحيح"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "A technical writer is expected to determine audience needs, organize document structure, use page elements appropriately, and edit and proofread. As an interpreter, the writer must also be accurate because mistakes can be costly or dangerous.",
+      "explanation_ar": "يُتوقع من الكاتب التقنى تحديد احتياجات الجمهور، وتنظيم هيكل الوثائق، واستخدام عناصر الصفحة بشكل مناسب، والتحرير والتدقيق. وبصفته مترجمًا/مفسرًا، يجب أن يكون دقيقًا أيضًا لأن الأخطاء قد تكون مكلفة أو خطيرة."
+    }
+  ]
+}

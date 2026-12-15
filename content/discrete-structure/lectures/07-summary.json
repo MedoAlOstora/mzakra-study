@@ -1,0 +1,1910 @@
+{
+ "schema_version": 4,
+ "subject": "discrete-structure",
+ "lecture": 7,
+ "title_en": "Chapter 7: Functions in Computer Science",
+ "title_ar": "الفصل السابع: الـfunctions في علوم الحاسوب",
+ "blocks": [
+  {
+   "type": "heading",
+   "text_en": "7.1 What is a function?",
+   "text_ar": "7.1 ما هي الـfunction؟"
+  },
+  {
+   "type": "text",
+   "text_en": "A **function** \\(f:A\\to B\\) assigns to **each** input \\(a\\in A\\) **exactly one** output \\(f(a)\\in B\\). As a relation it is a subset of \\(A\\times B\\) where every \\(a\\) appears as a first coordinate exactly once. Growth of functions (Big-O, Big-\\(\\Omega\\), Big-\\(\\Theta\\)) was covered with time complexity in Lecture 5, so it is not repeated here.",
+   "text_ar": "الـ**function** ‏\\(f:A\\to B\\) تُسند إلى **كل** input ‏\\(a\\in A\\) مخرجًا **واحدًا بالضبط** \\(f(a)\\in B\\). وبوصفها relation فهي مجموعة جزئية من \\(A\\times B\\) يظهر فيها كل \\(a\\) إحداثيًا أول مرة واحدة بالضبط. ونمو الـfunctions ‏(Big-O وBig-\\(\\Omega\\) وBig-\\(\\Theta\\)) اتغطى مع الـtime complexity في المحاضرة 5، فمش هيتكرر هنا."
+  },
+  {
+   "type": "terms",
+   "title_en": "Terminology: read the question with these words",
+   "title_ar": "المصطلحات: اقرأ السؤال بهذه الكلمات",
+   "items": [
+    {
+     "term_en": "Domain",
+     "term_ar": "domain",
+     "definition_en": "\\(A\\): the set of inputs.",
+     "definition_ar": "\\(A\\): مجموعة الـinputs."
+    },
+    {
+     "term_en": "Codomain",
+     "term_ar": "codomain",
+     "definition_en": "\\(B\\): the set the outputs are declared to lie in.",
+     "definition_ar": "\\(B\\): المجموعة المعلن أن الـoutputs تقع فيها."
+    },
+    {
+     "term_en": "Image",
+     "term_ar": "image",
+     "definition_en": "\\(f(a)\\) is the image of \\(a\\).",
+     "definition_ar": "\\(f(a)\\) هي image العنصر \\(a\\)."
+    },
+    {
+     "term_en": "Preimage",
+     "term_ar": "preimage",
+     "definition_en": "\\(a\\) is a preimage of \\(f(a)\\).",
+     "definition_ar": "\\(a\\) هي preimage للعنصر \\(f(a)\\)."
+    },
+    {
+     "term_en": "Range",
+     "term_ar": "range",
+     "definition_en": "\\(f(A)=\\{f(a)\\mid a\\in A\\}\\subseteq B\\): outputs actually reached.",
+     "definition_ar": "\\(f(A)=\\{f(a)\\mid a\\in A\\}\\subseteq B\\): الـoutputs التي يتم الوصول إليها فعلًا."
+    }
+   ]
+  },
+  {
+   "type": "diagram",
+   "kind": "relation",
+   "title_en": "Mapping diagram: outputs may repeat",
+   "title_ar": "رسم الـmapping: الـoutputs ممكن تتكرر",
+   "caption_en": "\\(f=\\{(1,a),(2,c),(3,a)\\}\\): outputs may repeat, but each input has exactly one output. Range \\(=\\{a,c\\}\\); preimages of \\(a\\) are \\(\\{1,3\\}\\); \\(d\\) has no preimage.",
+   "caption_ar": "\\(f=\\{(1,a),(2,c),(3,a)\\}\\): يمكن أن تتكرر الـoutputs، لكن لكل input مخرج واحد بالضبط. الـrange ‏\\(=\\{a,c\\}\\)؛ وpreimages العنصر \\(a\\) هي \\(\\{1,3\\}\\)؛ و\\(d\\) ليس له preimage.",
+   "nodes": [
+    {
+     "id": "1",
+     "label_en": "1",
+     "label_ar": "1"
+    },
+    {
+     "id": "2",
+     "label_en": "2",
+     "label_ar": "2"
+    },
+    {
+     "id": "3",
+     "label_en": "3",
+     "label_ar": "3"
+    },
+    {
+     "id": "a",
+     "label_en": "a",
+     "label_ar": "a"
+    },
+    {
+     "id": "b",
+     "label_en": "b",
+     "label_ar": "b"
+    },
+    {
+     "id": "c",
+     "label_en": "c",
+     "label_ar": "c"
+    },
+    {
+     "id": "d",
+     "label_en": "d",
+     "label_ar": "d"
+    }
+   ],
+   "edges": [
+    {
+     "from": "1",
+     "to": "a",
+     "directed": true
+    },
+    {
+     "from": "2",
+     "to": "c",
+     "directed": true
+    },
+    {
+     "from": "3",
+     "to": "a",
+     "directed": true
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_en": "Exam check: function or not? Partial or total?",
+   "title_ar": "فحص الامتحان: function أم لا؟ partial أم total؟",
+   "items_en": [
+    "\\(g=\\{(1,a),(2,b)\\}\\) from \\(A=\\{1,2,3\\}\\) is **not** a function: \\(3\\) has no image.",
+    "\\(h=\\{(1,a),(1,b),(2,c),(3,d)\\}\\) is **not** a function: \\(1\\) has two images.",
+    "**Partial function:** defined for some inputs only, e.g. \\(\\frac{x}{y}\\) is undefined at \\(y=0\\).",
+    "**Total function:** defined for every input — this is what discrete mathematics normally means."
+   ],
+   "items_ar": [
+    "\\(g=\\{(1,a),(2,b)\\}\\) من \\(A=\\{1,2,3\\}\\) **ليست** function: فالعنصر \\(3\\) ليس له image.",
+    "\\(h=\\{(1,a),(1,b),(2,c),(3,d)\\}\\) **ليست** function: فالعنصر \\(1\\) له صورتان.",
+    "**partial function:** معرّفة لبعض الـinputs فقط، مثلًا \\(\\frac{x}{y}\\) غير معرّفة عند \\(y=0\\).",
+    "**total function:** معرّفة لكل input — وده اللي تقصده الرياضيات المتقطعة عادةً."
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_en": "Image and preimage of a set: \\(f(x)=x\\bmod 3\\) on \\(\\{0,1,\\dots,9\\}\\)",
+   "title_ar": "image وpreimage مجموعة: \\(f(x)=x\\bmod 3\\) على \\(\\{0,1,\\dots,9\\}\\)",
+   "items_en": [
+    "Range \\(=\\{0,1,2\\}\\).",
+    "Image of a set: \\(f(\\{2,4,7\\})=\\{2,1,1\\}=\\{1,2\\}\\) — remove duplicates.",
+    "Preimage of a set: \\(f^{-1}(\\{0\\})=\\{0,3,6,9\\}\\), \\(f^{-1}(\\{1\\})=\\{1,4,7\\}\\), \\(f^{-1}(\\{5\\})=\\varnothing\\)."
+   ],
+   "items_ar": [
+    "الـrange ‏\\(=\\{0,1,2\\}\\).",
+    "image مجموعة: \\(f(\\{2,4,7\\})=\\{2,1,1\\}=\\{1,2\\}\\) — احذف التكرارات.",
+    "preimage مجموعة: \\(f^{-1}(\\{0\\})=\\{0,3,6,9\\}\\)، و\\(f^{-1}(\\{1\\})=\\{1,4,7\\}\\)، و\\(f^{-1}(\\{5\\})=\\varnothing\\)."
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "warning",
+   "text_en": "**Trap:** **exactly one** cuts both ways — no image or two images breaks the function, but repeated outputs are fine. Range \\(\\subseteq\\) codomain; they are equal only for surjective functions.",
+   "text_ar": "**فخ:** **واحد بالضبط** تعمل في الاتجاهين — بلا image أو بصورتين تتكسّر الـfunction، أما تكرار الـoutputs فلا مشكلة فيه. والـrange ‏\\(\\subseteq\\) الـcodomain؛ ولا يتساويان إلا في الـsurjective functions."
+  },
+  {
+   "type": "heading",
+   "text_en": "7.2 Injective, surjective, bijective — and counting them",
+   "text_ar": "7.2 injective وsurjective وbijective — وعدّها"
+  },
+  {
+   "type": "terms",
+   "title_en": "Definitions and the test for each",
+   "title_ar": "التعريفات واختبار كل واحدة",
+   "items": [
+    {
+     "term_en": "Injective (one-to-one)",
+     "term_ar": "injective (one-to-one)",
+     "definition_en": "\\(f(a_1)=f(a_2)\\Rightarrow a_1=a_2\\). Different inputs give different outputs.",
+     "definition_ar": "\\(f(a_1)=f(a_2)\\Rightarrow a_1=a_2\\). الـinputs المختلفة تعطي outputs مختلفة."
+    },
+    {
+     "term_en": "Surjective (onto)",
+     "term_ar": "surjective (onto)",
+     "definition_en": "Every \\(b\\in B\\) has an \\(a\\in A\\) with \\(f(a)=b\\). Range equals codomain.",
+     "definition_ar": "كل \\(b\\in B\\) له \\(a\\in A\\) بحيث \\(f(a)=b\\). الـrange يساوي الـcodomain."
+    },
+    {
+     "term_en": "Bijective",
+     "term_ar": "bijective",
+     "definition_en": "Both injective and surjective. Only bijections have inverses.",
+     "definition_ar": "injective وsurjective معًا. الـbijections فقط لها inverses."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title_en": "Classifying functions: injective, surjective, bijective?",
+   "title_ar": "تصنيف الـfunctions: injective أم surjective أم bijective؟",
+   "columns_en": [
+    "Function",
+    "Injective?",
+    "Surjective?",
+    "Bijective?",
+    "Reason"
+   ],
+   "columns_ar": [
+    "function",
+    "injective؟",
+    "surjective؟",
+    "bijective؟",
+    "السبب"
+   ],
+   "rows_en": [
+    [
+     "\\(f:\\mathbb{Z}\\to\\mathbb{Z},\\ f(x)=x+5\\)",
+     "Yes",
+     "Yes",
+     "Yes",
+     "inverse \\(y-5\\) exists"
+    ],
+    [
+     "\\(f:\\mathbb{Z}\\to\\mathbb{Z},\\ f(x)=2x\\)",
+     "Yes",
+     "No",
+     "No",
+     "odd numbers are never reached"
+    ],
+    [
+     "\\(f:\\mathbb{Z}\\to\\mathbb{Z},\\ f(x)=x^2\\)",
+     "No",
+     "No",
+     "No",
+     "\\(f(2)=f(-2)=4\\); \\(3\\) is never reached"
+    ],
+    [
+     "\\(f:\\mathbb{N}\\to\\mathbb{N},\\ f(x)=x^2\\)",
+     "Yes",
+     "No",
+     "No",
+     "on positive numbers squares differ; 2 is not a square"
+    ],
+    [
+     "\\(f:\\mathbb{R}\\to\\mathbb{R},\\ f(x)=x^3\\)",
+     "Yes",
+     "Yes",
+     "Yes",
+     "inverse is the cube root"
+    ],
+    [
+     "\\(f:\\mathbb{Z}\\to\\mathbb{Z},\\ f(x)=\\lfloor \\frac{x}{2}\\rfloor\\)",
+     "No",
+     "Yes",
+     "No",
+     "\\(f(4)=f(5)=2\\); every \\(y=f(2y)\\)"
+    ],
+    [
+     "\\(f:\\mathbb{R}\\to[0,\\infty),\\ f(x)=|x|\\)",
+     "No",
+     "Yes",
+     "No",
+     "\\(f(-1)=f(1)\\)"
+    ]
+   ],
+   "rows_ar": [
+    [
+     "\\(f:\\mathbb{Z}\\to\\mathbb{Z},\\ f(x)=x+5\\)",
+     "نعم",
+     "نعم",
+     "نعم",
+     "يوجد inverse هو \\(y-5\\)"
+    ],
+    [
+     "\\(f:\\mathbb{Z}\\to\\mathbb{Z},\\ f(x)=2x\\)",
+     "نعم",
+     "لا",
+     "لا",
+     "لا يتم الوصول إلى الأعداد الفردية أبدًا"
+    ],
+    [
+     "\\(f:\\mathbb{Z}\\to\\mathbb{Z},\\ f(x)=x^2\\)",
+     "لا",
+     "لا",
+     "لا",
+     "\\(f(2)=f(-2)=4\\)؛ ولا يتم الوصول إلى \\(3\\) أبدًا"
+    ],
+    [
+     "\\(f:\\mathbb{N}\\to\\mathbb{N},\\ f(x)=x^2\\)",
+     "نعم",
+     "لا",
+     "لا",
+     "على الأعداد الموجبة تختلف المربعات؛ و2 ليس مربعًا"
+    ],
+    [
+     "\\(f:\\mathbb{R}\\to\\mathbb{R},\\ f(x)=x^3\\)",
+     "نعم",
+     "نعم",
+     "نعم",
+     "الـinverse هو الجذر التكعيبي"
+    ],
+    [
+     "\\(f:\\mathbb{Z}\\to\\mathbb{Z},\\ f(x)=\\lfloor \\frac{x}{2}\\rfloor\\)",
+     "لا",
+     "نعم",
+     "لا",
+     "\\(f(4)=f(5)=2\\)؛ وكل \\(y=f(2y)\\)"
+    ],
+    [
+     "\\(f:\\mathbb{R}\\to[0,\\infty),\\ f(x)=|x|\\)",
+     "لا",
+     "نعم",
+     "لا",
+     "\\(f(-1)=f(1)\\)"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title_en": "Proof example: \\(f:\\mathbb{R}\\to\\mathbb{R}\\), \\(f(x)=3x+2\\) is a bijection",
+   "title_ar": "مثال إثبات: \\(f:\\mathbb{R}\\to\\mathbb{R}\\)، \\(f(x)=3x+2\\) هي bijection",
+   "steps_en": [
+    "Injective: \\(3a+2=3b+2\\Rightarrow 3a=3b\\Rightarrow a=b\\).",
+    "Surjective: for any \\(y\\), take \\(x=\\frac{y-2}{3}\\); then \\(f(x)=3\\cdot\\frac{y-2}{3}+2=y\\).",
+    "So \\(f^{-1}(y)=\\frac{y-2}{3}\\). Check: \\(f(4)=14\\) and \\(f^{-1}(14)=\\frac{12}{3}=4\\)."
+   ],
+   "steps_ar": [
+    "injective: ‏\\(3a+2=3b+2\\Rightarrow 3a=3b\\Rightarrow a=b\\).",
+    "surjective: لأي \\(y\\) خذ \\(x=\\frac{y-2}{3}\\)؛ عندئذ \\(f(x)=3\\cdot\\frac{y-2}{3}+2=y\\).",
+    "إذن \\(f^{-1}(y)=\\frac{y-2}{3}\\). تحقق: \\(f(4)=14\\) و\\(f^{-1}(14)=\\frac{12}{3}=4\\)."
+   ]
+  },
+  {
+   "type": "diagram",
+   "kind": "relation",
+   "title_en": "Neither injective nor surjective",
+   "title_ar": "لا injective ولا surjective",
+   "caption_en": "\\(g=\\{(1,x),(2,x),(3,z)\\}\\) on \\(A=\\{1,2,3\\}\\), \\(B=\\{x,y,z\\}\\): \\(x\\) is hit twice and \\(y\\) is never hit. By contrast \\(f=\\{(1,y),(2,z),(3,x)\\}\\) is a bijection.",
+   "caption_ar": "\\(g=\\{(1,x),(2,x),(3,z)\\}\\) على \\(A=\\{1,2,3\\}\\)، \\(B=\\{x,y,z\\}\\): يُصاب \\(x\\) مرتين ولا يُصاب \\(y\\) أبدًا. وبالمقابل \\(f=\\{(1,y),(2,z),(3,x)\\}\\) هي bijection.",
+   "nodes": [
+    {
+     "id": "1",
+     "label_en": "1",
+     "label_ar": "1"
+    },
+    {
+     "id": "2",
+     "label_en": "2",
+     "label_ar": "2"
+    },
+    {
+     "id": "3",
+     "label_en": "3",
+     "label_ar": "3"
+    },
+    {
+     "id": "x",
+     "label_en": "x",
+     "label_ar": "x"
+    },
+    {
+     "id": "y",
+     "label_en": "y",
+     "label_ar": "y"
+    },
+    {
+     "id": "z",
+     "label_en": "z",
+     "label_ar": "z"
+    }
+   ],
+   "edges": [
+    {
+     "from": "1",
+     "to": "x",
+     "directed": true
+    },
+    {
+     "from": "2",
+     "to": "x",
+     "directed": true
+    },
+    {
+     "from": "3",
+     "to": "z",
+     "directed": true
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_en": "Finite sets: the size decides what is possible",
+   "title_ar": "المجموعات المنتهية: الحجم يقرر الممكن",
+   "items_en": [
+    "If \\(|A|=|B|\\) (finite): injective \\(\\Leftrightarrow\\) surjective \\(\\Leftrightarrow\\) bijective — proving one proves all.",
+    "If \\(|A|>|B|\\): no function \\(A\\to B\\) is injective.",
+    "If \\(|A|<|B|\\): no function \\(A\\to B\\) is surjective."
+   ],
+   "items_ar": [
+    "إذا كان \\(|A|=|B|\\) (منتهية): injective ‏\\(\\Leftrightarrow\\) surjective ‏\\(\\Leftrightarrow\\) bijective — إثبات واحدة يثبت الكل.",
+    "إذا كان \\(|A|>|B|\\): لا توجد function ‏\\(A\\to B\\) تكون injective.",
+    "إذا كان \\(|A|<|B|\\): لا توجد function ‏\\(A\\to B\\) تكون surjective."
+   ]
+  },
+  {
+   "type": "table",
+   "title_en": "Counting functions (\\(|A|=m\\), \\(|B|=n\\))",
+   "title_ar": "عدّ الـfunctions ‏(\\(|A|=m\\)، \\(|B|=n\\))",
+   "columns_en": [
+    "What is counted",
+    "Formula",
+    "m = 3, n = 4",
+    "m = 4, n = 3"
+   ],
+   "columns_ar": [
+    "ما الذي يُعدّ",
+    "الصيغة",
+    "m = 3, n = 4",
+    "m = 4, n = 3"
+   ],
+   "rows_en": [
+    [
+     "All functions \\(A\\to B\\)",
+     "\\(n^m\\)",
+     "\\(4^3=64\\)",
+     "\\(3^4=81\\)"
+    ],
+    [
+     "Injective functions (\\(m\\le n\\))",
+     "\\(\\frac{n!}{(n-m)!}=n(n-1)\\cdots(n-m+1)\\)",
+     "\\(4\\cdot3\\cdot2=24\\)",
+     "0"
+    ],
+    [
+     "Surjective functions (\\(m\\ge n\\))",
+     "\\(\\sum (-1)^k \\binom{n}{k}(n-k)^m\\)",
+     "0",
+     "\\(81-3\\cdot16+3\\cdot1=36\\)"
+    ],
+    [
+     "Bijections (\\(m=n\\))",
+     "\\(n!\\)",
+     "—",
+     "—"
+    ]
+   ],
+   "rows_ar": [
+    [
+     "كل الـfunctions ‏\\(A\\to B\\)",
+     "\\(n^m\\)",
+     "\\(4^3=64\\)",
+     "\\(3^4=81\\)"
+    ],
+    [
+     "الـinjective functions ‏(\\(m\\le n\\))",
+     "\\(\\frac{n!}{(n-m)!}=n(n-1)\\cdots(n-m+1)\\)",
+     "\\(4\\cdot3\\cdot2=24\\)",
+     "0"
+    ],
+    [
+     "الـsurjective functions ‏(\\(m\\ge n\\))",
+     "\\(\\sum (-1)^k \\binom{n}{k}(n-k)^m\\)",
+     "0",
+     "\\(81-3\\cdot16+3\\cdot1=36\\)"
+    ],
+    [
+     "الـbijections ‏(\\(m=n\\))",
+     "\\(n!\\)",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title_en": "Counting onto functions by inclusion–exclusion: 4 elements to 3 values",
+   "title_ar": "عدّ الـonto functions بـinclusion–exclusion: من 4 عناصر إلى 3 قيم",
+   "steps_en": [
+    "All functions: \\(3^4=81\\).",
+    "Missing a given value: \\(2^4=16\\), in \\(\\binom{3}{1}=3\\) ways.",
+    "Missing two given values: \\(1^4=1\\), in \\(\\binom{3}{2}=3\\) ways.",
+    "Onto \\(=81-3\\cdot16+3\\cdot1-0=36\\). E.g. 36 ways to give 4 different jobs to 3 processors so each processor gets at least one."
+   ],
+   "steps_ar": [
+    "كل الـfunctions: ‏\\(3^4=81\\).",
+    "فقد قيمة معينة: \\(2^4=16\\)، وبـ\\(\\binom{3}{1}=3\\) طرق.",
+    "فقد قيمتين معينتين: \\(1^4=1\\)، وبـ\\(\\binom{3}{2}=3\\) طرق.",
+    "الـonto ‏\\(=81-3\\cdot16+3\\cdot1-0=36\\). مثلًا 36 طريقة لإعطاء 4 وظائف مختلفة إلى 3 processors بحيث يحصل كل processor على وظيفة واحدة على الأقل."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_en": "7.3 Inverse and composition",
+   "text_ar": "7.3 الـinverse والـcomposition"
+  },
+  {
+   "type": "terms",
+   "title_en": "Definitions",
+   "title_ar": "التعريفات",
+   "items": [
+    {
+     "term_en": "Inverse",
+     "term_ar": "inverse",
+     "definition_en": "If \\(f:A\\to B\\) is a bijection, \\(f^{-1}:B\\to A\\) with \\(f^{-1}(b)=a\\Leftrightarrow f(a)=b\\).",
+     "definition_ar": "إذا كانت \\(f:A\\to B\\) هي bijection، فإن \\(f^{-1}:B\\to A\\) بحيث \\(f^{-1}(b)=a\\Leftrightarrow f(a)=b\\)."
+    },
+    {
+     "term_en": "Composition",
+     "term_ar": "composition",
+     "definition_en": "For \\(g:A\\to B\\) and \\(f:B\\to C\\), \\((f\\circ g)(a)=f(g(a))\\) — apply \\(g\\) first.",
+     "definition_ar": "لـ\\(g:A\\to B\\) و\\(f:B\\to C\\)، يكون \\((f\\circ g)(a)=f(g(a))\\) — طبّق \\(g\\) أولًا."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text_en": "Composition is associative but generally **not** commutative. Also \\(f^{-1}\\circ f\\) is the identity on \\(A\\) and \\(f\\circ f^{-1}\\) is the identity on \\(B\\).",
+   "text_ar": "الـcomposition تجميعية (associative) لكنها عمومًا **ليست** تبادلية (commutative). وأيضًا \\(f^{-1}\\circ f\\) هي الـidentity على \\(A\\) و\\(f\\circ f^{-1}\\) هي الـidentity على \\(B\\)."
+  },
+  {
+   "type": "diagram",
+   "kind": "flow",
+   "title_en": "Composition: apply g first",
+   "title_ar": "الـcomposition: طبّق g أولًا",
+   "caption_en": "\\((f\\circ g)(a)=f(g(a))\\): the output of \\(g\\) becomes the input of \\(f\\).",
+   "caption_ar": "\\((f\\circ g)(a)=f(g(a))\\): مخرج \\(g\\) يصبح input للـ\\(f\\).",
+   "nodes": [
+    {
+     "id": "a",
+     "label_en": "a",
+     "label_ar": "a"
+    },
+    {
+     "id": "ga",
+     "label_en": "g(a)",
+     "label_ar": "g(a)"
+    },
+    {
+     "id": "fga",
+     "label_en": "f(g(a))",
+     "label_ar": "f(g(a))"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "ga",
+     "label_en": "g",
+     "label_ar": "g",
+     "directed": true
+    },
+    {
+     "from": "ga",
+     "to": "fga",
+     "label_en": "f",
+     "label_ar": "f",
+     "directed": true
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_en": "Formula example: order matters",
+   "title_ar": "مثال بالصيغ: الترتيب يفرق",
+   "items_en": [
+    "\\(f(x)=2x+3\\), \\(g(x)=x^2\\) on \\(\\mathbb{Z}\\).",
+    "\\((g\\circ f)(x)=(2x+3)^2\\), while \\((f\\circ g)(x)=2x^2+3\\).",
+    "At \\(x=1\\): \\(25\\) against \\(5\\). At \\(x=-2\\): \\(1\\) against \\(11\\)."
+   ],
+   "items_ar": [
+    "\\(f(x)=2x+3\\)، و\\(g(x)=x^2\\) على \\(\\mathbb{Z}\\).",
+    "\\((g\\circ f)(x)=(2x+3)^2\\)، بينما \\((f\\circ g)(x)=2x^2+3\\).",
+    "عند \\(x=1\\): ‏\\(25\\) مقابل \\(5\\). وعند \\(x=-2\\): ‏\\(1\\) مقابل \\(11\\)."
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_en": "Set example: composition giving the identity",
+   "title_ar": "مثال مجموعات: composition تعطي الـidentity",
+   "items_en": [
+    "\\(g=\\{(1,3),(2,1),(3,2)\\}\\), \\(f=\\{(1,2),(2,3),(3,1)\\}\\) on \\(A=\\{1,2,3\\}\\).",
+    "Follow each element: \\(1\\to3\\to1\\); \\(2\\to1\\to2\\); \\(3\\to2\\to3\\).",
+    "So \\(f\\circ g\\) is the identity, which means \\(f=g^{-1}\\)."
+   ],
+   "items_ar": [
+    "\\(g=\\{(1,3),(2,1),(3,2)\\}\\)، و\\(f=\\{(1,2),(2,3),(3,1)\\}\\) على \\(A=\\{1,2,3\\}\\).",
+    "تتبّع كل عنصر: \\(1\\to3\\to1\\)؛ و\\(2\\to1\\to2\\)؛ و\\(3\\to2\\to3\\).",
+    "إذن \\(f\\circ g\\) هي الـidentity، ما يعني أن \\(f=g^{-1}\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_en": "Finding an inverse: \\(f(x)=\\frac{2x+1}{x-1}\\)",
+   "title_ar": "إيجاد inverse: ‏\\(f(x)=\\frac{2x+1}{x-1}\\)",
+   "steps_en": [
+    "Write \\(y=\\frac{2x+1}{x-1}\\), with domain \\(\\mathbb{R}-\\{1\\}\\) and codomain \\(\\mathbb{R}-\\{2\\}\\).",
+    "Solve for \\(x\\): \\(y(x-1)=2x+1\\), so \\(yx-2x=y+1\\) and \\(x=\\frac{y+1}{y-2}\\).",
+    "So \\(f^{-1}(y)=\\frac{y+1}{y-2}\\). Check: \\(f(3)=\\frac{7}{2}=3.5\\) and \\(f^{-1}(3.5)=\\frac{4.5}{1.5}=3\\)."
+   ],
+   "steps_ar": [
+    "اكتب \\(y=\\frac{2x+1}{x-1}\\)، والـdomain هو \\(\\mathbb{R}-\\{1\\}\\) والـcodomain هو \\(\\mathbb{R}-\\{2\\}\\).",
+    "حلّ من أجل \\(x\\): ‏\\(y(x-1)=2x+1\\)، ومنه \\(yx-2x=y+1\\) و\\(x=\\frac{y+1}{y-2}\\).",
+    "إذن \\(f^{-1}(y)=\\frac{y+1}{y-2}\\). تحقق: \\(f(3)=\\frac{7}{2}=3.5\\) و\\(f^{-1}(3.5)=\\frac{4.5}{1.5}=3\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_en": "7.4 Floor, ceiling, mod and div",
+   "text_ar": "7.4 الـfloor والـceiling وmod وdiv"
+  },
+  {
+   "type": "text",
+   "text_en": "\\(\\lfloor x\\rfloor\\) (floor) is the largest integer \\(\\le x\\); \\(\\lceil x\\rceil\\) (ceiling) is the smallest integer \\(\\ge x\\). For an integer \\(n\\): \\(\\lfloor n\\rfloor=\\lceil n\\rceil=n\\).",
+   "text_ar": "\\(\\lfloor x\\rfloor\\) ‏(floor) هو أكبر عدد صحيح \\(\\le x\\)؛ و\\(\\lceil x\\rceil\\) ‏(ceiling) هو أصغر عدد صحيح \\(\\ge x\\). ولعدد صحيح \\(n\\): ‏\\(\\lfloor n\\rfloor=\\lceil n\\rceil=n\\)."
+  },
+  {
+   "type": "table",
+   "title_en": "Floor and ceiling values",
+   "title_ar": "قيم الـfloor والـceiling",
+   "columns_en": [
+    "\\(x\\)",
+    "3.7",
+    "3",
+    "−2.3",
+    "−5",
+    "0.5",
+    "−0.5"
+   ],
+   "columns_ar": [
+    "\\(x\\)",
+    "3.7",
+    "3",
+    "−2.3",
+    "−5",
+    "0.5",
+    "−0.5"
+   ],
+   "rows_en": [
+    [
+     "\\(\\lfloor x\\rfloor\\)",
+     "3",
+     "3",
+     "−3",
+     "−5",
+     "0",
+     "−1"
+    ],
+    [
+     "\\(\\lceil x\\rceil\\)",
+     "4",
+     "3",
+     "−2",
+     "−5",
+     "1",
+     "0"
+    ]
+   ],
+   "rows_ar": [
+    [
+     "\\(\\lfloor x\\rfloor\\)",
+     "3",
+     "3",
+     "−3",
+     "−5",
+     "0",
+     "−1"
+    ],
+    [
+     "\\(\\lceil x\\rceil\\)",
+     "4",
+     "3",
+     "−2",
+     "−5",
+     "1",
+     "0"
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_en": "Applications and identities",
+   "title_ar": "تطبيقات ومتطابقات",
+   "items_en": [
+    "Bytes for 100 bits: \\(\\lceil\\frac{100}{8}\\rceil=\\lceil12.5\\rceil=13\\) bytes. Pages of 25 lines for 437 lines: \\(\\lceil\\frac{437}{25}\\rceil=18\\).",
+    "Binary-search middle index on \\(0..9\\): \\(\\lfloor\\frac{0+9}{2}\\rfloor=4\\).",
+    "Height of a complete binary tree with 20 nodes: \\(\\lfloor\\log_2 20\\rfloor=4\\). Binary digits of \\(4096\\): \\(\\lfloor\\log_2 4096\\rfloor+1=13\\).",
+    "Identities: \\(\\lfloor -x\\rfloor=-\\lceil x\\rceil\\); \\(\\lfloor x+n\\rfloor=\\lfloor x\\rfloor+n\\) for integer \\(n\\); \\(\\lfloor\\frac{n}{2}\\rfloor+\\lceil\\frac{n}{2}\\rceil=n\\)."
+   ],
+   "items_ar": [
+    "bytes لـ100 bits: ‏\\(\\lceil\\frac{100}{8}\\rceil=\\lceil12.5\\rceil=13\\) bytes. وصفحات من 25 سطرًا لـ437 سطرًا: \\(\\lceil\\frac{437}{25}\\rceil=18\\).",
+    "الـindex الأوسط في binary search على \\(0..9\\): ‏\\(\\lfloor\\frac{0+9}{2}\\rfloor=4\\).",
+    "ارتفاع complete binary tree فيها 20 nodes: ‏\\(\\lfloor\\log_2 20\\rfloor=4\\). وأرقام \\(4096\\) في الـbinary: ‏\\(\\lfloor\\log_2 4096\\rfloor+1=13\\).",
+    "متطابقات: \\(\\lfloor -x\\rfloor=-\\lceil x\\rceil\\)؛ و\\(\\lfloor x+n\\rfloor=\\lfloor x\\rfloor+n\\) لعدد صحيح \\(n\\)؛ و\\(\\lfloor\\frac{n}{2}\\rfloor+\\lceil\\frac{n}{2}\\rceil=n\\)."
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "tip",
+   "text_en": "**Negative trap:** floor goes **down** the number line, so \\(\\lfloor-2.3\\rfloor=-3\\), not \\(-2\\); ceiling goes **up**, so \\(\\lceil-2.3\\rceil=-2\\). Rounding toward zero is neither.",
+   "text_ar": "**فخ السالب:** الـfloor ينزل على خط الأعداد، فـ\\(\\lfloor-2.3\\rfloor=-3\\) وليس \\(-2\\)؛ والـceiling يصعد، فـ\\(\\lceil-2.3\\rceil=-2\\). والتقريب نحو الصفر ليس أيًّا منهما."
+  },
+  {
+   "type": "text",
+   "text_en": "For integer \\(a\\) and positive integer \\(d\\) there are unique \\(q,r\\) with \\(a=d\\cdot q+r\\) and \\(0\\le r<d\\). Then \\(a\\ \\mathrm{div}\\ d=q=\\lfloor\\frac{a}{d}\\rfloor\\) and \\(a\\bmod d=r\\).",
+   "text_ar": "لعدد صحيح \\(a\\) وعدد صحيح موجب \\(d\\) يوجد \\(q,r\\) وحيدان بحيث \\(a=d\\cdot q+r\\) و\\(0\\le r<d\\). عندئذ \\(a\\ \\mathrm{div}\\ d=q=\\lfloor\\frac{a}{d}\\rfloor\\) و\\(a\\bmod d=r\\)."
+  },
+  {
+   "type": "bullets",
+   "title_en": "div and mod: worked cases",
+   "title_ar": "div وmod: حالات محلولة",
+   "items_en": [
+    "\\(101=11\\cdot9+2\\): \\(101\\ \\mathrm{div}\\ 11=9\\), \\(101\\bmod 11=2\\).",
+    "\\(-17=5\\cdot(-4)+3\\): \\(-17\\ \\mathrm{div}\\ 5=-4\\), \\(-17\\bmod 5=3\\) — the remainder is never negative in mathematics (C/Java % would give \\(-2\\)).",
+    "Weekday: Tuesday is day 2 (Sunday \\(=0\\)); in 100 days, \\((2+100)\\bmod 7=4\\), Thursday.",
+    "Clock: 9 o'clock plus 7 hours is \\((9+7)\\bmod 12=4\\) o'clock."
+   ],
+   "items_ar": [
+    "\\(101=11\\cdot9+2\\): ‏\\(101\\ \\mathrm{div}\\ 11=9\\)، و\\(101\\bmod 11=2\\).",
+    "\\(-17=5\\cdot(-4)+3\\): ‏\\(-17\\ \\mathrm{div}\\ 5=-4\\)، و\\(-17\\bmod 5=3\\) — الباقي لا يكون سالبًا أبدًا في الرياضيات (% في C/Java تعطي \\(-2\\)).",
+    "يوم الأسبوع: الثلاثاء يوم 2 (الأحد \\(=0\\))؛ وبعد 100 يوم، \\((2+100)\\bmod 7=4\\)، الخميس.",
+    "الساعة: 9 زائد 7 ساعات تساوي \\((9+7)\\bmod 12=4\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_en": "7.5 Hash, exponential, logarithmic and recursive functions",
+   "text_ar": "7.5 الـhash والـexponential والـlogarithmic والـrecursive functions"
+  },
+  {
+   "type": "text",
+   "text_en": "A hash function \\(h:\\mathrm{Keys}\\to\\{0,1,\\dots,m-1\\}\\) maps keys to table positions; simplest is \\(h(k)=k\\bmod m\\). It is not injective, so keys can collide. **Linear probing** tries the next free cell: \\((h(k)+1)\\bmod m\\), \\((h(k)+2)\\bmod m\\), and so on.",
+   "text_ar": "الـhash function ‏\\(h:\\mathrm{Keys}\\to\\{0,1,\\dots,m-1\\}\\) تُسند الـkeys إلى مواضع في الجدول؛ وأبسطها \\(h(k)=k\\bmod m\\). وهي ليست injective، فقد تتصادم الـkeys. ويجرّب **linear probing** الخلية الحرة التالية: \\((h(k)+1)\\bmod m\\)، ثم \\((h(k)+2)\\bmod m\\)، وهكذا."
+  },
+  {
+   "type": "table",
+   "title_en": "Example 7.11: hashing with linear probing (\\(m=13\\)), inserting 18, 41, 22, 44, 59, 32, 31, 73 with \\(h(k)=k\\bmod 13\\)",
+   "title_ar": "مثال 7.11: hashing بـlinear probing ‏(\\(m=13\\))، إدخال 18، 41، 22، 44، 59، 32، 31، 73 بـ\\(h(k)=k\\bmod 13\\)",
+   "columns_en": [
+    "Key",
+    "h(k) = k mod 13",
+    "Cells tried",
+    "Stored at",
+    "Collisions"
+   ],
+   "columns_ar": [
+    "key",
+    "h(k) = k mod 13",
+    "الخلايا المجرّبة",
+    "يُخزّن في",
+    "collisions"
+   ],
+   "rows_en": [
+    [
+     "18",
+     "5",
+     "5",
+     "5",
+     "0"
+    ],
+    [
+     "41",
+     "2",
+     "2",
+     "2",
+     "0"
+    ],
+    [
+     "22",
+     "9",
+     "9",
+     "9",
+     "0"
+    ],
+    [
+     "44",
+     "5",
+     "5, 6",
+     "6",
+     "1"
+    ],
+    [
+     "59",
+     "7",
+     "7",
+     "7",
+     "0"
+    ],
+    [
+     "32",
+     "6",
+     "6, 7, 8",
+     "8",
+     "2"
+    ],
+    [
+     "31",
+     "5",
+     "5, 6, 7, 8, 9, 10",
+     "10",
+     "5"
+    ],
+    [
+     "73",
+     "8",
+     "8, 9, 10, 11",
+     "11",
+     "3"
+    ]
+   ],
+   "rows_ar": [
+    [
+     "18",
+     "5",
+     "5",
+     "5",
+     "0"
+    ],
+    [
+     "41",
+     "2",
+     "2",
+     "2",
+     "0"
+    ],
+    [
+     "22",
+     "9",
+     "9",
+     "9",
+     "0"
+    ],
+    [
+     "44",
+     "5",
+     "5, 6",
+     "6",
+     "1"
+    ],
+    [
+     "59",
+     "7",
+     "7",
+     "7",
+     "0"
+    ],
+    [
+     "32",
+     "6",
+     "6, 7, 8",
+     "8",
+     "2"
+    ],
+    [
+     "31",
+     "5",
+     "5, 6, 7, 8, 9, 10",
+     "10",
+     "5"
+    ],
+    [
+     "73",
+     "8",
+     "8, 9, 10, 11",
+     "11",
+     "3"
+    ]
+   ]
+  },
+  {
+   "type": "diagram",
+   "kind": "graph",
+   "title_en": "Final table: the cluster in cells 5–11",
+   "title_ar": "الجدول النهائي: الـcluster في الخلايا 5–11",
+   "caption_en": "Cells 0, 1, 3, 4 and 12 stay empty; cell 2 holds 41. Total collisions = 11. The cluster of filled cells 5–11 shows the main weakness of linear probing: **primary clustering**.",
+   "caption_ar": "تبقى الخلايا 0، 1، 3، 4، 12 فارغة؛ والخلية 2 فيها 41. مجموع الـcollisions = 11. وcluster الخلايا الممتلئة 5–11 يُظهر نقطة ضعف linear probing الأساسية: **primary clustering**.",
+   "nodes": [
+    {
+     "id": "c5",
+     "label_en": "5: 18",
+     "label_ar": "5: 18"
+    },
+    {
+     "id": "c6",
+     "label_en": "6: 44",
+     "label_ar": "6: 44"
+    },
+    {
+     "id": "c7",
+     "label_en": "7: 59",
+     "label_ar": "7: 59"
+    },
+    {
+     "id": "c8",
+     "label_en": "8: 32",
+     "label_ar": "8: 32"
+    },
+    {
+     "id": "c9",
+     "label_en": "9: 22",
+     "label_ar": "9: 22"
+    },
+    {
+     "id": "c10",
+     "label_en": "10: 31",
+     "label_ar": "10: 31"
+    },
+    {
+     "id": "c11",
+     "label_en": "11: 73",
+     "label_ar": "11: 73"
+    }
+   ],
+   "edges": [
+    {
+     "from": "c5",
+     "to": "c6"
+    },
+    {
+     "from": "c6",
+     "to": "c7"
+    },
+    {
+     "from": "c7",
+     "to": "c8"
+    },
+    {
+     "from": "c8",
+     "to": "c9"
+    },
+    {
+     "from": "c9",
+     "to": "c10"
+    },
+    {
+     "from": "c10",
+     "to": "c11"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_en": "Exponential and logarithmic: the CS numbers",
+   "title_ar": "الـexponential والـlogarithmic: أرقام علوم الحاسوب",
+   "items_en": [
+    "\\(\\log_2 1024=10\\) because \\(2^{10}=1024\\); \\(\\log_2 10^6\\approx19.93\\).",
+    "An \\(n\\)-bit register holds \\(2^n\\) values: 8 bits give 256; 32 bits give 4,294,967,296.",
+    "Binary search on 1,000,000 sorted items: at most \\(\\lfloor\\log_2 10^6\\rfloor+1=20\\) comparisons.",
+    "Change of base: \\(\\log_2 x=\\frac{\\log_{10}x}{\\log_{10}2}\\approx3.32\\cdot\\log_{10}x\\)."
+   ],
+   "items_ar": [
+    "\\(\\log_2 1024=10\\) لأن \\(2^{10}=1024\\)؛ و\\(\\log_2 10^6\\approx19.93\\).",
+    "register من \\(n\\) bits يحفظ \\(2^n\\) قيمة: 8 bits تعطي 256؛ و32 bits تعطي 4,294,967,296.",
+    "binary search في 1,000,000 عنصر مرتب: على الأكثر \\(\\lfloor\\log_2 10^6\\rfloor+1=20\\) مقارنة.",
+    "تغيير الأساس: \\(\\log_2 x=\\frac{\\log_{10}x}{\\log_{10}2}\\approx3.32\\cdot\\log_{10}x\\)."
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_en": "Recursive definitions: factorial and Fibonacci",
+   "title_ar": "تعريفات recursive: الـfactorial وFibonacci",
+   "items_en": [
+    "Factorial: \\(0!=1\\), \\(n!=n\\cdot(n-1)!\\). So \\(5!=5\\cdot4\\cdot3\\cdot2\\cdot1=120\\).",
+    "Fibonacci: \\(F(0)=0\\), \\(F(1)=1\\), \\(F(n)=F(n-1)+F(n-2)\\): \\(0,1,1,2,3,5,8,13,21,34\\), so \\(F(9)=34\\)."
+   ],
+   "items_ar": [
+    "factorial: ‏\\(0!=1\\)، و\\(n!=n\\cdot(n-1)!\\). إذن \\(5!=5\\cdot4\\cdot3\\cdot2\\cdot1=120\\).",
+    "Fibonacci: ‏\\(F(0)=0\\)، و\\(F(1)=1\\)، و\\(F(n)=F(n-1)+F(n-2)\\): ‏\\(0,1,1,2,3,5,8,13,21,34\\)، إذن \\(F(9)=34\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title_en": "Modular exponentiation: \\(3^{13}\\bmod 7\\)",
+   "title_ar": "الأس المعياري (modular exponentiation): ‏\\(3^{13}\\bmod 7\\)",
+   "steps_en": [
+    "\\(13=1101_2\\), so \\(3^{13}=3^8\\cdot3^4\\cdot3^1\\).",
+    "Mod 7 by repeated squaring: \\(3^1=3\\), \\(3^2=9\\equiv2\\), \\(3^4\\equiv4\\), \\(3^8\\equiv16\\equiv2\\).",
+    "Multiply the selected powers: \\(3^{13}\\equiv2\\cdot4\\cdot3=24\\equiv3\\pmod 7\\)."
+   ],
+   "steps_ar": [
+    "\\(13=1101_2\\)، إذن \\(3^{13}=3^8\\cdot3^4\\cdot3^1\\).",
+    "mod 7 بالتربيع المتكرر: \\(3^1=3\\)، و\\(3^2=9\\equiv2\\)، و\\(3^4\\equiv4\\)، و\\(3^8\\equiv16\\equiv2\\).",
+    "اضرب القوى المختارة: \\(3^{13}\\equiv2\\cdot4\\cdot3=24\\equiv3\\pmod 7\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_en": "7.6 Characteristic and Boolean functions, pigeonhole, sequences",
+   "text_ar": "7.6 الـcharacteristic والـBoolean functions وpigeonhole والـsequences"
+  },
+  {
+   "type": "bullets",
+   "title_en": "Characteristic and Boolean functions",
+   "title_ar": "الـcharacteristic والـBoolean functions",
+   "items_en": [
+    "Characteristic function of \\(A\\subseteq U\\): \\(\\chi_A(x)=1\\) if \\(x\\in A\\), else \\(0\\). For \\(U=\\{1,\\dots,6\\}\\), \\(A=\\{2,3,5\\}\\): \\(\\chi_A=(0,1,1,0,1,0)\\), the bit-string of \\(A\\).",
+    "A Boolean function of \\(n\\) variables maps \\(\\{0,1\\}^n\\to\\{0,1\\}\\). Count: \\(2^{2^n}\\) — 4 for \\(n=1\\), 16 for \\(n=2\\), 256 for \\(n=3\\).",
+    "Majority: \\(\\mathrm{majority}(x,y,z)=1\\) when at least two inputs are 1, so \\(\\mathrm{majority}(1,0,1)=1\\) and \\(\\mathrm{majority}(0,0,1)=0\\)."
+   ],
+   "items_ar": [
+    "الـcharacteristic function للمجموعة \\(A\\subseteq U\\): ‏\\(\\chi_A(x)=1\\) إذا كان \\(x\\in A\\)، وإلا \\(0\\). ولـ\\(U=\\{1,\\dots,6\\}\\)، و\\(A=\\{2,3,5\\}\\): ‏\\(\\chi_A=(0,1,1,0,1,0)\\)، وهو bit-string المجموعة \\(A\\).",
+    "الـBoolean function في \\(n\\) متغيرًا تُسند \\(\\{0,1\\}^n\\to\\{0,1\\}\\). وعددها \\(2^{2^n}\\) — ‏4 عند \\(n=1\\)، و16 عند \\(n=2\\)، و256 عند \\(n=3\\).",
+    "majority: ‏\\(\\mathrm{majority}(x,y,z)=1\\) عندما يكون inputان على الأقل يساويان 1، فـ\\(\\mathrm{majority}(1,0,1)=1\\) و\\(\\mathrm{majority}(0,0,1)=0\\)."
+   ]
+  },
+  {
+   "type": "text",
+   "text_en": "**Pigeonhole principle:** if \\(f:A\\to B\\) with \\(|A|>|B|\\), then \\(f\\) is not injective — some element of \\(B\\) has at least two preimages. **Generalized:** \\(N\\) objects in \\(k\\) boxes put at least \\(\\lceil\\frac{N}{k}\\rceil\\) objects in some box.",
+   "text_ar": "**مبدأ pigeonhole:** إذا كانت \\(f:A\\to B\\) وفيها \\(|A|>|B|\\)، فإن \\(f\\) ليست injective — فبعض عناصر \\(B\\) له preimageان على الأقل. **وبالتعميم:** وضع \\(N\\) جسمًا في \\(k\\) صندوقًا يضع \\(\\lceil\\frac{N}{k}\\rceil\\) جسمًا على الأقل في صندوق ما."
+  },
+  {
+   "type": "bullets",
+   "title_en": "Pigeonhole: examples and the exam move",
+   "title_ar": "pigeonhole: أمثلة وحركة الامتحان",
+   "items_en": [
+    "13 people: two share a birth month (\\(13>12\\)). 100 people: at least \\(\\lceil\\frac{100}{12}\\rceil=9\\) share a birth month.",
+    "20 keys in a 13-cell hash table: some cell is home to at least \\(\\lceil\\frac{20}{13}\\rceil=2\\) keys — collisions are unavoidable.",
+    "Guarantee at least 6 with the same grade (A, B, C, D, F): \\(\\lceil\\frac{N}{5}\\rceil\\ge6\\) needs \\(N=5\\cdot5+1=26\\).",
+    "**Exam move:** “guarantee at least \\(r\\) in one box” means \\(N=(r-1)k+1\\) — one more than \\(r-1\\) in every box."
+   ],
+   "items_ar": [
+    "13 شخصًا: لاثنين شهر ميلاد واحد (\\(13>12\\)). و100 شخص: \\(\\lceil\\frac{100}{12}\\rceil=9\\) على الأقل يشتركون في شهر ميلاد.",
+    "20 key في hash table من 13 خلية: خلية ما هي home لعدد \\(\\lceil\\frac{20}{13}\\rceil=2\\) من الـkeys على الأقل — الـcollisions لا مفر منها.",
+    "ضمان 6 على الأقل بالدرجة نفسها (A, B, C, D, F): ‏\\(\\lceil\\frac{N}{5}\\rceil\\ge6\\) يحتاج \\(N=5\\cdot5+1=26\\).",
+    "**حركة الامتحان:** «ضمان \\(r\\) على الأقل في صندوق واحد» يعني \\(N=(r-1)k+1\\) — واحد أكثر من \\(r-1\\) في كل صندوق."
+   ]
+  },
+  {
+   "type": "bullets",
+   "title_en": "Sequences and summations are functions",
+   "title_ar": "الـsequences والـsummations هي functions",
+   "items_en": [
+    "A sequence is a function from \\(\\mathbb{N}\\) (or a subset): \\(a_n=f(n)\\). Arrays and strings are finite sequences.",
+    "Arithmetic: \\(a_n=3+4n\\) gives \\(3,7,11,15,\\dots\\); \\(\\sum_{n=0}^{9}(3+4n)=10\\cdot3+4\\cdot45=210\\).",
+    "Geometric: \\(b_n=2\\cdot3^n\\) gives \\(2,6,18,54,\\dots\\); \\(\\sum_{n=0}^{4}2\\cdot3^n=2\\cdot\\frac{3^5-1}{3-1}=242\\).",
+    "A binary string of length 8 is a function \\(\\{1,\\dots,8\\}\\to\\{0,1\\}\\); there are \\(2^8=256\\) of them."
+   ],
+   "items_ar": [
+    "الـsequence هي function من \\(\\mathbb{N}\\) (أو مجموعة جزئية): \\(a_n=f(n)\\). والـarrays والـstrings هي finite sequences.",
+    "حسابية (arithmetic): ‏\\(a_n=3+4n\\) تعطي \\(3,7,11,15,\\dots\\)؛ و\\(\\sum_{n=0}^{9}(3+4n)=10\\cdot3+4\\cdot45=210\\).",
+    "هندسية (geometric): ‏\\(b_n=2\\cdot3^n\\) تعطي \\(2,6,18,54,\\dots\\)؛ و\\(\\sum_{n=0}^{4}2\\cdot3^n=2\\cdot\\frac{3^5-1}{3-1}=242\\).",
+    "binary string طوله 8 هو function ‏\\(\\{1,\\dots,8\\}\\to\\{0,1\\}\\)؛ وعددها \\(2^8=256\\)."
+   ]
+  },
+  {
+   "type": "table",
+   "title_en": "Exam recap: exercises with answers",
+   "title_ar": "خلاصة الامتحان: تمارين بالإجابات",
+   "columns_en": [
+    "Exercise",
+    "Answer"
+   ],
+   "columns_ar": [
+    "التمرين",
+    "الإجابة"
+   ],
+   "rows_en": [
+    [
+     "\\(f:\\{1,2,3,4\\}\\to\\{a,b,c,d\\}\\), \\(f=\\{(1,b),(2,d),(3,a),(4,c)\\}\\). Bijection? Give \\(f^{-1}\\).",
+     "Yes — each of \\(a,b,c,d\\) is hit exactly once. \\(f^{-1}=\\{(a,3),(b,1),(c,4),(d,2)\\}\\)."
+    ],
+    [
+     "Is \\(f:\\mathbb{Z}\\to\\mathbb{Z}\\), \\(f(n)=3n-1\\) one-to-one? Onto?",
+     "One-to-one: \\(3a-1=3b-1\\Rightarrow a=b\\). Not onto: \\(0\\) would need \\(n=\\frac{1}{3}\\notin\\mathbb{Z}\\)."
+    ],
+    [
+     "\\(f(x)=x+1\\), \\(g(x)=2x\\). Find \\((f\\circ g)(3)\\) and \\((g\\circ f)(3)\\).",
+     "\\((f\\circ g)(3)=f(6)=7\\); \\((g\\circ f)(3)=g(4)=8\\)."
+    ],
+    [
+     "Evaluate \\(\\lfloor-4.1\\rfloor\\), \\(\\lceil7.01\\rceil\\), \\(\\lfloor\\sqrt{30}\\rfloor\\), \\(47\\bmod 6\\).",
+     "\\(-5\\), \\(8\\), \\(5\\), \\(5\\)."
+    ],
+    [
+     "How many functions from a 5-element set to a 2-element set? How many are onto?",
+     "\\(2^5=32\\) functions; onto \\(=32-2=30\\) (remove the two constant functions)."
+    ],
+    [
+     "Insert 12, 25, 38, 7 into a hash table of size 13, \\(h(k)=k\\bmod13\\), linear probing.",
+     "\\(12\\to\\) cell 12; \\(25\\to\\) 12 full, wrap to 0; \\(38\\to\\) 12, 0 full, so 1; \\(7\\to7\\). Table: 0:25, 1:38, 7:7, 12:12."
+    ]
+   ],
+   "rows_ar": [
+    [
+     "\\(f:\\{1,2,3,4\\}\\to\\{a,b,c,d\\}\\)، \\(f=\\{(1,b),(2,d),(3,a),(4,c)\\}\\). هل هي bijection؟ أعطِ \\(f^{-1}\\).",
+     "نعم — كل من \\(a,b,c,d\\) يُصاب مرة واحدة بالضبط. \\(f^{-1}=\\{(a,3),(b,1),(c,4),(d,2)\\}\\)."
+    ],
+    [
+     "هل \\(f:\\mathbb{Z}\\to\\mathbb{Z}\\)، \\(f(n)=3n-1\\) هي one-to-one؟ onto؟",
+     "one-to-one: ‏\\(3a-1=3b-1\\Rightarrow a=b\\). ليست onto: فالـ\\(0\\) يحتاج \\(n=\\frac{1}{3}\\notin\\mathbb{Z}\\)."
+    ],
+    [
+     "\\(f(x)=x+1\\)، \\(g(x)=2x\\). أوجد \\((f\\circ g)(3)\\) و\\((g\\circ f)(3)\\).",
+     "\\((f\\circ g)(3)=f(6)=7\\)؛ \\((g\\circ f)(3)=g(4)=8\\)."
+    ],
+    [
+     "احسب \\(\\lfloor-4.1\\rfloor\\)، \\(\\lceil7.01\\rceil\\)، \\(\\lfloor\\sqrt{30}\\rfloor\\)، \\(47\\bmod 6\\).",
+     "\\(-5\\)، \\(8\\)، \\(5\\)، \\(5\\)."
+    ],
+    [
+     "كم function من مجموعة من 5 عناصر إلى مجموعة من عنصرين؟ وكم منها onto؟",
+     "\\(2^5=32\\) function؛ والـonto ‏\\(=32-2=30\\) (احذف الـconstant functions الاثنتين)."
+    ],
+    [
+     "أدخل 12، 25، 38، 7 في hash table حجمها 13، \\(h(k)=k\\bmod13\\)، linear probing.",
+     "\\(12\\to\\) الخلية 12؛ \\(25\\to\\) 12 ممتلئة، التفاف إلى 0؛ \\(38\\to\\) 12، 0 ممتلئتان، إذن 1؛ \\(7\\to7\\). الجدول: 0:25، 1:38، 7:7، 12:12."
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "7.7 الـtime complexity وترتيب النمو",
+   "text_en": "7.7 Time complexity and growth order"
+  },
+  {
+   "type": "text",
+   "text_ar": "الـfunction الأصغر قيمةً تعني خطوات أقل، فهي الأسرع. وكلما كبرت \\(n\\) ظهر الفرق بين معدلات النمو بوضوح أكبر.",
+   "text_en": "A smaller function value means fewer steps, so it is faster. As \\(n\\) grows, the difference between growth rates becomes clearer."
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "term_ar": "constant",
+     "term_en": "Constant",
+     "definition_ar": "قيمة ثابتة لا تتغير مع \\(n\\)، مثل \\(1=n^0\\).",
+     "definition_en": "A fixed value that does not change with \\(n\\), such as \\(1=n^0\\)."
+    },
+    {
+     "term_ar": "dominant term",
+     "term_en": "Dominant term",
+     "definition_ar": "الحد الأسرع نموًا في الـfunction، وهو الذي يحدد ترتيبها.",
+     "definition_en": "The fastest-growing term of a function; it determines its order."
+    },
+    {
+     "term_ar": "\\(C\\) و\\(n_0\\)",
+     "term_en": "\\(C\\) and \\(n_0\\)",
+     "definition_ar": "ثابتان موجبان نوجدهما في الإثبات، وتتحقق المتباينة لكل \\(n\\ge n_0\\).",
+     "definition_en": "Positive constants found in a proof; the inequality holds for all \\(n\\ge n_0\\)."
+    }
+   ]
+  },
+  {
+   "type": "diagram",
+   "kind": "flow",
+   "title_ar": "من الأسرع إلى الأبطأ",
+   "title_en": "Fastest to slowest",
+   "caption_ar": "اتبع الأسهم: كل خطوة تنتقل إلى function تنمو أسرع، أي أبطأ في التنفيذ.",
+   "caption_en": "Follow the arrows: each step moves to a faster-growing function, that is, a slower one to run.",
+   "nodes": [
+    {
+     "id": "0",
+     "label_en": "1",
+     "label_ar": "1"
+    },
+    {
+     "id": "1",
+     "label_en": "log n",
+     "label_ar": "log n"
+    },
+    {
+     "id": "2",
+     "label_en": "n",
+     "label_ar": "n"
+    },
+    {
+     "id": "3",
+     "label_en": "n log n",
+     "label_ar": "n log n"
+    },
+    {
+     "id": "4",
+     "label_en": "n^2",
+     "label_ar": "n^2"
+    },
+    {
+     "id": "5",
+     "label_en": "n^2 log n",
+     "label_ar": "n^2 log n"
+    },
+    {
+     "id": "6",
+     "label_en": "n^3",
+     "label_ar": "n^3"
+    },
+    {
+     "id": "7",
+     "label_en": "n^3 log n",
+     "label_ar": "n^3 log n"
+    },
+    {
+     "id": "8",
+     "label_en": "n^n",
+     "label_ar": "n^n"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "directed": true
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "directed": true
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "directed": true
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "directed": true
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "directed": true
+    },
+    {
+     "from": "5",
+     "to": "6",
+     "directed": true
+    },
+    {
+     "from": "6",
+     "to": "7",
+     "directed": true
+    },
+    {
+     "from": "7",
+     "to": "8",
+     "directed": true
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "\\(1\\): من \\(1\\) إلى \\(1\\) — لا يتغير.",
+    "\\(n\\): من \\(1\\) إلى \\(4\\).",
+    "\\(n^2\\): من \\(1\\) إلى \\(16\\).",
+    "\\(n^3\\): من \\(1\\) إلى \\(64\\) — ينمو أسرع بكثير."
+   ],
+   "items_en": [
+    "\\(1\\): from \\(1\\) to \\(1\\) — unchanged.",
+    "\\(n\\): from \\(1\\) to \\(4\\).",
+    "\\(n^2\\): from \\(1\\) to \\(16\\).",
+    "\\(n^3\\): from \\(1\\) to \\(64\\) — grows much faster."
+   ],
+   "title_ar": "النمو عندما تزيد \\(n\\) من \\(1\\) إلى \\(4\\)",
+   "title_en": "Growth when \\(n\\) increases from \\(1\\) to \\(4\\)"
+  },
+  {
+   "type": "callout",
+   "kind": "exam",
+   "text_ar": "الـconstant دائمًا هو الأسرع، مهما كانت قيمته كبيرة أو صغيرة. وفي هذه المحاضرة الـ\\(\\log\\) أساسه \\(2\\)، بدليل أن \\(\\log 2048=11\\).",
+   "text_en": "A constant is always fastest, whatever its value. In this lecture \\(\\log\\) is base \\(2\\), since \\(\\log 2048=11\\)."
+  },
+  {
+   "type": "heading",
+   "text_ar": "7.8 ترتيب الـfunctions من الأسرع إلى الأبطأ",
+   "text_en": "7.8 Sorting functions from fastest to slowest"
+  },
+  {
+   "type": "steps",
+   "title_ar": "الطريقة السريعة: رتّب بالأُس أولًا",
+   "title_en": "The fast method: order by the exponent first",
+   "steps_ar": [
+    "اكتب كل function على صورة \\(n^{a}(\\log n)^{b}\\) ثم قارن \\(a\\) أولًا: الأصغر أسرع.",
+    "لو تساوى \\(a\\) قارن \\(b\\): \\(\\log n\\) أسرع من \\(n\\)، و\\(n\\log n\\) أسرع من \\(n^{2}\\).",
+    "الأُس يغلب دايمًا: \\(n^{2}\\) أبطأ من \\(n\\log^{5}n\\).",
+    "الترتيب الجاهز: \\(1, \\log n, n, n\\log n, n^{2}, n^{2}\\log n, n^{3}, 2^{n}, n!\\) — تحقق منه بالتعويض عند \\(n=2048\\)."
+   ],
+   "steps_en": [
+    "Write each function as \\(n^{a}(\\log n)^{b}\\) and compare \\(a\\) first: the smaller \\(a\\) is faster.",
+    "If \\(a\\) ties, compare \\(b\\): \\(\\log n\\) beats \\(n\\), and \\(n\\log n\\) beats \\(n^{2}\\).",
+    "The exponent always wins: \\(n^{2}\\) is slower than \\(n\\log^{5}n\\).",
+    "The ready ladder: \\(1, \\log n, n, n\\log n, n^{2}, n^{2}\\log n, n^{3}, 2^{n}, n!\\); check it by substituting \\(n=2048\\)."
+   ]
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "بسّط كل function أولًا، خاصة الكسور التي تختصر فيها حدود.",
+    "عوّض بقيمة كبيرة مثل \\(n=2048\\)، فتكون \\(\\log n=11\\).",
+    "احسب قيمة كل function بالآلة الحاسبة، وانتبه لترتيب القسمة ولأساس الـ\\(\\log\\).",
+    "رتّب القيم من الأصغر إلى الأكبر: الأصغر هو الأسرع."
+   ],
+   "steps_en": [
+    "Simplify each function first, especially fractions where terms cancel.",
+    "Substitute a large value such as \\(n=2048\\), so \\(\\log n=11\\).",
+    "Compute each value on a calculator, taking care with the order of division and the base of \\(\\log\\).",
+    "Sort the values from smallest to largest: the smallest is fastest."
+   ],
+   "title_ar": "طريقة الترتيب",
+   "title_en": "Sorting method"
+  },
+  {
+   "type": "table",
+   "title_ar": "مثال: الترتيب عند \\(n=2048\\)",
+   "title_en": "Example: the order at \\(n=2048\\)",
+   "columns_ar": [
+    "الترتيب",
+    "الـfunction",
+    "القيمة"
+   ],
+   "columns_en": [
+    "Order",
+    "Function",
+    "Value"
+   ],
+   "rows_ar": [
+    [
+     "1 — الأسرع",
+     "\\(1\\)",
+     "\\(1\\)"
+    ],
+    [
+     "2",
+     "\\(\\log n\\)",
+     "\\(11\\)"
+    ],
+    [
+     "3",
+     "\\(n\\log n\\)",
+     "\\(22528\\)"
+    ],
+    [
+     "4",
+     "\\(n^2\\log n\\)",
+     "\\(46137344\\)"
+    ],
+    [
+     "5 — الأبطأ",
+     "\\(n^3\\log n\\)",
+     "\\(\\approx 9.4\\times10^{10}\\)"
+    ]
+   ],
+   "rows_en": [
+    [
+     "1 — fastest",
+     "\\(1\\)",
+     "\\(1\\)"
+    ],
+    [
+     "2",
+     "\\(\\log n\\)",
+     "\\(11\\)"
+    ],
+    [
+     "3",
+     "\\(n\\log n\\)",
+     "\\(22528\\)"
+    ],
+    [
+     "4",
+     "\\(n^2\\log n\\)",
+     "\\(46137344\\)"
+    ],
+    [
+     "5 — slowest",
+     "\\(n^3\\log n\\)",
+     "\\(\\approx 9.4\\times10^{10}\\)"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "مثال أصعب: بسّط ثم رتّب عند \\(n=2048\\)",
+   "title_en": "Harder example: simplify, then sort at \\(n=2048\\)",
+   "columns_ar": [
+    "الترتيب",
+    "الـfunction",
+    "القيمة"
+   ],
+   "columns_en": [
+    "Order",
+    "Function",
+    "Value"
+   ],
+   "rows_ar": [
+    [
+     "1 — تعادل",
+     "\\(\\frac{n^2\\log n}{n^2}=\\log n\\)",
+     "\\(11\\)"
+    ],
+    [
+     "1 — تعادل",
+     "\\(\\log n\\)",
+     "\\(11\\)"
+    ],
+    [
+     "3",
+     "\\(\\log n\\sqrt{n}\\)",
+     "\\(\\approx497.8\\)"
+    ],
+    [
+     "4",
+     "\\(\\frac{n\\log n\\sqrt{n}}{\\sqrt[3]{n}(\\log n)^2}=\\frac{n^{\\frac{7}{6}}}{\\log n}\\)",
+     "\\(\\approx663.4\\)"
+    ],
+    [
+     "5 — الأبطأ",
+     "\\(n\\)",
+     "\\(2048\\)"
+    ]
+   ],
+   "rows_en": [
+    [
+     "1 — tie",
+     "\\(\\frac{n^2\\log n}{n^2}=\\log n\\)",
+     "\\(11\\)"
+    ],
+    [
+     "1 — tie",
+     "\\(\\log n\\)",
+     "\\(11\\)"
+    ],
+    [
+     "3",
+     "\\(\\log n\\sqrt{n}\\)",
+     "\\(\\approx497.8\\)"
+    ],
+    [
+     "4",
+     "\\(\\frac{n\\log n\\sqrt{n}}{\\sqrt[3]{n}(\\log n)^2}=\\frac{n^{\\frac{7}{6}}}{\\log n}\\)",
+     "\\(\\approx663.4\\)"
+    ],
+    [
+     "5 — slowest",
+     "\\(n\\)",
+     "\\(2048\\)"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "7.9 الـasymptotic notation",
+   "text_en": "7.9 Asymptotic notation"
+  },
+  {
+   "type": "text",
+   "text_ar": "نكتب \\(f(n)\\) للـfunction المطلوب تصنيفها و\\(g(n)\\) للـfunction التي نقارن بها. وتذكّرها هكذا: أنت \\(f\\)، فهل \\(g\\) هي السقف الأكبر منك أم الأرض الأصغر منك أم أنت نفسك؟",
+   "text_en": "Write \\(f(n)\\) for the function being classified and \\(g(n)\\) for the function it is compared with. Remember it this way: you are \\(f\\); is \\(g\\) the ceiling above you, the floor below you, or you yourself?"
+  },
+  {
+   "type": "table",
+   "title_ar": "الرموز الخمسة، مع فحص \\(f(n)=n^2\\)",
+   "title_en": "The five notations, checked for \\(f(n)=n^2\\)",
+   "columns_ar": [
+    "الرمز",
+    "نمو \\(g\\) المسموح به مقارنةً بـ\\(f\\)",
+    "صح وخطأ"
+   ],
+   "columns_en": [
+    "Notation",
+    "Allowed growth of \\(g\\) compared with \\(f\\)",
+    "True and false"
+   ],
+   "rows_ar": [
+    [
+     "\\(O\\) — Big O",
+     "نفس النمو أو أكبر: أنت والأكبر منك",
+     "\\(n^2=O(n^2)\\) و\\(n^2=O(n^3)\\) صح؛ \\(n^2=O(n)\\) و\\(n^2=O(n\\log n)\\) خطأ"
+    ],
+    [
+     "\\(\\Omega\\) — Omega",
+     "نفس النمو أو أصغر: أنت والأصغر منك",
+     "\\(n^2=\\Omega(n^2)\\) و\\(n^2=\\Omega(n)\\) صح؛ \\(n^2=\\Omega(n^3)\\) خطأ"
+    ],
+    [
+     "\\(\\Theta\\) — Theta",
+     "نفس النمو تمامًا: أنت بس",
+     "\\(n^2=\\Theta(n^2)\\) صح؛ \\(n^2=\\Theta(n)\\) و\\(n^2=\\Theta(n^3)\\) خطأ"
+    ],
+    [
+     "\\(o\\) — little-o",
+     "أكبر تمامًا، بلا مساواة: الأكبر منك بس",
+     "\\(n^2=o(n^3)\\) صح؛ \\(n^2=o(n^2)\\) و\\(n^2=o(n)\\) خطأ"
+    ],
+    [
+     "\\(\\omega\\) — little-omega",
+     "أصغر تمامًا، بلا مساواة: الأصغر منك بس",
+     "\\(n^2=\\omega(n)\\) صح؛ \\(n^2=\\omega(n^2)\\) خطأ"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(O\\) — Big O",
+     "Same growth or larger: you and bigger",
+     "\\(n^2=O(n^2)\\) and \\(n^2=O(n^3)\\) are true; \\(n^2=O(n)\\) and \\(n^2=O(n\\log n)\\) are false"
+    ],
+    [
+     "\\(\\Omega\\) — Omega",
+     "Same growth or smaller: you and smaller",
+     "\\(n^2=\\Omega(n^2)\\) and \\(n^2=\\Omega(n)\\) are true; \\(n^2=\\Omega(n^3)\\) is false"
+    ],
+    [
+     "\\(\\Theta\\) — Theta",
+     "Exactly the same growth: you only",
+     "\\(n^2=\\Theta(n^2)\\) is true; \\(n^2=\\Theta(n)\\) and \\(n^2=\\Theta(n^3)\\) are false"
+    ],
+    [
+     "\\(o\\) — little-o",
+     "Strictly larger, no equality: bigger only",
+     "\\(n^2=o(n^3)\\) is true; \\(n^2=o(n^2)\\) and \\(n^2=o(n)\\) are false"
+    ],
+    [
+     "\\(\\omega\\) — little-omega",
+     "Strictly smaller, no equality: smaller only",
+     "\\(n^2=\\omega(n)\\) is true; \\(n^2=\\omega(n^2)\\) is false"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "7.10 سؤال: أعطِ خمسة أمثلة لكل رمز",
+   "text_en": "7.10 Question type: give five examples for each notation"
+  },
+  {
+   "type": "steps",
+   "title_ar": "الطريقة السريعة: قارن بالحد الأكبر فقط",
+   "title_en": "The fast method: compare the dominant term only",
+   "steps_ar": [
+    "خذ الحد الأكبر في الـfunction وتجاهل المعاملات والحدود الأصغر: \\(3n^{2}+5n+2\\) تصبح \\(n^{2}\\).",
+    "O: اكتب ما هو أكبر من \\(n^{2}\\) أو يساويه (\\(n^{2}\\) و\\(n^{3}\\) و\\(n^{4}\\)) وارفض ما هو أصغر.",
+    "Omega: اكتب ما هو أصغر أو يساوي (\\(n^{2}\\) و\\(n\\) و\\(\\log n\\)).",
+    "Theta: واحد فقط، وهو نفس الحد \\(n^{2}\\).",
+    "o: أكبر تمامًا (\\(n^{3}\\)) فقط، وomega: أصغر تمامًا (\\(n\\)) فقط."
+   ],
+   "steps_en": [
+    "Take the dominant term and drop coefficients and lower terms: \\(3n^{2}+5n+2\\) becomes \\(n^{2}\\).",
+    "O: list what is at least \\(n^{2}\\) (\\(n^{2}\\), \\(n^{3}\\), \\(n^{4}\\)) and reject what is smaller.",
+    "Omega: list what is at most \\(n^{2}\\) (\\(n^{2}\\), \\(n\\), \\(\\log n\\)).",
+    "Theta: only the matching order, \\(n^{2}\\).",
+    "o: strictly bigger (\\(n^{3}\\)); omega: strictly smaller (\\(n\\))."
+   ]
+  },
+  {
+   "type": "text",
+   "text_ar": "في جزء \\(\\Theta\\) خذ الـfunction نفسها وحدودًا أصغر منها، فكل الأمثلة لها الـdominant term نفسه. وفي بقية الرموز حرّك النمو لأعلى أو لأسفل حسب الجدول السابق.",
+   "text_en": "For \\(\\Theta\\), take the function itself plus smaller terms, so every example has the same dominant term. For the other notations, move the growth up or down as in the table above."
+  },
+  {
+   "type": "table",
+   "title_ar": "خمسة أمثلة لكل رمز عندما \\(f(n)=n^3\\)",
+   "title_en": "Five examples for each notation when \\(f(n)=n^3\\)",
+   "columns_ar": [
+    "\\(O\\)",
+    "\\(\\Omega\\)",
+    "\\(\\Theta\\)",
+    "\\(o\\)",
+    "\\(\\omega\\)"
+   ],
+   "columns_en": [
+    "\\(O\\)",
+    "\\(\\Omega\\)",
+    "\\(\\Theta\\)",
+    "\\(o\\)",
+    "\\(\\omega\\)"
+   ],
+   "rows_ar": [
+    [
+     "\\(n^4\\)",
+     "\\(n^3\\)",
+     "\\(n^3+5\\)",
+     "\\(n^6\\)",
+     "\\(n^2\\)"
+    ],
+    [
+     "\\(n^3\\)",
+     "\\(n^2\\log n\\)",
+     "\\(n^3\\)",
+     "\\(n^5\\)",
+     "\\(n^2\\log n\\)"
+    ],
+    [
+     "\\(n^3\\log n\\)",
+     "\\(n^2\\)",
+     "\\(n^3+n^2\\)",
+     "\\(n^5\\log n\\)",
+     "\\(n\\)"
+    ],
+    [
+     "\\(n^n\\)",
+     "\\(n\\log n\\)",
+     "\\(n^3+n^2+n\\)",
+     "\\(n^4\\log n\\)",
+     "\\(n\\log n\\)"
+    ],
+    [
+     "\\(n^5\\)",
+     "\\(n\\)",
+     "\\(n^3+5n\\)",
+     "\\(n^4\\)",
+     "\\(\\frac{\\sqrt{n^3}}{\\sqrt[3]{n^3}}=\\sqrt{n}\\)"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(n^4\\)",
+     "\\(n^3\\)",
+     "\\(n^3+5\\)",
+     "\\(n^6\\)",
+     "\\(n^2\\)"
+    ],
+    [
+     "\\(n^3\\)",
+     "\\(n^2\\log n\\)",
+     "\\(n^3\\)",
+     "\\(n^5\\)",
+     "\\(n^2\\log n\\)"
+    ],
+    [
+     "\\(n^3\\log n\\)",
+     "\\(n^2\\)",
+     "\\(n^3+n^2\\)",
+     "\\(n^5\\log n\\)",
+     "\\(n\\)"
+    ],
+    [
+     "\\(n^n\\)",
+     "\\(n\\log n\\)",
+     "\\(n^3+n^2+n\\)",
+     "\\(n^4\\log n\\)",
+     "\\(n\\log n\\)"
+    ],
+    [
+     "\\(n^5\\)",
+     "\\(n\\)",
+     "\\(n^3+5n\\)",
+     "\\(n^4\\)",
+     "\\(\\frac{\\sqrt{n^3}}{\\sqrt[3]{n^3}}=\\sqrt{n}\\)"
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "\\(O\\): \\(n^2\\)، \\(n^3\\)، \\(n^4\\)، \\(n^5\\)، \\(n^n\\).",
+    "\\(\\Omega\\): \\(n^2\\)، \\(n\\log n\\)، \\(n\\)، \\(\\log n\\)، \\(1\\).",
+    "\\(\\Theta\\): \\(n^2\\)، \\(n^2+5\\)، \\(n^2+n\\)، \\(n^2+5n\\)، \\(n^2+5n+n\\).",
+    "\\(o\\): \\(n^3\\)، \\(n^4\\)، \\(n^5\\)، \\(n^6\\)، \\(n^7\\).",
+    "\\(\\omega\\): \\(n\\log n\\)، \\(n\\)، \\(\\sqrt{n}\\)، \\(\\log n\\)، \\(1\\)."
+   ],
+   "items_en": [
+    "\\(O\\): \\(n^2\\), \\(n^3\\), \\(n^4\\), \\(n^5\\), \\(n^n\\).",
+    "\\(\\Omega\\): \\(n^2\\), \\(n\\log n\\), \\(n\\), \\(\\log n\\), \\(1\\).",
+    "\\(\\Theta\\): \\(n^2\\), \\(n^2+5\\), \\(n^2+n\\), \\(n^2+5n\\), \\(n^2+5n+n\\).",
+    "\\(o\\): \\(n^3\\), \\(n^4\\), \\(n^5\\), \\(n^6\\), \\(n^7\\).",
+    "\\(\\omega\\): \\(n\\log n\\), \\(n\\), \\(\\sqrt{n}\\), \\(\\log n\\), \\(1\\)."
+   ],
+   "title_ar": "نفس الفكرة عندما \\(f(n)=n^2\\)",
+   "title_en": "The same idea when \\(f(n)=n^2\\)"
+  },
+  {
+   "type": "heading",
+   "text_ar": "7.11 إثبات Big O",
+   "text_en": "7.11 Proving Big O"
+  },
+  {
+   "type": "steps",
+   "title_ar": "الطريقة السريعة في إثبات \\(C\\) و\\(n_{0}\\)",
+   "title_en": "The fast method for the \\(C\\) and \\(n_{0}\\) proof",
+   "steps_ar": [
+    "جرّب \\(C=1\\) و\\(n_{0}=1\\) الأول: لو كانت \\(f(n)\\le g(n)\\) لكل \\(n\\ge 1\\) فالبرهان خلص، وما تحتاجش أي حساب.",
+    "لو ما اتحققتش، استبدل كل حد أصغر بالأُس الأكبر: عند \\(n\\ge 1\\) فإن \\(3n\\le 3n^{2}\\) و\\(10\\le 10n^{2}\\)، إذن \\(n^{2}+3n+10\\le 14n^{2}\\)، فتكون \\(C=14\\) و\\(n_{0}=1\\).",
+    "في الـO نجمع المعاملات ونأخذ \\(n_{0}=1\\): \\(4n^{2}+6n+10\\) تعطي \\(C=4+6+10=20\\) و\\(n_{0}=1\\).",
+    "للـOmega اعكس: خذ الحد الأكبر واحذف الباقي. مثال المحاضرة \\(n^{2}-5=\\Omega(n^{2})\\): اقسم على \\(n^{2}\\) فتحصل \\(1-\\frac{5}{n^{2}}\\ge C\\)، وجرّب \\(n\\) حتى يصبح الطرف موجبًا، فـ\\(n=3\\) تعطي \\(C=\\frac{4}{9}\\) و\\(n_{0}=3\\).",
+    "ومثالها الثاني \\(n^{2}-12=\\Omega(n^{2})\\): \\(n=4\\) أول قيمة موجبة، فـ\\(C=\\frac{1}{4}\\) و\\(n_{0}=4\\).",
+    "طريقة بديلة لو ما نفعش التجريب: خذ \\(C\\) أكبر من نسبة المعاملات (\\(4n^{2}+6n+10\\) تحتاج \\(C>4\\)، فاختر \\(C=5\\)) و\\(n_{0}\\) يغطي الحدود الأصغر (عند \\(n\\ge 10\\) يكون \\(6n+10\\le n^{2}\\)).",
+    "في الـTheta اشتغل على الطرفين: \\(C_{1}n^{2}\\le n^{2}+3n\\le C_{2}n^{2}\\)، فالحد الأكبر يعطي \\(C_{1}=1\\) والجمع يعطي \\(C_{2}=4\\)، وفي الحالتين \\(n_{0}=1\\).",
+    "اقفل البرهان: لكل \\(n\\ge n_{0}\\) فإن \\(f(n)\\le C\\,g(n)\\)، إذن \\(f(n)=O(g(n))\\)."
+   ],
+   "steps_en": [
+    "Try \\(C=1\\) and \\(n_{0}=1\\) first: if \\(f(n)\\le g(n)\\) for every \\(n\\ge 1\\), the proof is done and no arithmetic is needed.",
+    "If it fails, replace every lower term with the dominant power: for \\(n\\ge 1\\), \\(3n\\le 3n^{2}\\) and \\(10\\le 10n^{2}\\), so \\(n^{2}+3n+10\\le 14n^{2}\\), giving \\(C=14\\) and \\(n_{0}=1\\).",
+    "For O add the coefficients and take \\(n_{0}=1\\): \\(4n^{2}+6n+10\\) gives \\(C=4+6+10=20\\) and \\(n_{0}=1\\).",
+    "For Omega do the mirror: keep the dominant term and drop the rest. The lecture's \\(n^{2}-5=\\Omega(n^{2})\\): divide by \\(n^{2}\\) to get \\(1-\\frac{5}{n^{2}}\\ge C\\), then try \\(n\\) values until the side is positive; \\(n=3\\) gives \\(C=\\frac{4}{9}\\) and \\(n_{0}=3\\).",
+    "Its second example \\(n^{2}-12=\\Omega(n^{2})\\): \\(n=4\\) is the first positive value, so \\(C=\\frac{1}{4}\\) and \\(n_{0}=4\\).",
+    "Alternative when the trial does not settle it: take \\(C\\) above the coefficient ratio (\\(4n^{2}+6n+10\\) needs \\(C>4\\), so \\(C=5\\)) and \\(n_{0}\\) that covers the lower terms (for \\(n\\ge 10\\), \\(6n+10\\le n^{2}\\)).",
+    "For Theta work on both sides: \\(C_{1}n^{2}\\le n^{2}+3n\\le C_{2}n^{2}\\), so the dominant term gives \\(C_{1}=1\\) and the sum gives \\(C_{2}=4\\), both with \\(n_{0}=1\\).",
+    "Close it: for every \\(n\\ge n_{0}\\), \\(f(n)\\le C\\,g(n)\\), so \\(f(n)=O(g(n))\\)."
+   ]
+  },
+  {
+   "type": "text",
+   "text_ar": "\\(f(n)=O(g(n))\\) إذا وُجد ثابتان موجبان \\(C\\) و\\(n_0\\) بحيث: \\[f(n)\\le Cg(n)\\qquad(n\\ge n_0)\\] والمطلوب في الإثبات هو إيجاد \\(C\\) و\\(n_0\\) فقط.",
+   "text_en": "\\(f(n)=O(g(n))\\) if there are positive constants \\(C\\) and \\(n_0\\) such that: \\[f(n)\\le Cg(n)\\qquad(n\\ge n_0)\\] The proof only has to produce \\(C\\) and \\(n_0\\)."
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "اجمع معاملات كل الحدود، متجاهلًا إشارة السالب: اجمعها كلها بالموجب.",
+    "ضع المجموع مساويًا لـ\\(C\\)، وضع \\(n_0=1\\).",
+    "ينجح هذا لأن كل حد عند \\(n\\ge1\\) لا يتجاوز معامله مضروبًا في الـdominant term."
+   ],
+   "steps_en": [
+    "Add the coefficients of all the terms, ignoring minus signs: add them all as positive.",
+    "Set the sum equal to \\(C\\), and set \\(n_0=1\\).",
+    "This works because, for \\(n\\ge1\\), each term is at most its coefficient times the dominant term."
+   ],
+   "title_ar": "طريقة المحاضرة لإيجاد \\(C\\) و\\(n_0\\)",
+   "title_en": "The lecture method for finding \\(C\\) and \\(n_0\\)"
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "\\(n^2+3n=O(n^2)\\): \\(C=1+3=4\\)، و\\(n_0=1\\).",
+    "\\(4n^2+6n+10=O(n^2)\\): \\(C=4+6+10=20\\)، و\\(n_0=1\\).",
+    "\\(n^2+3n-10=O(n^2)\\): \\(C=1+3+10=14\\)، و\\(n_0=1\\) — الحد السالب يُجمع بالموجب أيضًا."
+   ],
+   "items_en": [
+    "\\(n^2+3n=O(n^2)\\): \\(C=1+3=4\\), and \\(n_0=1\\).",
+    "\\(4n^2+6n+10=O(n^2)\\): \\(C=4+6+10=20\\), and \\(n_0=1\\).",
+    "\\(n^2+3n-10=O(n^2)\\): \\(C=1+3+10=14\\), and \\(n_0=1\\) — the negative term is also added as positive."
+   ],
+   "title_ar": "أمثلة محلولة",
+   "title_en": "Worked examples"
+  },
+  {
+   "type": "heading",
+   "text_ar": "7.12 إثبات Omega",
+   "text_en": "7.12 Proving Omega"
+  },
+  {
+   "type": "text",
+   "text_ar": "\\(f(n)=\\Omega(g(n))\\) إذا وُجد ثابتان موجبان \\(C\\) و\\(n_0\\) بحيث: \\[f(n)\\ge Cg(n)\\qquad(n\\ge n_0)\\] وإذا كانت كل الحدود موجبة، فخذ \\(C\\) مساويًا لمعامل الحد المطابق لـ\\(g(n)\\)، و\\(n_0=1\\).",
+   "text_en": "\\(f(n)=\\Omega(g(n))\\) if there are positive constants \\(C\\) and \\(n_0\\) such that: \\[f(n)\\ge Cg(n)\\qquad(n\\ge n_0)\\] If all terms are positive, take \\(C\\) as the coefficient of the term matching \\(g(n)\\), and \\(n_0=1\\)."
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "إذا وُجد حد سالب، اقسم طرفي المتباينة على \\(g(n)\\) وبسّط.",
+    "اجعل الطرف الأيسر المبسّط مساويًا لـ\\(C\\).",
+    "جرّب قيمًا لـ\\(n\\) حتى تصبح القيمة موجبة؛ فـ\\(C\\) يجب أن يكون موجبًا.",
+    "القيمة الموجبة هي \\(C\\)، وقيمة \\(n\\) التي أعطتها هي \\(n_0\\)."
+   ],
+   "steps_en": [
+    "If there is a negative term, divide both sides of the inequality by \\(g(n)\\) and simplify.",
+    "Set the simplified left-hand side equal to \\(C\\).",
+    "Try values of \\(n\\) until the value becomes positive; \\(C\\) must be positive.",
+    "That positive value is \\(C\\), and the \\(n\\) that produced it is \\(n_0\\)."
+   ],
+   "title_ar": "الحالة الخاصة: وجود حد سالب",
+   "title_en": "Special case: a negative term is present"
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "اقسم على \\(n^2\\): \\(1-\\frac{5}{n^2}\\ge C\\).",
+    "\\(n=1\\) يعطي \\(-4\\)، و\\(n=2\\) يعطي \\(-\\frac{1}{4}\\): سالب، مرفوض.",
+    "\\(n=3\\) يعطي \\(1-\\frac{5}{9}=\\frac{4}{9}\\): موجب.",
+    "إذن \\(C=\\frac{4}{9}\\) و\\(n_0=3\\)."
+   ],
+   "steps_en": [
+    "Divide by \\(n^2\\): \\(1-\\frac{5}{n^2}\\ge C\\).",
+    "\\(n=1\\) gives \\(-4\\), and \\(n=2\\) gives \\(-\\frac{1}{4}\\): negative, rejected.",
+    "\\(n=3\\) gives \\(1-\\frac{5}{9}=\\frac{4}{9}\\): positive.",
+    "So \\(C=\\frac{4}{9}\\) and \\(n_0=3\\)."
+   ],
+   "title_ar": "مثال: \\(n^2-5=\\Omega(n^2)\\)",
+   "title_en": "Example: \\(n^2-5=\\Omega(n^2)\\)"
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "اقسم على \\(n^2\\): \\(1-\\frac{12}{n^2}\\ge C\\).",
+    "\\(n=2\\) يعطي \\(-2\\)، و\\(n=3\\) يعطي \\(-\\frac{1}{3}\\): سالب، مرفوض.",
+    "\\(n=4\\) يعطي \\(1-\\frac{12}{16}=\\frac{1}{4}\\): موجب، إذن \\(C=\\frac{1}{4}\\) و\\(n_0=4\\)."
+   ],
+   "items_en": [
+    "Divide by \\(n^2\\): \\(1-\\frac{12}{n^2}\\ge C\\).",
+    "\\(n=2\\) gives \\(-2\\), and \\(n=3\\) gives \\(-\\frac{1}{3}\\): negative, rejected.",
+    "\\(n=4\\) gives \\(1-\\frac{12}{16}=\\frac{1}{4}\\): positive, so \\(C=\\frac{1}{4}\\) and \\(n_0=4\\)."
+   ],
+   "title_ar": "مثال: \\(n^2-12=\\Omega(n^2)\\)",
+   "title_en": "Example: \\(n^2-12=\\Omega(n^2)\\)"
+  },
+  {
+   "type": "heading",
+   "text_ar": "7.13 إثبات Theta",
+   "text_en": "7.13 Proving Theta"
+  },
+  {
+   "type": "text",
+   "text_ar": "\\(f(n)=\\Theta(g(n))\\) تعني حصر \\(f(n)\\) بين حدين من نفس النمو: \\[C_1g(n)\\le f(n)\\le C_2g(n)\\qquad(n\\ge n_0)\\] فالطرف الأيسر هو فكرة \\(\\Omega\\)، والطرف الأيمن هو فكرة Big O.",
+   "text_en": "\\(f(n)=\\Theta(g(n))\\) means sandwiching \\(f(n)\\) between two bounds of the same growth: \\[C_1g(n)\\le f(n)\\le C_2g(n)\\qquad(n\\ge n_0)\\] The left side is the \\(\\Omega\\) idea and the right side is the Big O idea."
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "اليسار \\(\\Omega\\): \\(C_1n^2\\le n^2+3n\\)، فخذ معامل \\(n^2\\): \\(C_1=1\\)، و\\(n_0=1\\).",
+    "اليمين Big O: \\(n^2+3n\\le C_2n^2\\)، فاجمع المعاملات: \\(C_2=1+3=4\\)، و\\(n_0=1\\).",
+    "النتيجة: \\(C=(1,4)\\) و\\(n_0=1\\)."
+   ],
+   "steps_en": [
+    "Left, \\(\\Omega\\): \\(C_1n^2\\le n^2+3n\\); take the coefficient of \\(n^2\\): \\(C_1=1\\), and \\(n_0=1\\).",
+    "Right, Big O: \\(n^2+3n\\le C_2n^2\\); add the coefficients: \\(C_2=1+3=4\\), and \\(n_0=1\\).",
+    "Result: \\(C=(1,4)\\) and \\(n_0=1\\)."
+   ],
+   "title_ar": "مثال موجب: \\(n^2+3n=\\Theta(n^2)\\)",
+   "title_en": "Positive example: \\(n^2+3n=\\Theta(n^2)\\)"
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "اليمين Big O: \\(n^2-3n\\le C_2n^2\\)، فاجمع متجاهلًا الإشارة: \\(C_2=1+3=4\\)، و\\(n_0=1\\).",
+    "اليسار \\(\\Omega\\): اقسم على \\(n^2\\) فينتج \\(1-\\frac{3}{n}=C_1\\)، وجرّب \\(n\\) حتى تصبح القيمة موجبة.",
+    "عند \\(n=4\\): \\(1-\\frac{3}{4}=\\frac{1}{4}\\)، إذن \\(C_1=\\frac{1}{4}\\).",
+    "النتيجة: \\(C=\\left(\\frac{1}{4},4\\right)\\) و\\(n_0=4\\)، وهي القيمة الأكبر من قيمتي \\(n_0\\) في الطرفين."
+   ],
+   "steps_en": [
+    "Right, Big O: \\(n^2-3n\\le C_2n^2\\); add ignoring the sign: \\(C_2=1+3=4\\), and \\(n_0=1\\).",
+    "Left, \\(\\Omega\\): divide by \\(n^2\\) to get \\(1-\\frac{3}{n}=C_1\\), and try \\(n\\) until the value is positive.",
+    "At \\(n=4\\): \\(1-\\frac{3}{4}=\\frac{1}{4}\\), so \\(C_1=\\frac{1}{4}\\).",
+    "Result: \\(C=\\left(\\frac{1}{4},4\\right)\\) and \\(n_0=4\\), the larger of the two sides' \\(n_0\\) values."
+   ],
+   "title_ar": "مثال فيه سالب: \\(n^2-3n=\\Theta(n^2)\\)",
+   "title_en": "Example with a negative term: \\(n^2-3n=\\Theta(n^2)\\)"
+  },
+  {
+   "type": "heading",
+   "text_ar": "7.14 إثبات little-o: أصغر تمامًا",
+   "text_en": "7.14 Proving little-o: strictly smaller"
+  },
+  {
+   "type": "text",
+   "text_ar": "\\(f(n)=o(g(n))\\) تعني أن \\(f\\) تنمو **أبطأ تمامًا** من \\(g\\): لكل ثابت موجب \\(C\\) مهما صغُر يوجد \\(n_0\\) بحيث \\(f(n)\\le Cg(n)\\) عند \\(n\\ge n_0\\). والصورة العملية للحساب هي النهاية: \\[\\lim_{n\\to\\infty}\\frac{f(n)}{g(n)}=0\\] الفرق عن Big O أن \\(C\\) هنا ليس ثابتًا واحدًا نختاره، بل يجب أن تنجح المتباينة لكل \\(C>0\\).",
+   "text_en": "\\(f(n)=o(g(n))\\) means \\(f\\) grows **strictly slower** than \\(g\\): for every positive constant \\(C\\), however small, there is an \\(n_0\\) with \\(f(n)\\le Cg(n)\\) for \\(n\\ge n_0\\). The practical test is the limit: \\[\\lim_{n\\to\\infty}\\frac{f(n)}{g(n)}=0\\] Unlike Big O, \\(C\\) is not one constant we choose; the inequality must hold for every \\(C>0\\)."
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "مثال صحيح: \\(n\\log n=o(n^2)\\) لأن \\(\\frac{n\\log n}{n^2}=\\frac{\\log n}{n}\\to0\\).",
+    "مثال خاطئ: \\(n^2=o(n^2)\\) خطأ لأن النسبة \\(\\frac{n^2}{n^2}=1\\) لا تذهب إلى \\(0\\)؛ الصح \\(n^2=O(n^2)\\) و\\(n^2=\\Theta(n^2)\\).",
+    "وبالمثل \\(5n^2+3n\\) ليست \\(o(n^2)\\) لأن النسبة تذهب إلى \\(5\\)، بل هي \\(\\Theta(n^2)\\). قاعدة سريعة: نفس الـdominant term يعني ليست little-o أبدًا."
+   ],
+   "steps_en": [
+    "True example: \\(n\\log n=o(n^2)\\) because \\(\\frac{n\\log n}{n^2}=\\frac{\\log n}{n}\\to0\\).",
+    "False example: \\(n^2=o(n^2)\\) is false because the ratio \\(\\frac{n^2}{n^2}=1\\) does not tend to \\(0\\); correctly \\(n^2=O(n^2)\\) and \\(n^2=\\Theta(n^2)\\).",
+    "Likewise \\(5n^2+3n\\) is not \\(o(n^2)\\) because the ratio tends to \\(5\\); it is \\(\\Theta(n^2)\\). Quick rule: the same dominant term means never little-o."
+   ],
+   "title_ar": "مثال محسوب وحدّ فاصل",
+   "title_en": "Worked example and the boundary"
+  },
+  {
+   "type": "heading",
+   "text_ar": "7.15 خلاصة سؤال الإثبات",
+   "text_en": "7.15 Proof-question summary"
+  },
+  {
+   "type": "table",
+   "title_ar": "اختيار الثوابت في كل حالة",
+   "title_en": "Choosing the constants in each case",
+   "columns_ar": [
+    "الحالة",
+    "اختيار \\(C\\)",
+    "اختيار \\(n_0\\)"
+   ],
+   "columns_en": [
+    "Case",
+    "Choice of \\(C\\)",
+    "Choice of \\(n_0\\)"
+   ],
+   "rows_ar": [
+    [
+     "Big O",
+     "مجموع المعاملات كلها بالموجب، حتى مع وجود سالب",
+     "\\(n_0=1\\)"
+    ],
+    [
+     "\\(\\Omega\\) بحدود موجبة",
+     "معامل الحد المطابق لـ\\(g(n)\\)",
+     "\\(n_0=1\\)"
+    ],
+    [
+     "\\(\\Omega\\) فيها حد سالب",
+     "بسّط بالقسمة على \\(g(n)\\)، ثم أول قيمة موجبة عند تجربة \\(n\\)",
+     "قيمة \\(n\\) التي أعطت أول قيمة موجبة"
+    ],
+    [
+     "\\(\\Theta\\)",
+     "اليسار بفكرة \\(\\Omega\\) واليمين بفكرة Big O",
+     "الأكبر من قيمتي \\(n_0\\) في الطرفين"
+    ]
+   ],
+   "rows_en": [
+    [
+     "Big O",
+     "Sum of all coefficients as positive, even with a negative term",
+     "\\(n_0=1\\)"
+    ],
+    [
+     "\\(\\Omega\\) with positive terms",
+     "Coefficient of the term matching \\(g(n)\\)",
+     "\\(n_0=1\\)"
+    ],
+    [
+     "\\(\\Omega\\) with a negative term",
+     "Simplify by dividing by \\(g(n)\\), then the first positive value when trying \\(n\\)",
+     "The \\(n\\) that gave the first positive value"
+    ],
+    [
+     "\\(\\Theta\\)",
+     "Left by the \\(\\Omega\\) idea, right by the Big O idea",
+     "The larger of the two sides' \\(n_0\\) values"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "warning",
+   "text_ar": "انتبه لثلاثة أشياء: \\(o\\) و\\(\\omega\\) لا تقبلان المساواة في النمو، و\\(C\\) لا يقبل قيمة سالبة أبدًا، وفي \\(\\Theta\\) خذ \\(n_0\\) الأكبر من الطرفين.",
+   "text_en": "Watch three things: \\(o\\) and \\(\\omega\\) do not allow equal growth, \\(C\\) can never be negative, and in \\(\\Theta\\) take the larger \\(n_0\\) of the two sides."
+  }
+ ],
+ "image": null
+}

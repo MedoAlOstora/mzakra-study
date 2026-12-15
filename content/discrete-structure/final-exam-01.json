@@ -1,0 +1,1019 @@
+{
+  "schema_version": 2,
+  "subject": "discrete-structure",
+  "exam": "final-01",
+  "title_en": "Discrete Structure — Comprehensive Exam",
+  "title_ar": "هياكل متقطعة — الامتحان الشامل",
+  "total_marks": 60,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "discrete-structure/final-01/q1",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "In a survey of \\(100\\) students, \\(A\\) is the set of students studying mathematics, \\(B\\) the set studying computer science and \\(C\\) the set studying physics, with the sizes and intersections shown in the diagram. (a) How many students study at least one of the three subjects? (b) How many study none of them? (c) How many study mathematics only?",
+      "question_ar": "في استطلاع شمل \\(100\\) طالب، \\(A\\) مجموعة دارسي الرياضيات، و\\(B\\) مجموعة دارسي علوم الحاسب، و\\(C\\) مجموعة دارسي الفيزياء، والأحجام والتقاطعات موضحة في الشكل. (أ) كم طالبًا يدرس مادة واحدة على الأقل من المواد الثلاث؟ (ب) كم طالبًا لا يدرس أيًّا منها؟ (ج) كم طالبًا يدرس الرياضيات فقط؟",
+      "image": null,
+      "diagram": {
+        "kind": "set",
+        "title_en": "Students by subject",
+        "title_ar": "الطلاب حسب المادة",
+        "caption_en": "100 students in total. \\(|A \\cap B| = 18\\), \\(|A \\cap C| = 12\\), \\(|B \\cap C| = 10\\) and \\(|A \\cap B \\cap C| = 5\\).",
+        "caption_ar": "المجموع 100 طالب. \\(|A \\cap B| = 18\\) و\\(|A \\cap C| = 12\\) و\\(|B \\cap C| = 10\\) و\\(|A \\cap B \\cap C| = 5\\).",
+        "sets": [
+          {
+            "label_en": "A Mathematics",
+            "label_ar": "A الرياضيات",
+            "note_en": "48 students",
+            "note_ar": "48 طالبًا"
+          },
+          {
+            "label_en": "B Computer science",
+            "label_ar": "B علوم الحاسب",
+            "note_en": "35 students",
+            "note_ar": "35 طالبًا"
+          },
+          {
+            "label_en": "C Physics",
+            "label_ar": "C الفيزياء",
+            "note_en": "30 students",
+            "note_ar": "30 طالبًا"
+          }
+        ]
+      },
+      "marks": 3,
+      "model_answer_en": "[1 mark] By inclusion-exclusion, \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|=48+35+30-18-12-10+5=78\\) students study at least one subject. [1 mark] The number studying none is \\(100-78=22\\). [1 mark] Mathematics only means removing from \\(A\\) those also in \\(B\\) or \\(C\\): \\(48-18-12+5=23\\), where the triple intersection is added back because it was subtracted twice. Accept also the region-by-region count \\(48-(18-5)-(12-5)-5=23\\).",
+      "model_answer_ar": "[درجة] بمبدأ الشمول والاستبعاد، \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|=48+35+30-18-12-10+5=78\\) طالبًا يدرسون مادة واحدة على الأقل. [درجة] عدد من لا يدرسون أيًّا منها هو \\(100-78=22\\). [درجة] دارسو الرياضيات فقط يعني حذف من هم أيضًا في \\(B\\) أو \\(C\\) من \\(A\\): فيكون العدد \\(48-18-12+5=23\\)، حيث يُعاد التقاطع الثلاثي لأنه طُرح مرتين. ويُقبل أيضًا العد منطقة منطقة: \\(48-(18-5)-(12-5)-5=23\\)."
+    },
+    {
+      "id": "q2",
+      "key": "discrete-structure/final-01/q2",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "Let \\(U=\\{1,2,\\ldots,15\\}\\), let \\(A\\) be the multiples of \\(3\\) in \\(U\\) and let \\(B\\) be the prime numbers in \\(U\\). (a) Write \\(A\\) and \\(B\\) in roster notation and find \\(A-B\\). (b) Find \\((A\\cup B)'\\), the number of proper subsets of \\(A\\), and \\(|P(A\\cap B)|\\), where \\(P\\) denotes the power set and the complement is taken in \\(U\\).",
+      "question_ar": "لتكن \\(U=\\{1,2,\\ldots,15\\}\\)، و\\(A\\) مضاعفات \\(3\\) في \\(U\\)، و\\(B\\) الأعداد الأولية في \\(U\\). (أ) اكتب \\(A\\) و\\(B\\) بصورة القائمة (roster) وأوجد \\(A-B\\). (ب) أوجد \\((A\\cup B)'\\) وعدد المجموعات الجزئية الفعلية لـ\\(A\\) وقيمة \\(|P(A\\cap B)|\\)، حيث \\(P\\) تعني مجموعة القوى والمتممة مأخوذة في \\(U\\).",
+      "image": null,
+      "marks": 2,
+      "model_answer_en": "[1 mark] \\(A=\\{3,6,9,12,15\\}\\) and \\(B=\\{2,3,5,7,11,13\\}\\), so removing the elements of \\(B\\) from \\(A\\) gives \\(A-B=\\{6,9,12,15\\}\\). [1 mark] \\(A\\cup B=\\{2,3,5,6,7,9,11,12,13,15\\}\\), hence \\((A\\cup B)'=\\{1,4,8,10,14\\}\\). Since \\(|A|=5\\), \\(A\\) has \\(2^{5}-1=31\\) proper subsets; and \\(A\\cap B=\\{3\\}\\), so \\(|P(A\\cap B)|=2^{1}=2\\). Accept any ordering of the elements in roster notation.",
+      "model_answer_ar": "[درجة] \\(A=\\{3,6,9,12,15\\}\\) و\\(B=\\{2,3,5,7,11,13\\}\\)، فحذف عناصر \\(B\\) من \\(A\\) يعطي \\(A-B=\\{6,9,12,15\\}\\). [درجة] \\(A\\cup B=\\{2,3,5,6,7,9,11,12,13,15\\}\\)، إذن \\((A\\cup B)'=\\{1,4,8,10,14\\}\\). وبما أن \\(|A|=5\\)، فلـ\\(A\\) عدد \\(2^{5}-1=31\\) مجموعة جزئية فعلية؛ و\\(A\\cap B=\\{3\\}\\)، إذن \\(|P(A\\cap B)|=2^{1}=2\\). ويُقبل أي ترتيب للعناصر في صورة القائمة."
+    },
+    {
+      "id": "q3",
+      "key": "discrete-structure/final-01/q3",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "The diagram shows a relation \\(R\\) on \\(\\{1,2,3,4,5\\}\\); an arrow from \\(x\\) to \\(y\\) means \\((x,y)\\in R\\). (a) Write \\(R\\) as a set of ordered pairs. (b) Determine, with reasons, whether \\(R\\) is reflexive, symmetric, antisymmetric and transitive. (c) Is \\(R\\) an equivalence relation? If so, list its equivalence classes.",
+      "question_ar": "يُظهر الشكل علاقة \\(R\\) على \\(\\{1,2,3,4,5\\}\\)؛ والسهم من \\(x\\) إلى \\(y\\) يعني \\((x,y)\\in R\\). (أ) اكتب \\(R\\) كمجموعة أزواج مرتبة. (ب) حدّد، مع التعليل، هل \\(R\\) انعكاسية وتماثلية وضد تماثلية ومتعدية. (ج) هل \\(R\\) علاقة تكافؤ؟ وإذا كانت كذلك، اذكر فئات تكافؤها.",
+      "image": null,
+      "diagram": {
+        "kind": "relation",
+        "title_en": "Relation R",
+        "title_ar": "العلاقة R",
+        "caption_en": "An arrow from \\(x\\) to \\(y\\) means \\((x, y)\\) is in \\(R\\). Loops are drawn at every vertex.",
+        "caption_ar": "السهم من \\(x\\) إلى \\(y\\) يعني أن \\((x, y)\\) في \\(R\\). والحلقات مرسومة عند كل رأس.",
+        "nodes": [
+          {
+            "id": "n1",
+            "label_ar": "1",
+            "label_en": "1"
+          },
+          {
+            "id": "n2",
+            "label_ar": "2",
+            "label_en": "2"
+          },
+          {
+            "id": "n3",
+            "label_ar": "3",
+            "label_en": "3"
+          },
+          {
+            "id": "n4",
+            "label_ar": "4",
+            "label_en": "4"
+          },
+          {
+            "id": "n5",
+            "label_ar": "5",
+            "label_en": "5"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n1",
+            "directed": true
+          },
+          {
+            "from": "n1",
+            "to": "n3",
+            "directed": true
+          },
+          {
+            "from": "n2",
+            "to": "n2",
+            "directed": true
+          },
+          {
+            "from": "n3",
+            "to": "n1",
+            "directed": true
+          },
+          {
+            "from": "n3",
+            "to": "n3",
+            "directed": true
+          },
+          {
+            "from": "n4",
+            "to": "n4",
+            "directed": true
+          },
+          {
+            "from": "n4",
+            "to": "n5",
+            "directed": true
+          },
+          {
+            "from": "n5",
+            "to": "n4",
+            "directed": true
+          },
+          {
+            "from": "n5",
+            "to": "n5",
+            "directed": true
+          }
+        ],
+        "layout": "circle"
+      },
+      "marks": 3,
+      "model_answer_en": "[1 mark] Reading every arrow, including the loops, \\(R=\\{(1,1),(1,3),(2,2),(3,1),(3,3),(4,4),(4,5),(5,4),(5,5)\\}\\). [1 mark] \\(R\\) is reflexive because all five loops are present; symmetric because every pair appears reversed, namely \\((1,3)\\) with \\((3,1)\\) and \\((4,5)\\) with \\((5,4)\\); not antisymmetric because \\((1,3)\\) and \\((3,1)\\) are both in \\(R\\) although \\(1\\ne3\\); and transitive because every two-step path, such as \\(1\\to3\\to1\\) and \\(4\\to5\\to4\\), has its direct pair in \\(R\\). [1 mark] Being reflexive, symmetric and transitive, \\(R\\) is an equivalence relation, with classes \\(\\{1,3\\}\\), \\(\\{2\\}\\) and \\(\\{4,5\\}\\), which partition \\(\\{1,2,3,4,5\\}\\). Checking the same properties from the matrix of \\(R\\) is an acceptable alternative route.",
+      "model_answer_ar": "[درجة] بقراءة كل سهم، بما فيه الحلقات، \\(R=\\{(1,1),(1,3),(2,2),(3,1),(3,3),(4,4),(4,5),(5,4),(5,5)\\}\\). [درجة] العلاقة \\(R\\) انعكاسية لأن الحلقات الخمس كلها موجودة؛ وتماثلية لأن كل زوج يظهر معكوسًا، أي \\((1,3)\\) مع \\((3,1)\\) و\\((4,5)\\) مع \\((5,4)\\)؛ وليست ضد تماثلية لأن \\((1,3)\\) و\\((3,1)\\) كلاهما في \\(R\\) رغم أن \\(1\\ne3\\)؛ ومتعدية لأن كل مسار من خطوتين، مثل \\(1\\to3\\to1\\) و\\(4\\to5\\to4\\)، له زوجه المباشر في \\(R\\). [درجة] وبكونها انعكاسية وتماثلية ومتعدية، فهي علاقة تكافؤ، وفئاتها \\(\\{1,3\\}\\) و\\(\\{2\\}\\) و\\(\\{4,5\\}\\)، وهي تقسّم \\(\\{1,2,3,4,5\\}\\). ويُقبل فحص الخواص نفسها من مصفوفة \\(R\\) طريقًا بديلًا."
+    },
+    {
+      "id": "q4",
+      "key": "discrete-structure/final-01/q4",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "The diagram is the Hasse diagram of the divisibility relation on \\(\\{2,3,6,12,18\\}\\): there is an arrow from \\(x\\) up to \\(y\\) when \\(x\\) divides \\(y\\) and no element of the set lies strictly between them. (a) List all pairs \\((x,y)\\) with \\(x\\ne y\\) such that \\(x\\) divides \\(y\\). (b) Give the minimal and maximal elements, and state whether divisibility is a total order on this set, with a reason.",
+      "question_ar": "الشكل هو مخطط Hasse لعلاقة القسمة على \\(\\{2,3,6,12,18\\}\\): يوجد سهم من \\(x\\) صعودًا إلى \\(y\\) عندما يقسم \\(x\\) العدد \\(y\\) ولا يوجد عنصر من المجموعة بينهما تمامًا. (أ) اذكر كل الأزواج \\((x,y)\\) حيث \\(x\\ne y\\) و\\(x\\) يقسم \\(y\\). (ب) اذكر العناصر الصغرى والكبرى (minimal وmaximal)، وبيّن هل القسمة ترتيب كلي على هذه المجموعة، مع التعليل.",
+      "image": null,
+      "diagram": {
+        "kind": "relation",
+        "title_en": "Hasse diagram of divisibility",
+        "title_ar": "مخطط Hasse لعلاقة القسمة",
+        "nodes": [
+          {
+            "id": "n2",
+            "label_ar": "2",
+            "label_en": "2"
+          },
+          {
+            "id": "n3",
+            "label_ar": "3",
+            "label_en": "3"
+          },
+          {
+            "id": "n6",
+            "label_ar": "6",
+            "label_en": "6"
+          },
+          {
+            "id": "n12",
+            "label_ar": "12",
+            "label_en": "12"
+          },
+          {
+            "id": "n18",
+            "label_ar": "18",
+            "label_en": "18"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n2",
+            "to": "n6",
+            "directed": true
+          },
+          {
+            "from": "n3",
+            "to": "n6",
+            "directed": true
+          },
+          {
+            "from": "n6",
+            "to": "n12",
+            "directed": true
+          },
+          {
+            "from": "n6",
+            "to": "n18",
+            "directed": true
+          }
+        ],
+        "layout": "layers"
+      },
+      "marks": 2,
+      "model_answer_en": "[1 mark] The Hasse arrows give \\(2\\mid6\\), \\(3\\mid6\\), \\(6\\mid12\\) and \\(6\\mid18\\) directly, and transitivity adds \\(2\\mid12\\), \\(2\\mid18\\), \\(3\\mid12\\) and \\(3\\mid18\\). So the pairs with \\(x\\ne y\\) are \\((2,6),(2,12),(2,18),(3,6),(3,12),(3,18),(6,12),(6,18)\\), eight in total. [1 mark] The minimal elements are \\(2\\) and \\(3\\), since nothing in the set divides them except themselves; the maximal elements are \\(12\\) and \\(18\\), since they divide no other element of the set. It is not a total order, because \\(2\\) and \\(3\\) are incomparable: neither divides the other. Naming \\(12\\) and \\(18\\) as another incomparable pair is also acceptable.",
+      "model_answer_ar": "[درجة] أسهم مخطط Hasse تعطي مباشرة \\(2\\mid6\\) و\\(3\\mid6\\) و\\(6\\mid12\\) و\\(6\\mid18\\)، والتعدي يضيف \\(2\\mid12\\) و\\(2\\mid18\\) و\\(3\\mid12\\) و\\(3\\mid18\\). إذن الأزواج حيث \\(x\\ne y\\) هي \\((2,6),(2,12),(2,18),(3,6),(3,12),(3,18),(6,12),(6,18)\\)، وعددها ثمانية. [درجة] العنصران الأصغران هما \\(2\\) و\\(3\\)، إذ لا يقسمهما من المجموعة إلا أنفسهما؛ والعنصران الأكبران هما \\(12\\) و\\(18\\)، إذ لا يقسمان عنصرًا آخر من المجموعة. وليست ترتيبًا كليًا، لأن \\(2\\) و\\(3\\) غير قابلين للمقارنة: لا يقسم أيٌّ منهما الآخر. ويُقبل أيضًا ذكر \\(12\\) و\\(18\\) زوجًا آخر غير قابل للمقارنة."
+    },
+    {
+      "id": "q5",
+      "key": "discrete-structure/final-01/q5",
+      "type": "essay",
+      "answer_mode": "typed",
+      "question_en": "For the binary tree shown in the diagram, write its preorder, inorder and postorder traversals, one sequence per line, in that order.",
+      "question_ar": "للشجرة الثنائية الموضحة في الشكل، اكتب مروري preorder وinorder وpostorder، تسلسلًا واحدًا في كل سطر، بهذا الترتيب.",
+      "image": null,
+      "diagram": {
+        "kind": "tree",
+        "title_en": "Binary tree",
+        "title_ar": "شجرة ثنائية",
+        "caption_en": "For each node, its left child is drawn before its right child.",
+        "caption_ar": "لكل عقدة، يُرسم ابنها الأيسر قبل ابنها الأيمن.",
+        "nodes": [
+          {
+            "id": "n42",
+            "label_ar": "42",
+            "label_en": "42"
+          },
+          {
+            "id": "n28",
+            "label_ar": "28",
+            "label_en": "28"
+          },
+          {
+            "id": "n65",
+            "label_ar": "65",
+            "label_en": "65"
+          },
+          {
+            "id": "n15",
+            "label_ar": "15",
+            "label_en": "15"
+          },
+          {
+            "id": "n35",
+            "label_ar": "35",
+            "label_en": "35"
+          },
+          {
+            "id": "n55",
+            "label_ar": "55",
+            "label_en": "55"
+          },
+          {
+            "id": "n80",
+            "label_ar": "80",
+            "label_en": "80"
+          },
+          {
+            "id": "n32",
+            "label_ar": "32",
+            "label_en": "32"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n42",
+            "to": "n28"
+          },
+          {
+            "from": "n42",
+            "to": "n65"
+          },
+          {
+            "from": "n28",
+            "to": "n15"
+          },
+          {
+            "from": "n28",
+            "to": "n35"
+          },
+          {
+            "from": "n65",
+            "to": "n55"
+          },
+          {
+            "from": "n65",
+            "to": "n80"
+          },
+          {
+            "from": "n35",
+            "to": "n32"
+          }
+        ],
+        "layout": "layers"
+      },
+      "marks": 3,
+      "model_answer_en": "[1 mark] Preorder (node, left subtree, right subtree): \\(42,28,15,35,32,65,55,80\\). [1 mark] Inorder (left subtree, node, right subtree): \\(15,28,32,35,42,55,65,80\\), which is increasing because the tree is a binary search tree. [1 mark] Postorder (left subtree, right subtree, node): \\(15,32,35,28,55,80,65,42\\). Accept the same sequences written with spaces instead of commas.",
+      "model_answer_ar": "[درجة] المرور preorder (العقدة، الشجرة اليسرى، الشجرة اليمنى): \\(42,28,15,35,32,65,55,80\\). [درجة] المرور inorder (الشجرة اليسرى، العقدة، الشجرة اليمنى): \\(15,28,32,35,42,55,65,80\\)، وهو متزايد لأن الشجرة شجرة بحث ثنائية. [درجة] المرور postorder (الشجرة اليسرى، الشجرة اليمنى، العقدة): \\(15,32,35,28,55,80,65,42\\). وتُقبل التسلسلات نفسها مكتوبة بمسافات بدل الفواصل."
+    },
+    {
+      "id": "q6",
+      "key": "discrete-structure/final-01/q6",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "In Huffman coding the frequencies are \\(a:4\\), \\(b:7\\), \\(c:10\\), \\(d:15\\), \\(e:20\\) and \\(f:24\\). At each merge, put the smaller weight on the left branch labelled \\(0\\) and the larger weight on the right branch labelled \\(1\\). (a) Show the sequence of merges. (b) Give the codeword of each symbol. (c) Compute the weighted path length and the average number of bits per symbol.",
+      "question_ar": "في ترميز Huffman التكرارات هي \\(a:4\\) و\\(b:7\\) و\\(c:10\\) و\\(d:15\\) و\\(e:20\\) و\\(f:24\\). عند كل دمج، ضع الوزن الأصغر على الفرع الأيسر الموسوم \\(0\\) والوزن الأكبر على الفرع الأيمن الموسوم \\(1\\). (أ) بيّن تسلسل عمليات الدمج. (ب) اذكر كلمة الترميز لكل رمز. (ج) احسب طول المسار الموزون ومتوسط عدد البتات لكل رمز.",
+      "image": null,
+      "marks": 3,
+      "model_answer_en": "[1 mark] Always merging the two smallest weights: \\(4+7=11\\), then \\(10+11=21\\), then \\(15+20=35\\), then \\(21+24=45\\), then \\(35+45=80\\), the total frequency. [1 mark] Reading each root-to-leaf path with left branch \\(0\\) and right branch \\(1\\): \\(d\\) gets \\(00\\), \\(e\\) gets \\(01\\), \\(c\\) gets \\(100\\), \\(a\\) gets \\(1010\\), \\(b\\) gets \\(1011\\) and \\(f\\) gets \\(11\\). [1 mark] The weighted path length is \\(15\\cdot2+20\\cdot2+10\\cdot3+4\\cdot4+7\\cdot4+24\\cdot2=192\\), so the average is \\(\\frac{192}{80}=2.4\\) bits per symbol. Accept codewords with \\(0\\) and \\(1\\) swapped at any merge, provided the swap is applied consistently to that whole subtree; the weighted path length is unchanged.",
+      "model_answer_ar": "[درجة] بدمج أصغر وزنين دائمًا: \\(4+7=11\\)، ثم \\(10+11=21\\)، ثم \\(15+20=35\\)، ثم \\(21+24=45\\)، ثم \\(35+45=80\\)، وهو مجموع التكرارات. [درجة] بقراءة كل مسار من الجذر إلى الورقة مع الفرع الأيسر \\(0\\) والأيمن \\(1\\): يحصل \\(d\\) على \\(00\\)، و\\(e\\) على \\(01\\)، و\\(c\\) على \\(100\\)، و\\(a\\) على \\(1010\\)، و\\(b\\) على \\(1011\\)، و\\(f\\) على \\(11\\). [درجة] طول المسار الموزون هو \\(15\\cdot2+20\\cdot2+10\\cdot3+4\\cdot4+7\\cdot4+24\\cdot2=192\\)، فالمتوسط \\(\\frac{192}{80}=2.4\\) بت لكل رمز. وتُقبل كلمات الترميز مع تبديل \\(0\\) و\\(1\\) عند أي دمج، بشرط تطبيق التبديل باتساق على تلك الشجرة الفرعية كلها؛ ويبقى طول المسار الموزون كما هو."
+    },
+    {
+      "id": "q7",
+      "key": "discrete-structure/final-01/q7",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "The diagram shows a directed weighted graph; the label of each node gives its heuristic estimate \\(h\\) of the remaining cost to the goal \\(G\\), and each edge label is its weight. Break ties alphabetically. (a) Trace greedy best-first search from \\(S\\) to \\(G\\): give the order of expansion, the path returned and its cost. (b) Trace A* search from \\(S\\) to \\(G\\): give the order of expansion, the path returned and its cost. (c) Is \\(h\\) admissible? Justify your answer.",
+      "question_ar": "يُظهر الشكل رسمًا موجهًا موزونًا؛ ووسم كل عقدة يعطي تقديرها الاستدلالي \\(h\\) للتكلفة المتبقية إلى الهدف \\(G\\)، ووسم كل حافة هو وزنها. اكسر التعادل أبجديًا. (أ) تتبّع بحث الأفضل أولًا الجشع (greedy best-first) من \\(S\\) إلى \\(G\\): اذكر ترتيب التوسيع والمسار المرجّع وتكلفته. (ب) تتبّع بحث A* من \\(S\\) إلى \\(G\\): اذكر ترتيب التوسيع والمسار المرجّع وتكلفته. (ج) هل \\(h\\) مقبولة (admissible)؟ علّل إجابتك.",
+      "image": null,
+      "diagram": {
+        "kind": "graph",
+        "title_en": "Search graph with heuristic values",
+        "title_ar": "رسم البحث مع قيم الاستدلال",
+        "caption_en": "Each node label gives \\(h\\), the estimated remaining cost to \\(G\\). Each edge label is its weight.",
+        "caption_ar": "وسم كل عقدة يعطي \\(h\\)، التكلفة المتبقية المقدّرة إلى \\(G\\). ووسم كل حافة هو وزنها.",
+        "nodes": [
+          {
+            "id": "S",
+            "label_ar": "S h=8",
+            "label_en": "S h=8"
+          },
+          {
+            "id": "A",
+            "label_ar": "A h=6",
+            "label_en": "A h=6"
+          },
+          {
+            "id": "B",
+            "label_ar": "B h=5",
+            "label_en": "B h=5"
+          },
+          {
+            "id": "C",
+            "label_ar": "C h=4",
+            "label_en": "C h=4"
+          },
+          {
+            "id": "D",
+            "label_ar": "D h=3",
+            "label_en": "D h=3"
+          },
+          {
+            "id": "G",
+            "label_ar": "G h=0",
+            "label_en": "G h=0"
+          }
+        ],
+        "edges": [
+          {
+            "from": "S",
+            "to": "A",
+            "label_ar": "2",
+            "label_en": "2",
+            "directed": true
+          },
+          {
+            "from": "S",
+            "to": "B",
+            "label_ar": "4",
+            "label_en": "4",
+            "directed": true
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "label_ar": "2",
+            "label_en": "2",
+            "directed": true
+          },
+          {
+            "from": "A",
+            "to": "D",
+            "label_ar": "6",
+            "label_en": "6",
+            "directed": true
+          },
+          {
+            "from": "B",
+            "to": "D",
+            "label_ar": "2",
+            "label_en": "2",
+            "directed": true
+          },
+          {
+            "from": "B",
+            "to": "G",
+            "label_ar": "7",
+            "label_en": "7",
+            "directed": true
+          },
+          {
+            "from": "C",
+            "to": "G",
+            "label_ar": "5",
+            "label_en": "5",
+            "directed": true
+          },
+          {
+            "from": "D",
+            "to": "G",
+            "label_ar": "3",
+            "label_en": "3",
+            "directed": true
+          }
+        ],
+        "layout": "layers"
+      },
+      "marks": 4,
+      "model_answer_en": "[1 mark] Greedy best-first expands by smallest \\(h\\) only: expand \\(S\\); the frontier is \\(A\\) with \\(h=6\\) and \\(B\\) with \\(h=5\\), so expand \\(B\\); its successors are \\(D\\) with \\(h=3\\) and \\(G\\) with \\(h=0\\), so expand \\(G\\). Expansion order \\(S,B,G\\); path \\(S\\to B\\to G\\) with cost \\(4+7=11\\). [1 mark] A* expands by \\(f=g+h\\). Expand \\(S\\) with \\(f=0+8=8\\); the frontier is \\(A\\) with \\(g=2\\), \\(f=8\\), and \\(B\\) with \\(g=4\\), \\(f=9\\), so expand \\(A\\), giving \\(C\\) with \\(g=4\\), \\(f=8\\), and \\(D\\) with \\(g=8\\), \\(f=11\\); then expand \\(C\\), reaching \\(G\\) with \\(g=9\\), \\(f=9\\). [1 mark] Next expand \\(B\\) with \\(f=9\\), which improves \\(D\\) to \\(g=6\\), \\(f=9\\), and reaches \\(G\\) with \\(g=11\\), no improvement. The frontier \\(D\\) and \\(G\\) both have \\(f=9\\); expand \\(D\\) first alphabetically, reaching \\(G\\) with \\(g=9\\), equal to the known value, then expand \\(G\\). Expansion order \\(S,A,C,B,D,G\\); path \\(S\\to A\\to C\\to G\\) with cost \\(2+2+5=9\\), cheaper than the greedy path. Accept the equally optimal path \\(S\\to B\\to D\\to G\\), also of cost \\(4+2+3=9\\). [1 mark] The true remaining costs are \\(G:0\\), \\(D:3\\), \\(C:5\\), \\(B:5\\) through \\(D\\), \\(A:7\\) through \\(C\\) and \\(S:9\\). Every \\(h\\) value, \\(8,6,5,4,3,0\\), is at most the corresponding true cost, so \\(h\\) never overestimates and is admissible.",
+      "model_answer_ar": "[درجة] بحث الأفضل أولًا الجشع يوسّع حسب أصغر \\(h\\) فقط: وسّع \\(S\\)؛ والجبهة هي \\(A\\) بقيمة \\(h=6\\) و\\(B\\) بقيمة \\(h=5\\)، فوسّع \\(B\\)؛ وخلفاؤه \\(D\\) بقيمة \\(h=3\\) و\\(G\\) بقيمة \\(h=0\\)، فوسّع \\(G\\). ترتيب التوسيع \\(S,B,G\\)؛ والمسار \\(S\\to B\\to G\\) بتكلفة \\(4+7=11\\). [درجة] بحث A* يوسّع حسب \\(f=g+h\\). وسّع \\(S\\) بقيمة \\(f=0+8=8\\)؛ والجبهة هي \\(A\\) بقيمة \\(g=2\\) و\\(f=8\\)، و\\(B\\) بقيمة \\(g=4\\) و\\(f=9\\)، فوسّع \\(A\\)، فيعطي \\(C\\) بقيمة \\(g=4\\) و\\(f=8\\)، و\\(D\\) بقيمة \\(g=8\\) و\\(f=11\\)؛ ثم وسّع \\(C\\)، فيصل إلى \\(G\\) بقيمة \\(g=9\\) و\\(f=9\\). [درجة] ثم وسّع \\(B\\) بقيمة \\(f=9\\)، فيحسّن \\(D\\) إلى \\(g=6\\) و\\(f=9\\)، ويصل إلى \\(G\\) بقيمة \\(g=11\\) دون تحسين. والجبهة \\(D\\) و\\(G\\) كلاهما \\(f=9\\)؛ وسّع \\(D\\) أولًا أبجديًا، فيصل إلى \\(G\\) بقيمة \\(g=9\\) مساوية للقيمة المعروفة، ثم وسّع \\(G\\). ترتيب التوسيع \\(S,A,C,B,D,G\\)؛ والمسار \\(S\\to A\\to C\\to G\\) بتكلفة \\(2+2+5=9\\)، وهو أرخص من المسار الجشع. ويُقبل المسار الأمثل بالقدر نفسه \\(S\\to B\\to D\\to G\\)، وتكلفته أيضًا \\(4+2+3=9\\). [درجة] التكاليف الحقيقية المتبقية هي \\(G:0\\) و\\(D:3\\) و\\(C:5\\) و\\(B:5\\) عبر \\(D\\) و\\(A:7\\) عبر \\(C\\) و\\(S:9\\). وكل قيمة \\(h\\)، وهي \\(8,6,5,4,3,0\\)، لا تتجاوز التكلفة الحقيقية المقابلة، فلا تبالغ \\(h\\) أبدًا وهي مقبولة."
+    },
+    {
+      "id": "q8",
+      "key": "discrete-structure/final-01/q8",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "Prove by mathematical induction that for all integers \\(n\\ge1\\): \\[1\\cdot4+2\\cdot5+3\\cdot6+\\cdots+n(n+3)=\\frac{n(n+1)(n+5)}{3}.\\] Show the basis step, state the inductive hypothesis, and show the algebra of the inductive step.",
+      "question_ar": "برهن بالاستقراء الرياضي أنه لكل عدد صحيح \\(n\\ge1\\): \\[1\\cdot4+2\\cdot5+3\\cdot6+\\cdots+n(n+3)=\\frac{n(n+1)(n+5)}{3}.\\] اذكر خطوة الأساس، واذكر فرضية الاستقراء، وبيّن جبر خطوة الاستقراء.",
+      "image": null,
+      "marks": 3,
+      "model_answer_en": "[1 mark] Let \\(P(n)\\) be the stated equality. Basis step, \\(n=1\\): the left side is \\(1\\cdot4=4\\) and the right side is \\(\\frac{1\\cdot2\\cdot6}{3}=\\frac{12}{3}=4\\), so \\(P(1)\\) is true. [1 mark] Inductive hypothesis: assume \\(P(k)\\) is true for some fixed \\(k\\ge1\\), that is, \\(1\\cdot4+2\\cdot5+\\cdots+k(k+3)=\\frac{k(k+1)(k+5)}{3}\\). For \\(P(k+1)\\) add the next term \\((k+1)(k+4)\\) to both sides. [1 mark] The right side becomes \\(\\frac{k(k+1)(k+5)}{3}+(k+1)(k+4)=(k+1)\\left(\\frac{k(k+5)}{3}+k+4\\right)=(k+1)\\cdot\\frac{k^{2}+5k+3k+12}{3}=(k+1)\\cdot\\frac{k^{2}+8k+12}{3}=\\frac{(k+1)(k+2)(k+6)}{3}\\), since \\(k^{2}+8k+12=(k+2)(k+6)\\). This is the formula with \\(n\\) replaced by \\(k+1\\), so \\(P(k)\\) implies \\(P(k+1)\\) and \\(P(n)\\) holds for all \\(n\\ge1\\). Writing the sum in sigma notation throughout is an acceptable alternative presentation.",
+      "model_answer_ar": "[درجة] لتكن \\(P(n)\\) هي المساواة المذكورة. خطوة الأساس، \\(n=1\\): الطرف الأيسر \\(1\\cdot4=4\\) والطرف الأيمن \\(\\frac{1\\cdot2\\cdot6}{3}=\\frac{12}{3}=4\\)، فتكون \\(P(1)\\) صحيحة. [درجة] فرضية الاستقراء: افترض أن \\(P(k)\\) صحيحة لقيمة ثابتة ما \\(k\\ge1\\)، أي \\(1\\cdot4+2\\cdot5+\\cdots+k(k+3)=\\frac{k(k+1)(k+5)}{3}\\). ولإثبات \\(P(k+1)\\) أضف الحد التالي \\((k+1)(k+4)\\) إلى الطرفين. [درجة] يصبح الطرف الأيمن \\(\\frac{k(k+1)(k+5)}{3}+(k+1)(k+4)=(k+1)\\left(\\frac{k(k+5)}{3}+k+4\\right)=(k+1)\\cdot\\frac{k^{2}+5k+3k+12}{3}=(k+1)\\cdot\\frac{k^{2}+8k+12}{3}=\\frac{(k+1)(k+2)(k+6)}{3}\\)، لأن \\(k^{2}+8k+12=(k+2)(k+6)\\). وهذه هي الصيغة مع استبدال \\(n\\) بـ\\(k+1\\)، إذن \\(P(k)\\) تستلزم \\(P(k+1)\\) وتصح \\(P(n)\\) لكل \\(n\\ge1\\). وكتابة المجموع برمز sigma طوال البرهان عرض بديل مقبول."
+    },
+    {
+      "id": "q9",
+      "key": "discrete-structure/final-01/q9",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "Prove by mathematical induction that \\(2^{n}>n^{2}\\) for all integers \\(n\\ge5\\).",
+      "question_ar": "برهن بالاستقراء الرياضي أن \\(2^{n}>n^{2}\\) لكل عدد صحيح \\(n\\ge5\\).",
+      "image": null,
+      "marks": 2,
+      "model_answer_en": "[1 mark] Basis step, \\(n=5\\): \\(2^{5}=32>25=5^{2}\\), so the statement holds at \\(n=5\\). Inductive hypothesis: assume \\(2^{k}>k^{2}\\) for some fixed \\(k\\ge5\\). [1 mark] Then \\(2^{k+1}=2\\cdot2^{k}>2k^{2}\\). It remains to show \\(2k^{2}\\ge(k+1)^{2}\\), equivalently \\(k^{2}-2k-1\\ge0\\); for \\(k\\ge5\\) we have \\(k^{2}-2k-1\\ge25-10-1=14>0\\). Hence \\(2^{k+1}>(k+1)^{2}\\), completing the inductive step, so \\(2^{n}>n^{2}\\) for all \\(n\\ge5\\). Accept also showing \\(k^{2}\\ge2k+1\\) for \\(k\\ge5\\) by any correct argument.",
+      "model_answer_ar": "[درجة] خطوة الأساس، \\(n=5\\): \\(2^{5}=32>25=5^{2}\\)، فتصح العبارة عند \\(n=5\\). فرضية الاستقراء: افترض أن \\(2^{k}>k^{2}\\) لقيمة ثابتة ما \\(k\\ge5\\). [درجة] عندئذ \\(2^{k+1}=2\\cdot2^{k}>2k^{2}\\). ويتبقى إثبات \\(2k^{2}\\ge(k+1)^{2}\\)، أي \\(k^{2}-2k-1\\ge0\\)؛ وعند \\(k\\ge5\\) لدينا \\(k^{2}-2k-1\\ge25-10-1=14>0\\). إذن \\(2^{k+1}>(k+1)^{2}\\)، فتكتمل خطوة الاستقراء، ويكون \\(2^{n}>n^{2}\\) لكل \\(n\\ge5\\). ويُقبل أيضًا إثبات \\(k^{2}\\ge2k+1\\) عند \\(k\\ge5\\) بأي تعليل صحيح."
+    },
+    {
+      "id": "q10",
+      "key": "discrete-structure/final-01/q10",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "The diagram is the expression tree of a compound proposition in \\(p\\) and \\(q\\). (a) Write the proposition in symbols. (b) Construct its truth table, with a column for each subexpression. (c) State whether it is a tautology, a contradiction or a contingency, with a reason.",
+      "question_ar": "الشكل هو شجرة التعبير (expression tree) لقضية مركبة في \\(p\\) و\\(q\\). (أ) اكتب القضية بالرموز. (ب) أنشئ جدول صدقها، مع عمود لكل تعبير جزئي. (ج) اذكر هل هي تحصيل حاصل (tautology) أم تناقض أم قضية ممكنة (contingency)، مع التعليل.",
+      "image": null,
+      "diagram": {
+        "kind": "tree",
+        "title_en": "Expression tree",
+        "title_ar": "شجرة التعبير",
+        "caption_en": "For each node, its left subtree is drawn before its right subtree.",
+        "caption_ar": "لكل عقدة، تُرسم شجرتها اليسرى قبل اليمنى.",
+        "nodes": [
+          {
+            "id": "root",
+            "label_ar": "→",
+            "label_en": "→"
+          },
+          {
+            "id": "or",
+            "label_ar": "∨",
+            "label_en": "∨"
+          },
+          {
+            "id": "imp",
+            "label_ar": "→",
+            "label_en": "→"
+          },
+          {
+            "id": "p1",
+            "label_ar": "p",
+            "label_en": "p"
+          },
+          {
+            "id": "q1",
+            "label_ar": "q",
+            "label_en": "q"
+          },
+          {
+            "id": "notp",
+            "label_ar": "¬",
+            "label_en": "¬"
+          },
+          {
+            "id": "q2",
+            "label_ar": "q",
+            "label_en": "q"
+          },
+          {
+            "id": "p2",
+            "label_ar": "p",
+            "label_en": "p"
+          }
+        ],
+        "edges": [
+          {
+            "from": "root",
+            "to": "or"
+          },
+          {
+            "from": "root",
+            "to": "imp"
+          },
+          {
+            "from": "or",
+            "to": "p1"
+          },
+          {
+            "from": "or",
+            "to": "q1"
+          },
+          {
+            "from": "imp",
+            "to": "notp"
+          },
+          {
+            "from": "imp",
+            "to": "q2"
+          },
+          {
+            "from": "notp",
+            "to": "p2"
+          }
+        ],
+        "layout": "layers"
+      },
+      "marks": 3,
+      "model_answer_en": "[1 mark] Reading the tree from the root, with the left subtree written before the right subtree, the proposition is \\((p\\vee q)\\to(\\neg p\\to q)\\). [1 mark] Truth table, with columns \\(p\\), \\(q\\), \\(p\\vee q\\), \\(\\neg p\\), \\(\\neg p\\to q\\) and the whole proposition. Row \\(T,T\\): \\(T,T,T,F,T,T\\). Row \\(T,F\\): \\(T,F,T,F,T,T\\). Row \\(F,T\\): \\(F,T,T,T,T,T\\). Row \\(F,F\\): \\(F,F,F,T,F,T\\). [1 mark] The final column is \\(T\\) in all four rows, so the proposition is a tautology. Accept also the algebraic reason for part (c): \\(\\neg p\\to q\\) is logically equivalent to \\(p\\vee q\\), so the proposition has the form \\(r\\to r\\); the truth table in part (b) is still required.",
+      "model_answer_ar": "[درجة] بقراءة الشجرة من الجذر، مع كتابة الشجرة اليسرى قبل اليمنى، القضية هي \\((p\\vee q)\\to(\\neg p\\to q)\\). [درجة] جدول الصدق، بأعمدة \\(p\\) و\\(q\\) و\\(p\\vee q\\) و\\(\\neg p\\) و\\(\\neg p\\to q\\) والقضية كلها. الصف \\(T,T\\): \\(T,T,T,F,T,T\\). والصف \\(T,F\\): \\(T,F,T,F,T,T\\). والصف \\(F,T\\): \\(F,T,T,T,T,T\\). والصف \\(F,F\\): \\(F,F,F,T,F,T\\). [درجة] العمود الأخير \\(T\\) في الصفوف الأربعة كلها، فالقضية تحصيل حاصل. ويُقبل أيضًا التعليل الجبري للجزء (ج): القضية \\(\\neg p\\to q\\) مكافئة منطقيًا لـ\\(p\\vee q\\)، فتكون القضية على صورة \\(r\\to r\\)؛ ويبقى جدول الصدق في الجزء (ب) مطلوبًا."
+    },
+    {
+      "id": "q11",
+      "key": "discrete-structure/final-01/q11",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "(a) For the statement: if \\(n\\) is divisible by \\(6\\), then \\(n\\) is divisible by \\(3\\); write its converse, its inverse and its contrapositive, and state which of these is logically equivalent to the original statement. (b) From the premises \\(p\\to q\\), \\(q\\to r\\) and \\(\\neg r\\), derive \\(\\neg p\\), naming the rule of inference used at each step.",
+      "question_ar": "(أ) للعبارة: إذا كان \\(n\\) يقبل القسمة على \\(6\\)، فإن \\(n\\) يقبل القسمة على \\(3\\)؛ اكتب عكسها (converse) ومعكوسها (inverse) وعكسها النقيض (contrapositive)، واذكر أيًّا منها مكافئ منطقيًا للعبارة الأصلية. (ب) من المقدمات \\(p\\to q\\) و\\(q\\to r\\) و\\(\\neg r\\)، استنتج \\(\\neg p\\)، مع تسمية قاعدة الاستدلال المستخدمة في كل خطوة.",
+      "image": null,
+      "marks": 2,
+      "model_answer_en": "[1 mark] Converse: if \\(n\\) is divisible by \\(3\\), then \\(n\\) is divisible by \\(6\\). Inverse: if \\(n\\) is not divisible by \\(6\\), then \\(n\\) is not divisible by \\(3\\). Contrapositive: if \\(n\\) is not divisible by \\(3\\), then \\(n\\) is not divisible by \\(6\\). Only the contrapositive is logically equivalent to the original statement; the converse and inverse are equivalent to each other but not to the original. [1 mark] From \\(q\\to r\\) and \\(\\neg r\\), modus tollens gives \\(\\neg q\\). From \\(p\\to q\\) and \\(\\neg q\\), modus tollens again gives \\(\\neg p\\). Accept also deriving \\(p\\to r\\) first by hypothetical syllogism and then applying modus tollens with \\(\\neg r\\).",
+      "model_answer_ar": "[درجة] العكس: إذا كان \\(n\\) يقبل القسمة على \\(3\\)، فإن \\(n\\) يقبل القسمة على \\(6\\). والمعكوس: إذا كان \\(n\\) لا يقبل القسمة على \\(6\\)، فإن \\(n\\) لا يقبل القسمة على \\(3\\). والعكس النقيض: إذا كان \\(n\\) لا يقبل القسمة على \\(3\\)، فإن \\(n\\) لا يقبل القسمة على \\(6\\). والعكس النقيض وحده مكافئ منطقيًا للعبارة الأصلية؛ أما العكس والمعكوس فمكافئان لبعضهما لا للأصلية. [درجة] من \\(q\\to r\\) و\\(\\neg r\\)، تعطي قاعدة modus tollens النتيجة \\(\\neg q\\). ومن \\(p\\to q\\) و\\(\\neg q\\)، تعطي modus tollens مرة أخرى \\(\\neg p\\). ويُقبل أيضًا استنتاج \\(p\\to r\\) أولًا بالقياس الافتراضي (hypothetical syllogism) ثم تطبيق modus tollens مع \\(\\neg r\\)."
+    },
+    {
+      "id": "q12",
+      "key": "discrete-structure/final-01/q12",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "The diagram shows an undirected weighted graph; each edge label is its weight. (a) Find a minimum spanning tree using Kruskal's algorithm, showing the edges in the order they are considered and marking each as accepted or rejected, with a reason for each rejection. (b) Find a minimum spanning tree using Prim's algorithm starting at \\(A\\), showing the order in which edges are added. (c) Give the total weight of the minimum spanning tree.",
+      "question_ar": "يُظهر الشكل رسمًا غير موجه موزونًا؛ ووسم كل حافة هو وزنها. (أ) أوجد شجرة ممتدة صغرى (minimum spanning tree) باستخدام خوارزم Kruskal، مبينًا الحواف بالترتيب الذي تُنظر به ومحددًا كل حافة مقبولة أو مرفوضة، مع سبب كل رفض. (ب) أوجد شجرة ممتدة صغرى باستخدام خوارزم Prim بدءًا من \\(A\\)، مبينًا ترتيب إضافة الحواف. (ج) اذكر الوزن الكلي للشجرة الممتدة الصغرى.",
+      "image": null,
+      "diagram": {
+        "kind": "graph",
+        "title_en": "Weighted graph for Kruskal and Prim",
+        "title_ar": "رسم موزون لخوارزمي Kruskal وPrim",
+        "caption_en": "Each edge label is its weight.",
+        "caption_ar": "وسم كل حافة هو وزنها.",
+        "nodes": [
+          {
+            "id": "A",
+            "label_ar": "A",
+            "label_en": "A"
+          },
+          {
+            "id": "B",
+            "label_ar": "B",
+            "label_en": "B"
+          },
+          {
+            "id": "C",
+            "label_ar": "C",
+            "label_en": "C"
+          },
+          {
+            "id": "D",
+            "label_ar": "D",
+            "label_en": "D"
+          },
+          {
+            "id": "E",
+            "label_ar": "E",
+            "label_en": "E"
+          },
+          {
+            "id": "F",
+            "label_ar": "F",
+            "label_en": "F"
+          }
+        ],
+        "edges": [
+          {
+            "from": "A",
+            "to": "B",
+            "label_ar": "3",
+            "label_en": "3"
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "label_ar": "4",
+            "label_en": "4"
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "label_ar": "2",
+            "label_en": "2"
+          },
+          {
+            "from": "B",
+            "to": "D",
+            "label_ar": "5",
+            "label_en": "5"
+          },
+          {
+            "from": "B",
+            "to": "E",
+            "label_ar": "9",
+            "label_en": "9"
+          },
+          {
+            "from": "C",
+            "to": "D",
+            "label_ar": "6",
+            "label_en": "6"
+          },
+          {
+            "from": "C",
+            "to": "E",
+            "label_ar": "7",
+            "label_en": "7"
+          },
+          {
+            "from": "D",
+            "to": "E",
+            "label_ar": "3",
+            "label_en": "3"
+          },
+          {
+            "from": "D",
+            "to": "F",
+            "label_ar": "8",
+            "label_en": "8"
+          },
+          {
+            "from": "E",
+            "to": "F",
+            "label_ar": "4",
+            "label_en": "4"
+          }
+        ],
+        "layout": "circle"
+      },
+      "marks": 4,
+      "model_answer_en": "[1 mark] Kruskal considers edges in increasing weight order. \\(B\\!-\\!C\\) of weight \\(2\\): accept. \\(A\\!-\\!B\\) of weight \\(3\\): accept. \\(D\\!-\\!E\\) of weight \\(3\\): accept. \\(A\\!-\\!C\\) of weight \\(4\\): reject, because \\(A\\), \\(B\\) and \\(C\\) are already connected and it would form the cycle \\(A\\!-\\!B\\!-\\!C\\!-\\!A\\). [1 mark] Continuing, \\(E\\!-\\!F\\) of weight \\(4\\): accept. \\(B\\!-\\!D\\) of weight \\(5\\): accept, joining the component \\(\\{A,B,C\\}\\) to the component \\(\\{D,E,F\\}\\). Five edges are now accepted for six vertices, so stop; the remaining edges are not needed. [1 mark] Prim starting at \\(A\\) repeatedly adds the cheapest edge leaving the tree built so far: from \\(\\{A\\}\\) add \\(A\\!-\\!B\\) of weight \\(3\\); from \\(\\{A,B\\}\\) add \\(B\\!-\\!C\\) of weight \\(2\\); from \\(\\{A,B,C\\}\\) the cheapest leaving edge is \\(B\\!-\\!D\\) of weight \\(5\\), so add it; from \\(\\{A,B,C,D\\}\\) add \\(D\\!-\\!E\\) of weight \\(3\\); from \\(\\{A,B,C,D,E\\}\\) add \\(E\\!-\\!F\\) of weight \\(4\\). [1 mark] Both algorithms give the edges \\(B\\!-\\!C\\), \\(A\\!-\\!B\\), \\(D\\!-\\!E\\), \\(E\\!-\\!F\\) and \\(B\\!-\\!D\\), with total weight \\(2+3+3+4+5=17\\). Accept any order among edges of equal weight in Kruskal's algorithm, provided each acceptance and rejection is correct for that order and the final tree and total are the same.",
+      "model_answer_ar": "[درجة] ينظر Kruskal في الحواف بترتيب الوزن المتزايد. \\(B\\!-\\!C\\) بوزن \\(2\\): اقبل. \\(A\\!-\\!B\\) بوزن \\(3\\): اقبل. \\(D\\!-\\!E\\) بوزن \\(3\\): اقبل. \\(A\\!-\\!C\\) بوزن \\(4\\): ارفض، لأن \\(A\\) و\\(B\\) و\\(C\\) متصلة أصلًا وستكوّن الدورة \\(A\\!-\\!B\\!-\\!C\\!-\\!A\\). [درجة] بالمتابعة، \\(E\\!-\\!F\\) بوزن \\(4\\): اقبل. \\(B\\!-\\!D\\) بوزن \\(5\\): اقبل، فتصل المكوّن \\(\\{A,B,C\\}\\) بالمكوّن \\(\\{D,E,F\\}\\). والآن قُبلت خمس حواف لستة رؤوس، فتوقّف؛ والحواف الباقية غير لازمة. [درجة] خوارزم Prim بدءًا من \\(A\\) يضيف تكرارًا أرخص حافة تخرج من الشجرة المبنية حتى الآن: من \\(\\{A\\}\\) أضف \\(A\\!-\\!B\\) بوزن \\(3\\)؛ ومن \\(\\{A,B\\}\\) أضف \\(B\\!-\\!C\\) بوزن \\(2\\)؛ ومن \\(\\{A,B,C\\}\\) أرخص حافة خارجة هي \\(B\\!-\\!D\\) بوزن \\(5\\)، فأضفها؛ ومن \\(\\{A,B,C,D\\}\\) أضف \\(D\\!-\\!E\\) بوزن \\(3\\)؛ ومن \\(\\{A,B,C,D,E\\}\\) أضف \\(E\\!-\\!F\\) بوزن \\(4\\). [درجة] يعطي الخوارزمان الحواف \\(B\\!-\\!C\\) و\\(A\\!-\\!B\\) و\\(D\\!-\\!E\\) و\\(E\\!-\\!F\\) و\\(B\\!-\\!D\\)، بوزن كلي \\(2+3+3+4+5=17\\). ويُقبل أي ترتيب بين الحواف متساوية الوزن في خوارزم Kruskal، بشرط صحة كل قبول ورفض لذلك الترتيب وبقاء الشجرة النهائية والمجموع كما هما."
+    },
+    {
+      "id": "q13",
+      "key": "discrete-structure/final-01/q13",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "The diagram shows an undirected weighted graph; each edge label is its weight. Use Dijkstra's algorithm from \\(S\\). (a) Give the order in which vertices are finalised, with the final distance of each. (b) Give a shortest path from \\(S\\) to every other vertex. (c) State one condition on the weights that Dijkstra's algorithm requires.",
+      "question_ar": "يُظهر الشكل رسمًا غير موجه موزونًا؛ ووسم كل حافة هو وزنها. استخدم خوارزم Dijkstra من \\(S\\). (أ) اذكر ترتيب تثبيت الرؤوس، مع المسافة النهائية لكل رأس. (ب) اذكر أقصر مسار من \\(S\\) إلى كل رأس آخر. (ج) اذكر شرطًا واحدًا على الأوزان يتطلبه خوارزم Dijkstra.",
+      "image": null,
+      "diagram": {
+        "kind": "graph",
+        "title_en": "Weighted graph for Dijkstra",
+        "title_ar": "رسم موزون لخوارزم Dijkstra",
+        "caption_en": "Each edge label is its weight.",
+        "caption_ar": "وسم كل حافة هو وزنها.",
+        "nodes": [
+          {
+            "id": "S",
+            "label_ar": "S",
+            "label_en": "S"
+          },
+          {
+            "id": "A",
+            "label_ar": "A",
+            "label_en": "A"
+          },
+          {
+            "id": "B",
+            "label_ar": "B",
+            "label_en": "B"
+          },
+          {
+            "id": "C",
+            "label_ar": "C",
+            "label_en": "C"
+          },
+          {
+            "id": "D",
+            "label_ar": "D",
+            "label_en": "D"
+          },
+          {
+            "id": "T",
+            "label_ar": "T",
+            "label_en": "T"
+          }
+        ],
+        "edges": [
+          {
+            "from": "S",
+            "to": "A",
+            "label_ar": "3",
+            "label_en": "3"
+          },
+          {
+            "from": "S",
+            "to": "B",
+            "label_ar": "6",
+            "label_en": "6"
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "label_ar": "2",
+            "label_en": "2"
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "label_ar": "5",
+            "label_en": "5"
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "label_ar": "3",
+            "label_en": "3"
+          },
+          {
+            "from": "B",
+            "to": "D",
+            "label_ar": "8",
+            "label_en": "8"
+          },
+          {
+            "from": "C",
+            "to": "D",
+            "label_ar": "2",
+            "label_en": "2"
+          },
+          {
+            "from": "C",
+            "to": "T",
+            "label_ar": "7",
+            "label_en": "7"
+          },
+          {
+            "from": "D",
+            "to": "T",
+            "label_ar": "4",
+            "label_en": "4"
+          }
+        ],
+        "layout": "circle"
+      },
+      "marks": 3,
+      "model_answer_en": "[1 mark] Start with distance \\(0\\) at \\(S\\) and infinity elsewhere. Finalise \\(S\\) with distance \\(0\\); relaxing gives \\(A=3\\) and \\(B=6\\). Finalise \\(A\\) with distance \\(3\\); relaxing improves \\(B\\) to \\(3+2=5\\) and gives \\(C=3+5=8\\). Finalise \\(B\\) with distance \\(5\\); relaxing reaches \\(C\\) with \\(5+3=8\\), equal to the known value, and gives \\(D=5+8=13\\). [1 mark] Finalise \\(C\\) with distance \\(8\\); relaxing improves \\(D\\) to \\(8+2=10\\) and gives \\(T=8+7=15\\). Finalise \\(D\\) with distance \\(10\\); relaxing improves \\(T\\) to \\(10+4=14\\). Finalise \\(T\\) with distance \\(14\\). Finalisation order: \\(S(0),A(3),B(5),C(8),D(10),T(14)\\). [1 mark] Shortest paths: to \\(A\\), \\(S\\to A\\) with cost \\(3\\); to \\(B\\), \\(S\\to A\\to B\\) with cost \\(5\\); to \\(C\\), \\(S\\to A\\to C\\) with cost \\(8\\); to \\(D\\), \\(S\\to A\\to C\\to D\\) with cost \\(10\\); to \\(T\\), \\(S\\to A\\to C\\to D\\to T\\) with cost \\(14\\). Dijkstra's algorithm requires all edge weights to be non-negative. Accept \\(S\\to A\\to B\\to C\\) for \\(C\\), and the corresponding continuations to \\(D\\) and \\(T\\), since they have the same costs \\(8\\), \\(10\\) and \\(14\\).",
+      "model_answer_ar": "[درجة] ابدأ بمسافة \\(0\\) عند \\(S\\) وما لا نهاية في غيره. ثبّت \\(S\\) بمسافة \\(0\\)؛ والإرخاء (relax) يعطي \\(A=3\\) و\\(B=6\\). ثبّت \\(A\\) بمسافة \\(3\\)؛ والإرخاء يحسّن \\(B\\) إلى \\(3+2=5\\) ويعطي \\(C=3+5=8\\). ثبّت \\(B\\) بمسافة \\(5\\)؛ والإرخاء يصل إلى \\(C\\) بقيمة \\(5+3=8\\) مساوية للقيمة المعروفة، ويعطي \\(D=5+8=13\\). [درجة] ثبّت \\(C\\) بمسافة \\(8\\)؛ والإرخاء يحسّن \\(D\\) إلى \\(8+2=10\\) ويعطي \\(T=8+7=15\\). ثبّت \\(D\\) بمسافة \\(10\\)؛ والإرخاء يحسّن \\(T\\) إلى \\(10+4=14\\). ثبّت \\(T\\) بمسافة \\(14\\). ترتيب التثبيت: \\(S(0),A(3),B(5),C(8),D(10),T(14)\\). [درجة] أقصر المسارات: إلى \\(A\\)، المسار \\(S\\to A\\) بتكلفة \\(3\\)؛ وإلى \\(B\\)، المسار \\(S\\to A\\to B\\) بتكلفة \\(5\\)؛ وإلى \\(C\\)، المسار \\(S\\to A\\to C\\) بتكلفة \\(8\\)؛ وإلى \\(D\\)، المسار \\(S\\to A\\to C\\to D\\) بتكلفة \\(10\\)؛ وإلى \\(T\\)، المسار \\(S\\to A\\to C\\to D\\to T\\) بتكلفة \\(14\\). ويتطلب خوارزم Dijkstra أن تكون كل أوزان الحواف غير سالبة. ويُقبل المسار \\(S\\to A\\to B\\to C\\) للوصول إلى \\(C\\)، وامتداداه المقابلان إلى \\(D\\) و\\(T\\)، لأن تكاليفها هي نفسها \\(8\\) و\\(10\\) و\\(14\\)."
+    },
+    {
+      "id": "q14",
+      "key": "discrete-structure/final-01/q14",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "Let \\(f:\\mathbb{Z}\\to\\mathbb{Z}\\) be defined by \\(f(x)=4x-3\\) and let \\(g(x)=x+5\\). (a) Prove that \\(f\\) is injective. (b) Prove that \\(f\\) is not surjective, and state whether \\(f\\) has an inverse function on \\(\\mathbb{Z}\\). (c) Compute \\((f\\circ g)(2)\\) and \\((g\\circ f)(2)\\).",
+      "question_ar": "لتكن \\(f:\\mathbb{Z}\\to\\mathbb{Z}\\) معرفة بـ\\(f(x)=4x-3\\) ولتكن \\(g(x)=x+5\\). (أ) برهن أن \\(f\\) متباينة (injective). (ب) برهن أن \\(f\\) ليست شاملة (surjective)، واذكر هل لـ\\(f\\) دالة عكسية على \\(\\mathbb{Z}\\). (ج) احسب \\((f\\circ g)(2)\\) و\\((g\\circ f)(2)\\).",
+      "image": null,
+      "marks": 3,
+      "model_answer_en": "[1 mark] Suppose \\(f(a)=f(b)\\) for integers \\(a\\) and \\(b\\). Then \\(4a-3=4b-3\\), so \\(4a=4b\\) and \\(a=b\\). Different inputs never give the same output, so \\(f\\) is injective. [1 mark] The integer \\(0\\) in the codomain has no preimage: solving \\(4x-3=0\\) gives \\(x=\\frac{3}{4}\\), which is not an integer. Hence \\(f\\) is not surjective, so \\(f\\) is not bijective and has no inverse function on \\(\\mathbb{Z}\\). Accept any integer not congruent to \\(1\\) modulo \\(4\\) as the value with no preimage, since every value \\(4x-3\\) is congruent to \\(1\\) modulo \\(4\\). [1 mark] \\((f\\circ g)(2)=f(g(2))=f(7)=4\\cdot7-3=25\\), and \\((g\\circ f)(2)=g(f(2))=g(5)=5+5=10\\). The two values differ, so composition is not commutative here.",
+      "model_answer_ar": "[درجة] افترض أن \\(f(a)=f(b)\\) لعددين صحيحين \\(a\\) و\\(b\\). عندئذ \\(4a-3=4b-3\\)، فيكون \\(4a=4b\\) و\\(a=b\\). فالمدخلات المختلفة لا تعطي أبدًا المخرج نفسه، و\\(f\\) متباينة. [درجة] العدد الصحيح \\(0\\) في المجال المقابل ليس له أصل: حل \\(4x-3=0\\) يعطي \\(x=\\frac{3}{4}\\)، وهو ليس عددًا صحيحًا. إذن \\(f\\) ليست شاملة، فليست تقابلية وليس لها دالة عكسية على \\(\\mathbb{Z}\\). ويُقبل أي عدد صحيح لا يكافئ \\(1\\) modulo \\(4\\) قيمةً بلا أصل، لأن كل قيمة \\(4x-3\\) تكافئ \\(1\\) modulo \\(4\\). [درجة] \\((f\\circ g)(2)=f(g(2))=f(7)=4\\cdot7-3=25\\)، و\\((g\\circ f)(2)=g(f(2))=g(5)=5+5=10\\). والقيمتان مختلفتان، فالتركيب هنا غير تبديلي."
+    },
+    {
+      "id": "q15",
+      "key": "discrete-structure/final-01/q15",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "(a) Show that \\(f(n)=5n^{2}+3n\\log_{2}n+12\\) is \\(\\Theta(n^{2})\\), giving explicit witnesses for both the \\(O(n^{2})\\) bound and the \\(\\Omega(n^{2})\\) bound. (b) Arrange the functions \\(\\log_{2}n\\), \\(\\sqrt{n}\\), \\(n\\), \\(n\\log_{2}n\\), \\(n^{2}\\) and \\(2^{n}\\) in increasing order of growth rate.",
+      "question_ar": "(أ) بيّن أن \\(f(n)=5n^{2}+3n\\log_{2}n+12\\) هي \\(\\Theta(n^{2})\\)، مع إعطاء شواهد صريحة لحد \\(O(n^{2})\\) وحد \\(\\Omega(n^{2})\\) معًا. (ب) رتّب الدوال \\(\\log_{2}n\\) و\\(\\sqrt{n}\\) و\\(n\\) و\\(n\\log_{2}n\\) و\\(n^{2}\\) و\\(2^{n}\\) بترتيب متزايد لمعدل النمو.",
+      "image": null,
+      "marks": 2,
+      "model_answer_en": "[1 mark] Upper bound: for \\(n\\ge1\\), \\(\\log_{2}n\\le n\\), so \\(3n\\log_{2}n\\le3n^{2}\\), and \\(12\\le12n^{2}\\); hence \\(f(n)\\le5n^{2}+3n^{2}+12n^{2}=20n^{2}\\) for \\(n\\ge1\\), so \\(f\\) is \\(O(n^{2})\\) with witnesses \\(C=20\\) and \\(k=1\\). Lower bound: for \\(n\\ge1\\), \\(3n\\log_{2}n\\) and \\(12\\) are non-negative, so \\(f(n)\\ge5n^{2}\\); hence \\(f\\) is \\(\\Omega(n^{2})\\) with witnesses \\(C=5\\) and \\(k=1\\). Being both \\(O(n^{2})\\) and \\(\\Omega(n^{2})\\), \\(f\\) is \\(\\Theta(n^{2})\\). Accept any other valid pair of witnesses. [1 mark] In increasing order of growth: \\(\\log_{2}n\\), then \\(\\sqrt{n}\\), then \\(n\\), then \\(n\\log_{2}n\\), then \\(n^{2}\\), then \\(2^{n}\\).",
+      "model_answer_ar": "[درجة] الحد العلوي: عند \\(n\\ge1\\)، \\(\\log_{2}n\\le n\\)، فيكون \\(3n\\log_{2}n\\le3n^{2}\\)، و\\(12\\le12n^{2}\\)؛ إذن \\(f(n)\\le5n^{2}+3n^{2}+12n^{2}=20n^{2}\\) عند \\(n\\ge1\\)، فتكون \\(f\\) هي \\(O(n^{2})\\) بشاهدين \\(C=20\\) و\\(k=1\\). الحد السفلي: عند \\(n\\ge1\\)، الحدان \\(3n\\log_{2}n\\) و\\(12\\) غير سالبين، فيكون \\(f(n)\\ge5n^{2}\\)؛ إذن \\(f\\) هي \\(\\Omega(n^{2})\\) بشاهدين \\(C=5\\) و\\(k=1\\). وبكونها \\(O(n^{2})\\) و\\(\\Omega(n^{2})\\) معًا، تكون \\(f\\) هي \\(\\Theta(n^{2})\\). ويُقبل أي زوج آخر صحيح من الشواهد. [درجة] بترتيب متزايد للنمو: \\(\\log_{2}n\\)، ثم \\(\\sqrt{n}\\)، ثم \\(n\\)، ثم \\(n\\log_{2}n\\)، ثم \\(n^{2}\\)، ثم \\(2^{n}\\)."
+    },
+    {
+      "id": "q16",
+      "key": "discrete-structure/final-01/q16",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "The diagram shows a relation \\(R\\) on \\(\\{1,2,3,4\\}\\); an arrow from \\(x\\) to \\(y\\) means \\((x,y)\\in R\\). (a) Find the transitive closure of \\(R\\). (b) Determine, with reasons, whether \\(R\\) itself is reflexive, symmetric and transitive. (c) Find the smallest equivalence relation on \\(\\{1,2,3,4\\}\\) that contains \\(R\\).",
+      "question_ar": "يُظهر الشكل علاقة \\(R\\) على \\(\\{1,2,3,4\\}\\)؛ والسهم من \\(x\\) إلى \\(y\\) يعني \\((x,y)\\in R\\). (أ) أوجد الإغلاق المتعدي (transitive closure) للعلاقة \\(R\\). (ب) حدّد، مع التعليل، هل \\(R\\) نفسها انعكاسية وتماثلية ومتعدية. (ج) أوجد أصغر علاقة تكافؤ على \\(\\{1,2,3,4\\}\\) تحتوي \\(R\\).",
+      "image": null,
+      "diagram": {
+        "kind": "relation",
+        "title_en": "Relation R",
+        "title_ar": "العلاقة R",
+        "caption_en": "An arrow from \\(x\\) to \\(y\\) means \\((x, y)\\) is in \\(R\\).",
+        "caption_ar": "السهم من \\(x\\) إلى \\(y\\) يعني أن \\((x, y)\\) في \\(R\\).",
+        "nodes": [
+          {
+            "id": "n1",
+            "label_ar": "1",
+            "label_en": "1"
+          },
+          {
+            "id": "n2",
+            "label_ar": "2",
+            "label_en": "2"
+          },
+          {
+            "id": "n3",
+            "label_ar": "3",
+            "label_en": "3"
+          },
+          {
+            "id": "n4",
+            "label_ar": "4",
+            "label_en": "4"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "directed": true
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "directed": true
+          },
+          {
+            "from": "n3",
+            "to": "n1",
+            "directed": true
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "directed": true
+          }
+        ],
+        "layout": "circle"
+      },
+      "marks": 3,
+      "model_answer_en": "[1 mark] Here \\(R=\\{(1,2),(2,3),(3,1),(3,4)\\}\\). The cycle \\(1\\to2\\to3\\to1\\) makes each of \\(1\\), \\(2\\) and \\(3\\) reach all of \\(1\\), \\(2\\) and \\(3\\), and each of them also reaches \\(4\\) through \\(3\\to4\\), while \\(4\\) reaches nothing new. So the transitive closure is \\(\\{(1,1),(1,2),(1,3),(1,4),(2,1),(2,2),(2,3),(2,4),(3,1),(3,2),(3,3),(3,4)\\}\\), twelve pairs. [1 mark] \\(R\\) is not reflexive, since for example \\((1,1)\\notin R\\); not symmetric, since \\((3,4)\\in R\\) but \\((4,3)\\notin R\\); and not transitive, since \\((1,2)\\) and \\((2,3)\\) are in \\(R\\) but \\((1,3)\\) is not. [1 mark] An equivalence relation containing \\(R\\) must put \\(1\\), \\(2\\) and \\(3\\) in one class because of the cycle, and must also put \\(4\\) in that class because \\((3,4)\\in R\\). Hence all four elements lie in a single class and the smallest such equivalence relation is the universal relation, all \\(16\\) pairs of \\(\\{1,2,3,4\\}\\times\\{1,2,3,4\\}\\). Computing the closure by Warshall's algorithm or by repeated composition is an acceptable alternative route.",
+      "model_answer_ar": "[درجة] هنا \\(R=\\{(1,2),(2,3),(3,1),(3,4)\\}\\). والدورة \\(1\\to2\\to3\\to1\\) تجعل كلًّا من \\(1\\) و\\(2\\) و\\(3\\) يصل إلى كل من \\(1\\) و\\(2\\) و\\(3\\)، وكلٌّ منها يصل أيضًا إلى \\(4\\) عبر \\(3\\to4\\)، بينما لا يصل \\(4\\) إلى شيء جديد. إذن الإغلاق المتعدي هو \\(\\{(1,1),(1,2),(1,3),(1,4),(2,1),(2,2),(2,3),(2,4),(3,1),(3,2),(3,3),(3,4)\\}\\)، وعدد أزواجه اثنا عشر. [درجة] العلاقة \\(R\\) ليست انعكاسية، إذ مثلًا \\((1,1)\\notin R\\)؛ وليست تماثلية، إذ \\((3,4)\\in R\\) لكن \\((4,3)\\notin R\\)؛ وليست متعدية، إذ \\((1,2)\\) و\\((2,3)\\) في \\(R\\) لكن \\((1,3)\\) ليس فيها. [درجة] علاقة التكافؤ المحتوية على \\(R\\) يجب أن تضع \\(1\\) و\\(2\\) و\\(3\\) في فئة واحدة بسبب الدورة، وأن تضع \\(4\\) أيضًا في تلك الفئة لأن \\((3,4)\\in R\\). إذن العناصر الأربعة كلها في فئة واحدة وأصغر علاقة تكافؤ كهذه هي العلاقة الشاملة، أي كل الأزواج الـ\\(16\\) في \\(\\{1,2,3,4\\}\\times\\{1,2,3,4\\}\\). ويُقبل حساب الإغلاق بخوارزم Warshall أو بالتركيب المتكرر طريقًا بديلًا."
+    },
+    {
+      "id": "q17",
+      "key": "discrete-structure/final-01/q17",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "An RSA key is built from the primes \\(p=11\\) and \\(q=13\\) with public exponent \\(e=11\\). (a) Compute \\(n\\) and \\(\\varphi(n)\\), and state the public key. (b) Find the private exponent \\(d\\). (c) Encrypt the message \\(m=6\\). (d) Decrypt your ciphertext and confirm that you recover \\(m\\). Show your modular arithmetic.",
+      "question_ar": "يُبنى مفتاح RSA من العددين الأوليين \\(p=11\\) و\\(q=13\\) مع الأس العام \\(e=11\\). (أ) احسب \\(n\\) و\\(\\varphi(n)\\)، واذكر المفتاح العام. (ب) أوجد الأس الخاص \\(d\\). (ج) شفّر الرسالة \\(m=6\\). (د) فكّ تشفير النص المشفر الذي حصلت عليه وتأكد أنك تستعيد \\(m\\). بيّن حساباتك modulo.",
+      "image": null,
+      "marks": 4,
+      "model_answer_en": "[1 mark] \\(n=pq=11\\cdot13=143\\) and \\(\\varphi(n)=(p-1)(q-1)=10\\cdot12=120\\). The public key is \\((n,e)=(143,11)\\). [1 mark] The private exponent \\(d\\) satisfies \\(ed\\equiv1\\pmod{120}\\). Since \\(11\\cdot11=121\\equiv1\\pmod{120}\\), we may take \\(d=11\\). This equality of \\(e\\) and \\(d\\) is a coincidence of these small numbers, not a general rule. Accept \\(d=11+120t\\) for any non-negative integer \\(t\\), with \\(11\\) the standard smallest choice; finding \\(d\\) by the extended Euclidean algorithm is an acceptable alternative route. [1 mark] The ciphertext is \\(c\\equiv m^{e}=6^{11}\\pmod{143}\\). By repeated squaring, \\(6^{2}=36\\), \\(6^{4}=36^{2}=1296\\equiv9\\pmod{143}\\) and \\(6^{8}\\equiv9^{2}=81\\pmod{143}\\); hence \\(6^{11}=6^{8}\\cdot6^{2}\\cdot6\\equiv81\\cdot36\\cdot6\\equiv56\\cdot6=336\\equiv50\\pmod{143}\\), so \\(c=50\\). [1 mark] Decrypting, \\(c^{d}=50^{11}\\pmod{143}\\): \\(50^{2}=2500\\equiv69\\pmod{143}\\), \\(50^{4}\\equiv69^{2}=4761\\equiv42\\pmod{143}\\) and \\(50^{8}\\equiv42^{2}=1764\\equiv48\\pmod{143}\\); hence \\(50^{11}=50^{8}\\cdot50^{2}\\cdot50\\equiv48\\cdot69\\cdot50\\equiv23\\cdot50=1150\\equiv6\\pmod{143}\\), recovering \\(m=6\\) as required.",
+      "model_answer_ar": "[درجة] \\(n=pq=11\\cdot13=143\\) و\\(\\varphi(n)=(p-1)(q-1)=10\\cdot12=120\\). والمفتاح العام هو \\((n,e)=(143,11)\\). [درجة] الأس الخاص \\(d\\) يحقق \\(ed\\equiv1\\pmod{120}\\). وبما أن \\(11\\cdot11=121\\equiv1\\pmod{120}\\)، يمكن أخذ \\(d=11\\). وتساوي \\(e\\) و\\(d\\) هنا مصادفة من هذه الأعداد الصغيرة، لا قاعدة عامة. ويُقبل \\(d=11+120t\\) لأي عدد صحيح غير سالب \\(t\\)، مع كون \\(11\\) هو الاختيار الأصغر المعتاد؛ ويُقبل إيجاد \\(d\\) بخوارزم Euclid الموسع طريقًا بديلًا. [درجة] النص المشفر هو \\(c\\equiv m^{e}=6^{11}\\pmod{143}\\). وبالتربيع المتكرر، \\(6^{2}=36\\)، و\\(6^{4}=36^{2}=1296\\equiv9\\pmod{143}\\)، و\\(6^{8}\\equiv9^{2}=81\\pmod{143}\\)؛ إذن \\(6^{11}=6^{8}\\cdot6^{2}\\cdot6\\equiv81\\cdot36\\cdot6\\equiv56\\cdot6=336\\equiv50\\pmod{143}\\)، فيكون \\(c=50\\). [درجة] بفك التشفير، \\(c^{d}=50^{11}\\pmod{143}\\): \\(50^{2}=2500\\equiv69\\pmod{143}\\)، و\\(50^{4}\\equiv69^{2}=4761\\equiv42\\pmod{143}\\)، و\\(50^{8}\\equiv42^{2}=1764\\equiv48\\pmod{143}\\)؛ إذن \\(50^{11}=50^{8}\\cdot50^{2}\\cdot50\\equiv48\\cdot69\\cdot50\\equiv23\\cdot50=1150\\equiv6\\pmod{143}\\)، فنستعيد \\(m=6\\) كما هو مطلوب."
+    },
+    {
+      "id": "q18",
+      "key": "discrete-structure/final-01/q18",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "(a) Write \\(540\\) as a product of prime powers and use it to compute Euler's totient \\(\\varphi(540)\\). (b) Use the Euclidean algorithm to compute \\(\\gcd(391,299)\\), showing each step. (c) Hence compute \\(\\operatorname{lcm}(391,299)\\).",
+      "question_ar": "(أ) اكتب \\(540\\) حاصل ضرب قوى أعداد أولية واستخدم ذلك لحساب دالة Euler ‏\\(\\varphi(540)\\). (ب) استخدم خوارزم Euclid لحساب \\(\\gcd(391,299)\\)، مبينًا كل خطوة. (ج) ومن ثم احسب \\(\\operatorname{lcm}(391,299)\\).",
+      "image": null,
+      "marks": 3,
+      "model_answer_en": "[1 mark] \\(540=54\\cdot10=2^{2}\\cdot3^{3}\\cdot5\\). Hence \\(\\varphi(540)=540\\left(1-\\frac{1}{2}\\right)\\left(1-\\frac{1}{3}\\right)\\left(1-\\frac{1}{5}\\right)=540\\cdot\\frac{1}{2}\\cdot\\frac{2}{3}\\cdot\\frac{4}{5}=144\\). Accept also the multiplicative computation \\(\\varphi(540)=\\varphi(4)\\varphi(27)\\varphi(5)=2\\cdot18\\cdot4=144\\). [1 mark] Euclidean algorithm: \\(391=1\\cdot299+92\\); \\(299=3\\cdot92+23\\); \\(92=4\\cdot23+0\\). The last non-zero remainder is \\(23\\), so \\(\\gcd(391,299)=23\\). [1 mark] \\(\\operatorname{lcm}(391,299)=\\frac{391\\cdot299}{\\gcd(391,299)}=\\frac{391\\cdot299}{23}=17\\cdot299=5083\\). As a check, \\(391=17\\cdot23\\) and \\(299=13\\cdot23\\) with \\(17\\) and \\(13\\) coprime, so the least common multiple is \\(13\\cdot17\\cdot23=5083\\).",
+      "model_answer_ar": "[درجة] \\(540=54\\cdot10=2^{2}\\cdot3^{3}\\cdot5\\). إذن \\(\\varphi(540)=540\\left(1-\\frac{1}{2}\\right)\\left(1-\\frac{1}{3}\\right)\\left(1-\\frac{1}{5}\\right)=540\\cdot\\frac{1}{2}\\cdot\\frac{2}{3}\\cdot\\frac{4}{5}=144\\). ويُقبل أيضًا الحساب بالخاصية الضربية \\(\\varphi(540)=\\varphi(4)\\varphi(27)\\varphi(5)=2\\cdot18\\cdot4=144\\). [درجة] خوارزم Euclid: \\(391=1\\cdot299+92\\)؛ و\\(299=3\\cdot92+23\\)؛ و\\(92=4\\cdot23+0\\). وآخر باقٍ غير صفري هو \\(23\\)، إذن \\(\\gcd(391,299)=23\\). [درجة] \\(\\operatorname{lcm}(391,299)=\\frac{391\\cdot299}{\\gcd(391,299)}=\\frac{391\\cdot299}{23}=17\\cdot299=5083\\). وللتحقق، \\(391=17\\cdot23\\) و\\(299=13\\cdot23\\) مع كون \\(17\\) و\\(13\\) أوليين فيما بينهما، فالمضاعف المشترك الأصغر هو \\(13\\cdot17\\cdot23=5083\\)."
+    },
+    {
+      "id": "q19",
+      "key": "discrete-structure/final-01/q19",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "(a) Use the master theorem to give a tight \\(\\Theta\\) bound for each of \\(T(n)=2T\\left(\\frac{n}{2}\\right)+n\\), \\(T(n)=4T\\left(\\frac{n}{2}\\right)+n^{2}\\) and \\(T(n)=2T\\left(\\frac{n}{2}\\right)+n^{2}\\), naming the case used each time. (b) Solve the recurrence \\(a_{n}=5a_{n-1}-6a_{n-2}\\) with \\(a_{0}=1\\) and \\(a_{1}=5\\), giving a closed form for \\(a_{n}\\).",
+      "question_ar": "(أ) استخدم نظرية master theorem لإعطاء حد \\(\\Theta\\) محكم لكل من \\(T(n)=2T\\left(\\frac{n}{2}\\right)+n\\) و\\(T(n)=4T\\left(\\frac{n}{2}\\right)+n^{2}\\) و\\(T(n)=2T\\left(\\frac{n}{2}\\right)+n^{2}\\)، مع تسمية الحالة المستخدمة في كل مرة. (ب) حلّ علاقة التكرار \\(a_{n}=5a_{n-1}-6a_{n-2}\\) مع \\(a_{0}=1\\) و\\(a_{1}=5\\)، معطيًا صيغة مغلقة لـ\\(a_{n}\\).",
+      "image": null,
+      "marks": 4,
+      "model_answer_en": "[1 mark] For \\(T(n)=2T\\left(\\frac{n}{2}\\right)+n\\): \\(a=2\\), \\(b=2\\), so \\(n^{\\log_{b}a}=n^{1}=n\\), which matches \\(f(n)=n\\); this is case 2, giving \\(T(n)=\\Theta(n\\log n)\\). For \\(T(n)=4T\\left(\\frac{n}{2}\\right)+n^{2}\\): \\(a=4\\), \\(b=2\\), so \\(n^{\\log_{b}a}=n^{2}\\), which matches \\(f(n)=n^{2}\\); this is again case 2, giving \\(T(n)=\\Theta(n^{2}\\log n)\\). [1 mark] For \\(T(n)=2T\\left(\\frac{n}{2}\\right)+n^{2}\\): \\(n^{\\log_{b}a}=n\\), and \\(f(n)=n^{2}\\) is polynomially larger, so this is case 3. The regularity condition holds because \\(2\\left(\\frac{n}{2}\\right)^{2}=\\frac{n^{2}}{2}\\le c n^{2}\\) with \\(c=\\frac{1}{2}<1\\). Hence \\(T(n)=\\Theta(n^{2})\\). Accept \\(\\log_{2}\\) written explicitly in place of \\(\\log\\) in the first two bounds. [1 mark] The characteristic equation of \\(a_{n}=5a_{n-1}-6a_{n-2}\\) is \\(r^{2}-5r+6=0\\), that is, \\((r-2)(r-3)=0\\), with roots \\(r=2\\) and \\(r=3\\). So \\(a_{n}=A\\cdot2^{n}+B\\cdot3^{n}\\) for constants \\(A\\) and \\(B\\). [1 mark] The initial conditions give \\(A+B=1\\) and \\(2A+3B=5\\); solving, \\(B=3\\) and \\(A=-2\\). Hence \\(a_{n}=3\\cdot3^{n}-2\\cdot2^{n}\\). As a check, \\(a_{2}=3\\cdot9-2\\cdot4=19\\), matching \\(5a_{1}-6a_{0}=25-6=19\\). Accept the equivalent form \\(a_{n}=3^{n+1}-2^{n+1}\\).",
+      "model_answer_ar": "[درجة] لـ\\(T(n)=2T\\left(\\frac{n}{2}\\right)+n\\): \\(a=2\\) و\\(b=2\\)، فيكون \\(n^{\\log_{b}a}=n^{1}=n\\)، وهو يطابق \\(f(n)=n\\)؛ هذه الحالة 2، فتعطي \\(T(n)=\\Theta(n\\log n)\\). ولـ\\(T(n)=4T\\left(\\frac{n}{2}\\right)+n^{2}\\): \\(a=4\\) و\\(b=2\\)، فيكون \\(n^{\\log_{b}a}=n^{2}\\)، وهو يطابق \\(f(n)=n^{2}\\)؛ هذه أيضًا الحالة 2، فتعطي \\(T(n)=\\Theta(n^{2}\\log n)\\). [درجة] لـ\\(T(n)=2T\\left(\\frac{n}{2}\\right)+n^{2}\\): \\(n^{\\log_{b}a}=n\\)، و\\(f(n)=n^{2}\\) أكبر منها بدرجة كثيرة حدود، فهذه الحالة 3. وشرط الانتظام (regularity) متحقق لأن \\(2\\left(\\frac{n}{2}\\right)^{2}=\\frac{n^{2}}{2}\\le c n^{2}\\) مع \\(c=\\frac{1}{2}<1\\). إذن \\(T(n)=\\Theta(n^{2})\\). ويُقبل كتابة \\(\\log_{2}\\) صراحة بدل \\(\\log\\) في الحدين الأولين. [درجة] المعادلة المميزة لعلاقة \\(a_{n}=5a_{n-1}-6a_{n-2}\\) هي \\(r^{2}-5r+6=0\\)، أي \\((r-2)(r-3)=0\\)، وجذراها \\(r=2\\) و\\(r=3\\). إذن \\(a_{n}=A\\cdot2^{n}+B\\cdot3^{n}\\) لثابتين \\(A\\) و\\(B\\). [درجة] الشرطان الابتدائيان يعطيان \\(A+B=1\\) و\\(2A+3B=5\\)؛ وبالحل، \\(B=3\\) و\\(A=-2\\). إذن \\(a_{n}=3\\cdot3^{n}-2\\cdot2^{n}\\). وللتحقق، \\(a_{2}=3\\cdot9-2\\cdot4=19\\)، وهو يطابق \\(5a_{1}-6a_{0}=25-6=19\\). وتُقبل الصيغة المكافئة \\(a_{n}=3^{n+1}-2^{n+1}\\)."
+    },
+    {
+      "id": "q20",
+      "key": "discrete-structure/final-01/q20",
+      "type": "essay",
+      "answer_mode": "photo",
+      "question_en": "A travelling salesman must start at city \\(A\\), visit each of the cities \\(B\\), \\(C\\), \\(D\\) and \\(E\\) exactly once, and return to \\(A\\). The diagram shows the complete graph of the five cities; each edge label is the travel cost between its two cities. (a) Find an optimal tour and its total cost, justifying that no cheaper tour exists. (b) Apply the nearest neighbour heuristic starting at \\(A\\): give the tour it produces and its total cost. (c) What does the comparison show about the nearest neighbour heuristic?",
+      "question_ar": "يجب على بائع متجول (travelling salesman) أن يبدأ من المدينة \\(A\\)، ويزور كلًّا من المدن \\(B\\) و\\(C\\) و\\(D\\) و\\(E\\) مرة واحدة بالضبط، ويعود إلى \\(A\\). يُظهر الشكل الرسم الكامل للمدن الخمس؛ ووسم كل حافة هو تكلفة السفر بين مدينتيها. (أ) أوجد جولة مثلى وتكلفتها الكلية، مع تعليل عدم وجود جولة أرخص. (ب) طبّق استدلال أقرب جار (nearest neighbour) بدءًا من \\(A\\): اذكر الجولة التي ينتجها وتكلفتها الكلية. (ج) ماذا توضح المقارنة عن استدلال أقرب جار؟",
+      "image": null,
+      "diagram": {
+        "kind": "graph",
+        "title_en": "Five cities and travel costs",
+        "title_ar": "خمس مدن وتكاليف السفر",
+        "caption_en": "Each edge label is the travel cost between its two cities.",
+        "caption_ar": "وسم كل حافة هو تكلفة السفر بين مدينتيها.",
+        "nodes": [
+          {
+            "id": "A",
+            "label_ar": "A",
+            "label_en": "A"
+          },
+          {
+            "id": "B",
+            "label_ar": "B",
+            "label_en": "B"
+          },
+          {
+            "id": "C",
+            "label_ar": "C",
+            "label_en": "C"
+          },
+          {
+            "id": "D",
+            "label_ar": "D",
+            "label_en": "D"
+          },
+          {
+            "id": "E",
+            "label_ar": "E",
+            "label_en": "E"
+          }
+        ],
+        "edges": [
+          {
+            "from": "A",
+            "to": "B",
+            "label_ar": "4",
+            "label_en": "4"
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "label_ar": "3",
+            "label_en": "3"
+          },
+          {
+            "from": "A",
+            "to": "D",
+            "label_ar": "4",
+            "label_en": "4"
+          },
+          {
+            "from": "A",
+            "to": "E",
+            "label_ar": "4",
+            "label_en": "4"
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "label_ar": "5",
+            "label_en": "5"
+          },
+          {
+            "from": "B",
+            "to": "D",
+            "label_ar": "12",
+            "label_en": "12"
+          },
+          {
+            "from": "B",
+            "to": "E",
+            "label_ar": "5",
+            "label_en": "5"
+          },
+          {
+            "from": "C",
+            "to": "D",
+            "label_ar": "2",
+            "label_en": "2"
+          },
+          {
+            "from": "C",
+            "to": "E",
+            "label_ar": "9",
+            "label_en": "9"
+          },
+          {
+            "from": "D",
+            "to": "E",
+            "label_ar": "11",
+            "label_en": "11"
+          }
+        ],
+        "layout": "circle"
+      },
+      "marks": 4,
+      "model_answer_en": "[1 mark] Fixing the start at \\(A\\) removes rotations of the same tour, and a tour and its reverse have the same cost, so the number of distinct tours to check is \\(\\frac{(5-1)!}{2}=12\\). [1 mark] Evaluating all twelve: \\(A\\!-\\!B\\!-\\!C\\!-\\!D\\!-\\!E\\!-\\!A\\) costs \\(26\\); \\(A\\!-\\!B\\!-\\!C\\!-\\!E\\!-\\!D\\!-\\!A\\) costs \\(33\\); \\(A\\!-\\!B\\!-\\!D\\!-\\!C\\!-\\!E\\!-\\!A\\) costs \\(31\\); \\(A\\!-\\!B\\!-\\!D\\!-\\!E\\!-\\!C\\!-\\!A\\) costs \\(39\\); \\(A\\!-\\!B\\!-\\!E\\!-\\!C\\!-\\!D\\!-\\!A\\) costs \\(24\\); \\(A\\!-\\!B\\!-\\!E\\!-\\!D\\!-\\!C\\!-\\!A\\) costs \\(25\\); \\(A\\!-\\!C\\!-\\!B\\!-\\!D\\!-\\!E\\!-\\!A\\) costs \\(35\\); \\(A\\!-\\!C\\!-\\!B\\!-\\!E\\!-\\!D\\!-\\!A\\) costs \\(28\\); \\(A\\!-\\!C\\!-\\!D\\!-\\!B\\!-\\!E\\!-\\!A\\) costs \\(26\\); \\(A\\!-\\!C\\!-\\!E\\!-\\!B\\!-\\!D\\!-\\!A\\) costs \\(33\\); \\(A\\!-\\!D\\!-\\!B\\!-\\!C\\!-\\!E\\!-\\!A\\) costs \\(34\\); \\(A\\!-\\!D\\!-\\!C\\!-\\!B\\!-\\!E\\!-\\!A\\) costs \\(20\\). The smallest of these costs is \\(20\\), so no cheaper tour exists. [1 mark] An optimal tour is \\(A\\to D\\to C\\to B\\to E\\to A\\) with total cost \\(4+2+5+5+4=20\\). Accept its reverse \\(A\\to E\\to B\\to C\\to D\\to A\\), with the same cost. [1 mark] Nearest neighbour from \\(A\\) goes to the cheapest unvisited city each time: from \\(A\\) to \\(C\\) with cost \\(3\\), then \\(C\\) to \\(D\\) with cost \\(2\\), then \\(D\\) to \\(E\\) with cost \\(11\\) rather than \\(D\\) to \\(B\\) with cost \\(12\\), then \\(E\\) to \\(B\\) with cost \\(5\\), then back \\(B\\) to \\(A\\) with cost \\(4\\); total \\(3+2+11+5+4=25\\). Since \\(25>20\\), the nearest neighbour heuristic does not guarantee an optimal tour: a locally cheapest choice can force an expensive edge later.",
+      "model_answer_ar": "[درجة] تثبيت البداية عند \\(A\\) يزيل تدويرات الجولة نفسها، والجولة وعكسها لهما التكلفة نفسها، فعدد الجولات المختلفة الواجب فحصها هو \\(\\frac{(5-1)!}{2}=12\\). [درجة] بتقييم الاثنتي عشرة كلها: \\(A\\!-\\!B\\!-\\!C\\!-\\!D\\!-\\!E\\!-\\!A\\) تكلفتها \\(26\\)؛ و\\(A\\!-\\!B\\!-\\!C\\!-\\!E\\!-\\!D\\!-\\!A\\) تكلفتها \\(33\\)؛ و\\(A\\!-\\!B\\!-\\!D\\!-\\!C\\!-\\!E\\!-\\!A\\) تكلفتها \\(31\\)؛ و\\(A\\!-\\!B\\!-\\!D\\!-\\!E\\!-\\!C\\!-\\!A\\) تكلفتها \\(39\\)؛ و\\(A\\!-\\!B\\!-\\!E\\!-\\!C\\!-\\!D\\!-\\!A\\) تكلفتها \\(24\\)؛ و\\(A\\!-\\!B\\!-\\!E\\!-\\!D\\!-\\!C\\!-\\!A\\) تكلفتها \\(25\\)؛ و\\(A\\!-\\!C\\!-\\!B\\!-\\!D\\!-\\!E\\!-\\!A\\) تكلفتها \\(35\\)؛ و\\(A\\!-\\!C\\!-\\!B\\!-\\!E\\!-\\!D\\!-\\!A\\) تكلفتها \\(28\\)؛ و\\(A\\!-\\!C\\!-\\!D\\!-\\!B\\!-\\!E\\!-\\!A\\) تكلفتها \\(26\\)؛ و\\(A\\!-\\!C\\!-\\!E\\!-\\!B\\!-\\!D\\!-\\!A\\) تكلفتها \\(33\\)؛ و\\(A\\!-\\!D\\!-\\!B\\!-\\!C\\!-\\!E\\!-\\!A\\) تكلفتها \\(34\\)؛ و\\(A\\!-\\!D\\!-\\!C\\!-\\!B\\!-\\!E\\!-\\!A\\) تكلفتها \\(20\\). وأصغر هذه التكاليف \\(20\\)، فلا توجد جولة أرخص. [درجة] جولة مثلى هي \\(A\\to D\\to C\\to B\\to E\\to A\\) بتكلفة كلية \\(4+2+5+5+4=20\\). ويُقبل عكسها \\(A\\to E\\to B\\to C\\to D\\to A\\) بالتكلفة نفسها. [درجة] أقرب جار من \\(A\\) يذهب كل مرة إلى أرخص مدينة غير مزورة: من \\(A\\) إلى \\(C\\) بتكلفة \\(3\\)، ثم \\(C\\) إلى \\(D\\) بتكلفة \\(2\\)، ثم \\(D\\) إلى \\(E\\) بتكلفة \\(11\\) بدل \\(D\\) إلى \\(B\\) بتكلفة \\(12\\)، ثم \\(E\\) إلى \\(B\\) بتكلفة \\(5\\)، ثم العودة \\(B\\) إلى \\(A\\) بتكلفة \\(4\\)؛ والمجموع \\(3+2+11+5+4=25\\). وبما أن \\(25>20\\)، فاستدلال أقرب جار لا يضمن جولة مثلى: فالاختيار الأرخص محليًا قد يفرض حافة غالية لاحقًا."
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "schema_version": 4,
+  "subject": "math-3",
+  "lecture": 2,
+  "title_en": "Laplace Transform: Trigonometric and Hyperbolic Functions, Shift Rules, and the Inverse Transform",
+  "title_ar": "تحويل لابلاس: الدوال المثلثية والزائدية وقواعد الإزاحة والتحويل العكسي",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_en": "The standard table",
+      "text_ar": "جدول القوانين الأساسية"
+    },
+    {
+      "type": "text",
+      "text_en": "This lecture continues the Laplace transform from the previous lecture, so its standard table must be known by heart. In the table, \\(f(t)\\) is the function of \\(t\\) and \\(\\mathcal{L}\\{f(t)\\}\\) is its transform, a function of \\(s\\).",
+      "text_ar": "هذه المحاضرة تكملة لتحويل لابلاس من المحاضرة السابقة، ولذلك يجب حفظ جدول قوانينه الأساسية. في الجدول، \\(f(t)\\) هي الدالة في \\(t\\)، و\\(\\mathcal{L}\\{f(t)\\}\\) هو تحويلها، وهو دالة في \\(s\\)."
+    },
+    {
+      "type": "table",
+      "title_en": "Standard Laplace transforms",
+      "title_ar": "تحويلات لابلاس الأساسية",
+      "columns_en": [
+        "\\(f(t)\\)",
+        "\\(\\mathcal{L}\\{f(t)\\}\\)"
+      ],
+      "columns_ar": [
+        "\\(f(t)\\)",
+        "\\(\\mathcal{L}\\{f(t)\\}\\)"
+      ],
+      "rows_en": [
+        [
+          "\\(1\\)",
+          "\\(\\frac{1}{s}\\)"
+        ],
+        [
+          "\\(e^{at}\\)",
+          "\\(\\frac{1}{s-a}\\)"
+        ],
+        [
+          "\\(t^{n}\\)",
+          "\\(\\frac{n!}{s^{n+1}}\\)"
+        ],
+        [
+          "\\(\\sin at\\)",
+          "\\(\\frac{a}{s^{2}+a^{2}}\\)"
+        ],
+        [
+          "\\(\\cos at\\)",
+          "\\(\\frac{s}{s^{2}+a^{2}}\\)"
+        ],
+        [
+          "\\(\\sinh at\\)",
+          "\\(\\frac{a}{s^{2}-a^{2}}\\)"
+        ],
+        [
+          "\\(\\cosh at\\)",
+          "\\(\\frac{s}{s^{2}-a^{2}}\\)"
+        ],
+        [
+          "\\(e^{at}t^{n}\\)",
+          "\\(\\frac{n!}{(s-a)^{n+1}}\\)"
+        ],
+        [
+          "\\(e^{at}\\cos bt\\)",
+          "\\(\\frac{s-a}{(s-a)^{2}+b^{2}}\\)"
+        ],
+        [
+          "\\(e^{at}\\sin bt\\)",
+          "\\(\\frac{b}{(s-a)^{2}+b^{2}}\\)"
+        ]
+      ],
+      "rows_ar": [
+        [
+          "\\(1\\)",
+          "\\(\\frac{1}{s}\\)"
+        ],
+        [
+          "\\(e^{at}\\)",
+          "\\(\\frac{1}{s-a}\\)"
+        ],
+        [
+          "\\(t^{n}\\)",
+          "\\(\\frac{n!}{s^{n+1}}\\)"
+        ],
+        [
+          "\\(\\sin at\\)",
+          "\\(\\frac{a}{s^{2}+a^{2}}\\)"
+        ],
+        [
+          "\\(\\cos at\\)",
+          "\\(\\frac{s}{s^{2}+a^{2}}\\)"
+        ],
+        [
+          "\\(\\sinh at\\)",
+          "\\(\\frac{a}{s^{2}-a^{2}}\\)"
+        ],
+        [
+          "\\(\\cosh at\\)",
+          "\\(\\frac{s}{s^{2}-a^{2}}\\)"
+        ],
+        [
+          "\\(e^{at}t^{n}\\)",
+          "\\(\\frac{n!}{(s-a)^{n+1}}\\)"
+        ],
+        [
+          "\\(e^{at}\\cos bt\\)",
+          "\\(\\frac{s-a}{(s-a)^{2}+b^{2}}\\)"
+        ],
+        [
+          "\\(e^{at}\\sin bt\\)",
+          "\\(\\frac{b}{(s-a)^{2}+b^{2}}\\)"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "items_en": [
+        "For \\(\\sin at\\) and \\(\\sinh at\\), the number multiplying \\(t\\), namely \\(a\\), goes in the numerator, and its square \\(a^{2}\\) goes in the denominator.",
+        "For \\(\\cos at\\) and \\(\\cosh at\\), the numerator is \\(s\\), and the square of the number multiplying \\(t\\) goes in the denominator.",
+        "Example: \\(\\mathcal{L}\\{\\sinh 2t\\}=\\frac{2}{s^{2}-4}\\) and \\(\\mathcal{L}\\{\\cosh 2t\\}=\\frac{s}{s^{2}-4}\\), because the number multiplying \\(t\\) is \\(2\\) and its square is \\(4\\)."
+      ],
+      "items_ar": [
+        "في \\(\\sin at\\) و\\(\\sinh at\\)، الرقم المضروب في \\(t\\)، وهو \\(a\\)، يوضع في البسط، ويوضع مربعه \\(a^{2}\\) في المقام.",
+        "في \\(\\cos at\\) و\\(\\cosh at\\)، البسط هو \\(s\\)، ويوضع مربع الرقم المضروب في \\(t\\) في المقام.",
+        "مثال: \\(\\mathcal{L}\\{\\sinh 2t\\}=\\frac{2}{s^{2}-4}\\) و\\(\\mathcal{L}\\{\\cosh 2t\\}=\\frac{s}{s^{2}-4}\\)، لأن الرقم المضروب في \\(t\\) هو \\(2\\) ومربعه \\(4\\)."
+      ],
+      "title_en": "Reading the sine-type and cosine-type rules",
+      "title_ar": "قراءة قوانين النوع الجيبي والنوع الجيب تمامي"
+    },
+    {
+      "type": "callout",
+      "kind": "warning",
+      "text_en": "The sign in the denominator separates the two families: plus, \\(s^{2}+a^{2}\\), for the trigonometric functions \\(\\sin at\\) and \\(\\cos at\\), and minus, \\(s^{2}-a^{2}\\), for the hyperbolic functions \\(\\sinh at\\) and \\(\\cosh at\\).",
+      "text_ar": "إشارة المقام هي التي تفرق بين العائلتين: زائد، \\(s^{2}+a^{2}\\)، للدوال المثلثية \\(\\sin at\\) و\\(\\cos at\\)، وناقص، \\(s^{2}-a^{2}\\)، للدوال الزائدية \\(\\sinh at\\) و\\(\\cosh at\\)."
+    },
+    {
+      "type": "heading",
+      "text_en": "Worked examples: transforming a sum term by term",
+      "text_ar": "أمثلة محلولة: تحويل مجموع حدا حدا"
+    },
+    {
+      "type": "text",
+      "text_en": "Distribute the transform over the sum: transform each term on its own with its table rule, take constant multipliers outside, and keep every sign with its term.",
+      "text_ar": "وزع التحويل على المجموع: حول كل حد لوحده بقانونه من الجدول، وأخرج الثوابت المضروبة خارج التحويل، واحتفظ بإشارة كل حد معه."
+    },
+    {
+      "type": "steps",
+      "steps_en": [
+        "Find the Laplace transform of \\(g(t)=4\\cos 4t-\\sin 4t+2\\cos 10t\\).",
+        "\\(\\mathcal{L}\\{g(t)\\}=4\\mathcal{L}\\{\\cos 4t\\}-\\mathcal{L}\\{\\sin 4t\\}+2\\mathcal{L}\\{\\cos 10t\\}\\)",
+        "\\(=4\\cdot\\frac{s}{s^{2}+16}-\\frac{4}{s^{2}+16}+2\\cdot\\frac{s}{s^{2}+100}\\)",
+        "\\(=\\frac{4s-4}{s^{2}+16}+\\frac{2s}{s^{2}+100}\\)"
+      ],
+      "steps_ar": [
+        "أوجد تحويل لابلاس للدالة \\(g(t)=4\\cos 4t-\\sin 4t+2\\cos 10t\\).",
+        "\\(\\mathcal{L}\\{g(t)\\}=4\\mathcal{L}\\{\\cos 4t\\}-\\mathcal{L}\\{\\sin 4t\\}+2\\mathcal{L}\\{\\cos 10t\\}\\)",
+        "\\(=4\\cdot\\frac{s}{s^{2}+16}-\\frac{4}{s^{2}+16}+2\\cdot\\frac{s}{s^{2}+100}\\)",
+        "\\(=\\frac{4s-4}{s^{2}+16}+\\frac{2s}{s^{2}+100}\\)"
+      ],
+      "title_en": "Example 1",
+      "title_ar": "مثال 1"
+    },
+    {
+      "type": "steps",
+      "steps_en": [
+        "Find the Laplace transform of \\(h(t)=3\\sinh 2t+3\\sin 2t\\). The two terms look alike, but the hyperbolic denominator has a minus and the trigonometric denominator has a plus.",
+        "\\(\\mathcal{L}\\{h(t)\\}=3\\mathcal{L}\\{\\sinh 2t\\}+3\\mathcal{L}\\{\\sin 2t\\}\\)",
+        "\\(=3\\cdot\\frac{2}{s^{2}-4}+3\\cdot\\frac{2}{s^{2}+4}\\)",
+        "\\(=\\frac{6}{s^{2}-4}+\\frac{6}{s^{2}+4}\\)"
+      ],
+      "steps_ar": [
+        "أوجد تحويل لابلاس للدالة \\(h(t)=3\\sinh 2t+3\\sin 2t\\). الحدان متشابهان في الشكل، لكن مقام الدالة الزائدية فيه ناقص ومقام الدالة المثلثية فيه زائد.",
+        "\\(\\mathcal{L}\\{h(t)\\}=3\\mathcal{L}\\{\\sinh 2t\\}+3\\mathcal{L}\\{\\sin 2t\\}\\)",
+        "\\(=3\\cdot\\frac{2}{s^{2}-4}+3\\cdot\\frac{2}{s^{2}+4}\\)",
+        "\\(=\\frac{6}{s^{2}-4}+\\frac{6}{s^{2}+4}\\)"
+      ],
+      "title_en": "Example 2",
+      "title_ar": "مثال 2"
+    },
+    {
+      "type": "heading",
+      "text_en": "Multiplying two functions: merging with an exponential",
+      "text_ar": "ضرب دالتين: الدمج مع دالة أسية"
+    },
+    {
+      "type": "text",
+      "text_en": "The second part of the lecture is the product of two functions. When one of them is \\(e^{at}\\), write the transform of the other function \\(f(t)\\) as \\(F(s)\\). Multiplying \\(f(t)\\) by \\(e^{at}\\) merges the two rules: take the known transform of \\(f(t)\\) and replace every \\(s\\) in it by \\(s-a\\). \\[\\mathcal{L}\\{e^{at}f(t)\\}=F(s-a)\\]",
+      "text_ar": "الجزء الثاني من المحاضرة هو ضرب دالتين. عندما تكون إحداهما \\(e^{at}\\)، اكتب تحويل الدالة الأخرى \\(f(t)\\) على صورة \\(F(s)\\). ضرب \\(f(t)\\) في \\(e^{at}\\) يدمج القانونين: خذ تحويل \\(f(t)\\) المعروف واستبدل كل \\(s\\) فيه بـ \\(s-a\\). \\[\\mathcal{L}\\{e^{at}f(t)\\}=F(s-a)\\]"
+    },
+    {
+      "type": "steps",
+      "steps_en": [
+        "Start from the separate rules \\(\\mathcal{L}\\{e^{at}\\}=\\frac{1}{s-a}\\) and \\(\\mathcal{L}\\{t^{n}\\}=\\frac{n!}{s^{n+1}}\\).",
+        "In the rule for \\(t^{n}\\), the variable in the denominator is \\(s\\); merging replaces that \\(s\\) by \\(s-a\\).",
+        "\\(\\mathcal{L}\\{e^{at}t^{n}\\}=\\frac{n!}{(s-a)^{n+1}}\\)"
+      ],
+      "steps_ar": [
+        "ابدأ من القانونين المنفصلين \\(\\mathcal{L}\\{e^{at}\\}=\\frac{1}{s-a}\\) و\\(\\mathcal{L}\\{t^{n}\\}=\\frac{n!}{s^{n+1}}\\).",
+        "في قانون \\(t^{n}\\)، المتغير الموجود في المقام هو \\(s\\)؛ والدمج يستبدل هذا الـ \\(s\\) بـ \\(s-a\\).",
+        "\\(\\mathcal{L}\\{e^{at}t^{n}\\}=\\frac{n!}{(s-a)^{n+1}}\\)"
+      ],
+      "title_en": "Merging an exponential with a power of t",
+      "title_ar": "دمج دالة أسية مع قوة من t"
+    },
+    {
+      "type": "steps",
+      "steps_en": [
+        "For \\(\\mathcal{L}\\{e^{at}\\cos bt\\}\\), start from the separate rules \\(\\mathcal{L}\\{e^{at}\\}=\\frac{1}{s-a}\\) and \\(\\mathcal{L}\\{\\cos bt\\}=\\frac{s}{s^{2}+b^{2}}\\).",
+        "Replace the variable \\(s\\) in the cosine rule by \\(s-a\\), in the numerator as well as in the denominator.",
+        "\\(\\mathcal{L}\\{e^{at}\\cos bt\\}=\\frac{s-a}{(s-a)^{2}+b^{2}}\\)"
+      ],
+      "steps_ar": [
+        "لإيجاد \\(\\mathcal{L}\\{e^{at}\\cos bt\\}\\)، ابدأ من القانونين المنفصلين \\(\\mathcal{L}\\{e^{at}\\}=\\frac{1}{s-a}\\) و\\(\\mathcal{L}\\{\\cos bt\\}=\\frac{s}{s^{2}+b^{2}}\\).",
+        "استبدل المتغير \\(s\\) في قانون جيب التمام بـ \\(s-a\\)، في البسط وفي المقام معا.",
+        "\\(\\mathcal{L}\\{e^{at}\\cos bt\\}=\\frac{s-a}{(s-a)^{2}+b^{2}}\\)"
+      ],
+      "title_en": "Merging an exponential with a cosine",
+      "title_ar": "دمج دالة أسية مع جيب تمام"
+    },
+    {
+      "type": "heading",
+      "text_en": "Multiplying by a power of t",
+      "text_ar": "الضرب في قوة من t"
+    },
+    {
+      "type": "text",
+      "text_en": "There is also a rule for multiplying by \\(t^{n}\\), and problems are set on it. Transform \\(f(t)\\) first, then differentiate the result \\(n\\) times with respect to \\(s\\), and multiply by \\((-1)^{n}\\). \\[\\mathcal{L}\\{t^{n}f(t)\\}=(-1)^{n}\\frac{d^{n}}{ds^{n}}\\mathcal{L}\\{f(t)\\}\\] It is direct substitution, followed by differentiation.",
+      "text_ar": "يوجد أيضا قانون للضرب في \\(t^{n}\\)، ويأتي عليه مسائل. حول \\(f(t)\\) أولا، ثم اشتق الناتج \\(n\\) مرة بالنسبة إلى \\(s\\)، واضرب في \\((-1)^{n}\\). \\[\\mathcal{L}\\{t^{n}f(t)\\}=(-1)^{n}\\frac{d^{n}}{ds^{n}}\\mathcal{L}\\{f(t)\\}\\] المسألة تعويض مباشر، ثم اشتقاق."
+    },
+    {
+      "type": "steps",
+      "steps_en": [
+        "Example: find \\(\\mathcal{L}\\{t^{2}\\sin 2t\\}\\). Here \\(n=2\\) and \\(\\mathcal{L}\\{\\sin 2t\\}=\\frac{2}{s^{2}+4}\\).",
+        "\\(\\mathcal{L}\\{t^{2}\\sin 2t\\}=(-1)^{2}\\frac{d^{2}}{ds^{2}}\\cdot\\frac{2}{s^{2}+4}\\)",
+        "Differentiate once: \\(\\frac{d}{ds}\\left(\\frac{2}{s^{2}+4}\\right)=\\frac{-4s}{(s^{2}+4)^{2}}=-4\\cdot\\frac{s}{(s^{2}+4)^{2}}\\).",
+        "Differentiate again: \\(-4\\frac{d}{ds}\\left(\\frac{s}{(s^{2}+4)^{2}}\\right)=-4\\left[\\frac{(s^{2}+4)^{2}-s\\cdot 2(s^{2}+4)\\cdot 2s}{(s^{2}+4)^{4}}\\right]\\).",
+        "Simplify: \\(-4\\left[\\frac{(s^{2}+4)-4s^{2}}{(s^{2}+4)^{3}}\\right]=-4\\left[\\frac{-3s^{2}+4}{(s^{2}+4)^{3}}\\right]\\).",
+        "\\(\\mathcal{L}\\{t^{2}\\sin 2t\\}=\\frac{12s^{2}-16}{(s^{2}+4)^{3}}\\)"
+      ],
+      "steps_ar": [
+        "مثال: أوجد \\(\\mathcal{L}\\{t^{2}\\sin 2t\\}\\). هنا \\(n=2\\) و\\(\\mathcal{L}\\{\\sin 2t\\}=\\frac{2}{s^{2}+4}\\).",
+        "\\(\\mathcal{L}\\{t^{2}\\sin 2t\\}=(-1)^{2}\\frac{d^{2}}{ds^{2}}\\cdot\\frac{2}{s^{2}+4}\\)",
+        "اشتق مرة واحدة: \\(\\frac{d}{ds}\\left(\\frac{2}{s^{2}+4}\\right)=\\frac{-4s}{(s^{2}+4)^{2}}=-4\\cdot\\frac{s}{(s^{2}+4)^{2}}\\).",
+        "اشتق مرة أخرى: \\(-4\\frac{d}{ds}\\left(\\frac{s}{(s^{2}+4)^{2}}\\right)=-4\\left[\\frac{(s^{2}+4)^{2}-s\\cdot 2(s^{2}+4)\\cdot 2s}{(s^{2}+4)^{4}}\\right]\\).",
+        "بسط: \\(-4\\left[\\frac{(s^{2}+4)-4s^{2}}{(s^{2}+4)^{3}}\\right]=-4\\left[\\frac{-3s^{2}+4}{(s^{2}+4)^{3}}\\right]\\).",
+        "\\(\\mathcal{L}\\{t^{2}\\sin 2t\\}=\\frac{12s^{2}-16}{(s^{2}+4)^{3}}\\)"
+      ],
+      "title_en": "Example",
+      "title_ar": "مثال"
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_en": "Differentiate with respect to \\(s\\), not \\(t\\), exactly \\(n\\) times. The factor \\((-1)^{n}\\) is positive when \\(n\\) is even, as with \\(n=2\\) in the example, and negative when \\(n\\) is odd.",
+      "text_ar": "اشتق بالنسبة إلى \\(s\\)، لا بالنسبة إلى \\(t\\)، عدد \\(n\\) مرة بالضبط. العامل \\((-1)^{n}\\) يكون موجبا عندما يكون \\(n\\) زوجيا، كما في \\(n=2\\) في المثال، وسالبا عندما يكون \\(n\\) فرديا."
+    },
+    {
+      "type": "heading",
+      "text_en": "The inverse Laplace transform",
+      "text_ar": "التحويل العكسي للابلاس"
+    },
+    {
+      "type": "terms",
+      "title_en": "Key term",
+      "title_ar": "مصطلح أساسي",
+      "items": [
+        {
+          "term_en": "Inverse Laplace transform",
+          "term_ar": "التحويل العكسي للابلاس",
+          "definition_en": "The reverse of the Laplace transform: given a function of \\(s\\), find the function of \\(t\\) whose transform it is, written \\(\\mathcal{L}^{-1}\\{F(s)\\}=f(t)\\).",
+          "definition_ar": "عكس تحويل لابلاس: بمعلومية دالة في \\(s\\)، أوجد الدالة في \\(t\\) التي تحويلها هو هذه الدالة، ويكتب \\(\\mathcal{L}^{-1}\\{F(s)\\}=f(t)\\)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text_en": "The forward transform is \\(\\mathcal{L}\\{f(t)\\}=\\int_{0}^{\\infty}e^{-st}f(t)\\,dt=F(s)\\). The inverse rules are the standard rules read backwards, and the inverse transform is linear: \\(\\mathcal{L}^{-1}\\{c_{1}F(s)+c_{2}G(s)\\}=c_{1}\\mathcal{L}^{-1}\\{F(s)\\}+c_{2}\\mathcal{L}^{-1}\\{G(s)\\}\\).",
+      "text_ar": "التحويل المباشر هو \\(\\mathcal{L}\\{f(t)\\}=\\int_{0}^{\\infty}e^{-st}f(t)\\,dt=F(s)\\). وقوانين التحويل العكسي هي القوانين الأساسية مقروءة بالعكس، والتحويل العكسي خطي: \\(\\mathcal{L}^{-1}\\{c_{1}F(s)+c_{2}G(s)\\}=c_{1}\\mathcal{L}^{-1}\\{F(s)\\}+c_{2}\\mathcal{L}^{-1}\\{G(s)\\}\\)."
+    },
+    {
+      "type": "table",
+      "title_en": "Inverse Laplace transform rules",
+      "title_ar": "قوانين التحويل العكسي للابلاس",
+      "columns_en": [
+        "\\(F(s)\\)",
+        "\\(\\mathcal{L}^{-1}\\{F(s)\\}\\)"
+      ],
+      "columns_ar": [
+        "\\(F(s)\\)",
+        "\\(\\mathcal{L}^{-1}\\{F(s)\\}\\)"
+      ],
+      "rows_en": [
+        [
+          "\\(\\frac{1}{s}\\)",
+          "\\(1\\)"
+        ],
+        [
+          "\\(\\frac{c}{s}\\)",
+          "\\(c\\)"
+        ],
+        [
+          "\\(\\frac{1}{s-a}\\)",
+          "\\(e^{at}\\)"
+        ],
+        [
+          "\\(\\frac{s}{s^{2}+a^{2}}\\)",
+          "\\(\\cos at\\)"
+        ],
+        [
+          "\\(\\frac{a}{s^{2}+a^{2}}\\)",
+          "\\(\\sin at\\)"
+        ],
+        [
+          "\\(\\frac{a}{s^{2}-a^{2}}\\)",
+          "\\(\\sinh at\\)"
+        ],
+        [
+          "\\(\\frac{s}{s^{2}-a^{2}}\\)",
+          "\\(\\cosh at\\)"
+        ],
+        [
+          "\\(\\frac{1}{s^{n+1}}\\)",
+          "\\(\\frac{t^{n}}{n!}\\)"
+        ]
+      ],
+      "rows_ar": [
+        [
+          "\\(\\frac{1}{s}\\)",
+          "\\(1\\)"
+        ],
+        [
+          "\\(\\frac{c}{s}\\)",
+          "\\(c\\)"
+        ],
+        [
+          "\\(\\frac{1}{s-a}\\)",
+          "\\(e^{at}\\)"
+        ],
+        [
+          "\\(\\frac{s}{s^{2}+a^{2}}\\)",
+          "\\(\\cos at\\)"
+        ],
+        [
+          "\\(\\frac{a}{s^{2}+a^{2}}\\)",
+          "\\(\\sin at\\)"
+        ],
+        [
+          "\\(\\frac{a}{s^{2}-a^{2}}\\)",
+          "\\(\\sinh at\\)"
+        ],
+        [
+          "\\(\\frac{s}{s^{2}-a^{2}}\\)",
+          "\\(\\cosh at\\)"
+        ],
+        [
+          "\\(\\frac{1}{s^{n+1}}\\)",
+          "\\(\\frac{t^{n}}{n!}\\)"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_en": "Worked examples: inverse transform",
+      "text_ar": "أمثلة محلولة: التحويل العكسي"
+    },
+    {
+      "type": "steps",
+      "steps_en": [
+        "Find the inverse Laplace transform of \\(f(s)=\\frac{6}{s}-\\frac{1}{s-8}+\\frac{4}{s-3}\\). Each piece is direct substitution into a rule.",
+        "\\(\\mathcal{L}^{-1}\\{f(s)\\}=\\mathcal{L}^{-1}\\left\\{\\frac{6}{s}\\right\\}-\\mathcal{L}^{-1}\\left\\{\\frac{1}{s-8}\\right\\}+\\mathcal{L}^{-1}\\left\\{\\frac{4}{s-3}\\right\\}\\)",
+        "\\(=6-e^{8t}+4e^{3t}\\)"
+      ],
+      "steps_ar": [
+        "أوجد التحويل العكسي للابلاس للدالة \\(f(s)=\\frac{6}{s}-\\frac{1}{s-8}+\\frac{4}{s-3}\\). كل جزء تعويض مباشر في قانون.",
+        "\\(\\mathcal{L}^{-1}\\{f(s)\\}=\\mathcal{L}^{-1}\\left\\{\\frac{6}{s}\\right\\}-\\mathcal{L}^{-1}\\left\\{\\frac{1}{s-8}\\right\\}+\\mathcal{L}^{-1}\\left\\{\\frac{4}{s-3}\\right\\}\\)",
+        "\\(=6-e^{8t}+4e^{3t}\\)"
+      ],
+      "title_en": "Example 1",
+      "title_ar": "مثال 1"
+    },
+    {
+      "type": "steps",
+      "steps_en": [
+        "Find the inverse Laplace transform of \\(f(s)=\\frac{6s}{s^{2}+25}-\\frac{3}{s^{2}+25}\\). The sine rule needs numerator \\(5\\), since \\(25=5^{2}\\), so write the second term as \\(\\frac{3}{5}\\cdot\\frac{5}{s^{2}+25}\\).",
+        "\\(\\mathcal{L}^{-1}\\{f(s)\\}=6\\mathcal{L}^{-1}\\left\\{\\frac{s}{s^{2}+25}\\right\\}-\\frac{3}{5}\\mathcal{L}^{-1}\\left\\{\\frac{5}{s^{2}+25}\\right\\}\\)",
+        "\\(=6\\cos 5t-\\frac{3}{5}\\sin 5t\\)"
+      ],
+      "steps_ar": [
+        "أوجد التحويل العكسي للابلاس للدالة \\(f(s)=\\frac{6s}{s^{2}+25}-\\frac{3}{s^{2}+25}\\). قانون الجيب يحتاج بسطا قدره \\(5\\)، لأن \\(25=5^{2}\\)، فاكتب الحد الثاني على صورة \\(\\frac{3}{5}\\cdot\\frac{5}{s^{2}+25}\\).",
+        "\\(\\mathcal{L}^{-1}\\{f(s)\\}=6\\mathcal{L}^{-1}\\left\\{\\frac{s}{s^{2}+25}\\right\\}-\\frac{3}{5}\\mathcal{L}^{-1}\\left\\{\\frac{5}{s^{2}+25}\\right\\}\\)",
+        "\\(=6\\cos 5t-\\frac{3}{5}\\sin 5t\\)"
+      ],
+      "title_en": "Example 2",
+      "title_ar": "مثال 2"
+    },
+    {
+      "type": "steps",
+      "steps_en": [
+        "Find the inverse Laplace transform of \\(H(s)=\\frac{19}{s+2}-\\frac{1}{3s-5}-\\frac{7}{s^{5}}\\). First write \\(\\frac{1}{3s-5}=\\frac{1}{3}\\cdot\\frac{1}{s-\\frac{5}{3}}\\), and note that \\(\\frac{1}{s^{5}}\\) matches \\(\\frac{1}{s^{n+1}}\\) with \\(n=4\\).",
+        "\\(\\mathcal{L}^{-1}\\{H(s)\\}=19\\mathcal{L}^{-1}\\left\\{\\frac{1}{s+2}\\right\\}-\\frac{1}{3}\\mathcal{L}^{-1}\\left\\{\\frac{1}{s-\\frac{5}{3}}\\right\\}-7\\mathcal{L}^{-1}\\left\\{\\frac{1}{s^{5}}\\right\\}\\)",
+        "\\(=19e^{-2t}-\\frac{1}{3}e^{\\frac{5}{3}t}-7\\cdot\\frac{t^{4}}{4!}\\)"
+      ],
+      "steps_ar": [
+        "أوجد التحويل العكسي للابلاس للدالة \\(H(s)=\\frac{19}{s+2}-\\frac{1}{3s-5}-\\frac{7}{s^{5}}\\). اكتب أولا \\(\\frac{1}{3s-5}=\\frac{1}{3}\\cdot\\frac{1}{s-\\frac{5}{3}}\\)، ولاحظ أن \\(\\frac{1}{s^{5}}\\) تطابق \\(\\frac{1}{s^{n+1}}\\) عندما \\(n=4\\).",
+        "\\(\\mathcal{L}^{-1}\\{H(s)\\}=19\\mathcal{L}^{-1}\\left\\{\\frac{1}{s+2}\\right\\}-\\frac{1}{3}\\mathcal{L}^{-1}\\left\\{\\frac{1}{s-\\frac{5}{3}}\\right\\}-7\\mathcal{L}^{-1}\\left\\{\\frac{1}{s^{5}}\\right\\}\\)",
+        "\\(=19e^{-2t}-\\frac{1}{3}e^{\\frac{5}{3}t}-7\\cdot\\frac{t^{4}}{4!}\\)"
+      ],
+      "title_en": "Example 3",
+      "title_ar": "مثال 3"
+    },
+    {
+      "type": "callout",
+      "kind": "exam",
+      "text_en": "Before inverting a term, adjust it to match a table rule exactly by factoring out a constant, as with \\(\\frac{3}{s^{2}+25}=\\frac{3}{5}\\cdot\\frac{5}{s^{2}+25}\\) and \\(\\frac{1}{3s-5}=\\frac{1}{3}\\cdot\\frac{1}{s-\\frac{5}{3}}\\). The sign in front of a term stays with that term through the inverse transform.",
+      "text_ar": "قبل إيجاد التحويل العكسي لأي حد، اضبطه ليطابق قانونا من الجدول تماما بإخراج ثابت عاملا مشتركا، كما في \\(\\frac{3}{s^{2}+25}=\\frac{3}{5}\\cdot\\frac{5}{s^{2}+25}\\) و\\(\\frac{1}{3s-5}=\\frac{1}{3}\\cdot\\frac{1}{s-\\frac{5}{3}}\\). والإشارة الموجودة أمام الحد تبقى معه خلال التحويل العكسي."
+    }
+  ],
+  "image": null
+}

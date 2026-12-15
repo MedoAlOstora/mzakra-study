@@ -1,0 +1,832 @@
+{
+  "schema_version": 4,
+  "subject": "information-systems",
+  "lecture": 8,
+  "title_en": "Security of Information Systems",
+  "title_ar": "أمن نظم المعلومات",
+  "blocks": [
+    {
+      "type": "heading",
+      "text_ar": "لماذا الأنظمة معرضة للخطر",
+      "text_en": "Why systems are vulnerable"
+    },
+    {
+      "type": "text",
+      "text_ar": "تسأل المحاضرة الثامنة عن سبب تعرض نظم المعلومات للخطر. وتعتمد الأنظمة أيضًا على أفراد وبرمجيات يرتكبون الأخطاء.",
+      "text_en": "Lecture 8 asks why information systems are vulnerable. Systems also depend on people and software that make mistakes."
+    },
+    {
+      "type": "bullets",
+      "title_ar": "ثلاث قوى تزيد المشكلة سوءًا",
+      "title_en": "Three forces make the problem worse",
+      "items_ar": [
+        "**التركيز** — البيانات التي كانت يومًا على ورق في مكاتب كثيرة أصبحت الآن في قاعدة بيانات واحدة.",
+        "**الاتصال** — الوصول إلى الإنترنت يعني أن المهاجمين يستطيعون الوصول إليك من أي مكان.",
+        "**التعقيد** — الأنظمة تعمل بملايين الأسطر من الشيفرة وتخدم آلاف المستخدمين."
+      ],
+      "items_en": [
+        "**Concentration** — data that was once on paper in many offices is now in one database.",
+        "**Connectivity** — internet access means attackers can reach you from anywhere.",
+        "**Complexity** — systems run millions of lines of code and serve thousands of users."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وكل واحد من المكونات الخمسة يمكن أن يفشل أو يُهاجم. ويعود هنا تحذير المحاضرة الأولى: الأفراد والإجراءات هما أصعب المكونات في التغيير، وغالبًا الأضعف.",
+      "text_en": "Every one of the five components can fail or be attacked. Lecture 1's warning returns here: people and procedures are the hardest components to change, and often the weakest."
+    },
+    {
+      "type": "heading",
+      "text_ar": "نقاط الضعف حسب المكون",
+      "text_en": "Vulnerabilities by component"
+    },
+    {
+      "type": "text",
+      "text_ar": "نقطة الضعف هي ضعف في نظام أو مكون أو عملية يمكن استغلاله أو يمكن أن يفشل. وتختلف نقاط الضعف باختلاف المكون:",
+      "text_en": "A vulnerability is a weakness in a system, component or process that can be exploited or can fail. The vulnerabilities differ by component:"
+    },
+    {
+      "type": "table",
+      "title_ar": "نقاط الضعف حسب المكون",
+      "title_en": "Vulnerabilities by component",
+      "columns_ar": [
+        "المكون",
+        "نقاط الضعف"
+      ],
+      "columns_en": [
+        "Component",
+        "Vulnerabilities"
+      ],
+      "rows_ar": [
+        [
+          "العتاد",
+          "السرقة والأعطال وانقطاع الكهرباء والتلف المادي"
+        ],
+        [
+          "البرمجيات",
+          "الأخطاء والثغرات غير المُرقَّعة وسوء الإعداد"
+        ],
+        [
+          "البيانات",
+          "غير مشفرة أو مكررة أو منسوخة احتياطيًا بشكل سيئ"
+        ],
+        [
+          "الإجراءات",
+          "مفقودة أو متجاهلة، وغالبًا لا توجد عملية لإنهاء وصول الموظفين عند مغادرتهم"
+        ],
+        [
+          "الأفراد",
+          "الأخطاء، والوقوع ضحية الخداع، وكلمات المرور الضعيفة، أو التصرف كـ insiders"
+        ],
+        [
+          "الشبكات",
+          "شبكات Wi-Fi مفتوحة وخدمات مكشوفة واعتراض للبيانات"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Hardware",
+          "Theft, failure, power cuts and physical damage"
+        ],
+        [
+          "Software",
+          "Bugs, unpatched flaws and misconfiguration"
+        ],
+        [
+          "Data",
+          "Unencrypted, duplicated or poorly backed up"
+        ],
+        [
+          "Procedures",
+          "Missing or ignored, and often no leaver process when staff depart"
+        ],
+        [
+          "People",
+          "Errors, falling for deception, weak passwords, or acting as insiders"
+        ],
+        [
+          "Networks",
+          "Open Wi-Fi, exposed services and interception"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "CIA triad: ما نحميه",
+      "text_en": "The CIA triad: what we protect"
+    },
+    {
+      "type": "text",
+      "text_ar": "وما تحميه المحاضرة يلخصه CIA triad:",
+      "text_en": "What the lecture protects is summarised in the CIA triad:"
+    },
+    {
+      "type": "table",
+      "title_ar": "CIA triad: ما نحميه",
+      "title_en": "The CIA triad: what we protect",
+      "columns_ar": [
+        "الركيزة",
+        "معناها",
+        "مثال على خرقها"
+      ],
+      "columns_en": [
+        "Pillar",
+        "What it means",
+        "Example breach"
+      ],
+      "rows_ar": [
+        [
+          "confidentiality",
+          "الأشخاص المصرّح لهم فقط يرون المعلومات",
+          "تسريب قائمة العملاء"
+        ],
+        [
+          "integrity",
+          "المعلومات دقيقة وغير معدَّلة",
+          "تغيير الأسعار من قبل مهاجم"
+        ],
+        [
+          "availability",
+          "الأنظمة تعمل عند الحاجة",
+          "توقف بوابة الطلبات ليوم كامل"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Confidentiality",
+          "Only authorised people see information",
+          "A customer list leaked"
+        ],
+        [
+          "Integrity",
+          "Information is accurate and unaltered",
+          "Prices changed by an attacker"
+        ],
+        [
+          "Availability",
+          "Systems work when needed",
+          "The ordering portal down for a day"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وكل ركيزة يمكن أن تفشل مستقلة عن غيرها، فحماية واحدة لا تحمي الأخريات.",
+      "text_en": "Each pillar can fail independently, so protecting one does not protect the others."
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "**افتكرها كده:** confidentiality = من يراها، integrity = هل تغيّرت، availability = هل تعمل؟",
+      "text_en": "**Remember it like this:** C = who sees it, I = is it unchanged, A = is it up?"
+    },
+    {
+      "type": "heading",
+      "text_ar": "التهديدات الرئيسية",
+      "text_en": "The main threats"
+    },
+    {
+      "type": "heading",
+      "text_ar": "malware: خمسة أشكال",
+      "text_en": "Malware: five forms"
+    },
+    {
+      "type": "text",
+      "text_ar": "malware هي برمجيات ضارة:",
+      "text_en": "Malware is malicious software:"
+    },
+    {
+      "type": "table",
+      "title_ar": "malware: خمسة أشكال",
+      "title_en": "Malware: five forms",
+      "columns_ar": [
+        "الشكل",
+        "كيف يعمل",
+        "الأثر"
+      ],
+      "columns_en": [
+        "Form",
+        "How it works",
+        "Effect"
+      ],
+      "rows_ar": [
+        [
+          "virus",
+          "يلتصق بالملفات وينتشر عند تشغيلها",
+          "الضرر والانتشار"
+        ],
+        [
+          "worm",
+          "تنتشر بنفسها عبر الشبكات",
+          "تفشٍّ سريع جدًا"
+        ],
+        [
+          "trojan",
+          "يختبئ داخل برنامج يبدو مفيدًا",
+          "يمنح المهاجمين وصولًا سريًا"
+        ],
+        [
+          "ransomware",
+          "تشفّر الملفات وتطلب دفعًا",
+          "فقدان availability"
+        ],
+        [
+          "spyware",
+          "تسجل النشاط سرًا",
+          "فقدان confidentiality"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Virus",
+          "Attaches to files and spreads when they are run",
+          "Damage and spread"
+        ],
+        [
+          "Worm",
+          "Spreads by itself across networks",
+          "Very fast outbreaks"
+        ],
+        [
+          "Trojan horse",
+          "Hides inside software that looks useful",
+          "Gives attackers secret access"
+        ],
+        [
+          "Ransomware",
+          "Encrypts files and demands payment",
+          "Loss of availability"
+        ],
+        [
+          "Spyware",
+          "Secretly records activity",
+          "Loss of confidentiality"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "social engineering: مهاجمة الأفراد",
+      "text_en": "Social engineering: attacking people"
+    },
+    {
+      "type": "text",
+      "text_ar": "social engineering هي خداع الأفراد للوصول أو الحصول على معلومات — فهي تهاجم الأفراد لا التكنولوجيا.",
+      "text_en": "Social engineering is deception of people to gain access or information — it attacks people rather than technology."
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**phishing** — رسائل بريد إلكتروني أو رسائل مزيفة تنتحل البنوك أو شركات التوصيل أو قسم تكنولوجيا المعلومات لخداع الأفراد للحصول على معلومات أو بيانات اعتماد.",
+        "**pretexting** — قصة مختلقة، مثل «أنا من قسم تكنولوجيا المعلومات، أحتاج كلمة مرورك»."
+      ],
+      "items_en": [
+        "**Phishing** — fake e-mails or messages imitating banks, couriers or IT, to trick people into giving up information or credentials.",
+        "**Pretexting** — an invented story, such as \"I am from IT, I need your password\"."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وهي تعمل على الثقة والاستعجال والخوف، ولا تستطيع الدفاعات التقنية إيقافها تمامًا. فأفضل دفاع هو أفراد مدربون:",
+      "text_en": "It works on trust, urgency and fear, and technical defences cannot fully stop it. The best defence is trained people who:"
+    },
+    {
+      "type": "steps",
+      "title_ar": "الدفاع ضد social engineering",
+      "title_en": "Defending against social engineering",
+      "steps_ar": [
+        "التوقف",
+        "التحقق عبر قناة أخرى",
+        "الإبلاغ"
+      ],
+      "steps_en": [
+        "Pause",
+        "Verify through another channel",
+        "Report"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "التهديدات الأخرى",
+      "text_en": "The other threats"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**الاختراق** — وصول غير مصرّح به عبر نقاط الضعف.",
+        "**DoS** — إغراق نظام بحركة مرور حتى يفشل ولا يستطيع خدمة المستخدمين الشرعيين.",
+        "**insiders** — موظفون يسيئون استخدام البيانات أو يكشفونها بإهمال.",
+        "**الحوادث والكوارث** — الأخطاء والحرائق والفيضانات وانقطاع الكهرباء."
+      ],
+      "items_en": [
+        "**Hacking** — unauthorised access through weak points.",
+        "**Denial of service (DoS)** — flooding a system with traffic until it fails and cannot serve legitimate users.",
+        "**Insiders** — staff misusing or carelessly exposing data.",
+        "**Accidents and disasters** — errors, fire, flood and power failure."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "قضية Target، 2013",
+      "text_en": "The Target case, 2013"
+    },
+    {
+      "type": "text",
+      "text_ar": "وتُظهر قضية Target في عام 2013 كيف تترابط هذه الأفكار.",
+      "text_en": "The Target case of 2013 shows how these ideas connect."
+    },
+    {
+      "type": "steps",
+      "title_ar": "قضية Target، 2013",
+      "title_en": "The Target case, 2013",
+      "steps_ar": [
+        "سرق المهاجمون بيانات تسجيل دخول من مورّد صغير للتدفئة والتهوية كان لديه وصول إلى شبكة متجر تجزئة أمريكي كبير",
+        "ومن هناك وصلوا إلى أنظمة الدفع",
+        "وسرقوا بيانات حوالي 40 مليون بطاقة"
+      ],
+      "steps_en": [
+        "Attackers stole login details from a small heating and ventilation supplier that had access to a large US retailer's network",
+        "From there they reached the payment systems",
+        "They stole data from about 40 million cards"
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وكانت نقطة الضعف أن وصول المورّد لم يكن مفصولًا عن أنظمة الدفع. والرابط مع المحاضرة الرابعة هو أن شبكات القيمة تشارك البيانات والمخاطر معًا.",
+      "text_en": "The weak point was supplier access that was not separated from the payment systems. The link to Lecture 4 is that value networks share data and risk."
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "text_ar": "**افتكرها كده:** قيّد وصول كل شريك وراقبه.",
+      "text_en": "**Remember it like this:** limit and monitor every partner's access."
+    },
+    {
+      "type": "heading",
+      "text_ar": "الأمن قضية إدارية",
+      "text_en": "Security is a management issue"
+    },
+    {
+      "type": "text",
+      "text_ar": "والأمن قضية إدارية وليس مجرد تكلفة تقنية:",
+      "text_en": "Security is a management issue, not only a technical cost:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**الوضع القانوني** — الواجبات القانونية بموجب قوانين حماية البيانات ومكافحة الجرائم الإلكترونية تجلب الغرامات والدعاوى بعد الخروقات.",
+        "**الثقة** — العملاء يغادرون الشركات التي تفقد بياناتهم.",
+        "**العمليات** — انقطاع الخدمة يوقف المبيعات والتوصيل والمدفوعات."
+      ],
+      "items_en": [
+        "**Legal standing** — legal duties under data protection and cybercrime laws bring fines and lawsuits after breaches.",
+        "**Trust** — customers leave firms that lose their data.",
+        "**Operations** — an outage stops sales, deliveries and payments."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الضوابط الأمنية القائمة على التكنولوجيا",
+      "text_en": "Technology-based safeguards"
+    },
+    {
+      "type": "text",
+      "text_ar": "والضوابط الأمنية القائمة على التكنولوجيا هي ضوابط عتادية وبرمجية. وتعمل بأفضل صورة مع سياسات جيدة وأفراد مدربين.",
+      "text_en": "Technology-based safeguards are hardware and software controls. They work best combined with good policies and trained people."
+    },
+    {
+      "type": "table",
+      "title_ar": "الضوابط الأمنية القائمة على التكنولوجيا: الوقاية والكشف والاسترداد",
+      "title_en": "Technology-based safeguards: prevention, detection and recovery",
+      "columns_ar": [
+        "الوظيفة",
+        "ماذا تفعل",
+        "أمثلة"
+      ],
+      "columns_en": [
+        "Function",
+        "What it does",
+        "Examples"
+      ],
+      "rows_ar": [
+        [
+          "الوقاية",
+          "توقف الحوادث",
+          "كلمات المرور وجدران الحماية والتشفير"
+        ],
+        [
+          "الكشف",
+          "يلاحظ الحوادث",
+          "تنبيهات antivirus والمراقبة"
+        ],
+        [
+          "الاسترداد",
+          "يعيد الخدمة",
+          "النسخ الاحتياطي والتكرار"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Prevention",
+          "Stops incidents",
+          "Passwords, firewalls and encryption"
+        ],
+        [
+          "Detection",
+          "Notices incidents",
+          "Antivirus alerts and monitoring"
+        ],
+        [
+          "Recovery",
+          "Restores service",
+          "Backups and redundancy"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الضوابط الستة",
+      "text_en": "The six safeguards"
+    },
+    {
+      "type": "heading",
+      "text_ar": "1. إدارة الهوية والوصول",
+      "text_en": "1. Identity and access management"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**كلمات المرور** — طويلة وفريدة ولا تُشارك أبدًا.",
+        "**MFA** — كلمة مرور مع رمز هاتف أو token.",
+        "**القياسات الحيوية** — مثل بصمة الإصبع أو التعرف على الوجه.",
+        "**حقوق الوصول** — كل مستخدم يحصل على ما تحتاجه وظيفته فقط.",
+        "**إزالة الحسابات** — يُزال الوصول عند مغادرة الأفراد.",
+        "**single sign-on** — تسجيل دخول قوي واحد لأنظمة كثيرة."
+      ],
+      "items_en": [
+        "**Passwords** — long, unique, never shared.",
+        "**Multi-factor authentication (MFA)** — a password plus a phone code or token.",
+        "**Biometrics** — such as fingerprint or face recognition.",
+        "**Access rights** — each user gets only what their job needs.",
+        "**Account removal** — access is removed when people leave.",
+        "**Single sign-on** — one strong login for many systems."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "2. ضوابط الشبكة",
+      "text_en": "2. Network safeguards"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**جدران الحماية** — ترشّح حركة المرور بين الشبكات.",
+        "**كشف التسلل** — ينبه عند حركة مرور مشبوهة.",
+        "**VPN** — اتصال مشفر للوصول عن بُعد.",
+        "**تقسيم الشبكة** — يفصل الشبكات حتى لا تنتشر الهجمات.",
+        "**شبكة Wi-Fi آمنة** — تشفير قوي، وشبكة ضيوف منفصلة.",
+        "**الحماية من هجمات DDoS** — تمتص فيضانات حركة المرور."
+      ],
+      "items_en": [
+        "**Firewalls** — filter traffic between networks.",
+        "**Intrusion detection** — alerts on suspicious traffic.",
+        "**VPNs** — an encrypted connection for remote access.",
+        "**Segmentation** — separates networks so attacks cannot spread.",
+        "**Secure Wi-Fi** — strong encryption, with a guest network apart.",
+        "**DDoS protection** — absorbs traffic floods."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "3. التشفير",
+      "text_en": "3. Encryption"
+    },
+    {
+      "type": "text",
+      "text_ar": "**التشفير** يحوّل البيانات المقروءة إلى شيفرة غير مقروءة لا يستطيع قراءتها إلا حاملو المفاتيح. وهناك نوعان:",
+      "text_en": "**Encryption** turns readable data into unreadable code that only key holders can read. There are two kinds:"
+    },
+    {
+      "type": "table",
+      "title_ar": "symmetric encryption مقابل public-key encryption",
+      "title_en": "Symmetric vs public-key encryption",
+      "columns_ar": [
+        "النوع",
+        "المفاتيح والتشغيل"
+      ],
+      "columns_en": [
+        "Type",
+        "Keys and operation"
+      ],
+      "rows_ar": [
+        [
+          "symmetric encryption",
+          "مفتاح مشترك واحد، وسريع"
+        ],
+        [
+          "public-key encryption",
+          "مفتاح عام ومفتاح خاص"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Symmetric encryption",
+          "One shared key, and fast operation"
+        ],
+        [
+          "Public-key encryption",
+          "A public key and a private key"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وتقابله في رمز القفل في المتصفح (HTTPS) وفي الهواتف والحاسبات المشفرة.",
+      "text_en": "You meet it in the padlock in the browser (HTTPS) and in encrypted phones and laptops."
+    },
+    {
+      "type": "heading",
+      "text_ar": "4. endpoint protection و patching",
+      "text_en": "4. Endpoint protection and patching"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**antivirus وEDR** — تكتشف malware وتحظرها على كل جهاز.",
+        "**patching** — تثبيت تحديثات الأمان بسرعة، لأن معظم الهجمات تستخدم ثغرات معروفة ومُصلحة.",
+        "**hardening** — إزالة البرمجيات غير المستخدمة وكلمات المرور الافتراضية."
+      ],
+      "items_en": [
+        "**Antivirus and EDR** — detect and block malware on each device.",
+        "**Patching** — installing security updates quickly, because most attacks use known, fixed flaws.",
+        "**Hardening** — removing unused software and default passwords."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "5. النسخ الاحتياطي و availability",
+      "text_en": "5. Backup and availability"
+    },
+    {
+      "type": "text",
+      "text_ar": "ويتبع النسخ الاحتياطي قاعدة 3-2-1 backup:",
+      "text_en": "Backup follows the 3-2-1 rule:"
+    },
+    {
+      "type": "steps",
+      "title_ar": "النسخ الاحتياطي: قاعدة 3-2-1 backup",
+      "title_en": "Backup: the 3-2-1 rule",
+      "steps_ar": [
+        "3 — ثلاث نسخ",
+        "2 — وسيطان",
+        "1 — نسخة خارج الموقع",
+        "ونسخة دون اتصال، ضد ransomware"
+      ],
+      "steps_en": [
+        "3 — three copies",
+        "2 — two media",
+        "1 — one off-site",
+        "And one copy offline, against ransomware"
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "واختبار الاستعادة مهم، لأن نسخة احتياطية لم تُستعد أبدًا هي مجرد أمل.",
+      "text_en": "Test restores matter, because a backup never restored is only a hope."
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**حماية الطاقة** — أجهزة UPS والمولدات للأنظمة الحرجة.",
+        "**التكرار** — خوادم وروابط شبكة احتياطية للتحول عند الأعطال.",
+        "**التعافي من الكوارث** — خطة وموقع لاستعادة الأنظمة بعد حادث كبير."
+      ],
+      "items_en": [
+        "**Power protection** — UPS and generators for critical systems.",
+        "**Redundancy** — spare servers and network links for failover.",
+        "**Disaster recovery** — a plan and a site to restore systems after a major incident."
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "6. المراقبة والسجلات",
+      "text_en": "6. Monitoring and logging"
+    },
+    {
+      "type": "text",
+      "text_ar": "وتسجل المراقبة والسجلات عمليات تسجيل الدخول والتغييرات والوصول إلى البيانات الحساسة. وتربط الأدوات الأحداث وتصدر التنبيهات.",
+      "text_en": "Monitoring and logging records logins, changes and access to sensitive data. Tools correlate events and raise alerts."
+    },
+    {
+      "type": "text",
+      "text_ar": "ويجب أن يقرأ شخص ما التنبيهات ويتصرف بناءً عليها، لأن تنبيهات Target لم يُتصرف بناءً عليها.",
+      "text_en": "Someone must read and act on alerts, because Target's alerts were not acted on."
+    },
+    {
+      "type": "heading",
+      "text_ar": "defence in depth: طبقات",
+      "text_en": "Defence in depth: layers"
+    },
+    {
+      "type": "text",
+      "text_ar": "ولا يكفي ضابط واحد وحده، لذلك تقدم المحاضرة defence in depth كطبقات: فشل واحد لا يكشف كل شيء.",
+      "text_en": "No single safeguard is enough, so the lecture presents defence in depth as layers: one failure does not expose everything."
+    },
+    {
+      "type": "steps",
+      "title_ar": "defence in depth: طبقات",
+      "title_en": "Defence in depth: layers",
+      "steps_ar": [
+        "الأفراد والسياسات — التدريب والقواعد والتحكم في الوصول",
+        "الشبكة — جدران الحماية والتقسيم",
+        "الأجهزة — endpoint protection وhardening",
+        "التطبيقات — الإعداد الآمن و patching",
+        "التشفير والنسخ الاحتياطي"
+      ],
+      "steps_en": [
+        "People and policy — training, rules and access control",
+        "Network — firewalls and segmentation",
+        "Devices — endpoint protection and hardening",
+        "Applications — secure configuration and patching",
+        "Encryption and backups"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "تنظيم الأمن: الإطار",
+      "text_en": "Organising security: the framework"
+    },
+    {
+      "type": "text",
+      "text_ar": "ويتطلب تنظيم الأمن إطارًا:",
+      "text_en": "Organising security needs a framework:"
+    },
+    {
+      "type": "steps",
+      "title_ar": "تنظيم الأمن: الإطار",
+      "title_en": "Organising security: the framework",
+      "steps_ar": [
+        "تقييم المخاطر — تحديد ما هو قيّم وما يهدده ومدى احتماله",
+        "السياسة الأمنية — قواعد للاستخدام المقبول وكلمات المرور ومعالجة البيانات",
+        "سياسة التحكم في الوصول — من يستطيع الوصول إلى ماذا، بموافقة مالكي البيانات",
+        "تخطيط الاستمرارية — إبقاء العمل مستمرًا أثناء الحوادث وبعدها",
+        "التدقيق — فحوص مستقلة للتأكد من أن الضوابط تعمل"
+      ],
+      "steps_en": [
+        "Risk assessment — identify what is valuable, what threatens it and how likely it is",
+        "Security policy — rules for acceptable use, passwords and data handling",
+        "Access control policy — who may access what, approved by data owners",
+        "Continuity planning — keep the business running during and after incidents",
+        "Audit — independent checks that controls work"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "الأمن مقابل سهولة الاستخدام",
+      "text_en": "Security vs usability"
+    },
+    {
+      "type": "text",
+      "text_ar": "ويجب أيضًا موازنة الأمن مع سهولة الاستخدام. فمزيد من الأمن يعني مزيدًا من كلمات المرور والموافقات والقيود، مما يبطئ العمل ويحبط المستخدمين — فيلجأ المستخدمون إلى حلول بديلة محفوفة بالمخاطر.",
+      "text_en": "Security must also be balanced against usability. More security means more passwords, approvals and restrictions, which slows work and frustrates users — and users then find risky workarounds."
+    },
+    {
+      "type": "text",
+      "text_ar": "وأفضل ضابط أمني هو الذي يستخدمه الناس فعلًا، لذلك يجب تصميم الأمن ليناسب طريقة عمل الناس.",
+      "text_en": "The best safeguard is one people actually use, so security should be designed to fit the way people work."
+    },
+    {
+      "type": "heading",
+      "text_ar": "أمن السحابة: cloud shared responsibility",
+      "text_en": "Cloud security: shared responsibility"
+    },
+    {
+      "type": "text",
+      "text_ar": "ويتبع الأمن في الحوسبة السحابية نموذج cloud shared responsibility.",
+      "text_en": "Security in the cloud follows a shared responsibility model."
+    },
+    {
+      "type": "table",
+      "title_ar": "أمن السحابة: cloud shared responsibility",
+      "title_en": "Cloud security: shared responsibility",
+      "columns_ar": [
+        "الطرف",
+        "مسؤول عن"
+      ],
+      "columns_en": [
+        "Party",
+        "Responsible for"
+      ],
+      "rows_ar": [
+        [
+          "المزود",
+          "مراكز البيانات المادية والعتاد والشبكة الأساسية"
+        ],
+        [
+          "العميل",
+          "حسابات المستخدمين وكلمات المرور والبيانات والإعدادات وحقوق الوصول"
+        ]
+      ],
+      "rows_en": [
+        [
+          "The provider",
+          "The physical data centres and the underlying hardware and network"
+        ],
+        [
+          "The customer",
+          "User accounts and passwords, data, configuration and access rights"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "والخطأ الشائع هو افتراض أن المزود يحمي كل شيء، وكثير من خروقات السحابة هي سوء إعداد.",
+      "text_en": "The common mistake is assuming the provider protects everything, and many cloud breaches are misconfigurations."
+    },
+    {
+      "type": "heading",
+      "text_ar": "القانون المصري",
+      "text_en": "Egyptian law"
+    },
+    {
+      "type": "text",
+      "text_ar": "وفي مصر، يجعل القانون الأمن مسألة قانونية:",
+      "text_en": "In Egypt, the law makes security a legal matter:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**القانون 175 لسنة 2018** — قانون مكافحة جرائم تقنية المعلومات: يجرّم الهجمات ويحدد واجبات لمقدمي الخدمات.",
+        "**القانون 151 لسنة 2020** — قانون حماية البيانات الشخصية: يلزم المنظمات بتأمين البيانات الشخصية والإبلاغ عن الخروقات.",
+        "**الجهات التنظيمية القطاعية** تضيف قواعدها الخاصة: فمثلًا تتبع البنوك وشركات الدفع متطلبات أمن البنك المركزي المصري."
+      ],
+      "items_en": [
+        "**Law 175 of 2018** — the Anti-Cyber and IT Crimes Law: it criminalises attacks and sets duties for service providers.",
+        "**Law 151 of 2020** — the Personal Data Protection Law: it requires organisations to secure personal data and report breaches.",
+        "**Sector regulators** add their own rules: for example, banks and payment firms follow Central Bank of Egypt security requirements."
+      ]
+    },
+    {
+      "type": "text",
+      "text_ar": "وبالنسبة لأي منظمة، فإن تسريب البيانات الشخصية الحساسة هو مسألة قانونية وليست تقنية فقط.",
+      "text_en": "For any organisation, a leak of sensitive personal data is a legal matter, not only a technical one."
+    },
+    {
+      "type": "heading",
+      "text_ar": "ست عادات أمنية شخصية",
+      "text_en": "Six personal security habits"
+    },
+    {
+      "type": "text",
+      "text_ar": "وتختتم المحاضرة بست عادات أمنية شخصية:",
+      "text_en": "The lecture closes with six personal security habits:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "مدير كلمات مرور، لكلمة مرور قوية وفريدة لكل حساب",
+        "two-factor authentication على البريد الإلكتروني والخدمات المصرفية ووسائل التواصل الاجتماعي",
+        "تثبيت التحديثات فورًا",
+        "الاحتفاظ بنسخة من الملفات المهمة في مكان ثانٍ، كنسخ احتياطي",
+        "التحقق من طلبات المال أو الرموز عبر الهاتف",
+        "تجنب الأعمال الحساسة على شبكات Wi-Fi العامة، أو استخدام VPN"
+      ],
+      "items_en": [
+        "A password manager, for a unique strong password for every account",
+        "Two-factor authentication on e-mail, banking and social media",
+        "Installing updates promptly",
+        "Keeping important files in a second place, as backups",
+        "Verifying requests for money or codes by phone",
+        "Avoiding sensitive work on public Wi-Fi, or using a VPN"
+      ]
+    },
+    {
+      "type": "heading",
+      "text_ar": "خطة أمنية أساسية",
+      "text_en": "A basic security plan"
+    },
+    {
+      "type": "text",
+      "text_ar": "وتطبق خطة أمنية أساسية المحاضرة:",
+      "text_en": "A basic security plan applies the lecture:"
+    },
+    {
+      "type": "bullets",
+      "items_ar": [
+        "**الوصول** — تسجيل دخول MFA للموظفين، مع عملية إنهاء وصول مرتبطة بالموارد البشرية.",
+        "**الشبكة** — فصل الشبكات الداخلية وشبكات المكاتب والضيوف.",
+        "**البيانات** — قاعدة بيانات مشفرة مع نسخ احتياطي ليلي ونسخة واحدة دون اتصال.",
+        "**الأجهزة** — endpoint protection و patching شهري.",
+        "**الأفراد** — تدريب على phishing لجميع الموظفين."
+      ],
+      "items_en": [
+        "**Access** — multi-factor login for staff, with a leaver process linked to HR.",
+        "**Network** — separation of internal, office and guest networks.",
+        "**Data** — an encrypted database with nightly backups and one offline copy.",
+        "**Devices** — endpoint protection and monthly patching.",
+        "**People** — phishing training for all staff."
+      ]
+    }
+  ],
+  "image": null
+}

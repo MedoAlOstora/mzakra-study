@@ -1,0 +1,1289 @@
+{
+ "schema_version": 4,
+ "subject": "discrete-structure",
+ "lecture": 6,
+ "title_en": "Chapter 6: Minimum Spanning Trees and Shortest Paths",
+ "title_ar": "الفصل السادس: Minimum Spanning Tree والـshortest paths",
+ "blocks": [
+  {
+   "type": "heading",
+   "text_ar": "Minimum Spanning Tree",
+   "text_en": "Minimum Spanning Tree"
+  },
+  {
+   "type": "text",
+   "text_ar": "الـspanning tree توصّل كل الـvertices ببعض من غير ما تعمل cycle. والـMinimum Spanning Tree ‏(MST) هي الـspanning tree اللي مجموع أوزان حوافها (الـcost) أقل ما يمكن.",
+   "text_en": "A spanning tree connects all vertices together without forming a cycle. A Minimum Spanning Tree (MST) is the spanning tree whose total edge weight (its cost) is as small as possible."
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "term_ar": "spanning tree",
+     "term_en": "spanning tree",
+     "definition_ar": "شجرة فيها كل vertices الـgraph، وفيها \\(n-1\\) حافة إذا كان عدد الـvertices هو \\(n\\).",
+     "definition_en": "A tree containing every vertex of the graph, with \\(n-1\\) edges when there are \\(n\\) vertices."
+    },
+    {
+     "term_ar": "cycle",
+     "term_en": "cycle",
+     "definition_ar": "حلقة مغلقة: طريق يرجع لنقطة بدايته. وجودها ممنوع في أي tree.",
+     "definition_en": "A closed loop: a path that returns to its start. It is forbidden in any tree."
+    },
+    {
+     "term_ar": "cost",
+     "term_en": "cost",
+     "definition_ar": "مجموع أوزان الحواف المختارة في الشجرة.",
+     "definition_en": "The sum of the weights of the chosen edges in the tree."
+    },
+    {
+     "term_ar": "greedy algorithm",
+     "term_en": "greedy algorithm",
+     "definition_ar": "خوارزمية تختار في كل خطوة أرخص اختيار متاح الآن. Kruskal وPrim كلاهما greedy.",
+     "definition_en": "An algorithm that picks the cheapest available choice at each step. Both Kruskal and Prim are greedy."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "Kruskal Algorithm",
+   "text_en": "Kruskal Algorithm"
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "رتّب كل الحواف تصاعديًا حسب الوزن.",
+    "خد أرخص حافة لسه ما اتفحصتش وارسمها.",
+    "لو الحافة هتعمل cycle مع اللي اترسم قبلها، الغيها وروّح للي بعدها.",
+    "كرّر لحد ما تختار \\(n-1\\) حافة؛ كده كل الـvertices اتوصّلت.",
+    "الـcost هو مجموع أوزان الحواف المختارة."
+   ],
+   "steps_en": [
+    "Sort all edges in increasing order of weight.",
+    "Take the cheapest edge not yet examined and draw it.",
+    "If the edge would form a cycle with those already drawn, reject it and move to the next one.",
+    "Repeat until \\(n-1\\) edges are chosen; then every vertex is connected.",
+    "The cost is the sum of the weights of the chosen edges."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "Prim Algorithm",
+   "text_en": "Prim Algorithm"
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "ابدأ من vertex واحدة وعلّم عليها إنها دخلت الشجرة.",
+    "بص على كل الحواف الطالعة من الـvertices اللي دخلت الشجرة لvertex برّه الشجرة.",
+    "اختار أرخص حافة من دول وضمّ الـvertex الجديدة للشجرة.",
+    "الحافة اللي طرفاها جوه الشجرة ما تتاخدش تاني، لأنها هتعمل cycle.",
+    "كرّر لحد ما كل الـvertices تدخل، وبعدين اجمع الأوزان عشان الـcost."
+   ],
+   "steps_en": [
+    "Start from one vertex and mark it as inside the tree.",
+    "Look at all edges going from vertices inside the tree to a vertex outside it.",
+    "Choose the cheapest of those edges and add the new vertex to the tree.",
+    "An edge with both ends already inside is never taken, because it would form a cycle.",
+    "Repeat until every vertex is inside, then add the weights for the cost."
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "Kruskal ولا Prim؟",
+   "title_en": "Kruskal or Prim?",
+   "columns_ar": [
+    "الجانب",
+    "Kruskal",
+    "Prim"
+   ],
+   "columns_en": [
+    "Aspect",
+    "Kruskal",
+    "Prim"
+   ],
+   "rows_ar": [
+    [
+     "بيبدأ منين؟",
+     "من أرخص حافة في الـgraph كله",
+     "من vertex بداية واحدة"
+    ],
+    [
+     "بيختار إيه؟",
+     "أرخص حافة ما تعملش cycle، حتى لو في مكان بعيد",
+     "أرخص حافة طالعة من الشجرة الحالية لبرّه"
+    ],
+    [
+     "الشجرة أثناء الحل",
+     "ممكن تكون كذا جزء منفصل بيتلحموا في الآخر",
+     "جزء واحد بيكبر خطوة خطوة"
+    ],
+    [
+     "إمتى يقف؟",
+     "بعد اختيار \\(n-1\\) حافة",
+     "لما كل الـvertices تدخل الشجرة"
+    ]
+   ],
+   "rows_en": [
+    [
+     "Where does it start?",
+     "From the cheapest edge in the whole graph",
+     "From one starting vertex"
+    ],
+    [
+     "What does it choose?",
+     "The cheapest edge that makes no cycle, even if far away",
+     "The cheapest edge leaving the current tree"
+    ],
+    [
+     "The tree during the solution",
+     "May be several separate parts joined at the end",
+     "One part that grows step by step"
+    ],
+    [
+     "When does it stop?",
+     "After choosing \\(n-1\\) edges",
+     "When every vertex has entered the tree"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "exam",
+   "text_ar": "أهم شرط في الطريقتين: مفيش cycle. وتقاطع حافتين في الرسم مش vertex، فما يعملش cycle لوحده.",
+   "text_en": "The key condition in both methods: no cycle. Two edges crossing in the drawing is not a vertex, so by itself it makes no cycle."
+  },
+  {
+   "type": "heading",
+   "text_ar": "مثال 1: سبع vertices",
+   "text_en": "Example 1: seven vertices"
+  },
+  {
+   "type": "diagram",
+   "kind": "tree",
+   "title_ar": "الـMST في مثال 1",
+   "title_en": "MST of Example 1",
+   "caption_ar": "الحواف المختارة: \\(a-b\\) و\\(b-d\\) و\\(d-e\\) و\\(b-g\\) و\\(g-f\\) و\\(g-c\\).",
+   "caption_en": "Chosen edges: \\(a-b\\), \\(b-d\\), \\(d-e\\), \\(b-g\\), \\(g-f\\) and \\(g-c\\).",
+   "nodes": [
+    {
+     "id": "a",
+     "label_ar": "a",
+     "label_en": "a"
+    },
+    {
+     "id": "b",
+     "label_ar": "b",
+     "label_en": "b"
+    },
+    {
+     "id": "c",
+     "label_ar": "c",
+     "label_en": "c"
+    },
+    {
+     "id": "d",
+     "label_ar": "d",
+     "label_en": "d"
+    },
+    {
+     "id": "e",
+     "label_ar": "e",
+     "label_en": "e"
+    },
+    {
+     "id": "f",
+     "label_ar": "f",
+     "label_en": "f"
+    },
+    {
+     "id": "g",
+     "label_ar": "g",
+     "label_en": "g"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label_ar": "2",
+     "label_en": "2"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label_ar": "1",
+     "label_en": "1"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label_ar": "2",
+     "label_en": "2"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "label_ar": "4",
+     "label_en": "4"
+    },
+    {
+     "from": "g",
+     "to": "f",
+     "label_ar": "1",
+     "label_en": "1"
+    },
+    {
+     "from": "g",
+     "to": "c",
+     "label_ar": "6",
+     "label_en": "6"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "Kruskal بالترتيب: \\(b-d=1\\)، \\(f-g=1\\)، \\(a-b=2\\)، \\(d-e=2\\)، ثم \\(b-e=3\\) تتلغي لأنها تعمل cycle ‏\\(b-d-e\\)، و\\(a-d=4\\) تتلغي، وبعدين \\(b-g=4\\) و\\(a-f=5\\) تتلغي و\\(c-g=6\\) تتاخد.",
+    "Prim من \\(a\\): ‏\\(a-b=2\\)، \\(b-d=1\\)، \\(d-e=2\\)، \\(b-g=4\\)، \\(g-f=1\\)، \\(g-c=6\\).",
+    "الطريقتين وصلوا لنفس الشجرة: cost ‏\\(=2+1+2+4+1+6=16\\)."
+   ],
+   "items_en": [
+    "Kruskal in order: \\(b-d=1\\), \\(f-g=1\\), \\(a-b=2\\), \\(d-e=2\\), then \\(b-e=3\\) is rejected as it makes the cycle \\(b-d-e\\), \\(a-d=4\\) is rejected, then \\(b-g=4\\), \\(a-f=5\\) is rejected and \\(c-g=6\\) is taken.",
+    "Prim from \\(a\\): \\(a-b=2\\), \\(b-d=1\\), \\(d-e=2\\), \\(b-g=4\\), \\(g-f=1\\), \\(g-c=6\\).",
+    "Both methods reach the same tree: cost \\(=2+1+2+4+1+6=16\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "مثال 2: خمس vertices",
+   "text_en": "Example 2: five vertices"
+  },
+  {
+   "type": "table",
+   "title_ar": "حل مثال 2 بالطريقتين",
+   "title_en": "Example 2 by both methods",
+   "columns_ar": [
+    "الحافة",
+    "الوزن",
+    "القرار"
+   ],
+   "columns_en": [
+    "Edge",
+    "Weight",
+    "Decision"
+   ],
+   "rows_ar": [
+    [
+     "\\(A-B\\)",
+     "2",
+     "تتاخد"
+    ],
+    [
+     "\\(B-C\\)",
+     "3",
+     "تتاخد"
+    ],
+    [
+     "\\(C-D\\)",
+     "3",
+     "تتاخد"
+    ],
+    [
+     "\\(A-C\\)",
+     "4",
+     "تتلغي: cycle ‏\\(A-B-C\\)"
+    ],
+    [
+     "\\(C-E\\)",
+     "4",
+     "تتاخد"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(A-B\\)",
+     "2",
+     "take"
+    ],
+    [
+     "\\(B-C\\)",
+     "3",
+     "take"
+    ],
+    [
+     "\\(C-D\\)",
+     "3",
+     "take"
+    ],
+    [
+     "\\(A-C\\)",
+     "4",
+     "reject: cycle \\(A-B-C\\)"
+    ],
+    [
+     "\\(C-E\\)",
+     "4",
+     "take"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text_ar": "Prim من \\(A\\) بيختار نفس الحواف بنفس الترتيب تقريبًا، والـcost في الطريقتين \\(=2+3+3+4=12\\). الحواف الأغلى \\(D-E=6\\) و\\(B-D=7\\) و\\(B-E=7\\) ما بتتلزمش بعد ما الشجرة تكمل.",
+   "text_en": "Prim from \\(A\\) chooses the same edges in nearly the same order, and the cost by both methods is \\(=2+3+3+4=12\\). The dearer edges \\(D-E=6\\), \\(B-D=7\\) and \\(B-E=7\\) are not needed once the tree is complete."
+  },
+  {
+   "type": "heading",
+   "text_ar": "مثال 3: ست vertices",
+   "text_en": "Example 3: six vertices"
+  },
+  {
+   "type": "diagram",
+   "kind": "tree",
+   "title_ar": "الـMST في مثال 3",
+   "title_en": "MST of Example 3",
+   "caption_ar": "الحافتان \\(B-E\\) و\\(C-D\\) بيتقاطعوا في الرسم، بس التقاطع مش vertex فمفيش cycle.",
+   "caption_en": "Edges \\(B-E\\) and \\(C-D\\) cross in the drawing, but the crossing is not a vertex, so there is no cycle.",
+   "nodes": [
+    {
+     "id": "A",
+     "label_ar": "A",
+     "label_en": "A"
+    },
+    {
+     "id": "B",
+     "label_ar": "B",
+     "label_en": "B"
+    },
+    {
+     "id": "C",
+     "label_ar": "C",
+     "label_en": "C"
+    },
+    {
+     "id": "D",
+     "label_ar": "D",
+     "label_en": "D"
+    },
+    {
+     "id": "E",
+     "label_ar": "E",
+     "label_en": "E"
+    },
+    {
+     "id": "F",
+     "label_ar": "F",
+     "label_en": "F"
+    }
+   ],
+   "edges": [
+    {
+     "from": "A",
+     "to": "C",
+     "label_ar": "2",
+     "label_en": "2"
+    },
+    {
+     "from": "C",
+     "to": "B",
+     "label_ar": "2",
+     "label_en": "2"
+    },
+    {
+     "from": "B",
+     "to": "E",
+     "label_ar": "2",
+     "label_en": "2"
+    },
+    {
+     "from": "C",
+     "to": "D",
+     "label_ar": "3",
+     "label_en": "3"
+    },
+    {
+     "from": "E",
+     "to": "F",
+     "label_ar": "5",
+     "label_en": "5"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "قرارات Kruskal في مثال 3",
+   "title_en": "Kruskal decisions in Example 3",
+   "columns_ar": [
+    "الحافة",
+    "الوزن",
+    "القرار والسبب"
+   ],
+   "columns_en": [
+    "Edge",
+    "Weight",
+    "Decision and reason"
+   ],
+   "rows_ar": [
+    [
+     "\\(A-C\\)",
+     "2",
+     "تتاخد"
+    ],
+    [
+     "\\(B-C\\)",
+     "2",
+     "تتاخد"
+    ],
+    [
+     "\\(B-E\\)",
+     "2",
+     "تتاخد"
+    ],
+    [
+     "\\(C-D\\)",
+     "3",
+     "تتاخد"
+    ],
+    [
+     "\\(A-B\\)",
+     "4",
+     "تتلغي: cycle ‏\\(A-C-B\\)"
+    ],
+    [
+     "\\(B-D\\)",
+     "4",
+     "تتلغي: cycle ‏\\(B-C-D\\)"
+    ],
+    [
+     "\\(D-E\\)",
+     "4",
+     "تتلغي: cycle"
+    ],
+    [
+     "\\(C-E\\)",
+     "5",
+     "تتلغي: cycle ‏\\(C-B-E\\)"
+    ],
+    [
+     "\\(E-F\\)",
+     "5",
+     "تتاخد"
+    ],
+    [
+     "\\(D-F\\)",
+     "6",
+     "تتلغي: cycle"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(A-C\\)",
+     "2",
+     "take"
+    ],
+    [
+     "\\(B-C\\)",
+     "2",
+     "take"
+    ],
+    [
+     "\\(B-E\\)",
+     "2",
+     "take"
+    ],
+    [
+     "\\(C-D\\)",
+     "3",
+     "take"
+    ],
+    [
+     "\\(A-B\\)",
+     "4",
+     "reject: cycle \\(A-C-B\\)"
+    ],
+    [
+     "\\(B-D\\)",
+     "4",
+     "reject: cycle \\(B-C-D\\)"
+    ],
+    [
+     "\\(D-E\\)",
+     "4",
+     "reject: cycle"
+    ],
+    [
+     "\\(C-E\\)",
+     "5",
+     "reject: cycle \\(C-B-E\\)"
+    ],
+    [
+     "\\(E-F\\)",
+     "5",
+     "take"
+    ],
+    [
+     "\\(D-F\\)",
+     "6",
+     "reject: cycle"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "Prim من \\(A\\): أرخص حافة طالعة هي \\(A-C=2\\)، فتدخل \\(C\\).",
+    "من \\(A\\) و\\(C\\): أرخص حافة لبرّه هي \\(C-B=2\\)، فتدخل \\(B\\). حافة \\(A-B=4\\) بقت جوه الشجرة فما تتاخدش.",
+    "من \\(A\\) و\\(C\\) و\\(B\\): أرخص حافة لبرّه هي \\(B-E=2\\)، فتدخل \\(E\\).",
+    "بعدها أرخص حافة لبرّه هي \\(C-D=3\\)، فتدخل \\(D\\).",
+    "آخر vertex هي \\(F\\) وتدخل بـ\\(E-F=5\\). الـcost ‏\\(=2+2+2+3+5=14\\)، زي Kruskal بالضبط."
+   ],
+   "steps_en": [
+    "Prim from \\(A\\): the cheapest leaving edge is \\(A-C=2\\), so \\(C\\) enters.",
+    "From \\(A\\) and \\(C\\): the cheapest edge to outside is \\(C-B=2\\), so \\(B\\) enters. Edge \\(A-B=4\\) is now inside the tree and is not taken.",
+    "From \\(A\\), \\(C\\) and \\(B\\): the cheapest edge to outside is \\(B-E=2\\), so \\(E\\) enters.",
+    "Next the cheapest edge to outside is \\(C-D=3\\), so \\(D\\) enters.",
+    "The last vertex is \\(F\\), entering by \\(E-F=5\\). Cost \\(=2+2+2+3+5=14\\), exactly as with Kruskal."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "مثال Quiz",
+   "text_en": "Quiz example"
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "Kruskal: ‏\\(B-C=1\\)، \\(A-C=2\\)، \\(D-E=2\\)، \\(E-F=3\\)، ثم \\(A-B=4\\) تتلغي لأنها تعمل cycle، وبعدين \\(B-D=5\\) تتاخد وتكمل الشجرة.",
+    "Prim من \\(A\\): ‏\\(A-C=2\\)، \\(C-B=1\\)، \\(B-D=5\\)، \\(D-E=2\\)، \\(E-F=3\\).",
+    "نفس الشجرة في الطريقتين، والـcost ‏\\(=1+2+2+3+5=13\\)."
+   ],
+   "items_en": [
+    "Kruskal: \\(B-C=1\\), \\(A-C=2\\), \\(D-E=2\\), \\(E-F=3\\), then \\(A-B=4\\) is rejected as it makes a cycle, then \\(B-D=5\\) is taken and completes the tree.",
+    "Prim from \\(A\\): \\(A-C=2\\), \\(C-B=1\\), \\(B-D=5\\), \\(D-E=2\\), \\(E-F=3\\).",
+    "The same tree by both methods, with cost \\(=1+2+2+3+5=13\\)."
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "Tree Traversal",
+   "text_en": "Tree Traversal"
+  },
+  {
+   "type": "diagram",
+   "kind": "tree",
+   "title_ar": "الشجرة المطلوب تتبّعها",
+   "title_en": "The tree to trace",
+   "caption_ar": "الـroot هو 50، والـ45 هي الـright child للـ40.",
+   "caption_en": "The root is 50, and 45 is the right child of 40.",
+   "nodes": [
+    {
+     "id": "n50",
+     "label_ar": "50",
+     "label_en": "50"
+    },
+    {
+     "id": "n30",
+     "label_ar": "30",
+     "label_en": "30"
+    },
+    {
+     "id": "n70",
+     "label_ar": "70",
+     "label_en": "70"
+    },
+    {
+     "id": "n20",
+     "label_ar": "20",
+     "label_en": "20"
+    },
+    {
+     "id": "n40",
+     "label_ar": "40",
+     "label_en": "40"
+    },
+    {
+     "id": "n60",
+     "label_ar": "60",
+     "label_en": "60"
+    },
+    {
+     "id": "n80",
+     "label_ar": "80",
+     "label_en": "80"
+    },
+    {
+     "id": "n45",
+     "label_ar": "45",
+     "label_en": "45"
+    }
+   ],
+   "edges": [
+    {
+     "from": "n50",
+     "to": "n30",
+     "directed": true
+    },
+    {
+     "from": "n50",
+     "to": "n70",
+     "directed": true
+    },
+    {
+     "from": "n30",
+     "to": "n20",
+     "directed": true
+    },
+    {
+     "from": "n30",
+     "to": "n40",
+     "directed": true
+    },
+    {
+     "from": "n40",
+     "to": "n45",
+     "directed": true
+    },
+    {
+     "from": "n70",
+     "to": "n60",
+     "directed": true
+    },
+    {
+     "from": "n70",
+     "to": "n80",
+     "directed": true
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "قواعد الـtraversal ونتائجها",
+   "title_en": "Traversal rules and results",
+   "columns_ar": [
+    "النوع",
+    "القاعدة",
+    "النتيجة على الشجرة دي"
+   ],
+   "columns_en": [
+    "Type",
+    "Rule",
+    "Result on this tree"
+   ],
+   "rows_ar": [
+    [
+     "preorder",
+     "root ثم left ثم right",
+     "50, 30, 20, 40, 45, 70, 60, 80"
+    ],
+    [
+     "inorder",
+     "left ثم root ثم right",
+     "20, 30, 40, 45, 50, 60, 70, 80"
+    ],
+    [
+     "postorder",
+     "left ثم right ثم root",
+     "20, 45, 40, 30, 60, 80, 70, 50"
+    ]
+   ],
+   "rows_en": [
+    [
+     "preorder",
+     "root, then left, then right",
+     "50, 30, 20, 40, 45, 70, 60, 80"
+    ],
+    [
+     "inorder",
+     "left, then root, then right",
+     "20, 30, 40, 45, 50, 60, 70, 80"
+    ],
+    [
+     "postorder",
+     "left, then right, then root",
+     "20, 45, 40, 30, 60, 80, 70, 50"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "tip",
+   "text_ar": "القاعدة بتتطبق على كل subtree لوحدها، مش على الشجرة كلها مرة واحدة. عشان كده الـ45 بتظهر بعد الـ40 في inorder وقبلها في postorder.",
+   "text_en": "The rule is applied to each subtree separately, not to the whole tree at once. That is why 45 appears after 40 in inorder and before it in postorder."
+  },
+  {
+   "type": "heading",
+   "text_ar": "من المحاضرة الرابعة: Dijkstra من S إلى e",
+   "text_en": "From lecture 4: Dijkstra from S to e"
+  },
+  {
+   "type": "text",
+   "text_ar": "الجدول الذي تتبعه المحاضرة صفًا بصف: العقدة التي تُوسَّع، ثم المسافات المؤقتة إلى a وb وc وd وe، وفي كل مرة تُحدَّث المسافة إن وُجد مسار أرخص.",
+   "text_en": "The table the lecture fills row by row: the node expanded, then the tentative distances to a, b, c, d and e, updating a distance whenever a cheaper path appears."
+  },
+  {
+   "type": "table",
+   "title_ar": "جدول المحاضرة",
+   "title_en": "The lecture's table",
+   "columns_ar": [
+    "العقدة",
+    "\\(a\\)",
+    "\\(b\\)",
+    "\\(c\\)",
+    "\\(d\\)",
+    "\\(e\\)"
+   ],
+   "columns_en": [
+    "Node",
+    "\\(a\\)",
+    "\\(b\\)",
+    "\\(c\\)",
+    "\\(d\\)",
+    "\\(e\\)"
+   ],
+   "rows_ar": [
+    [
+     "\\(S\\)",
+     "\\(\\infty\\)",
+     "5",
+     "\\(\\infty\\)",
+     "\\(\\infty\\)",
+     "\\(\\infty\\)"
+    ],
+    [
+     "\\(S\\)",
+     "1",
+     "5",
+     "3",
+     "2",
+     "\\(\\infty\\)"
+    ],
+    [
+     "\\(a\\)",
+     "1",
+     "3",
+     "3",
+     "2",
+     "\\(\\infty\\)"
+    ],
+    [
+     "\\(d\\)",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ],
+    [
+     "\\(b\\)",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ],
+    [
+     "\\(c\\)",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ],
+    [
+     "\\(e\\)",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(S\\)",
+     "\\(\\infty\\)",
+     "5",
+     "\\(\\infty\\)",
+     "\\(\\infty\\)",
+     "\\(\\infty\\)"
+    ],
+    [
+     "\\(S\\)",
+     "1",
+     "5",
+     "3",
+     "2",
+     "\\(\\infty\\)"
+    ],
+    [
+     "\\(a\\)",
+     "1",
+     "3",
+     "3",
+     "2",
+     "\\(\\infty\\)"
+    ],
+    [
+     "\\(d\\)",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ],
+    [
+     "\\(b\\)",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ],
+    [
+     "\\(c\\)",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ],
+    [
+     "\\(e\\)",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "المسافات النهائية والمسارات",
+   "title_en": "Final distances and paths",
+   "columns_ar": [
+    "المسار",
+    "المسافة",
+    "العقدة"
+   ],
+   "columns_en": [
+    "Path",
+    "Distance",
+    "Node"
+   ],
+   "rows_ar": [
+    [
+     "\\(S\\rightarrow a\\)",
+     "1",
+     "\\(a\\)"
+    ],
+    [
+     "\\(S\\rightarrow a\\rightarrow b\\)",
+     "3",
+     "\\(b\\)"
+    ],
+    [
+     "\\(S\\rightarrow a\\rightarrow c\\)",
+     "3",
+     "\\(c\\)"
+    ],
+    [
+     "\\(S\\rightarrow a\\rightarrow d\\)",
+     "2",
+     "\\(d\\)"
+    ],
+    [
+     "\\(S\\rightarrow a\\rightarrow d\\rightarrow e\\) (أو \\(S\\rightarrow a\\rightarrow c\\rightarrow e\\))",
+     "4",
+     "\\(e\\)"
+    ]
+   ],
+   "rows_en": [
+    [
+     "\\(S\\rightarrow a\\)",
+     "1",
+     "\\(a\\)"
+    ],
+    [
+     "\\(S\\rightarrow a\\rightarrow b\\)",
+     "3",
+     "\\(b\\)"
+    ],
+    [
+     "\\(S\\rightarrow a\\rightarrow c\\)",
+     "3",
+     "\\(c\\)"
+    ],
+    [
+     "\\(S\\rightarrow a\\rightarrow d\\)",
+     "2",
+     "\\(d\\)"
+    ],
+    [
+     "\\(S\\rightarrow a\\rightarrow d\\rightarrow e\\) (or \\(S\\rightarrow a\\rightarrow c\\rightarrow e\\))",
+     "4",
+     "\\(e\\)"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text_ar": "Dijkstra Algorithm: أقصر طريق",
+   "text_en": "Dijkstra Algorithm: shortest path"
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "ابدأ من الـsource وخلي مسافته 0، ومسافة كل vertex تانية \\(\\infty\\) في الأول.",
+    "اختار الـvertex اللي لسه ما اتثبّتتش وصاحبة أصغر مسافة مؤقتة، وثبّتها.",
+    "منها حدّث جيرانها: لو المسافة ليها زائد وزن الحافة أصغر من المسافة المسجلة للجار، استبدلها.",
+    "كرّر الاختيار والتحديث لحد ما كل الـvertices تتثبّت؛ المسافات الأخيرة هي أقصر مسافات من الـsource."
+   ],
+   "steps_en": [
+    "Start from the source with distance 0, and give every other vertex distance \\(\\infty\\) at first.",
+    "Choose the not-yet-fixed vertex with the smallest tentative distance, and fix it.",
+    "From it, update its neighbours: if its distance plus the edge weight is smaller than the neighbour's recorded distance, replace it.",
+    "Repeat choosing and updating until every vertex is fixed; the final distances are the shortest distances from the source."
+   ]
+  },
+  {
+   "type": "diagram",
+   "kind": "graph",
+   "title_ar": "graph مثال Dijkstra",
+   "title_en": "Dijkstra example graph",
+   "caption_ar": "الحواف موجّهة، والـsource هو \\(s\\).",
+   "caption_en": "The edges are directed, and the source is \\(s\\).",
+   "nodes": [
+    {
+     "id": "s",
+     "label_ar": "s",
+     "label_en": "s"
+    },
+    {
+     "id": "a",
+     "label_ar": "a",
+     "label_en": "a"
+    },
+    {
+     "id": "b",
+     "label_ar": "b",
+     "label_en": "b"
+    },
+    {
+     "id": "c",
+     "label_ar": "c",
+     "label_en": "c"
+    },
+    {
+     "id": "d",
+     "label_ar": "d",
+     "label_en": "d"
+    },
+    {
+     "id": "e",
+     "label_ar": "e",
+     "label_en": "e"
+    }
+   ],
+   "edges": [
+    {
+     "from": "s",
+     "to": "a",
+     "label_ar": "1",
+     "label_en": "1",
+     "directed": true
+    },
+    {
+     "from": "s",
+     "to": "b",
+     "label_ar": "5",
+     "label_en": "5",
+     "directed": true
+    },
+    {
+     "from": "a",
+     "to": "b",
+     "label_ar": "2",
+     "label_en": "2",
+     "directed": true
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "label_ar": "2",
+     "label_en": "2",
+     "directed": true
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "label_ar": "1",
+     "label_en": "1",
+     "directed": true
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label_ar": "2",
+     "label_en": "2",
+     "directed": true
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label_ar": "3",
+     "label_en": "3",
+     "directed": true
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "label_ar": "1",
+     "label_en": "1",
+     "directed": true
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label_ar": "2",
+     "label_en": "2",
+     "directed": true
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title_ar": "تتبّع Dijkstra خطوة خطوة",
+   "title_en": "Dijkstra trace step by step",
+   "columns_ar": [
+    "اتثبّتت",
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "columns_en": [
+    "Fixed",
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "rows_ar": [
+    [
+     "s",
+     "1",
+     "5",
+     "\\(\\infty\\)",
+     "\\(\\infty\\)",
+     "\\(\\infty\\)"
+    ],
+    [
+     "a",
+     "1",
+     "3",
+     "3",
+     "2",
+     "\\(\\infty\\)"
+    ],
+    [
+     "d",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ],
+    [
+     "b",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ],
+    [
+     "c",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ]
+   ],
+   "rows_en": [
+    [
+     "s",
+     "1",
+     "5",
+     "\\(\\infty\\)",
+     "\\(\\infty\\)",
+     "\\(\\infty\\)"
+    ],
+    [
+     "a",
+     "1",
+     "3",
+     "3",
+     "2",
+     "\\(\\infty\\)"
+    ],
+    [
+     "d",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ],
+    [
+     "b",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ],
+    [
+     "c",
+     "1",
+     "3",
+     "3",
+     "2",
+     "4"
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "أهم تحديثين: \\(b\\) نزلت من 5 إلى \\(1+2=3\\) عن طريق \\(a\\)، و\\(e\\) وصلت لـ\\(2+2=4\\) عن طريق \\(d\\).",
+    "أقصر مسافات: \\(a=1\\)، \\(b=3\\)، \\(c=3\\)، \\(d=2\\)، \\(e=4\\).",
+    "أقصر طرق: \\(s\\to a\\)، \\(s\\to a\\to b\\)، \\(s\\to a\\to c\\)، \\(s\\to a\\to d\\)، ولـ\\(e\\) طريقان بنفس الطول: \\(s\\to a\\to d\\to e\\) أو \\(s\\to a\\to c\\to e\\)."
+   ],
+   "items_en": [
+    "The two key updates: \\(b\\) drops from 5 to \\(1+2=3\\) via \\(a\\), and \\(e\\) reaches \\(2+2=4\\) via \\(d\\).",
+    "Shortest distances: \\(a=1\\), \\(b=3\\), \\(c=3\\), \\(d=2\\), \\(e=4\\).",
+    "Shortest paths: \\(s\\to a\\), \\(s\\to a\\to b\\), \\(s\\to a\\to c\\), \\(s\\to a\\to d\\), and for \\(e\\) two paths of equal length: \\(s\\to a\\to d\\to e\\) or \\(s\\to a\\to c\\to e\\)."
+   ]
+  },
+  {
+   "type": "callout",
+   "kind": "exam",
+   "text_ar": "عند التعادل، زي \\(b\\) و\\(c\\) ومسافة كل واحدة 3، أي واحدة تتثبّت الأول مش هتغيّر النتيجة. ولو التحديث الجديد يساوي المسجل، فده معناه إن في أقصر طريق تاني بنفس الطول.",
+   "text_en": "On a tie, like \\(b\\) and \\(c\\) both at distance 3, fixing either first does not change the result. If a new update equals the recorded distance, there is another shortest path of the same length."
+  },
+  {
+   "type": "heading",
+   "text_ar": "A* search: Dijkstra مع تخمين للباقي",
+   "text_en": "A* search: Dijkstra with a guess of what remains"
+  },
+  {
+   "type": "text",
+   "text_ar": "في **A* search** لكل node قيمة \\(g\\) هي كلفة الطريق الفعلية من الـstart، وقيمة \\(h\\) هي heuristic: تقدير الكلفة الباقية حتى الـgoal. نوسّع دائمًا الـnode صاحبة أصغر \\(f=g+h\\). إذا كان \\(h\\) لا يبالغ أبدًا في التقدير (admissible: \\(h\\) لا تتجاوز الكلفة الحقيقية الباقية) فأول وصول للـgoal عند توسعته هو الطريق الأمثل.",
+   "text_en": "In **A* search** each node has \\(g\\), the actual cost from the start, and \\(h\\), a heuristic estimate of the remaining cost to the goal. Always expand the node with smallest \\(f=g+h\\). If \\(h\\) never overestimates (admissible: \\(h\\) is at most the true remaining cost), the goal is optimal when it is expanded."
+  },
+  {
+   "type": "diagram",
+   "kind": "graph",
+   "title_ar": "graph مثال A* مع قيم h",
+   "title_en": "A* example graph with h values",
+   "caption_ar": "أوزان الحواف على الأسهم، و\\(h\\) بجانب كل node: \\(h(S)=6\\)، \\(h(A)=4\\)، \\(h(B)=3\\)، \\(h(G)=0\\).",
+   "caption_en": "Edge weights are on the arrows and \\(h\\) beside each node: \\(h(S)=6\\), \\(h(A)=4\\), \\(h(B)=3\\), \\(h(G)=0\\).",
+   "nodes": [
+    {
+     "id": "S",
+     "label_ar": "S h=6",
+     "label_en": "S h=6"
+    },
+    {
+     "id": "A",
+     "label_ar": "A h=4",
+     "label_en": "A h=4"
+    },
+    {
+     "id": "B",
+     "label_ar": "B h=3",
+     "label_en": "B h=3"
+    },
+    {
+     "id": "G",
+     "label_ar": "G h=0",
+     "label_en": "G h=0"
+    }
+   ],
+   "edges": [
+    {
+     "from": "S",
+     "to": "A",
+     "label_ar": "2",
+     "label_en": "2",
+     "directed": true
+    },
+    {
+     "from": "S",
+     "to": "B",
+     "label_ar": "4",
+     "label_en": "4",
+     "directed": true
+    },
+    {
+     "from": "A",
+     "to": "B",
+     "label_ar": "1",
+     "label_en": "1",
+     "directed": true
+    },
+    {
+     "from": "A",
+     "to": "G",
+     "label_ar": "6",
+     "label_en": "6",
+     "directed": true
+    },
+    {
+     "from": "B",
+     "to": "G",
+     "label_ar": "3",
+     "label_en": "3",
+     "directed": true
+    }
+   ],
+   "layout": "row"
+  },
+  {
+   "type": "steps",
+   "steps_ar": [
+    "وسّع \\(S\\): \\(g=0\\)، \\(f=6\\). جيرانه \\(A\\) بـ\\(g=2\\)، \\(f=2+4=6\\)، و\\(B\\) بـ\\(g=4\\)، \\(f=4+3=7\\).",
+    "وسّع \\(A\\) (أصغر \\(f\\)): يتحسن \\(B\\) إلى \\(g=2+1=3\\)، \\(f=3+3=6\\)، ويظهر \\(G\\) بـ\\(g=8\\)، \\(f=8\\). لا تتوقف عند أول ظهور للـgoal.",
+    "وسّع \\(B\\): يتحسن \\(G\\) إلى \\(g=3+3=6\\)، \\(f=6\\). وسّع \\(G\\) الآن: الطريق الأمثل \\(S\\to A\\to B\\to G\\) بكلفة \\(6\\)."
+   ],
+   "steps_en": [
+    "Expand \\(S\\): \\(g=0\\), \\(f=6\\). Its neighbours are \\(A\\) with \\(g=2\\), \\(f=2+4=6\\), and \\(B\\) with \\(g=4\\), \\(f=4+3=7\\).",
+    "Expand \\(A\\) (smallest \\(f\\)): \\(B\\) improves to \\(g=2+1=3\\), \\(f=3+3=6\\), and \\(G\\) appears with \\(g=8\\), \\(f=8\\). Do not stop when the goal first appears.",
+    "Expand \\(B\\): \\(G\\) improves to \\(g=3+3=6\\), \\(f=6\\). Expand \\(G\\) now: the optimal path is \\(S\\to A\\to B\\to G\\) with cost \\(6\\)."
+   ],
+   "title_ar": "مثال محسوب: ترتيب التوسعة",
+   "title_en": "Worked example: expansion order"
+  },
+  {
+   "type": "bullets",
+   "items_ar": [
+    "الفرق عن Dijkstra: Dijkstra يرتب بـ\\(g\\) وحدها (أي \\(h=0\\) للكل)، وA* يرتب بـ\\(f=g+h\\) فيتجه نحو الـgoal ويوسّع nodes أقل عادة.",
+    "حدّث \\(g\\) لأي node إذا وجدت طريقًا أرخص، حتى لو ظهرت من قبل؛ وسجّل الأب لاستعادة الطريق في النهاية.",
+    "عند تعادل \\(f\\) أي ترتيب مقبول ما لم يحدد السؤال قاعدة كسر تعادل؛ اذكر القاعدة التي استخدمتها."
+   ],
+   "items_en": [
+    "Difference from Dijkstra: Dijkstra orders by \\(g\\) alone (\\(h=0\\) everywhere); A* orders by \\(f=g+h\\), heading toward the goal and usually expanding fewer nodes.",
+    "Update a node's \\(g\\) whenever a cheaper path appears, even if it was seen before; record its parent to rebuild the path at the end.",
+    "On an \\(f\\) tie any order is acceptable unless the question fixes a tie-break rule; state the rule you used."
+   ],
+   "title_ar": "نقاط الامتحان",
+   "title_en": "Exam points"
+  }
+ ],
+ "image": null
+}

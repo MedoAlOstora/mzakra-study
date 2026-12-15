@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "subject": "technical-writing",
+  "lecture": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "key": "technical-writing/3/q1",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What is the main aim of design and usability in technical documentation?",
+      "question_ar": "ما الهدف الرئيسي من التصميم وقابلية الاستخدام في التوثيق التقني؟",
+      "image": null,
+      "choices_en": [
+        "To make documents as long and detailed as possible",
+        "To decorate documents so they look impressive",
+        "To hide complex information from users",
+        "To produce documentation that is useful, so users find the right topics and achieve their goals"
+      ],
+      "choices_ar": [
+        "جعل المستندات طويلة ومفصلة قدر الإمكان",
+        "تزيين المستندات لتبدو مبهرة",
+        "إخفاء المعلومات المعقدة عن المستخدمين",
+        "إنتاج توثيق مفيد، بحيث يجد المستخدمون الموضوعات الصحيحة ويحققون أهدافهم"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Design and usability aim to produce useful documentation. Users should find the right topics and use them to achieve their goals.",
+      "explanation_ar": "يهدف التصميم وقابلية الاستخدام إلى إنتاج توثيق مفيد. وينبغي أن يجد المستخدمون الموضوعات الصحيحة ويستخدموها لتحقيق أهدافهم."
+    },
+    {
+      "id": "q2",
+      "key": "technical-writing/3/q2",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "How many Documentation Usability heuristics are there?",
+      "question_ar": "كم عدد قواعد Documentation Usability heuristics؟",
+      "image": null,
+      "choices_en": [
+        "Six",
+        "Ten",
+        "Four",
+        "Twelve"
+      ],
+      "choices_ar": [
+        "ست",
+        "عشر",
+        "أربع",
+        "اثنتا عشرة"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "There are ten Documentation Usability heuristics. They are rules of thumb for designing, evaluating, and course-correcting technical content.",
+      "explanation_ar": "توجد عشر قواعد Documentation Usability heuristics. وهي قواعد إرشادية لتصميم المحتوى التقني وتقييمه وتصحيح مساره."
+    },
+    {
+      "id": "q3",
+      "key": "technical-writing/3/q3",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What does Arrangement refer to as a design strategy?",
+      "question_ar": "إلى ماذا يشير Arrangement كاستراتيجية تصميم؟",
+      "image": null,
+      "choices_en": [
+        "The sound or feel of a document",
+        "The degree of credibility of visual language",
+        "The order and organization of visual elements so readers can see structure, groups, differences, and hierarchies",
+        "Being brief while remaining comprehensive"
+      ],
+      "choices_ar": [
+        "صوت المستند أو إحساسه",
+        "درجة مصداقية اللغة البصرية",
+        "ترتيب العناصر البصرية وتنظيمها بحيث يرى القراء البنية والمجموعات والاختلافات والتسلسلات الهرمية",
+        "الإيجاز مع الحفاظ على الشمول"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Arrangement is the order and organization of visual elements. It helps readers see how elements group, differ, and form layers and hierarchies.",
+      "explanation_ar": "Arrangement هو ترتيب العناصر البصرية وتنظيمها. وهو يساعد القراء على رؤية كيفية تجمع العناصر واختلافها وتكوينها طبقات وتسلسلات هرمية."
+    },
+    {
+      "id": "q4",
+      "key": "technical-writing/3/q4",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which set of tools is used to create Emphasis in a document?",
+      "question_ar": "ما مجموعة الأدوات المستخدمة لإنشاء Emphasis في المستند؟",
+      "image": null,
+      "choices_en": [
+        "Placement, bolding, colour, and type size",
+        "Low contrast, complex charts, and illegible fonts",
+        "Headings, lists, charts, and images only for grouping",
+        "Spacing, images, and typefaces only for humour"
+      ],
+      "choices_ar": [
+        "الموضع، والخط العريض، واللون، وحجم الخط",
+        "التباين المنخفض، والرسوم المعقدة، والخطوط غير المقروءة",
+        "العناوين والقوائم والرسوم والصور للتجميع فقط",
+        "المسافات والصور والخطوط للفكاهة فقط"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Emphasis shows important sections, warnings, and useful tips through prominence or intensity. Placement, bolding, colour, and type size are used for this.",
+      "explanation_ar": "يُظهر Emphasis الأقسام المهمة والتحذيرات والنصائح المفيدة من خلال البروز أو الشدة. وتُستخدم لذلك المواضع والخط العريض واللون وحجم الخط."
+    },
+    {
+      "id": "q5",
+      "key": "technical-writing/3/q5",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "When working on Clarity, what should a technical writer strive to reduce?",
+      "question_ar": "عند العمل على Clarity، ما الذي ينبغي أن يسعى الكاتب التقني إلى تقليله؟",
+      "image": null,
+      "choices_en": [
+        "The number of topics users can find",
+        "Visual noise, such as low contrast, overly complex charts, and illegible fonts",
+        "The credibility of the document",
+        "All headings, lists, and images"
+      ],
+      "choices_ar": [
+        "عدد الموضوعات التي يمكن للمستخدمين العثور عليها",
+        "الضوضاء البصرية، مثل التباين المنخفض والرسوم المفرطة التعقيد والخطوط غير المقروءة",
+        "مصداقية المستند",
+        "كل العناوين والقوائم والصور"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "Clarity helps the receiver decode the message quickly and completely. Reducing visual noise prevents it from hindering comprehension.",
+      "explanation_ar": "يساعد Clarity المتلقي على فهم الرسالة بسرعة وبشكل كامل. وتقليل الضوضاء البصرية يمنعها من إعاقة الفهم."
+    },
+    {
+      "id": "q6",
+      "key": "technical-writing/3/q6",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Conciseness in document design is mainly concerned with what?",
+      "question_ar": "بماذا يهتم Conciseness في تصميم المستندات بشكل رئيسي؟",
+      "image": null,
+      "choices_en": [
+        "Making the document sound formal or humorous",
+        "Establishing credibility through error-free writing",
+        "Showing warnings through colour and bolding",
+        "Being brief and comprehensive, including managing the visual bulk and intricacy of the design"
+      ],
+      "choices_ar": [
+        "جعل المستند يبدو رسميًا أو فكاهيًا",
+        "بناء المصداقية من خلال كتابة خالية من الأخطاء",
+        "إظهار التحذيرات من خلال اللون والخط العريض",
+        "الإيجاز والشمول، بما في ذلك إدارة الحجم البصري وتعقيد التصميم"
+      ],
+      "correct_index": 3,
+      "marks": 1,
+      "explanation_en": "Conciseness is the quality of being brief and comprehensive. It includes the visual bulk and intricacy created by headings, lists, boxes, drawings, and spacing.",
+      "explanation_ar": "Conciseness هو صفة الإيجاز والشمول. ويشمل الحجم البصري والتعقيد الناتجين عن العناوين والقوائم والمربعات والرسومات والمسافات."
+    },
+    {
+      "id": "q7",
+      "key": "technical-writing/3/q7",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What mainly dictates whether a document's Tone should be formal and professional or light-hearted and humorous?",
+      "question_ar": "ما الذي يحدد بشكل رئيسي ما إذا كان Tone المستند رسميًا ومهنيًا أم خفيفًا وفكاهيًا؟",
+      "image": null,
+      "choices_en": [
+        "The number of heuristics applied",
+        "The amount of visual noise",
+        "The document type and the audience",
+        "The number of headings and lists"
+      ],
+      "choices_ar": [
+        "عدد القواعد الإرشادية المطبقة",
+        "مقدار الضوضاء البصرية",
+        "نوع المستند والجمهور",
+        "عدد العناوين والقوائم"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "Tone is the sound or feel of a document. Document type and audience dictate whether it should be formal or light-hearted.",
+      "explanation_ar": "Tone هو صوت المستند أو إحساسه. ويحدد نوع المستند والجمهور ما إذا كان ينبغي أن يكون رسميًا أم خفيفًا."
+    },
+    {
+      "id": "q8",
+      "key": "technical-writing/3/q8",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "How do technical writers build Ethos in documentation?",
+      "question_ar": "كيف يبني الكتّاب التقنيون Ethos في التوثيق؟",
+      "image": null,
+      "choices_en": [
+        "By creating professional, error-free documentation that establishes credibility",
+        "By adding as many decorative elements as possible",
+        "By using low contrast and complex charts",
+        "By making every section equally prominent"
+      ],
+      "choices_ar": [
+        "بإنشاء توثيق مهني خالٍ من الأخطاء يبني المصداقية",
+        "بإضافة أكبر عدد ممكن من العناصر الزخرفية",
+        "باستخدام تباين منخفض ورسوم معقدة",
+        "بجعل كل قسم بارزًا بالقدر نفسه"
+      ],
+      "correct_index": 0,
+      "marks": 1,
+      "explanation_en": "Ethos is the degree of credibility that visual language achieves. Professional, error-free documentation establishes credibility with the audience.",
+      "explanation_ar": "Ethos هو درجة المصداقية التي تحققها اللغة البصرية. والتوثيق المهني الخالي من الأخطاء يبني المصداقية لدى الجمهور."
+    },
+    {
+      "id": "q9",
+      "key": "technical-writing/3/q9",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "Which of the following is NOT one of the six design strategies?",
+      "question_ar": "أي مما يلي ليس واحدًا من استراتيجيات التصميم الست؟",
+      "image": null,
+      "choices_en": [
+        "Arrangement",
+        "Clarity",
+        "Decoration",
+        "Ethos"
+      ],
+      "choices_ar": [
+        "Arrangement",
+        "Clarity",
+        "Decoration",
+        "Ethos"
+      ],
+      "correct_index": 2,
+      "marks": 1,
+      "explanation_en": "The six strategies are Arrangement, Emphasis, Clarity, Conciseness, Tone, and Ethos. Decoration is not one of them.",
+      "explanation_ar": "الاستراتيجيات الست هي Arrangement وEmphasis وClarity وConciseness وTone وEthos. أما Decoration فليس واحدًا منها."
+    },
+    {
+      "id": "q10",
+      "key": "technical-writing/3/q10",
+      "type": "mcq",
+      "answer_mode": "mcq",
+      "question_en": "What can the Documentation Usability heuristics help developers do?",
+      "question_ar": "ما الذي يمكن أن تساعد قواعد Documentation Usability heuristics المطورين على فعله؟",
+      "image": null,
+      "choices_en": [
+        "Replace the need to consider the audience",
+        "Catch most structural errors and gain insight into the actual user experience",
+        "Make documents longer without checking usability",
+        "Avoid evaluating technical content"
+      ],
+      "choices_ar": [
+        "الاستغناء عن مراعاة الجمهور",
+        "اكتشاف معظم الأخطاء البنيوية واكتساب فهم لتجربة المستخدم الفعلية",
+        "جعل المستندات أطول دون فحص قابلية الاستخدام",
+        "تجنب تقييم المحتوى التقني"
+      ],
+      "correct_index": 1,
+      "marks": 1,
+      "explanation_en": "The heuristics help developers catch most structural errors. They also provide insight into the actual user experience with the documentation.",
+      "explanation_ar": "تساعد القواعد الإرشادية المطورين على اكتشاف معظم الأخطاء البنيوية. كما توفر فهمًا لتجربة المستخدم الفعلية مع التوثيق."
+    }
+  ]
+}

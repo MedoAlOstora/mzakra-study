@@ -31,12 +31,8 @@
       .replace(/&/g, '&amp;').replace(/</g, '&lt;')
       .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
-  function String(n) {
-    return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; });
-  }
-
   function midtermCard(m) {
-    var pages = m.pages ? '<span class="meta">' + ar(m.pages) + ' صفحات</span>' : '';
+    var pages = m.pages ? '<span class="meta">' + String(m.pages) + ' صفحات</span>' : '';
     return '<article class="card" data-midterm>'
       + '<div class="card-top"><div class="card-tags"><span class="tag tag--summary">'
       + esc(m.tagAr || 'امتحان الميدتيرم') + '</span></div>' + pages + '</div>'

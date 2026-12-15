@@ -183,7 +183,7 @@
 
     html += '<div id="paper-submitted" hidden style="margin:16px 0 10px"></div>';
     if (objective.length) {
-      html += '<div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 8px">'
+      html += '<div id="paper-actions" style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 8px">'
         + '<button class="btn btn--accent" type="button" id="paper-grade">'
         + t('Submit paper', 'تسليم الورقة') + '</button>'
         + '<button class="btn" type="button" id="paper-reset">'
@@ -232,10 +232,14 @@
       questions: objective.length,
       at: Date.now()
     });
+    // بعد التسليم الكارت هو اللى بيمسك الأدوات، فبنخفى شريط التسليم/البدء من جديد
+    // فوقه عشان مايبقاش فيه زرارين بيعملوا نفس الحاجة.
+    var acts = document.getElementById('paper-actions');
+    if (acts) acts.hidden = true;
     var box = document.getElementById('paper-submitted');
     if (box) {
       box.hidden = false;
-      box.innerHTML = '<div class="card paper-result" style="border-color:#2f7d5b">'
+      box.innerHTML = '<div class="card paper-result" dir="' + (lang === 'en' ? 'ltr' : 'rtl') + '" style="border-color:#2f7d5b">'
         + '<p class="meta" style="margin:0 0 4px">' + t('Submitted', 'تم التسليم') + '</p>'
         + '<div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap">'
         + '<span style="font-size:34px;font-weight:700;line-height:1.1">' + got + ' / ' + objectiveMarks + '</span>'

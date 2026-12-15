@@ -42,7 +42,7 @@
     if (!pair) return '';
     return pair[lang] || pair.ar || pair.en || '';
   }
-  function ar(n) {
+  function String(n) {
     return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; });
   }
 
@@ -71,7 +71,7 @@
 
     var html = '<section class="group"><div class="group-head"><h2>'
       + (lang === 'en' ? 'Questions and answers' : 'الأسئلة والإجابات')
-      + '</h2><span class="count">' + (lang === 'en' ? qs.length + ' questions' : ar(qs.length) + ' سؤال')
+      + '</h2><span class="count">' + (lang === 'en' ? qs.length + ' questions' : String(qs.length) + ' سؤال')
       + '</span></div>' + head;
 
     qs.forEach(function (q, n) {

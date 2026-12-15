@@ -31,7 +31,7 @@
       .replace(/&/g, '&amp;').replace(/</g, '&lt;')
       .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
-  function ar(n) {
+  function String(n) {
     return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; });
   }
 
@@ -54,7 +54,7 @@
     return '<article class="card" data-paper="' + esc(p.id) + '">'
       + '<div class="card-top"><div class="card-tags"><span class="tag tag--summary">'
       + esc(p.tagAr || ('امتحان ' + p.year)) + '</span></div>'
-      + '<span class="meta">' + ar(n) + ' سؤال</span></div>'
+      + '<span class="meta">' + String(n) + ' سؤال</span></div>'
       + '<h3>' + esc(p.titleAr) + '</h3>'
       + (p.titleEn ? '<p class="name-en" dir="ltr">' + esc(p.titleEn) + '</p>' : '')
       + '<p>' + esc(p.noteAr || 'الأسئلة زى ما هى، وكل سؤال جنبه زر إظهار الإجابة. مفيش درجات ولا لوحة متصدرين.') + '</p>'
@@ -65,7 +65,7 @@
 
   function papersGroup() {
     return '<section class="group" data-papers><div class="group-head"><h2>امتحانات سابقة</h2>'
-      + '<span class="count">' + ar(papers.length) + ' ورقة</span></div>'
+      + '<span class="count">' + String(papers.length) + ' ورقة</span></div>'
       + '<p class="group-sub">أوراق الامتحانات السابقة زى ما هى: الأسئلة ومعاها زر إظهار الإجابة. '
       + 'مفيش درجات ولا محاولات ولا لوحة متصدرين.</p>'
       + '<div class="grid">' + papers.map(paperCard).join('') + '</div></section>';
@@ -83,7 +83,7 @@
     if (isNaN(base)) return;
     var added = (hasMidterm ? 1 : 0) + papers.length;
     if (el.getAttribute('data-bumped') === '1') return;
-    el.textContent = ar(base + added);
+    el.textContent = String(base + added);
     el.setAttribute('data-bumped', '1');
   }
 

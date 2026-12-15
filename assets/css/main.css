@@ -155,3 +155,8 @@
 @media (max-width:520px){.paper-result .paper-score{font-size:28px}}
 .tag--paper{background:rgba(124,140,248,.20);border-color:rgba(124,140,248,.55);color:#aab4ff}
 .card--paper .tag{background:rgba(124,140,248,.20);border-color:rgba(124,140,248,.55);color:#aab4ff}
+.sol-reveal{margin-top:14px}
+.sol-reveal>summary{cursor:pointer;display:inline-flex;align-items:center;gap:6px;list-style:none}
+.sol-reveal>summary::-webkit-details-marker{display:none}
+.sol-reveal[open]>summary{margin-bottom:10px}
+.sol-reveal .sol-body{padding:12px 14px;border-radius:12px;background:rgba(127,127,127,.10);line-height:1.9;white-space:pre-wrap}

@@ -91,23 +91,18 @@
     for (var i = 0; i < old.length; i++) old[i].parentNode.removeChild(old[i]);
   }
 
-  /* عدد الامتحانات جانب العنوان: بنزوّد عليه عدد الأوراق اللى ضفناها. */
-  function bumpCount(root, papers) {
+  /* عدد الامتحانات جانب العنوان: بنعدّ صفوف الجدول نفسه بعد ما نضيف الأوراق،
+     عشان الرقم يفضل صح مهما كانت صيغة العدّ العربى (امتحانان / ٣ امتحانات). */
+  function bumpCount(root, total) {
     var heads = root.querySelectorAll('.section-head');
     for (var i = 0; i < heads.length; i++) {
       var h = heads[i].querySelector('h2');
       if (!h || h.textContent.indexOf('تقدّمى فى كل امتحان') < 0) continue;
       var c = heads[i].querySelector('.count');
       if (!c) return;
-      if (!c.hasAttribute('data-papers-base')) c.setAttribute('data-papers-base', c.textContent);
-      var base = c.getAttribute('data-papers-base').replace(/[٠-٩]/g, function (d) {
-        return String('٠١٢٣٤٥٦٧٨٩'.indexOf(d));
-      });
-      var n = parseInt(base, 10);
-      if (isNaN(n)) return;
       c.textContent = window.MZ && window.MZ.count
-        ? window.MZ.count(n + papers, 'exam')
-        : ar(n + papers) + ' امتحان';
+        ? window.MZ.count(total, 'exam')
+        : ar(total) + ' امتحان';
       return;
     }
   }
@@ -119,14 +114,13 @@
     var rows = read();
     if (!rows.length) return;
     var body = rowsHtml(rows);
-    var papers = body.split('data-paper-row').length - 1;
 
     var table = examTable(root);
     if (table) {
       var tb = table.querySelector('tbody');
       if (!tb) return;
       tb.insertAdjacentHTML('beforeend', body);
-      bumpCount(root, papers);
+      bumpCount(root, tb.children.length);
       return;
     }
 

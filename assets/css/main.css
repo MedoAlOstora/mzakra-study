@@ -149,3 +149,7 @@
 .paper-choice input:checked + span{font-weight:600}
 .paper-q--scored.is-right{border-color:#2f7d5b}
 .paper-q--scored.is-wrong{border-color:#a4433f}
+
+/* كارت نتيجة الورقة السابقة: الدرجة هى أول حاجة العين تقع عليها */
+.paper-result{padding:20px 22px}
+@media (max-width:520px){.paper-result .paper-score{font-size:28px}}

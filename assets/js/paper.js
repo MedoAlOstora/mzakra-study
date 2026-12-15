@@ -188,7 +188,7 @@
         + t('Submit paper', 'تسليم الورقة') + '</button>'
         + '<button class="btn" type="button" id="paper-reset">'
         + t('Start over', 'من الأول') + '</button></div>'
-        + '<p id="paper-result" class="meta" style="margin:0 0 6px"></p>';
+        + '';
     }
 
     return html + '</section>';
@@ -219,11 +219,6 @@
       }
       if (ex) ex.hidden = false;
     });
-    var out = document.getElementById('paper-result');
-    if (out) {
-      out.textContent = t('Your score: ', 'درجتك: ') + got + ' / ' + objectiveMarks
-        + '  ·  ' + right + ' / ' + objective.length + ' ' + t('correct', 'صح');
-    }
     saveAttempt({
       key: subjectId + '/' + paperId,
       subjectId: subjectId,
@@ -240,17 +235,19 @@
     var box = document.getElementById('paper-submitted');
     if (box) {
       box.hidden = false;
-      box.innerHTML = '<div class="card" style="border-color:#2f7d5b">'
-        + '<h3 style="margin:0 0 6px">' + t('Submitted', 'تم التسليم') + '</h3>'
-        + '<p class="meta" style="margin:0 0 4px">' + t('Score: ', 'الدرجة: ') + got + ' / '
-        + objectiveMarks + ' · ' + right + ' / ' + objective.length + ' ' + t('correct', 'صح') + '</p>'
-        + '<p class="meta" style="margin:0 0 10px">'
-        + t('Saved to your progress on this device. The answers and the review are below.',
-            'اتحفظ فى تقدمى على الجهاز ده. الإجابات والمراجعة تحت.')
-        + '</p><div style="display:flex;gap:8px;flex-wrap:wrap">'
+      box.innerHTML = '<div class="card paper-result" style="border-color:#2f7d5b">'
+        + '<p class="meta" style="margin:0 0 4px">' + t('Submitted', 'تم التسليم') + '</p>'
+        + '<div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap">'
+        + '<span style="font-size:34px;font-weight:700;line-height:1.1">' + got + ' / ' + objectiveMarks + '</span>'
+        + '<span class="meta">' + t('marks', 'درجة') + '</span></div>'
+        + '<p class="meta" style="margin:6px 0 14px">' + right + ' / ' + objective.length + ' '
+        + t('answers correct', 'إجابة صحيحة') + '</p>'
+        + '<div style="display:flex;gap:8px;flex-wrap:wrap">'
+        + '<a class="btn btn--accent" href="subject.html?subject=' + encodeURIComponent(subjectId)
+        + '&tab=exams">' + t('Back to the subject', 'رجوع للمادة') + '</a>'
         + '<a class="btn" href="progress.html">' + t('My progress', 'تقدمى') + '</a>'
-        + '<a class="btn" href="subject.html?subject=' + encodeURIComponent(subjectId)
-        + '&tab=exams">' + t('Back to the subject', 'رجوع للمادة') + '</a></div></div>';
+        + '<button class="btn" type="button" id="paper-again">' + t('Try again', 'من الأول') + '</button>'
+        + '</div></div>';
     }
     var gradeBtn = document.getElementById('paper-grade');
     if (gradeBtn) gradeBtn.hidden = true;
@@ -298,7 +295,7 @@
       return;
     }
     if (tgt.closest('#paper-grade')) { grade(); return; }
-    if (tgt.closest('#paper-reset')) { reset(); return; }
+    if (tgt.closest('#paper-reset') || tgt.closest('#paper-again')) { reset(); return; }
     if (tgt.closest('#paper-lang')) {
       lang = lang === 'en' ? 'ar' : 'en';
       graded = false;

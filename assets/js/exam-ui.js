@@ -24,7 +24,7 @@ function be(e){var t=e&&e.title&&e.title.en||"",n=e&&e.subjectNameEn||"";return 
     if(!ex)return Promise.reject({message:"رابط الامتحان غير مكتمل."});
     var st=openStore(),rec=st[key];
     if(!rec||!rec.id){rec={id:"local-"+Date.now().toString(36)+Math.random().toString(36).slice(2,8),startedAt:Date.now(),answers:{},activeSec:0};st[key]=rec;try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}}
-    var qs=ex.questions.filter(function(q){return q.mode==="mcq"||q.mode==="fields"});
+    var qs=ex.questions.filter(function(q){var m=q.mode||q.type;return m==="mcq"||m==="fields"||m==="typed"||m==="essay"});
     if(!qs.length)return Promise.reject({message:"الامتحان ده مالهوش أسئلة تتصحح آليًا."});
     var total=qs.reduce(function(a,q){return a+(Number(q.marks)||0)},0);
     return Promise.resolve({attemptId:rec.id,local:!0,exam:{key:ex.key,title:ex.title,subjectName:ex.subjectName,subjectNameEn:ex.subjectNameEn,scope:ex.scope,totalMarks:total},totalMarks:total,questions:qs.map(function(q,n){var o={};for(var kk in q)o[kk]=q[kk];o.index=n;return o}),answers:rec.answers||{},activeSec:rec.activeSec||0,submittedAt:0});

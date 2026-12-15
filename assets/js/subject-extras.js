@@ -71,6 +71,22 @@
       + '<div class="grid">' + papers.map(paperCard).join('') + '</div></section>';
   }
 
+  /* العدّاد جنب تبويب الامتحانات بيرسمه site.js من الكويزات والامتحانات الشاملة
+     بس، فبنزوّد عليه ورقة الميدتيرم والامتحانات السابقة عشان الرقم يطابق الكروت. */
+  function bumpExamsCount() {
+    var el = document.querySelector('#tab-exams .tab-count');
+    if (!el) return;
+    var plain = String(el.textContent).replace(/[٠-٩]/g, function (d) {
+      return String('٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+    });
+    var base = parseInt(plain, 10);
+    if (isNaN(base)) return;
+    var added = (hasMidterm ? 1 : 0) + papers.length;
+    if (el.getAttribute('data-bumped') === '1') return;
+    el.textContent = ar(base + added);
+    el.setAttribute('data-bumped', '1');
+  }
+
   var tries = 0;
   (function place() {
     var panel = document.getElementById('panel-exams');
@@ -86,5 +102,6 @@
     if (papers.length && !panel.querySelector('[data-papers]')) {
       panel.insertAdjacentHTML('beforeend', papersGroup());
     }
+    bumpExamsCount();
   })();
 })();

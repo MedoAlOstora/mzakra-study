@@ -1,0 +1,479 @@
+{
+ "questions": [
+  {
+   "qAr": "المرحلة اللي فيها بنحدد النطاق التفصيلى ونعمل الـ WBS هى أنهى مرحلة؟",
+   "qEn": "In which phase do we define the detailed scope and build the WBS?",
+   "cAr": [
+    "مرحلة الـ Planning",
+    "مرحلة الـ Initiation",
+    "مرحلة الـ Execution",
+    "مرحلة الـ Closure"
+   ],
+   "cEn": [
+    "The Planning phase",
+    "The Initiation phase",
+    "The Execution phase",
+    "The Closure phase"
+   ],
+   "correct": 0,
+   "expAr": "من أنشطة الـ planning: تحديد النطاق التفصيلى وعمل الـ WBS، ثم الجدول والميزانية والمخاطر والموارد والتواصل والجودة.",
+   "expEn": "Planning's activities include defining the detailed scope and building the WBS, then the schedule, budget, risks, resources, communication and quality."
+  },
+  {
+   "qAr": "نطاق المشروع بيوضح إيه بالنسبة للحدود؟",
+   "qEn": "What does project scope say about boundaries?",
+   "cAr": [
+    "إيه اللي داخل في المشروع وإيه اللي بره",
+    "ميزانية المشروع بس",
+    "أسماء الفريق المسؤول",
+    "عدد ساعات العمل الأسبوعية"
+   ],
+   "cEn": [
+    "What is included in the project and what is excluded",
+    "Only the project budget",
+    "The names of the responsible team",
+    "The weekly working hours"
+   ],
+   "correct": 0,
+   "expAr": "النطاق بيحدد الحدود: اللي داخل واللي بره، وبيضمن إن كل أصحاب المصلحة فاهمين الأهداف والمخرجات.",
+   "expEn": "Scope draws the boundaries of what is included and excluded and makes sure every stakeholder understands the objectives and outputs."
+  },
+  {
+   "qAr": "الـ Key Milestones كعنصر من عناصر تحديد النطاق معناها إيه؟",
+   "qEn": "As an element of scope definition, what are key milestones?",
+   "cAr": [
+    "أحداث أو نقاط تفتيش مهمة في الجدول الزمنى",
+    "الميزانية المخصصة لكل مهمة",
+    "أسماء الموردين",
+    "معايير قبول المخرجات"
+   ],
+   "cEn": [
+    "Important events or checkpoints in the project timeline",
+    "The budget assigned to each task",
+    "The names of the suppliers",
+    "The acceptance criteria of the deliverables"
+   ],
+   "correct": 0,
+   "expAr": "الـ key milestones أحداث أو نقاط تفتيش مهمة في الجدول، وواحدة من العناصر التسعة لتحديد النطاق.",
+   "expEn": "Key milestones are important events or checkpoints on the timeline and one of the nine scope-definition elements."
+  },
+  {
+   "qAr": "خطوة «تجزئة العمل» في تحديد النطاق بتستخدم أداة إيه؟",
+   "qEn": "Which tool does the break-down-the-work step use?",
+   "cAr": [
+    "الـ WBS",
+    "مخطط جانت",
+    "مصفوفة المخاطر",
+    "لوحة المتصدرين"
+   ],
+   "cEn": [
+    "The WBS",
+    "A Gantt chart",
+    "A risk matrix",
+    "A leaderboard"
+   ],
+   "correct": 0,
+   "expAr": "الخطوة الثالثة بتعمل تجزئة تفصيلية لكل العمل باستخدام الـ WBS.",
+   "expEn": "The third step breaks all the work down in detail using the WBS."
+  },
+  {
+   "qAr": "الهدف من خطوة «التحقق من النطاق» إيه؟",
+   "qEn": "What is the point of the validate-scope step?",
+   "cAr": [
+    "مراجعة النطاق مع أصحاب المصلحة للتأكد من الاتفاق ومنع عدم التوافق",
+    "حساب ميزانية المشروع",
+    "توزيع المهام على الفريق",
+    "إغلاق المشروع"
+   ],
+   "cEn": [
+    "Reviewing the scope with stakeholders to confirm agreement and prevent misalignment",
+    "Calculating the project budget",
+    "Assigning tasks to the team",
+    "Closing the project"
+   ],
+   "correct": 0,
+   "expAr": "التحقق من النطاق = مراجعة مع أصحاب المصلحة للتأكد من الاتفاق ومنع أى عدم توافق قبل التنفيذ.",
+   "expEn": "Validating scope means reviewing it with the stakeholders to confirm agreement and prevent misalignment before execution."
+  },
+  {
+   "qAr": "الـ WBS بتعرض نطاق المشروع على شكل إيه؟",
+   "qEn": "In what form does the WBS present the project scope?",
+   "cAr": [
+    "هيكل هرمى من نطاق المشروع الكامل لحزم عمل أصغر",
+    "جدول زمنى بأشرطة أفقية",
+    "قايمة أصحاب المصلحة",
+    "تقرير مالى بالتدفقات"
+   ],
+   "cEn": [
+    "A hierarchical structure from the full scope down to smaller work packages",
+    "A timeline with horizontal bars",
+    "A list of stakeholders",
+    "A financial report of the cash flows"
+   ],
+   "correct": 0,
+   "expAr": "الـ WBS هيكل هرمى بيقسّم المشروع لمكونات أصغر (حزم عمل) تسمح بفهم وإدارة الشغل.",
+   "expEn": "The WBS is a hierarchy that splits the project into smaller work packages that can be understood and managed."
+  },
+  {
+   "qAr": "أى سبب من أسباب الـ WBS بيرتبط بتقدير التكاليف والموارد والوقت؟",
+   "qEn": "Which WBS benefit relates to estimating costs, resources and time?",
+   "cAr": [
+    "تحسين التقديرات (Improving Estimation)",
+    "تسهيل التواصل",
+    "التحكم في الـ scope creep",
+    "توزيع المسؤوليات"
+   ],
+   "cEn": [
+    "Improving estimation",
+    "Facilitating communication",
+    "Controlling scope creep",
+    "Assigning responsibilities"
+   ],
+   "correct": 0,
+   "expAr": "لما كل مهمة صغيرة تتقدّر لوحدها، التقديرات الكلية تبقى أدق وأسهل في المتابعة.",
+   "expEn": "When each small task can be estimated on its own, the overall estimates are more accurate and easier to track."
+  },
+  {
+   "qAr": "الـ WBS بيمنع الـ scope creep إزاى؟",
+   "qEn": "How does the WBS prevent scope creep?",
+   "cAr": [
+    "بيحدد بوضوح اللي داخل واللي بره، فأى مهمة جديدة بره الـ WBS تتعرف كخارج النطاق",
+    "بيمنع أصحاب المصلحة من الكلام",
+    "بيحسب التكلفة النهائية",
+    "بيقلل عدد المهام المطلوبة"
+   ],
+   "cEn": [
+    "It states clearly what is included and what is not, so a new task outside the WBS is identified as out of scope",
+    "It stops stakeholders from speaking",
+    "It calculates the final cost",
+    "It reduces the number of tasks required"
+   ],
+   "correct": 0,
+   "expAr": "الـ scope creep هو التوسع غير المنضبط من غير تغيير في الموارد أو الوقت أو التكلفة، والـ WBS بيكشف أى مهمة بره النطاق.",
+   "expEn": "Scope creep is uncontrolled expansion without matching changes to resources, time or cost, and the WBS exposes any task outside the scope."
+  },
+  {
+   "qAr": "الـ WBS بيساعد في المتابعة والتحكم من خلال أنهى أدوات؟",
+   "qEn": "The WBS supports monitoring and control through which tools?",
+   "cAr": [
+    "الـ Critical Path Method والـ Earned Value Management",
+    "الـ checklist والـ scoring",
+    "الـ NPV والـ IRR",
+    "لوحة المتصدرين والتقارير النهائية"
+   ],
+   "cEn": [
+    "The critical path method and earned value management",
+    "The checklist and scoring models",
+    "NPV and IRR",
+    "The leaderboard and final reports"
+   ],
+   "correct": 0,
+   "expAr": "من أسباب أهمية الـ WBS إنه أساس للمتابعة والتقارير وأدوات الأداء زى CPM و EVM.",
+   "expEn": "One reason the WBS matters is that it underpins monitoring, reporting and performance tools such as CPM and EVM."
+  },
+  {
+   "qAr": "في خطوات إنشاء الـ WBS، ليه بنفضّل «المخطط النهائى» على «حضور الاجتماعات»؟",
+   "qEn": "In creating a WBS, why is a finalized blueprint preferred over holding meetings?",
+   "cAr": [
+    "لأننا بنركّز على المخرجات مش الأنشطة",
+    "لأن الاجتماعات أغلى",
+    "لأن المخطط بياخد وقت أقل",
+    "لأن الاجتماعات مش مسموح بيها"
+   ],
+   "cEn": [
+    "Because we focus on deliverables rather than activities",
+    "Because meetings cost more",
+    "Because the blueprint takes less time",
+    "Because meetings are not allowed"
+   ],
+   "correct": 0,
+   "expAr": "الخطوة الرابعة بتقول ركّز على المخرجات: «المخطط النهائى» مخرج، أما «حضور الاجتماعات» فنشاط.",
+   "expEn": "The fourth step says to focus on deliverables: a finalized blueprint is a deliverable, while holding meetings is an activity."
+  },
+  {
+   "qAr": "إشراك فريق المشروع في إنشاء الـ WBS بيفيد في إيه؟",
+   "qEn": "What does involving the project team in building the WBS achieve?",
+   "cAr": [
+    "كشف الفجوات وتحسين هيكلة المهام",
+    "تقليل ميزانية المشروع",
+    "إلغاء الحاجة للـ WBS Dictionary",
+    "تحديد ميعاد التسليم بدقة"
+   ],
+   "cEn": [
+    "Spotting gaps and improving how the tasks are structured",
+    "Reducing the project budget",
+    "Removing the need for the WBS dictionary",
+    "Fixing the handover date precisely"
+   ],
+   "correct": 0,
+   "expAr": "الخطوة السابعة: إشراك الفريق بيساعد في كشف الفجوات وتحسين هيكلة المهام.",
+   "expEn": "The seventh step is to involve the team, which helps spot gaps and improve task structuring."
+  },
+  {
+   "qAr": "الـ WBS Dictionary بتضيف إيه فوق شجرة الـ WBS؟",
+   "qEn": "What does the WBS dictionary add beyond the WBS tree?",
+   "cAr": [
+    "وصف تفصيلى لكل حزمة عمل بالنطاق والمخرجات والمواعيد والمسؤوليات",
+    "رسم بيانى للمشروع",
+    "حساب الـ NPV",
+    "خطة تسويقية"
+   ],
+   "cEn": [
+    "A detailed description of each work package with its scope, deliverables, deadlines and responsibilities",
+    "A diagram of the project",
+    "The NPV calculation",
+    "A marketing plan"
+   ],
+   "correct": 0,
+   "expAr": "آخر خطوة من الثمانية هى عمل الـ WBS Dictionary اللي فيه تفاصيل كل حزمة عمل.",
+   "expEn": "The eighth and last step is the WBS dictionary, which details every work package."
+  },
+  {
+   "qAr": "مخطط جانت بيربط المهام ببعضها إزاى؟",
+   "qEn": "How does a Gantt chart link tasks together?",
+   "cAr": [
+    "بأسهم أو خطوط بتوضح التبعيات بين المهام",
+    "بألوان مختلفة لكل مهمة من غير معنى",
+    "بأرقام ترتيب بس",
+    "بأسماء الفريق جنب كل مهمة"
+   ],
+   "cEn": [
+    "With arrows or lines that show the dependencies between tasks",
+    "With random colours per task",
+    "With sequence numbers only",
+    "With team names beside each task"
+   ],
+   "correct": 0,
+   "expAr": "التبعيات بتترسم بأسهم أو خطوط بتوضح المهمة اللي لازم تخلص قبل التانية.",
+   "expEn": "Dependencies are drawn as arrows or lines showing which task must finish before another can start."
+  },
+  {
+   "qAr": "في مثال إطلاق المنتج، «اختبار المنتج» بيعتمد على إيه؟",
+   "qEn": "In the product-launch example, what does product testing depend on?",
+   "cAr": [
+    "إن تطوير المنتج يخلص الأول",
+    "إن التسويق يبدأ",
+    "إن الميزانية تتوافق عليها",
+    "إن الفريق يتدرب"
+   ],
+   "cEn": [
+    "Product development being completed first",
+    "Marketing having started",
+    "The budget being approved",
+    "The team being trained"
+   ],
+   "correct": 0,
+   "expAr": "مثال المحاضرة: اختبار المنتج مش بيبدأ قبل ما تطوير المنتج يخلص.",
+   "expEn": "The lecture's example: product testing cannot start before product development is completed."
+  },
+  {
+   "qAr": "الـ Resource Allocation في مخطط جانت بتورّى إيه؟",
+   "qEn": "What does resource allocation show on a Gantt chart?",
+   "cAr": [
+    "مين أو أنهى موارد مخصصة لكل مهمة، وتساعد في منع التحميل الزائد والت bottlenecks",
+    "حالة المهمة (شغالة / خلصت / في خطر)",
+    "مدة كل مهمة",
+    "أسماء أصحاب المصلحة"
+   ],
+   "cEn": [
+    "Who or which resources are assigned to each task, helping avoid overload and bottlenecks",
+    "The task status (in progress, completed, at risk)",
+    "Each task's duration",
+    "The stakeholders' names"
+   ],
+   "correct": 0,
+   "expAr": "الـ resource allocation بتوضح الموارد المخصصة لكل مهمة وتوازن الحمل وتمنع الـ bottlenecks.",
+   "expEn": "Resource allocation shows the resources assigned to each task, balancing workload and preventing bottlenecks."
+  },
+  {
+   "qAr": "لو الـ Status Indicator بيقول «at risk»، ده معناه إيه؟",
+   "qEn": "If a status indicator says at risk, what does it mean?",
+   "cAr": [
+    "المهمة في خطر تأخير أو مشكلة، فمحتاجة تدخل سريع",
+    "المهمة خلصت",
+    "المهمة لسه ما بدأتش",
+    "المهمة اتلغت"
+   ],
+   "cEn": [
+    "The task risks delay or trouble and needs prompt attention",
+    "The task is finished",
+    "The task has not started",
+    "The task was cancelled"
+   ],
+   "correct": 0,
+   "expAr": "الـ status indicators بتوضح صحة المهمة: شغالة، خلصت، أو في خطر، والهدف ملاحظة التأخير بدري.",
+   "expEn": "Status indicators show a task's health (in progress, completed, at risk) so delays are spotted early."
+  },
+  {
+   "qAr": "إيه اللي بيميز المعلم (◆) عن شريط المهمة؟",
+   "qEn": "What distinguishes a milestone (◆) from a task bar?",
+   "cAr": [
+    "المعلم نقطة أو حدث لحظى، والشريط بيمثل مدة مهمة ممتدة",
+    "المعلم بيمثل مدة أطول من الشريط",
+    "الشريط نقطة، والمعلم مدة",
+    "الاتنين بيعرضوا نفس المعلومة"
+   ],
+   "cEn": [
+    "A milestone is an instant point or event, while a bar represents a task's extended duration",
+    "A milestone represents a longer duration than a bar",
+    "The bar is a point and the milestone a duration",
+    "Both show the same information"
+   ],
+   "correct": 0,
+   "expAr": "المعلم معيّن بيدل على نقطة أو حدث (إنهاء مرحلة أو مخرج)، والشريط بيمتد على الخط الزمنى بمدة المهمة.",
+   "expEn": "A milestone diamond marks a point or event such as a phase completion, while a bar stretches across the timeline for the task's duration."
+  },
+  {
+   "qAr": "إيه الفرق بين الـ Dependency والـ Critical Path؟",
+   "qEn": "What is the difference between a dependency and the critical path?",
+   "cAr": [
+    "الـ dependency رابط واحد بين مهمتين، والـ critical path أطول سلسلة كاملة من المهام المترابطة",
+    "الـ dependency سلسلة كاملة، والـ critical path رابط واحد",
+    "الاتنين نفس الحاجة",
+    "الـ critical path بيخص الموارد بس"
+   ],
+   "cEn": [
+    "A dependency is one link between two tasks, while the critical path is the whole longest sequence of dependent tasks",
+    "A dependency is the whole sequence and the critical path is one link",
+    "They are the same thing",
+    "The critical path is only about resources"
+   ],
+   "correct": 0,
+   "expAr": "من جدول الفروق في المحاضرة: الـ dependency رابط بين مهمتين، والـ critical path السلسلة الكاملة الأطول.",
+   "expEn": "From the lecture's distinctions table: a dependency is a link between two tasks, and the critical path is the whole longest chain."
+  },
+  {
+   "qAr": "ليه إدارة الـ dependencies مهمة للمشروع؟",
+   "qEn": "Why does managing dependencies matter for the project?",
+   "cAr": [
+    "بتحافظ على منطقية سير العمل وبتمنع تعارضات الجدولة والتأخير في الـ critical path",
+    "بتقلل تكلفة الموارد",
+    "بتزود عدد المهام",
+    "بتلغي الحاجة للمعالم"
+   ],
+   "cEn": [
+    "It keeps the workflow logical and prevents scheduling conflicts and delays on the critical path",
+    "It reduces resource cost",
+    "It increases the number of tasks",
+    "It removes the need for milestones"
+   ],
+   "correct": 0,
+   "expAr": "المحاضرة: إدارة التبعيات مهمة للحفاظ على الجدول وتجنب التأخير في الـ critical path.",
+   "expEn": "The lecture says managing dependencies keeps the schedule and avoids delay on the critical path."
+  },
+  {
+   "qAr": "الـ Timeline والـ Task List بيفرقوا إزاى؟",
+   "qEn": "How do the timeline and the task list differ?",
+   "cAr": [
+    "الـ task list عمود رأسى على الشمال (إيه المهام)، والـ timeline محور أفقى فوق (إمتى)",
+    "الـ task list محور أفقى، والـ timeline عمود رأسى",
+    "الاتنين أفقى",
+    "الاتنين رأسى"
+   ],
+   "cEn": [
+    "The task list is a vertical column on the left (what the tasks are), the timeline is the horizontal axis at the top (when)",
+    "The task list is horizontal and the timeline vertical",
+    "Both are horizontal",
+    "Both are vertical"
+   ],
+   "correct": 0,
+   "expAr": "من جدول الفروق: القايمة عمودية على الشمال بترد على «إيه المهام»، والـ timeline أفقية فوق بترد على «إمتى».",
+   "expEn": "From the distinctions table: the list is the vertical column answering what the tasks are, the timeline is the horizontal axis answering when."
+  },
+  {
+   "qAr": "مخطط جانت بيسهل متابعة المشروعات المعقدة لأنه بيدعم إيه؟",
+   "qEn": "A Gantt chart helps with complex projects because it supports what?",
+   "cAr": [
+    "ترتيب المهام وتوزيع الموارد والمتابعة المستمرة للتقدم",
+    "حساب الـ NPV",
+    "تحديد الـ scope creep",
+    "اختيار المشروع من بين بدائل"
+   ],
+   "cEn": [
+    "Task sequencing, resource allocation and constant progress monitoring",
+    "Calculating NPV",
+    "Detecting scope creep",
+    "Choosing a project among alternatives"
+   ],
+   "correct": 0,
+   "expAr": "المحاضرة: الفايدة إنه بيدعم ترتيب المهام وتوزيع الموارد والمتابعة المستمرة للمشروعات المعقدة.",
+   "expEn": "The lecture says the benefit is support for task sequencing, resource allocation and constant monitoring on complex projects."
+  },
+  {
+   "qAr": "في الجدول الزمنى، إيه اللي بيحدد بداية ونهاية المهمة على الخط الزمنى؟",
+   "qEn": "On the timeline, what fixes a task's start and end?",
+   "cAr": [
+    "موضع الشريط على الخط الزمنى",
+    "لون الشريط",
+    "طول الشريط بس",
+    "اسم المهمة"
+   ],
+   "cEn": [
+    "The bar's position on the timeline",
+    "The bar's colour",
+    "The bar's length alone",
+    "The task's name"
+   ],
+   "correct": 0,
+   "expAr": "طول الشريط = المدة، وموضعه على الخط الزمنى = بداية المهمة ونهايتها.",
+   "expEn": "The bar's length gives the duration and its position on the timeline gives the start and end."
+  },
+  {
+   "qAr": "مين المسؤول عن توفير الموارد وتفويض المهام حسب مسؤوليات مدير المشروع؟",
+   "qEn": "Which project manager responsibility covers making resources available and delegating tasks?",
+   "cAr": [
+    "التنظيم (Organizing)",
+    "التخطيط (Planning)",
+    "القيادة (Leading)",
+    "الإغلاق (Closure)"
+   ],
+   "cEn": [
+    "Organizing",
+    "Planning",
+    "Leading",
+    "Closure"
+   ],
+   "correct": 0,
+   "expAr": "التنظيم = التأكد من توفر الموارد وتفويض المهام بشكل مناسب، أما التخطيط فهو إعداد الخطط والجداول والميزانيات.",
+   "expEn": "Organizing means making sure resources are available and tasks are delegated properly, while planning is about producing the plans, timelines and budgets."
+  },
+  {
+   "qAr": "إيه اللي بيحصل في مرحلة الـ Monitoring & Controlling لو لقينا انحراف في الجدول أو الميزانية؟",
+   "qEn": "In Monitoring and Controlling, what happens when a schedule or budget deviation is found?",
+   "cAr": [
+    "بناخد إجراءات تصحيحية، وبنمر أى تغيير في النطاق أو الوقت أو التكلفة على إجراء رسمى للتحكم في التغيير",
+    "بنلغي المشروع فورًا",
+    "بنعيد مرحلة الـ Initiation من الأول",
+    "بنستنى لحد مرحلة الإغلاق"
+   ],
+   "cEn": [
+    "Corrective actions are taken, and any scope, schedule or cost change goes through formal change control",
+    "The project is cancelled immediately",
+    "Initiation is restarted from scratch",
+    "We wait until closure"
+   ],
+   "correct": 0,
+   "expAr": "الـ monitoring & controlling بيتابع الانحراف وياخد إجراءات تصحيحية، وأى تغيير بيمر على change control رسمى.",
+   "expEn": "Monitoring and controlling tracks deviation, takes corrective action, and routes any change through formal change control."
+  },
+  {
+   "qAr": "الـ Communication كمسؤولية لمدير المشروع معناها إيه؟",
+   "qEn": "As a project manager responsibility, what does communication mean?",
+   "cAr": [
+    "تحديث أصحاب المصلحة وإدارة توقعاتهم",
+    "كتابة كود المشروع",
+    "توقيع العقود بس",
+    "تدريب الفريق على أدوات جديدة"
+   ],
+   "cEn": [
+    "Providing updates to stakeholders and managing their expectations",
+    "Writing the project's code",
+    "Only signing the contracts",
+    "Training the team on new tools"
+   ],
+   "correct": 0,
+   "expAr": "من مسؤوليات مدير المشروع: التواصل = تحديث أصحاب المصلحة وإدارة التوقعات.",
+   "expEn": "Among the manager's responsibilities, communication is providing updates to stakeholders and managing their expectations."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+  "topics": [
+    {"id": "pm-intro", "ar": "مقدمة في إدارة المشروعات", "en": "Introduction to Project Management"},
+    {"id": "pm-selection", "ar": "اختيار المشروعات", "en": "Project Selection"}
+  ],
+  "items": [
+    {
+      "topic": "pm-intro",
+      "qAr": "اشرح إدارة المشروع، واذكر الوظائف الأربع اللي بتقوم عليها، وبيتحقق الهدف جوه أنهى إطار؟",
+      "qEn": "Explain project management, name the four functions it rests on, and state the frame within which objectives are achieved.",
+      "aAr": "1. إدارة المشروع هى تخطيط وتنظيم وقيادة ومراقبة الموارد عشان نحقق أهداف محددة.\n2. الوظائف الأربع: التخطيط (Planning) وبيحدد الخطط والجداول والميزانية، والتنظيم (Organizing) وبيوفر الموارد ويفوّض المهام، والقيادة (Leading) وبت motivate الفريق ناحية الأهداف، والمراقبة (Controlling) وبتتبع التقدم وتاخد إجراءات تصحيحية.\n3. الهدف بيتحقق جوه إطار محدد من الوقت والنطاق والميزانية.\n4. من أهداف المشروع تسليم منتج أو خدمة أو نتيجة فريدة، والموازنة بين قيود الوقت والتكلفة والجودة.\n5. الفرق المهم في الامتحان: الإطار المحدد (وقت + نطاق + ميزانية) غير القيود اللي بنوازنها (وقت + تكلفة + جودة)، وكل قايمة تتذاكر في مكانها.",
+      "aEn": "1. Project management is planning, organizing, leading and controlling resources to achieve specific objectives.\n2. The four functions: planning sets the plans, timelines and budget; organizing makes resources available and delegates tasks; leading motivates the team towards the objectives; controlling tracks progress and takes corrective action.\n3. Objectives are achieved within a defined frame of timeline, scope and budget.\n4. The project goals are delivering a unique product, service or result and balancing the constraints of time, cost and quality.\n5. Exam distinction: the defined frame (time + scope + budget) is not the same list as the constraints being balanced (time + cost + quality); keep each list in its place."
+    },
+    {
+      "topic": "pm-intro",
+      "qAr": "اذكر المصطلحات السبعة الأساسية في المحاضرة بتعريف كل واحد.",
+      "qEn": "List the seven key terms in the lecture with the definition of each.",
+      "aAr": "1. Project Charter: مستند رسمى بيحدد أهداف المشروع وبيأذن بوجوده.\n2. Deliverables: المخرجات المادية أو غير المادية اللي المشروع المفروض ينتجها.\n3. Work Breakdown Structure (WBS): تجزئة هرمية للعمل.\n4. Milestone: نقاط مهمة أثناء المشروع بتدل على التقدم.\n5. Stakeholders: الأفراد أو المجموعات اللي بتتأثر بنتيجة المشروع.\n6. Risk Management: تحديد وتقييم والتحكم في مخاطر المشروع.\n7. Critical Path: أطول سلسلة من المهام المترابطة اللي بتحدد وقت إنهاء المشروع.",
+      "aEn": "1. Project charter: the formal document that outlines the objectives and authorizes the project's existence.\n2. Deliverables: the tangible or intangible outputs the project is expected to produce.\n3. Work Breakdown Structure (WBS): a hierarchical decomposition of the work.\n4. Milestone: significant points during the project that indicate progress.\n5. Stakeholders: the individuals or groups affected by the project's outcome.\n6. Risk management: identifying, assessing and controlling project risks.\n7. Critical path: the longest sequence of dependent tasks, which determines the project completion time."
+    },
+    {
+      "topic": "pm-intro",
+      "qAr": "وضّح الفرق بين الـ Deliverable والـ Milestone، وإزاي الخلط بينهم بيظهر في الأسئلة؟",
+      "qEn": "Explain the difference between a deliverable and a milestone, and how the confusion shows up in questions.",
+      "aAr": "1. الـ deliverable هو مخرج بيتعمل وبيتسلّم: منتج، مستند، نظام، أى حاجة المشروع المفروض ينتجها.\n2. الـ milestone نقطة مهمة في الزمن بتدل على التقدم، زى إنهاء مرحلة أو تسليم مخرج رئيسى.\n3. الـ deliverable ليه محتوى ومادة، والـ milestone مجرد علامة على الجدول.\n4. الفخ الشائع: سؤال يقول «أى دول مخرج؟» وفيه اختيار زى «حضور الاجتماعات» أو «الموافقة على المرحلة»، ودول أنشطة أو نقاط مش مخرجات.\n5. القاعدة: لو الحاجة بتتسلّم كملف أو منتج فهى deliverable، ولو بتعلّم نقطة في الوقت فهى milestone.",
+      "aEn": "1. A deliverable is an output that is produced and handed over: a product, a document, a system, anything the project must produce.\n2. A milestone is a significant point in time indicating progress, such as finishing a phase or delivering a major output.\n3. A deliverable has substance; a milestone is only a marker on the schedule.\n4. The common trap: a question asks which item is a deliverable and offers something like holding meetings or phase approval, which are activities or points, not outputs.\n5. The rule: if it is handed over as a file or a product it is a deliverable; if it marks a point in time it is a milestone."
+    },
+    {
+      "topic": "pm-intro",
+      "qAr": "اذكر مراحل دورة حياة المشروع الخمسة بالترتيب، وهدف كل مرحلة في سطر.",
+      "qEn": "List the five project life cycle phases in order with each phase's purpose in one line.",
+      "aAr": "1. Initiation: تأكيد وجود المشروع رسميًا والتخطيط المبدئى عالى المستوى.\n2. Planning: تطوير خطة تفصيلية للنطاق والجدول والميزانية والمخاطر.\n3. Execution: تنفيذ الخطة وإدارة الموارد وأصحاب المصلحة.\n4. Monitoring & Controlling: التأكد إن المشروع ماشى في مساره من ناحية النطاق والوقت والميزانية.\n5. Closure: إنهاء الأنشطة وتوثيق الدروس المستفادة وتسليم المخرجات.",
+      "aEn": "1. Initiation: formally authorize the project and set high-level planning.\n2. Planning: develop a detailed plan for scope, schedule, budget and risks.\n3. Execution: carry out the plan and manage resources and stakeholders.\n4. Monitoring and controlling: keep the project on track in scope, time and budget.\n5. Closure: finalize activities, document lessons learned and hand over the deliverables."
+    },
+    {
+      "topic": "pm-intro",
+      "qAr": "قارن بين مخرجات مرحلة الـ Execution ومخرجات مرحلة الـ Monitoring & Controlling، وليه الفرق مهم؟",
+      "qEn": "Compare the outputs of Execution with those of Monitoring and Controlling, and why the difference matters.",
+      "aAr": "1. مخرجات الـ Execution: المخرجات نفسها (deliverables)، وتقارير الحالة (status reports)، وسجلات المشكلات وسجلات المخاطر المحدّثة.\n2. مخرجات الـ Monitoring & Controlling: تقارير الأداء وفيها مؤشرات زى CPI و SPI، وخطة المخاطر المحدّثة، وطلبات التغيير لو لزم الأمر.\n3. الفرق: تقرير الحالة بيقول إيه اللي بيحصل دلوقتى، وتقرير الأداء بيقيس الأداء فعليًا مقابل الخطة بمؤشرات.\n4. الفرق مهم في الأسئلة اللي بتسأل «مخرج أنهى مرحلة»، لأن الاتنين بيتلخبطوا بسهولة.\n5. كمان: إدارة الجودة بتحصل في التنفيذ، أما مراقبة الجودة فبتحصل في المراقبة والتحكم.",
+      "aEn": "1. Execution outputs: the deliverables themselves, status reports, and updated issue logs and risk registers.\n2. Monitoring and controlling outputs: performance reports carrying indicators such as CPI and SPI, an updated risk plan, and change requests where needed.\n3. The difference: a status report says what is happening now, while a performance report measures actual performance against the plan with indicators.\n4. This matters in questions that ask which phase an output belongs to, since the two are easily confused.\n5. Likewise, quality management happens in execution, while quality control happens in monitoring and controlling."
+    },
+    {
+      "topic": "pm-intro",
+      "qAr": "اشرح مسؤوليات مدير المشروع السبع، وبيشتغل في أنهى مرحلة على كل واحدة؟",
+      "qEn": "Explain the project manager's seven responsibilities and the phase each one runs through.",
+      "aAr": "1. التخطيط: إعداد خطط تفصيلية فيها الجداول والموارد والميزانيات، وأساسه في مرحلة الـ Planning.\n2. التنظيم: التأكد من توفر الموارد وتفويض المهام، وبيمتد على التخطيط والتنفيذ.\n3. القيادة: تحفيز الفريق وقيادته ناحية الأهداف، وأساسها في التنفيذ.\n4. المراقبة والتحكم: متابعة التقدم وإدارة المخاطر وأخذ إجراءات تصحيحية، وده في Monitoring & Controlling.\n5. إدارة المخاطر: تحديد المخاطر وتخفيفها، وبتظهر من الـ Initiation (تقييم مبدئى) لحد الـ Monitoring (تحديث الخطة).\n6. التواصل: تحديث أصحاب المصلحة وإدارة التوقعات، وموجود في كل المراحل.\n7. إغلاق المشروع: توثيق الدروس المستفادة بعد إنهاء الشغل، وده في الـ Closure.",
+      "aEn": "1. Planning: produce detailed plans with timelines, resources and budgets; its home is the planning phase.\n2. Organizing: make resources available and delegate tasks; it spans planning and execution.\n3. Leading: motivate and lead the team towards the objectives, mainly during execution.\n4. Monitoring and controlling: track progress, manage risks and take corrective action in the monitoring and controlling phase.\n5. Risk management: identify and mitigate risks, appearing from the high-level assessment in initiation to the updated plan in monitoring.\n6. Communication: update stakeholders and manage expectations across every phase.\n7. Project closure: document lessons learned after the work ends, in the closure phase."
+    },
+    {
+      "topic": "pm-intro",
+      "qAr": "إيه الفرق بين تخطيط الجودة وإدارة الجودة ومراقبة الجودة في دورة حياة المشروع؟",
+      "qEn": "What is the difference between quality planning, quality management and quality control across the life cycle?",
+      "aAr": "1. تخطيط الجودة (Quality planning) في مرحلة الـ Planning: تحديد معايير الجودة اللي المخرجات لازم تحققها.\n2. إدارة الجودة (Quality management) في مرحلة الـ Execution: التأكد إن المخرجات فعلًا بتحقق المعايير اللي اتحددت.\n3. مراقبة الجودة (Quality control) في مرحلة الـ Monitoring & Controlling: متابعة وفحص المخرجات والتأكد إنها مطابقة للمعايير وتصحيح أى انحراف.\n4. الترتيب منطقى: بنحدد المعيار الأول، بعدين بننفذ على أساسه، بعدين بنراقب ونصحح.\n5. السؤال الشائع: «تحديد معايير الجودة بيحصل فين؟» الإجابة الـ Planning، مش التنفيذ.",
+      "aEn": "1. Quality planning sits in the planning phase: defining the quality criteria the deliverables must meet.\n2. Quality management sits in execution: making sure the deliverables actually meet the criteria set.\n3. Quality control sits in monitoring and controlling: checking the outputs against the standards and correcting any deviation.\n4. The order is logical: set the standard first, build to it, then check and correct.\n5. The common question, where are the quality criteria defined, is answered by planning, not execution."
+    },
+    {
+      "topic": "pm-intro",
+      "qAr": "اكتب مخرجات كل مرحلة من مراحل دورة الحياة الخمسة.",
+      "qEn": "Write the outputs of each of the five life cycle phases.",
+      "aAr": "1. Initiation: الـ Project Charter، وسجل أصحاب المصلحة، وميزانية وجدول مبدئى.\n2. Planning: خطة مشروع تفصيلية (نطاق وجدول وميزانية وموارد)، وخطة إدارة المخاطر، وخطة التواصل.\n3. Execution: المخرجات نفسها، وتقارير الحالة، وسجلات المشكلات وسجلات المخاطر المحدّثة.\n4. Monitoring & Controlling: تقارير الأداء (CPI و SPI)، وخطة المخاطر المحدّثة، وطلبات التغيير لو لزم.\n5. Closure: المخرجات النهائية، وتقرير الدروس المستفادة، ومستندات الإغلاق (توقيع وعقود)، والتقرير النهائى للمشروع.",
+      "aEn": "1. Initiation: the project charter, the stakeholder register, and a preliminary budget and timeline.\n2. Planning: a detailed project plan covering scope, schedule, budget and resources, plus a risk management plan and a communication plan.\n3. Execution: the deliverables themselves, status reports, and updated issue logs and risk registers.\n4. Monitoring and controlling: performance reports with CPI and SPI, an updated risk plan, and change requests where needed.\n5. Closure: final deliverables, the lessons learned report, closure documents including sign-off and contracts, and the final project report."
+    },
+    {
+      "topic": "pm-selection",
+      "qAr": "اشرح النماذج العددية الأربعة لاختيار المشروع، وإشارة القرار في كل واحد.",
+      "qEn": "Explain the four numerical project-selection models and the decision signal in each.",
+      "aAr": "1. NPV: القيمة الحالية لكل التدفقات الداخلة والخارجة مخصومة بمعدل العائد المطلوب وناقص الاستثمار الابتدائى، وإشارة القرار: موجب ⇒ المشروع مجدى عدديًا.\n2. IRR: معدل الخصم اللي عنده الـ NPV بصفر، يعنى معدل التعادل، ومقارنته بمعدل العائد المطلوب هى اللي بتحدد القبول.\n3. Payback Period: الوقت اللازم لحد ما التدفقات تغطى الاستثمار الابتدائى، وأقصر فترة تبقى أفضل من ناحية السيولة والمخاطر.\n4. Profitability Index (PI): القيمة الحالية للتدفقات ÷ الاستثمار الابتدائى، وإشارة القرار: أكبر من ١ ⇒ مقبول.\n5. ملاحظة المحاضرة: الـ payback بيتجاهل التدفقات بعد فترة الاستعادة والقيمة الزمنية للنقود، عشان كده بيتستخدم مع NPV و IRR.",
+      "aEn": "1. NPV: the present value of all inflows and outflows discounted at the required rate of return minus the initial investment; positive means the project is numerically viable.\n2. IRR: the discount rate at which NPV is zero, the break-even rate, and comparing it with the required rate decides acceptance.\n3. Payback period: the time the inflows need to cover the initial investment, where a shorter period is better for liquidity and risk.\n4. Profitability index: the present value of the flows divided by the initial investment, acceptable when it is above 1.\n5. The lecture notes that payback ignores flows after the recovery point and the time value of money, which is why it is used alongside NPV and IRR."
+    },
+    {
+      "topic": "pm-selection",
+      "qAr": "اشرح خطوات حساب الـ Payback Period في مثال الاستثمار ٢٠٠٠٠٠ والتدفقات ٧٠٠٠٠ و٩٠٠٠٠ و٦٠٠٠٠.",
+      "qEn": "Explain how to compute the payback period for the 200,000 investment with inflows of 70,000, 90,000 and 60,000.",
+      "aAr": "1. بنجمع التدفقات تراكميًا: بعد السنة الأولى ٧٠٠٠٠، وبعد السنة التانية ١٦٠٠٠٠.\n2. نقارن بالاستثمار الابتدائى ٢٠٠٠٠٠: لسه فاضل ٤٠٠٠٠ في آخر السنة التانية.\n3. السنة التالتة تدفقها ٦٠٠٠٠، فبنغطى ٤٠٠٠٠ جواها: ٤٠٠٠٠ ÷ ٦٠٠٠٠ ≈ ٠.٦٧.\n4. يبقى الـ payback ≈ ٢ + ٠.٦٧ = ٢.٦٧ سنة، يعنى الاستثمار بيتغطى خلال السنة التالتة مش في آخرها.\n5. الفخ في الامتحان: الشريحة بتقول «٣ سنين»، والتقدير الأدق ٢.٦٧، والقرار نفسه مش بيتغير.",
+      "aEn": "1. Add the inflows cumulatively: 70,000 after year one, 160,000 after year two.\n2. Compare with the 200,000 investment: 40,000 is still outstanding at the end of year two.\n3. Year three brings 60,000, so the 40,000 is covered inside it: 40,000 over 60,000 is about 0.67.\n4. Payback is therefore about 2 + 0.67 = 2.67 years, recovered during the third year rather than at its end.\n5. The exam trap: the slide says three years, the precise figure is 2.67, and the decision itself does not change."
+    },
+    {
+      "topic": "pm-selection",
+      "qAr": "اذكر النماذج غير العددية الأربعة، واشرح كل واحد بمثال من المحاضرة.",
+      "qEn": "List the four non-numerical models and explain each with its lecture example.",
+      "aAr": "1. Checklist Model: أسئلة نعم/لا على الملاءمة الاستراتيجية وتوفر الموارد والمخاطر؛ مثال XYZ: كل الإجابات نعم ⇒ المشروع اتوافق عليه.\n2. Scoring Model: درجات لمعايير متعددة ومجموعها بيحدد الأفضل؛ مثال ABC Ltd: ٥ + ٤ + ٣ + ٥ = ١٧ من ٢٠ ⇒ المشروع بيتدرس للموافقة.\n3. Strategic Alignment Model: مدى توافق المشروع مع الأهداف الاستراتيجية طويلة المدى؛ مثال DEF Corp: اتاخد المشروع ١ لأنه متوافق مع التوسع في السوق.\n4. Competitive Necessity Model: مشروعات ضرورية للحفاظ على المركز التنافسى حتى لو مش عائد عددى فورى؛ مثال DEF Telecom: ترقية شبكة 5G.\n5. الفكرة الجامعة: النماذج غير العددية بتقيس عوامل نوعية، عشان كده بتستخدم مع العددية مش بدلها.",
+      "aEn": "1. Checklist model: yes/no questions on strategic fit, resource availability and risk; in the XYZ example every answer was yes, so the project was approved.\n2. Scoring model: scores across several criteria are totalled to rank projects; ABC Ltd scored 5 + 4 + 3 + 5 = 17 out of 20 and the project was considered for approval.\n3. Strategic alignment model: how well the project fits long-term strategic goals; DEF Corp chose project 1 for its fit with market expansion.\n4. Competitive necessity model: projects essential to keep the competitive position even without an immediate numerical return; DEF Telecom chose the 5G network upgrade.\n5. The unifying idea: non-numerical models measure qualitative factors, so they are used alongside the numerical ones rather than instead of them."
+    },
+    {
+      "topic": "pm-selection",
+      "qAr": "إمتى تختار نموذج عددى وإمتى تختار نموذج غير عددى؟ ادعم إجابتك بمثال.",
+      "qEn": "When would you choose a numerical model and when a non-numerical one? Support your answer with an example.",
+      "aAr": "1. النموذج العددى مناسب لما القرار بيدور على الجدوى المالية: هل المشروع بيرجع فلوس أكتر من تكلفته وبأى معدل؟ زى حساب NPV لمشروع استثماره ٥٠٠٠٠ وتدفقاته المتوقعة.\n2. النموذج غير العددى مناسب لما العوامل الحاسمة مش مالية: الملاءمة الاستراتيجية، الضرورة التنافسية، توفر الموارد، قيمة أصحاب المصلحة.\n3. مثال من المحاضرة: DEF Telecom اختارت ترقية 5G رغم إن العائد العددى مش فورى، لأنها ضرورة تنافسية.\n4. فى الواقع بنستخدم الاتنين مع بعض: العددى يحمى من مشروع خاسر ماليًا، وغير العددى يحمى من مشروع مربح على الورق بس بعيد عن استراتيجية المنظمة.\n5. خلاصة المحاضرة: النماذج العددية بتقييم الجدوى المالية، وغير العددية بتوائم المشروع مع الأهداف، والاتنين أساسيين.",
+      "aEn": "1. A numerical model fits when the decision turns on financial viability: does the project return more than it costs, and at what rate? For example computing NPV for a project with a 50,000 investment and expected inflows.\n2. A non-numerical model fits when the decisive factors are not financial: strategic alignment, competitive necessity, resource availability, stakeholder value.\n3. The lecture example: DEF Telecom chose the 5G upgrade even without an immediate numerical return because it was a competitive necessity.\n4. In practice both are used together: the numerical model guards against a financially losing project, the non-numerical one guards against a project that looks profitable but sits far from the organization's strategy.\n5. The lecture's conclusion: numerical models assess monetary viability, non-numerical ones align projects with goals, and both are essential."
+    },
+    {
+      "topic": "pm-selection",
+      "qAr": "وضّح إزاي الـ PI بيفرق عن الـ NPV في القراءة، مع مثال المحاضرة.",
+      "qEn": "Explain how PI reads differently from NPV, using the lecture example.",
+      "aAr": "1. الـ NPV بيدى رقم بالفلوس: صافى المكسب أو الخسارة بالقيمة الحالية بعد طرح الاستثمار الابتدائى.\n2. الـ PI بيدى نسبة: القيمة الحالية للتدفقات ÷ الاستثمار الابتدائى، فبيقول كام قيمة بتتعمل من كل وحدة استثمار.\n3. مثال المحاضرة: استثمار ٣٠٠٠٠٠ وتدفقات ١٢٠٠٠٠ و١٤٠٠٠٠ و١٦٠٠٠٠ بمعدل خصم ١٢٪ ⇒ القيمة الحالية ≈ ٣٣٢٦٣٤.٨٤، والـ PI ≈ ١.١١.\n4. القراءة: الـ PI أكبر من ١ معناه القيمة الحالية للتدفقات أكبر من الاستثمار، وده متوافق مع NPV موجب.\n5. الفايدة: الـ PI بيسهل مقارنة مشروعات بأحجام استثمار مختلفة، والـ NPV بيدى حجم القيمة المضافة بالفلوس.",
+      "aEn": "1. NPV gives a money figure: the net gain or loss in present value after subtracting the initial investment.\n2. PI gives a ratio: the present value of the flows divided by the initial investment, so it says how much value each unit invested creates.\n3. The lecture example: a 300,000 investment with inflows of 120,000, 140,000 and 160,000 at a 12% discount rate gives a present value of about 332,634.84 and a PI of about 1.11.\n4. Reading it: PI above 1 means the present value of the flows exceeds the investment, which agrees with a positive NPV.\n5. The benefit: PI makes it easy to compare projects of different sizes, while NPV gives the size of the value added in money."
+    },
+    {
+      "topic": "pm-selection",
+      "qAr": "إيه أوجه القصور أو الملاحظات اللي رصدتها المحاضرة على أمثلة النماذج العددية؟",
+      "qEn": "What shortcomings did the lecture note in the numerical-model examples?",
+      "aAr": "1. نتائج الأمثلة على الشرائح فيها أخطاء حسابية: الـ NPV مكتوب ١٤١٨٩.١٨ والصحيح ١١٣٨٢.٤٢، والـ IRR مكتوب ١٤.٤٩٪ والصحيح ≈ ١٥.٣٢٪، والـ PI مكتوب ١.٠٨ والصحيح ≈ ١.١١.\n2. الـ payback مكتوب «٣ سنين» والتقدير الأدق ٢.٦٧ سنة (بيتغطى خلال السنة التالتة).\n3. قرارات القبول في الأمثلة مش بتتغير رغم الأخطاء، لأن النتائج لسه موجبة أو أكبر من ١.\n4. تعريف الـ NPV بيذكر التدفقات الداخلة والخارجة، لكن المعادلة بتخصم الداخلة بس وتطرح الاستثمار الابتدائى.\n5. مثال الـ IRR مفيهوش معدل عائد مطلوب للمقارنة، فمش بيوصل لقرار قبول أو رفض، ومثال الـ Scoring بيتكلم عن أوزان لكن الجمع بدون أوزان.",
+      "aEn": "1. The slide results carry arithmetic errors: NPV is given as 14,189.18 while the correct value is 11,382.42, IRR as 14.49% while it is about 15.32%, and PI as 1.08 while it is about 1.11.\n2. Payback is given as three years while the precise figure is about 2.67 years, recovered during the third year.\n3. The accept decisions do not change despite the errors, because the results remain positive or above 1.\n4. The NPV definition mentions inflows and outflows, but the formula discounts only the inflows and then subtracts the initial investment.\n5. The IRR example gives no required rate to compare against so it reaches no decision, and the scoring model speaks of weights while adding the scores unweighted."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "topics": [
+    {"id": "pm-scope", "ar": "نطاق المشروع وهيكل تجزئة العمل", "en": "Project scope and the WBS"},
+    {"id": "pm-schedule", "ar": "جدولة المشروع ومخططات جانت", "en": "Project scheduling and Gantt charts"}
+  ],
+  "items": [
+    {
+      "topic": "pm-scope",
+      "qAr": "اشرح مرحلة التخطيط (Planning) في دورة حياة المشروع، واذكر أنشطتها السبعة.",
+      "qEn": "Explain the planning phase of the project life cycle and list its seven activities.",
+      "aAr": "1. الهدف من مرحلة التخطيط: تعريف نطاق المشروع بالكامل وتطوير خريطة طريق شاملة للفريق.\n2. النشاط الأول: تحديد النطاق التفصيلى وعمل الـ WBS.\n3. النشاط الثانى: تطوير جدول المشروع باستخدام مخططات جانت أو مخططات الشبكة.\n4. النشاط الثالث: تخطيط ميزانية المشروع وتقدير تكلفة كل مهمة.\n5. النشاط الرابع: تحديد المخاطر وتطوير خطة إدارة المخاطر.\n6. النشاط الخامس: تخطيط تخصيص الموارد (أفراد ومواد ومعدات)، والنشاط السادس: خطة تواصل لإبقاء أصحاب المصلحة على علم، والنشاط السابع: تخطيط الجودة وتحديد معايير المخرجات.\n7. المحاضرة الثالثة بتتكلم بالتفصيل عن النشاط الأول بس (النطاق والـ WBS)، والباقى مذكور من غير تفصيل.",
+      "aEn": "1. The purpose of planning is to fully define the project scope and build a comprehensive roadmap for the team.\n2. First activity: define the detailed scope and create the WBS.\n3. Second: develop the project schedule using Gantt charts or network diagrams.\n4. Third: plan the budget, estimating the cost of every task.\n5. Fourth: identify risks and develop a risk management plan.\n6. Fifth: plan resource allocation for people, materials and equipment; sixth: a communication plan to keep stakeholders informed; seventh: quality planning that sets the criteria for the deliverables.\n7. Lecture 3 only explains the first activity in detail, scope and the WBS; the rest are listed without further detail."
+    },
+    {
+      "topic": "pm-scope",
+      "qAr": "عرّف نطاق المشروع، واذكر العناصر التسعة اللي بتتضمنها عملية تحديد النطاق.",
+      "qEn": "Define project scope and list the nine elements the scope definition includes.",
+      "aAr": "1. تعريف نطاق المشروع: عملية تحديد وتوثيق كل العمل والمخرجات المطلوبة لإنجاز المشروع بنجاح.\n2. النطاق بيرسم حدود المشروع: إيه اللي داخل وإيه اللي بره، وبيضمن إن كل أصحاب المصلحة فاهمين الأهداف والمخرجات.\n3. العناصر التسعة: أهداف المشروع، والمخرجات، والمعالم الرئيسية، والمهام والأنشطة.\n4. وكمان: الحدود، والافتراضات، والقيود، ومعايير القبول، ومتطلبات أصحاب المصلحة.\n5. الفروق السريعة: الافتراضات شروط بنتوقعها، والقيود حدود علينا (وقت وتكلفة وموارد)، ومعايير القبول هى شرط قبول المخرج.",
+      "aEn": "1. Project scope definition is the process of identifying and documenting all the work and deliverables required to complete the project successfully.\n2. Scope draws the boundaries of what is included and excluded and makes sure every stakeholder understands the objectives and outputs.\n3. The nine elements: project objectives, deliverables, key milestones, tasks and activities.\n4. Also: boundaries, assumptions, constraints, acceptance criteria, and stakeholder requirements.\n5. Quick distinctions: assumptions are expected conditions, constraints are limits on us in time, cost and resources, and acceptance criteria are the condition for accepting a deliverable."
+    },
+    {
+      "topic": "pm-scope",
+      "qAr": "اذكر خطوات تحديد نطاق المشروع الخمسة بالترتيب، واشرح كل خطوة.",
+      "qEn": "List the five steps of defining project scope in order and explain each one.",
+      "aAr": "1. جمع المتطلبات: التفاعل مع أصحاب المصلحة لجمع توقعاتهم واحتياجاتهم.\n2. تحديد حدود المشروع: توضيح إيه اللي المشروع هيسلمه وإيه اللي مش هيسلمه لتجنب سوء الفهم بعدين.\n3. تجزئة العمل: عمل تقسيم تفصيلى لكل العمل المطلوب باستخدام أدوات زى الـ WBS.\n4. التحقق من النطاق: مراجعة النطاق مع أصحاب المصلحة للتأكد من الاتفاق ومنع عدم التوافق.\n5. التحكم في النطاق: وضع إجراءات لإدارة التغييرات في النطاق طول المشروع لمنع الـ scope creep.",
+      "aEn": "1. Collect requirements: engage with stakeholders to gather their expectations and needs.\n2. Define project boundaries: state clearly what the project will and will not deliver, to avoid misunderstandings later.\n3. Break down the work: produce a detailed breakdown of all the work using tools such as the WBS.\n4. Validate scope: review the scope with stakeholders to confirm agreement and prevent misalignment.\n5. Control scope: set up processes to manage scope changes throughout the project and prevent scope creep."
+    },
+    {
+      "topic": "pm-scope",
+      "qAr": "إيه هو الـ WBS؟ واشرح الهيكل الهرمى بمثال المبنى الإدارى.",
+      "qEn": "What is the WBS? Explain its hierarchical structure using the office-building example.",
+      "aAr": "1. الـ WBS أداة أساسية في إدارة المشروعات، وهى الأساس للتخطيط والتنفيذ والتحكم.\n2. أهميتها إنها بتعرّف نطاق المشروع كامل في شكل واضح هرمى، وبتقسّمه لمكونات أصغر وأسهل في الإدارة.\n3. المستوى الأول: المشروع كله ونطاقه الكامل، زى «مبنى إدارى».\n4. المستوى الثانى: مخرجات أو مراحل رئيسية، زى مرحلة التصميم ومرحلة التنفيذ.\n5. المستوى الثالث: حزم عمل، زى التصميم المعمارى والتصميم الإنشائى والتصميم الهندسى داخل مرحلة التصميم.\n6. النتيجة: كل حزمة عمل بتتقدر وتتخصص وتتابع لوحدها، وده اللي بيمنع الفجوات في الشغل.",
+      "aEn": "1. The WBS is a fundamental project management tool and the foundation for planning, executing and controlling a project.\n2. Its importance comes from defining the full project scope in a clear hierarchical form and splitting it into smaller, more manageable components.\n3. Level one: the whole project and its full scope, such as an office building.\n4. Level two: major deliverables or phases, such as the design phase and the construction phase.\n5. Level three: work packages, such as architectural design, structural design and engineering design inside the design phase.\n6. The result: each work package can be estimated, assigned and tracked on its own, which is what keeps gaps out of the work."
+    },
+    {
+      "topic": "pm-scope",
+      "qAr": "اذكر أسباب أهمية الـ WBS الستة، واشرح كل سبب.",
+      "qEn": "List the six reasons the WBS matters and explain each one.",
+      "aAr": "1. توضيح نطاق المشروع: ضمان تحديد كل جوانب المشروع، وتحويل الأهداف العامة لمهام محددة قابلة للتنفيذ.\n2. تحسين التقديرات: تجزئة العمل بتخلى تقدير التكاليف والموارد والوقت أدق وأسهل في المتابعة.\n3. توزيع المسؤوليات: كل حزمة عمل بتتخصص لشخص أو قسم، فيبقى فيه مساءلة واضحة.\n4. تسهيل التواصل: الـ WBS أداة تواصل بين الفريق والعميل والإدارة العليا بخصوص المطلوب وإزاي المهام مترابطة.\n5. التحكم في الـ scope creep: لما النطاق محدد بوضوح، أى مهمة بره الـ WBS بتتعرف كخارج النطاق وتتعامل بشكل رسمى.\n6. متابعة التقدم والتحكم: متابعة كل مهمة ومعلم، والـ WBS أساس لتقارير الأداء وأدوات زى CPM و EVM.",
+      "aEn": "1. Clarifying scope: making sure every aspect of the project is identified and translating broad goals into specific, actionable tasks.\n2. Improving estimation: breaking the work down makes cost, resource and time estimates more accurate and easier to track.\n3. Assigning responsibilities: each work package goes to a person or department, so accountability is clear.\n4. Facilitating communication: the WBS is a communication tool between the team, the client and senior management about what is needed and how tasks relate.\n5. Controlling scope creep: with the scope stated clearly, any task outside the WBS is identified as out of scope and handled formally.\n6. Progress monitoring and control: tracking each task and milestone, with the WBS as the basis for reporting and tools such as CPM and EVM."
+    },
+    {
+      "topic": "pm-scope",
+      "qAr": "اشرح خطوات إنشاء الـ WBS الثمانية، ووضّح أهمية الـ WBS Dictionary.",
+      "qEn": "Explain the eight steps of creating a WBS and why the WBS dictionary matters.",
+      "aAr": "1. تحديد أهداف المشروع ومخرجاته، زى مبنى إدارى مكتمل.\n2. التقسيم لمخرجات أو مراحل رئيسية، زى مرحلة التصميم ومرحلة التنفيذ.\n3. التجزئة لحزم عمل أصغر، زى التصميم المعمارى والإنشائى والهندسى.\n4. التركيز على المخرجات مش الأنشطة: «المخطط النهائى» مخرج، إنما «حضور الاجتماعات» نشاط.\n5. ضمان إن الـ WBS بيغطى النطاق كامل من غير فجوات.\n6. استخدام هيكل هرمى من الأهداف العامة لحد حزم العمل التفصيلية.\n7. إشراك فريق المشروع في الإنشاء لكشف الفجوات وتحسين هيكلة المهام.\n8. عمل الـ WBS Dictionary: وصف تفصيلى لكل حزمة عمل بالنطاق والمخرجات والمواعيد والمسؤوليات، وده اللي بيخلى الـ WBS قابلة للتنفيذ والمتابعة.",
+      "aEn": "1. Define the project objectives and deliverables, such as a fully constructed office building.\n2. Break the project into major deliverables or phases, such as design and construction.\n3. Subdivide into work packages, such as architectural, structural and engineering design.\n4. Focus on deliverables rather than activities: a finalized blueprint is a deliverable, holding meetings is an activity.\n5. Make sure the WBS covers the whole scope with no gaps.\n6. Use a hierarchical structure from the overall objectives down to detailed work packages.\n7. Involve the project team, which surfaces gaps and improves task structuring.\n8. Create the WBS dictionary: a detailed description of each work package with its scope, deliverables, deadlines and responsibilities, which is what makes the WBS executable and trackable."
+    },
+    {
+      "topic": "pm-scope",
+      "qAr": "إيه هو الـ scope creep؟ وإزاي الـ WBS بيساعد في التحكم فيه؟",
+      "qEn": "What is scope creep, and how does the WBS help control it?",
+      "aAr": "1. الـ scope creep هو التوسع غير المنضبط في نطاق المشروع من غير تغييرات مقابلة في الموارد أو الوقت أو التكلفة.\n2. خطورته إنه بيستهلك موارد مش محسوب لها، فبيأخر المشروع ويزود تكلفته من غير ما حد يوافق.\n3. الـ WBS بيمنع الالتباس لأنه بيحدد بوضوح إيه اللي داخل وإيه اللي بره النطاق.\n4. أى مهمة جديدة مش موجودة في الـ WBS بتتعرف فورًا كخارج النطاق، وبتتعامل بشكل رسمى عن طريق إجراءات التحكم في النطاق.\n5. خطوة «التحكم في النطاق» في تحديد النطاق هى الإجراء الرسمى اللي بيحمى المشروع من التوسع ده.",
+      "aEn": "1. Scope creep is the uncontrolled expansion of the project scope without corresponding changes to resources, time or cost.\n2. Its danger is that it consumes resources nobody budgeted for, delaying the project and raising its cost without approval.\n3. The WBS prevents confusion by stating clearly what is inside the scope and what is outside it.\n4. Any new task absent from the WBS is immediately recognised as out of scope and handled formally through scope control.\n5. The control-scope step in scope definition is the formal process that protects the project from that expansion."
+    },
+    {
+      "topic": "pm-scope",
+      "qAr": "وضّح الفرق بين الافتراضات والقيود ومعايير القبول، وليه السؤال عنهم متكرر؟",
+      "qEn": "Explain the difference between assumptions, constraints and acceptance criteria, and why they are asked about so often.",
+      "aAr": "1. الافتراضات (Assumptions): شروط بنتوقعها وبنفترض إنها هتتحقق، زى الموافقات الحكومية في وقتها.\n2. القيود (Constraints): حدود مفروضة علينا زى الوقت والتكلفة والموارد، وبتقيد اختياراتنا.\n3. معايير القبول (Acceptance Criteria): المعايير اللي لازم المخرج يحققها لحد ما يتقبل.\n4. الفرق الجوهرى: الافتراض حاجة بنتوقعها، والقيد حد علينا، ومعيار القبول شرط قبول المخرج.\n5. السؤال متكرر لأن التلاتة من العناصر التسعة لتحديد النطاق ومتشابهين في الكلام، والخلط بينهم بيغيّر معنى الخطة كلها.",
+      "aEn": "1. Assumptions are conditions we expect to hold, such as timely government approvals.\n2. Constraints are limits imposed on us, such as time, cost and resources, which restrict our choices.\n3. Acceptance criteria are the standards a deliverable must meet before it is accepted.\n4. The essential difference: an assumption is something we expect, a constraint is a limit on us, and an acceptance criterion is the condition for accepting an output.\n5. The question repeats because all three are among the nine scope elements and sound alike, and mixing them changes the meaning of the plan."
+    },
+    {
+      "topic": "pm-schedule",
+      "qAr": "عرّف مخطط جانت، واذكر فوايده.",
+      "qEn": "Define a Gantt chart and state its benefits.",
+      "aAr": "1. مخطط جانت أداة إدارة مشروعات بتمثل بصريًا الجدول الزمنى والمهام والتبعيات والمعالم.\n2. بيرسم أشرطة أفقية على خط زمنى، فبيوضح بداية ونهاية كل مهمة.\n3. بيوضح علاقة المهام ببعضها عن طريق التبعيات، فبيبقى سهل نشوف مين بيعتمد على مين.\n4. بيبرز الـ critical path، يعنى المسار اللي بيأثر على ميعاد التسليم.\n5. الفايدة: مناسب للمشروعات المعقدة اللي محتاجة ترتيب مهام وتوزيع موارد ومتابعة مستمرة للتقدم.",
+      "aEn": "1. A Gantt chart is a project management tool that visually represents the timeline, tasks, dependencies and milestones.\n2. It draws horizontal bars across a timeline, showing each task's start and end.\n3. It shows how tasks relate through dependencies, so it is easy to see which task waits on which.\n4. It highlights the critical path, the route that affects the delivery date.\n5. Its benefit: it suits complex projects that need task sequencing, resource allocation and constant progress monitoring."
+    },
+    {
+      "topic": "pm-schedule",
+      "qAr": "اذكر مكونات مخطط جانت السبعة بالترتيب، واشرح كل مكون.",
+      "qEn": "List the seven Gantt chart components in order and explain each.",
+      "aAr": "1. Task List: عمود رأسى فيه كل مهام المشروع أو مراحله، وبيتقسم لمهام فرعية عند الحاجة.\n2. Timeline: المحور الأفقى فوق، بيمثل مدة المشروع مقسمة أيام أو أسابيع أو شهور.\n3. Task Bars: أشرطة أفقية بتمثل مدة كل مهمة، وطول الشريط بيتناسب مع المدة.\n4. Dependencies: أسهم أو خطوط بتوضح المهمة اللي لازم تخلص قبل التانية.\n5. Milestones: معالم بتترسم معيّن ◆ أو رمز مميز لحدث مهم زى إنهاء مرحلة.\n6. Critical Path: أطول سلسلة مهام مترابطة، وبتحدد ميعاد إنهاء المشروع.\n7. Resource Allocation: بتوضح الموارد أو الأشخاص المخصصين لكل مهمة عشان نوازن الحمل ونمنع الـ bottlenecks.",
+      "aEn": "1. Task list: the vertical column of every task or phase, broken into subtasks where needed.\n2. Timeline: the horizontal axis at the top representing the project's duration in days, weeks or months.\n3. Task bars: horizontal bars for each task's duration, where the length matches the duration.\n4. Dependencies: arrows or lines showing which task must finish before another starts.\n5. Milestones: diamonds or distinct symbols marking an important event such as a phase completion.\n6. Critical path: the longest sequence of dependent tasks, which sets the completion date.\n7. Resource allocation: the people or resources assigned to each task, used to balance workload and avoid bottlenecks."
+    },
+    {
+      "topic": "pm-schedule",
+      "qAr": "اشرح الـ Critical Path وأهميتها في إدارة الوقت، وإيه اللي بيحصل لو اتأخرت مهمة عليها؟",
+      "qEn": "Explain the critical path and its importance for time management, and what happens when a task on it slips.",
+      "aAr": "1. الـ critical path هى أطول سلسلة من المهام المترابطة، وبتأثر بشكل مباشر على الجدول الكلى وميعاد إنهاء المشروع.\n2. لازم تتخلص في وقتها، لأن أى تأخير فيها بيأخر المشروع كله.\n3. فهمها بيساعد في إدارة الوقت بكفاءة، لأننا بنعرف فين لازم نركّز الموارد والانتباه.\n4. متابعتها بتساعد في ترتيب أولويات الموارد عشان المشروع يفضل في مساره.\n5. القاعدة الأهم في المحاضرة: تأخير يوم في مهمة على الـ critical path = تأخير يوم في ميعاد إنهاء المشروع.",
+      "aEn": "1. The critical path is the longest sequence of dependent tasks and directly affects the overall schedule and the project's completion date.\n2. It must finish on time, because any delay on it delays the whole project.\n3. Understanding it supports efficient time management, since it shows where resources and attention must go.\n4. Tracking it helps prioritise resources so the project stays on track.\n5. The lecture's key rule: a one-day delay on a critical-path task is a one-day delay to project completion."
+    },
+    {
+      "topic": "pm-schedule",
+      "qAr": "وضّح الفروق بين المكونات المتشابهة في مخطط جانت: Timeline/Task Bar، Task List/Timeline، Milestone/Task Bar، Dependency/Critical Path، Resource Allocation/Status Indicators.",
+      "qEn": "Explain the differences between similar Gantt components: timeline and task bar, task list and timeline, milestone and task bar, dependency and critical path, resource allocation and status indicators.",
+      "aAr": "1. Timeline vs Task Bar: الـ timeline هى المحور الأفقى فوق (أيام/أسابيع/شهور)، والشريط بيمتد عليها ليمثل مدة مهمة واحدة.\n2. Task List vs Timeline: القايمة عمود رأسى على الشمال بترد على «إيه المهام»، والـ timeline أفقية فوق بترد على «إمتى».\n3. Milestone vs Task Bar: المعلم نقطة أو حدث بيترسم معيّن ◆، والشريط مدة مهمة ممتدة.\n4. Dependency vs Critical Path: الـ dependency رابط واحد بين مهمتين، والـ critical path أطول سلسلة كاملة من المهام المترابطة.\n5. Resource Allocation vs Status Indicators: الموارد بتقول مين بيعمل إيه وهل محمّل زيادة، والحالة بتقول المهمة ماشية إزاى (in progress / completed / at risk).",
+      "aEn": "1. Timeline against task bar: the timeline is the horizontal axis at the top in days, weeks or months, and a bar stretches across it for one task's duration.\n2. Task list against timeline: the list is the vertical column on the left answering what the tasks are, the timeline is the horizontal axis answering when.\n3. Milestone against task bar: a milestone is a point or event drawn as a diamond, a bar is an extended task duration.\n4. Dependency against critical path: a dependency is one link between two tasks, the critical path is the whole longest chain of dependent tasks.\n5. Resource allocation against status indicators: resources say who works on what and whether they are overloaded, while status says how the task is going: in progress, completed or at risk."
+    },
+    {
+      "topic": "pm-schedule",
+      "qAr": "إيه الـ Status Indicators؟ وليه بتتعد كعنصر تامن رغم إن المحاضرة عدّت سبعة؟",
+      "qEn": "What are status indicators, and why do they count as an eighth component when the lecture listed seven?",
+      "aAr": "1. الـ status indicators علامات بصرية بتبين حالة كل مهمة: in progress و completed و at risk.\n2. فايدتها إنها بتخلى المدير يشوف بسرعة لو المهمة ماشية زي ما هي مخططة ولا لأ.\n3. بتساعد في كشف التأخير أو المشكلات بدري، وبالتالى في أخذ إجراءات تصحيحية في وقتها.\n4. المحاضرة عدّت سبعة مكونات في القايمة الافتتاحية: task list و timeline و task bars و dependencies و milestones و critical path و resource allocation.\n5. بعد كده أضافت الـ status indicators كعنصر تامن، فالتلميذ لازم يعرف القايمة السبعة والعنصر الإضافى ده كمان، لأن الأسئلة بتسأل عن عدد المكونات.",
+      "aEn": "1. Status indicators are visual cues for each task's health: in progress, completed and at risk.\n2. They let a manager see at a glance whether a task is going as planned.\n3. They help spot delays or problems early and therefore take timely corrective action.\n4. The lecture lists seven components in the opening list: task list, timeline, task bars, dependencies, milestones, critical path and resource allocation.\n5. It then adds status indicators as an eighth, so a student needs both the seven-item list and this extra component, since questions ask about the count."
+    },
+    {
+      "topic": "pm-schedule",
+      "qAr": "اشرح الـ Dependencies بمثال، وليه إدارتها مهمة للجدول؟",
+      "qEn": "Explain dependencies with an example, and why managing them matters for the schedule.",
+      "aAr": "1. الـ dependency هى العلاقة بين مهمتين بتوضح إن مهمة لازم تخلص قبل ما التانية تبدأ.\n2. بتترسم بأسهم أو خطوط بين المهام، فبتضمن منطقية سير العمل.\n3. مثال المحاضرة (إطلاق منتج): اختبار المنتج مش بيبدأ قبل ما تطوير المنتج يخلص.\n4. إدارة التبعيات مهمة للحفاظ على الجدول وتجنب تعارضات الجدولة.\n5. وأى إهمال فيها بيأدى لتأخير على الـ critical path، وبالتالى تأخير ميعاد إنهاء المشروع كله.",
+      "aEn": "1. A dependency is the link between two tasks showing that one must be completed before the other can start.\n2. It is drawn with arrows or lines between tasks and keeps the workflow logical.\n3. The lecture's example, a product launch: product testing cannot start before product development is complete.\n4. Managing dependencies matters for keeping the schedule and avoiding scheduling conflicts.\n5. Neglecting them causes delay on the critical path and therefore delays the whole project's completion."
+    },
+    {
+      "topic": "pm-schedule",
+      "qAr": "قارن بين إدارة الجدول بمخطط جانت وإدارة الجدول في المرحلة اللي بعدها، وإزاي المخطط بيدعم المراقبة والتحكم؟",
+      "qEn": "Compare scheduling with a Gantt chart to what follows, and explain how the chart supports monitoring and control.",
+      "aAr": "1. مخطط جانت بيتبنى في مرحلة الـ Planning، لما بنطوّر الجدول باستخدام مخططات جانت أو مخططات الشبكة.\n2. بيدى صورة بصرية للجدول: المهام ومددها وبدايتها ونهايتها والتبعيات والمعالم والـ critical path.\n3. في مرحلة الـ Monitoring & Controlling بنستخدمه لمتابعة التقدم: هل المهام ماشية في وقتها ولا فيه تأخير؟\n4. الـ status indicators والـ resource allocation بيسهّلوا كشف التأخير والتحميل الزائد بدري.\n5. لأنه بيبرز الـ critical path، المدير بيعرف فين لازم ياخد إجراء تصحيحى الأول لو حصل انحراف، وده اللي بيربط الجدولة بالمراقبة والتحكم.",
+      "aEn": "1. The Gantt chart is built in the planning phase, when the schedule is developed using Gantt or network diagrams.\n2. It gives a visual picture of the schedule: tasks and their durations, start and end, dependencies, milestones and the critical path.\n3. In monitoring and controlling it is used to track progress: are the tasks on time, or is something slipping?\n4. Status indicators and resource allocation make delays and overloads visible early.\n5. Because it highlights the critical path, the manager knows where corrective action is needed first when a deviation appears, which is how scheduling feeds monitoring and control."
+    }
+  ]
+}

@@ -122,9 +122,10 @@
     var ch = q.choices || { ar: [], en: [] };
     var arr = (lang === 'en' ? ch.en : ch.ar) || ch.ar || [];
     var name = 'q' + idx;
+    var cdir = lang === 'en' ? 'ltr' : 'rtl';
     var html = '<div class="paper-choices">';
     arr.forEach(function (c, ci) {
-      html += '<label class="paper-choice" data-ci="' + ci + '">'
+      html += '<label class="paper-choice" data-ci="' + ci + '" dir="' + cdir + '">'
         + '<input type="radio" name="' + name + '" value="' + ci + '"'
         + (answers[idx] === ci ? ' checked' : '') + '>'
         + '<span>' + esc(c) + '</span></label>';
@@ -134,10 +135,11 @@
 
   function tfList(idx) {
     var opts = lang === 'en' ? ['True', 'False'] : ['صح', 'غلط'];
+    var tdir = lang === 'en' ? 'ltr' : 'rtl';
     var html = '<div class="paper-choices">';
     opts.forEach(function (c, ci) {
       var v = ci === 0 ? 'true' : 'false';
-      html += '<label class="paper-choice" data-ci="' + ci + '">'
+      html += '<label class="paper-choice" data-ci="' + ci + '" dir="' + tdir + '">'
         + '<input type="radio" name="q' + idx + '" value="' + v + '"'
         + (answers[idx] === v ? ' checked' : '') + '>'
         + '<span>' + esc(c) + '</span></label>';
@@ -161,6 +163,15 @@
         + '<div class="card-top"><div class="card-tags"><span class="tag tag--summary">'
         + esc(label) + '</span></div>' + marksTxt + '</div>'
         + '<p dir="' + dir + '" style="margin:8px 0 12px;line-height:1.8">' + esc(pick(q.question)) + '</p>';
+
+      /* السؤال ممكن يكون معاه صورة من الورقة المطبوعة: كود أو رسم أو جدول. */
+      if (q.image) {
+        html += '<figure class="paper-figure"><img src="' + esc(q.image) + '" alt="' + esc(label)
+          + '" loading="lazy"></figure>';
+      }
+      if (q.code) {
+        html += '<pre class="paper-code" dir="ltr">' + esc(q.code) + '</pre>';
+      }
 
       if (ty === 'mcq') html += choiceList(q, n);
       else if (ty === 'tf') html += tfList(n);

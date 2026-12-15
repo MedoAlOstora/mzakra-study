@@ -69,14 +69,17 @@
 
   var tries = 0;
   (function place() {
-    var root = document.getElementById('progress-root');
-    if (!root || !root.innerHTML) {
-      if (tries++ < 60) setTimeout(place, 100);
+    if (document.getElementById('papers-progress')) return;
+    var root = document.getElementById('progress-root') || document.getElementById('main');
+    if (!root) {
+      if (tries++ < 200) setTimeout(place, 100);
       return;
     }
-    if (document.getElementById('papers-progress')) return;
     var rows = read();
     if (!rows.length) return;
+    // بنستنى لحد ما exam-ui يخلص رسم الجدول، وبعدها بنضيف تحت أى حال:
+    // المحاولات دى محفوظة على الجهاز ومش محتاجة تسجيل دخول.
+    if (!root.innerHTML && tries++ < 100) { setTimeout(place, 100); return; }
     var wrap = document.createElement('div');
     wrap.id = 'papers-progress';
     wrap.innerHTML = build(rows);

@@ -83,6 +83,22 @@
     el.setAttribute('data-bumped', '1');
   }
 
+  /* بطاقة الميدتيرم بتاخد لون وحدود مختلفة عن كويزات المحاضرات.
+     site.js بيرسم كارت الميدتيرم زى أى كويز (امتحان شكله quiz)، فبنلاقى
+     الكارت من اللينك بتاعه ونضيف عليه كلاس card--midterm. */
+  function markMidterms() {
+    var finals = subject.finals || [];
+    finals.forEach(function (f) {
+      var isMid = /mid|ميد/i.test(String(f.id) + ' ' + String(f.key) + ' ' + String(f.titleAr) + ' ' + String(f.titleEn));
+      if (!isMid) return;
+      var links = document.querySelectorAll('#panel-exams a[href*="exam=' + f.id + '"]');
+      for (var i = 0; i < links.length; i++) {
+        var card = links[i].closest('.card');
+        if (card) card.classList.add('card--midterm');
+      }
+    });
+  }
+
   var tries = 0;
   (function place() {
     var panel = document.getElementById('panel-exams');
@@ -99,5 +115,6 @@
       panel.insertAdjacentHTML('beforeend', papersGroup());
     }
     bumpExamsCount();
+    markMidterms();
   })();
 })();

@@ -42,9 +42,6 @@
     if (!pair) return '';
     return pair[lang] || pair.ar || pair.en || '';
   }
-  function String(n) {
-    return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; });
-  }
 
   document.title = pick({ ar: paper.titleAr, en: paper.titleEn }) + ' — مذاكرة';
   var tAr = document.getElementById('paper-title');

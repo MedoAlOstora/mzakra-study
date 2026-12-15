@@ -91,8 +91,13 @@
     finals.forEach(function (f) {
       var isMid = /mid|ميد/i.test(String(f.id) + ' ' + String(f.key) + ' ' + String(f.titleAr) + ' ' + String(f.titleEn));
       if (!isMid) return;
-      var links = document.querySelectorAll('#panel-exams a[href*="exam=' + f.id + '"]');
+      /* الكارت بيوصّل لصفحة الامتحان بلينك مشفّر (exam%3D...)، فبنفك التشفير
+         قبل ما نقارن بالـ id. */
+      var links = document.querySelectorAll('#panel-exams a[href]');
       for (var i = 0; i < links.length; i++) {
+        var href = links[i].getAttribute('href') || '';
+        try { href = decodeURIComponent(href); } catch (e) {}
+        if (href.indexOf('exam=' + f.id) < 0) continue;
         var card = links[i].closest('.card');
         if (card) card.classList.add('card--midterm');
       }

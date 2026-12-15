@@ -1,0 +1,1 @@
+!function(r){"use strict";r.MZ_CODE_QUESTIONS=r.MZ_CODE_QUESTIONS||{},r.MZ_CODE_QUESTIONS["discrete-structure/8/q9"]={lang:"csharp"},r.MZ_CODE_QUESTIONS["discrete-structure/8/q10"]={lang:"csharp"}}(window);

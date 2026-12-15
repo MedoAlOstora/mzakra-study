@@ -35,6 +35,20 @@
     return;
   }
 
+  var LS = 'mzakra-papers';
+
+  /* محاولات الأوراق السابقة بتتحفظ على الجهاز نفسه: مفيش ليدر بورد ليها،
+     وبالتالى مش بتروح للباك إند، لكن بتظهر فى «تقدمى» على نفس الجهاز. */
+  function readStore() {
+    try { return JSON.parse(localStorage.getItem(LS) || '[]'); } catch (e) { return []; }
+  }
+  function saveAttempt(rec) {
+    var all = readStore();
+    all.unshift(rec);
+    if (all.length > 200) all = all.slice(0, 200);
+    try { localStorage.setItem(LS, JSON.stringify(all)); } catch (e) {}
+  }
+
   var lang = 'en';
   var answers = {};
   var graded = false;
@@ -167,10 +181,11 @@
       html += '</article>';
     });
 
+    html += '<div id="paper-submitted" hidden style="margin:16px 0 10px"></div>';
     if (objective.length) {
       html += '<div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 8px">'
         + '<button class="btn btn--accent" type="button" id="paper-grade">'
-        + t('Check answers', 'صحّح الامتحان') + '</button>'
+        + t('Submit paper', 'تسليم الورقة') + '</button>'
         + '<button class="btn" type="button" id="paper-reset">'
         + t('Start over', 'من الأول') + '</button></div>'
         + '<p id="paper-result" class="meta" style="margin:0 0 6px"></p>';
@@ -209,6 +224,36 @@
       out.textContent = t('Your score: ', 'درجتك: ') + got + ' / ' + objectiveMarks
         + '  ·  ' + right + ' / ' + objective.length + ' ' + t('correct', 'صح');
     }
+    saveAttempt({
+      key: subjectId + '/' + paperId,
+      subjectId: subjectId,
+      paperId: paperId,
+      titleAr: paper.titleAr,
+      titleEn: paper.titleEn,
+      subjectNameAr: subject ? subject.nameAr : '',
+      score: got,
+      total: objectiveMarks,
+      correct: right,
+      questions: objective.length,
+      at: Date.now()
+    });
+    var box = document.getElementById('paper-submitted');
+    if (box) {
+      box.hidden = false;
+      box.innerHTML = '<div class="card" style="border-color:#2f7d5b">'
+        + '<h3 style="margin:0 0 6px">' + t('Submitted', 'تم التسليم') + '</h3>'
+        + '<p class="meta" style="margin:0 0 4px">' + t('Score: ', 'الدرجة: ') + got + ' / '
+        + objectiveMarks + ' · ' + right + ' / ' + objective.length + ' ' + t('correct', 'صح') + '</p>'
+        + '<p class="meta" style="margin:0 0 10px">'
+        + t('Saved to your progress on this device. The answers and the review are below.',
+            'اتحفظ فى تقدمى على الجهاز ده. الإجابات والمراجعة تحت.')
+        + '</p><div style="display:flex;gap:8px;flex-wrap:wrap">'
+        + '<a class="btn" href="progress.html">' + t('My progress', 'تقدمى') + '</a>'
+        + '<a class="btn" href="subject.html?subject=' + encodeURIComponent(subjectId)
+        + '&tab=exams">' + t('Back to the subject', 'رجوع للمادة') + '</a></div></div>';
+    }
+    var gradeBtn = document.getElementById('paper-grade');
+    if (gradeBtn) gradeBtn.hidden = true;
   }
 
   function reset() {

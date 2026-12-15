@@ -34,17 +34,7 @@ def main():
     doc = json.loads(src[start:end + 1])
     sub = [s for s in doc['subjects'] if s['id'] == SUBJECT_ID][0]
 
-    sub['midterm'] = {
-        'path': MIDTERM_REL,
-        'name': 'medterm.pdf',
-        'bytes': os.path.getsize(src_pdf),
-        'pages': pages,
-        'tagAr': 'امتحان الميدتيرم',
-        'tagEn': 'Midterm',
-        'titleAr': 'امتحان الميدتيرم — إدارة المشروعات',
-        'titleEn': 'Project Management — Midterm',
-        'noteAr': 'الورقة الأصلية زى ما هى، بدون تعديل.',
-    }
+    sub.pop('midterm', None)  # the midterm is a playable exam, not a PDF card
 
     papers = []
     for p in spec['papers']:

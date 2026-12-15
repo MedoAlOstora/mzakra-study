@@ -1,0 +1,90 @@
+/* حاجتين زيادة في خانة الامتحانات: ورقة الميدتيرم كماهى، والامتحانات السابقة.
+
+   الاثنين بيتقروا من content.js:
+     subject.midterm = { path, name, pages, titleAr, titleEn, tagAr, tagEn }
+     subject.papers  = [{ id, year, titleAr, titleEn, metaAr, metaEn, questions[] }]
+
+   الورقة الأصلية بتتفتح زى ما هى (PDF) فى تاب جديد مع زرار تحميل. ورقة
+   الامتحان السابق بتفتح صفحة paper.html بأسئلتها وزر «إظهار الإجابة»، وملهاش
+   درجات ولا محاولات ولا لوحة متصدرين. كل ده زيادة فوق اللى بيرسمه site.js،
+   من غير أى تعديل على الكود المضغوط بتاعه. */
+(function () {
+  'use strict';
+
+  if (document.body.getAttribute('data-page') !== 'subject') return;
+
+  var params = new URLSearchParams(location.search);
+  var subjectId = params.get('subject');
+  var C = window.MZ_CONTENT || { subjects: [] };
+  var subject = null, i;
+  for (i = 0; i < C.subjects.length; i++) {
+    if (C.subjects[i].id === subjectId) subject = C.subjects[i];
+  }
+  if (!subject) return;
+
+  var hasMidterm = !!subject.midterm;
+  var papers = subject.papers || [];
+  if (!hasMidterm && !papers.length) return;
+
+  function esc(t) {
+    return String(t == null ? '' : t)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function ar(n) {
+    return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; });
+  }
+
+  function midtermCard(m) {
+    var pages = m.pages ? '<span class="meta">' + ar(m.pages) + ' صفحات</span>' : '';
+    return '<article class="card" data-midterm>'
+      + '<div class="card-top"><div class="card-tags"><span class="tag tag--summary">'
+      + esc(m.tagAr || 'امتحان الميدتيرم') + '</span></div>' + pages + '</div>'
+      + '<h3>' + esc(m.titleAr) + '</h3>'
+      + (m.titleEn ? '<p class="name-en" dir="ltr">' + esc(m.titleEn) + '</p>' : '')
+      + '<p>' + esc(m.noteAr || 'الورقة الأصلية زى ما هى، بدون تعديل.') + '</p>'
+      + '<div class="card-foot">'
+      + '<a class="btn btn--accent" href="' + esc(m.path) + '" target="_blank" rel="noopener">عرض الورقة</a> '
+      + '<a class="btn" href="' + esc(m.path) + '" download="' + esc(m.name || '') + '">تحميل</a>'
+      + '</div></article>';
+  }
+
+  function paperCard(p) {
+    var n = (p.questions || []).length;
+    return '<article class="card" data-paper="' + esc(p.id) + '">'
+      + '<div class="card-top"><div class="card-tags"><span class="tag tag--summary">'
+      + esc(p.tagAr || ('امتحان ' + p.year)) + '</span></div>'
+      + '<span class="meta">' + ar(n) + ' سؤال</span></div>'
+      + '<h3>' + esc(p.titleAr) + '</h3>'
+      + (p.titleEn ? '<p class="name-en" dir="ltr">' + esc(p.titleEn) + '</p>' : '')
+      + '<p>' + esc(p.noteAr || 'الأسئلة زى ما هى، وكل سؤال جنبه زر إظهار الإجابة. مفيش درجات ولا لوحة متصدرين.') + '</p>'
+      + '<div class="card-foot"><a class="btn btn--accent" href="paper.html?subject='
+      + encodeURIComponent(subject.id) + '&paper=' + encodeURIComponent(p.id)
+      + '">افتح الأسئلة</a></div></article>';
+  }
+
+  function papersGroup() {
+    return '<section class="group" data-papers><div class="group-head"><h2>امتحانات سابقة</h2>'
+      + '<span class="count">' + ar(papers.length) + ' ورقة</span></div>'
+      + '<p class="group-sub">أوراق الامتحانات السابقة زى ما هى: الأسئلة ومعاها زر إظهار الإجابة. '
+      + 'مفيش درجات ولا محاولات ولا لوحة متصدرين.</p>'
+      + '<div class="grid">' + papers.map(paperCard).join('') + '</div></section>';
+  }
+
+  var tries = 0;
+  (function place() {
+    var panel = document.getElementById('panel-exams');
+    if (!panel) {
+      if (tries++ < 40) setTimeout(place, 75);
+      return;
+    }
+    if (hasMidterm && !panel.querySelector('[data-midterm]')) {
+      var groups = panel.querySelectorAll('section.group');
+      var grid = groups.length ? groups[0].querySelector('.grid') : null;
+      if (grid) grid.insertAdjacentHTML('beforeend', midtermCard(subject.midterm));
+    }
+    if (papers.length && !panel.querySelector('[data-papers]')) {
+      panel.insertAdjacentHTML('beforeend', papersGroup());
+    }
+  })();
+})();

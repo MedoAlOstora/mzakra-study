@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>امتحان سابق — مذاكرة</title>
+<meta name="description" content="مذاكرة — ورقة امتحان سابقة بأسئلتها وإجاباتها النموذجية، للقراءة والتدريب.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/cairo.css?v=20261215-2230">
+<link rel="stylesheet" href="assets/css/tokens.css?v=20261215-2230">
+<link rel="stylesheet" href="assets/css/main.css?v=20261215-2230">
+<script>
+  (function () {
+    try {
+      var p = new URLSearchParams(location.search).get('theme');
+      if (p === 'light' || p === 'dark') {
+        if (p === 'light') document.documentElement.setAttribute('data-theme', 'light');
+        return;
+      }
+      if (localStorage.getItem('mzakra-theme') === 'light') {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body data-page="paper">
+<a class="skip" href="#main">تخطى إلى المحتوى</a>
+<header class="site-header" id="site-header"></header>
+<main id="main" class="wrap">
+  <div class="hero">
+    <div class="hero-text">
+      <h1 id="paper-title">امتحان سابق</h1>
+      <p class="name-en" dir="ltr" id="paper-title-en"></p>
+      <p class="hero-sub" id="paper-meta"></p>
+    </div>
+  </div>
+  <div id="paper-root"></div>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="assets/js/content.js?v=20261215-2230"></script>
+<script src="assets/js/site-config.js?v=20261215-2230"></script>
+<script src="assets/js/store.js?v=20261215-2230"></script>
+<script src="assets/js/api.js?v=20261215-2230"></script>
+<script src="assets/js/site.js?v=20261215-2230"></script>
+<script src="assets/js/paper.js?v=20261215-2230"></script>
+</body>
+</html>

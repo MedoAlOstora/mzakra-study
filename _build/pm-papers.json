@@ -1,0 +1,164 @@
+{
+  "papers": [
+    {
+      "id": "paper-2026",
+      "year": 2026,
+      "titleAr": "امتحان ٢٠٢٦ — إدارة المشروعات",
+      "titleEn": "Project Management — Final Exam 2026",
+      "metaAr": "الورقة الأصلية: امتحان نهائي — ٦٠ درجة — ٣ ساعات",
+      "metaEn": "Original paper: final exam — 60 marks — 3 hours",
+      "questions": [
+        {
+          "no": "1.1",
+          "qEn": "Explain the main duties and roles performed by a project manager throughout a project.",
+          "qAr": "اشرح المهام والأدوار الأساسية اللي بيقوم بيها مدير المشروع خلال المشروع.",
+          "aEn": "1. Planning: creating detailed project plans with timelines, resources and budgets.\n2. Organizing: making sure resources are available and tasks are delegated properly.\n3. Leading: motivating and leading the team to meet the objectives.\n4. Monitoring and controlling: tracking progress, managing risks and taking corrective action.\n5. Risk management: identifying risks and mitigating them.\n6. Communication: updating stakeholders and managing their expectations.\n7. Project closure: ensuring proper documentation and lessons learned after the project is completed.",
+          "aAr": "1. التخطيط: إعداد خطط تفصيلية فيها الجداول الزمنية والموارد والميزانيات.\n2. التنظيم: التأكد من توفر الموارد وتفويض المهام بشكل مناسب.\n3. القيادة: تحفيز الفريق وقيادته عشان يحقق الأهداف.\n4. المراقبة والتحكم: متابعة التقدم وإدارة المخاطر وأخذ إجراءات تصحيحية.\n5. إدارة المخاطر: تحديد المخاطر وتخفيفها.\n6. التواصل: تحديث أصحاب المصلحة وإدارة توقعاتهم.\n7. إغلاق المشروع: توثيق كل حاجة وتسجيل الدروس المستفادة بعد إنهاء المشروع."
+        },
+        {
+          "no": "1.2",
+          "qEn": "Outline and explain the five main stages of the project life cycle.",
+          "qAr": "اذكر واشرح المراحل الخمس الأساسية لدورة حياة المشروع.",
+          "aEn": "1. Initiation: formally authorizes the project; it produces the project charter, identifies stakeholders, and runs feasibility and a high-level risk assessment.\n2. Planning: fully defines the scope and builds the roadmap, covering the WBS, schedule, budget, risks, resources, communication and quality criteria.\n3. Execution: carries out the plan, manages resources and stakeholders, and produces the deliverables with status reports and updated issue and risk logs.\n4. Monitoring and controlling: tracks progress against the plan with performance measures such as CPI and SPI, and routes changes through formal change control.\n5. Closure: finalizes the deliverables, runs the lessons learned session, obtains sign-off, archives documents and releases resources.",
+          "aAr": "1. الـ Initiation: بتأذن بوجود المشروع رسميًا، وبتطلع الـ project charter وسجل أصحاب المصلحة ودراسات الجدوى وتقييم مبدئى للمخاطر.\n2. الـ Planning: بتعرّف النطاق بالكامل وتبنى خريطة الطريق: الـ WBS والجدول والميزانية والمخاطر والموارد وخطة التواصل ومعايير الجودة.\n3. الـ Execution: بتنفذ الخطة وتدير الموارد وأصحاب المصلحة، وبتطلع المخرجات مع تقارير الحالة وسجلات المشكلات والمخاطر المحدّثة.\n4. الـ Monitoring & Controlling: بتتابع التقدم مقابل الخطة بمؤشرات زى CPI و SPI، وبتمر أى تغيير على إجراء رسمى للتحكم في التغيير.\n5. الـ Closure: بتنهى المخرجات، وتعقد جلسة الدروس المستفادة، وتاخد التوقيع النهائى، وتؤرشف المستندات، وتحرر الموارد."
+        },
+        {
+          "no": "1.3",
+          "qEn": "Identify the key tasks carried out during the project planning stage and discuss the main deliverables produced at this phase.",
+          "qAr": "حدد المهام الأساسية في مرحلة تخطيط المشروع واشرح أهم المخرجات اللي بتنتجها المرحلة دى.",
+          "aEn": "1. Define the detailed project scope and create the Work Breakdown Structure.\n2. Develop the project schedule using Gantt charts or network diagrams.\n3. Plan the budget, estimating the cost of each task.\n4. Identify risks and develop a risk management plan.\n5. Plan resource allocation for people, materials and equipment.\n6. Establish a communication plan to keep stakeholders informed.\n7. Quality planning: define the quality criteria for the deliverables.\nMain deliverables of the phase: the detailed project plan (scope, schedule, budget, resources), the risk management plan, and the communication plan.",
+          "aAr": "1. تحديد نطاق المشروع التفصيلى وعمل هيكل تجزئة العمل (WBS).\n2. تطوير جدول المشروع باستخدام مخططات جانت أو مخططات الشبكة.\n3. تخطيط الميزانية وتقدير تكلفة كل مهمة.\n4. تحديد المخاطر وتطوير خطة إدارة المخاطر.\n5. تخطيط تخصيص الموارد من أفراد ومواد ومعدات.\n6. وضع خطة تواصل تخلّى أصحاب المصلحة على علم بكل حاجة.\n7. تخطيط الجودة وتحديد معايير الجودة للمخرجات.\nوأهم مخرجات المرحلة: خطة المشروع التفصيلية (النطاق والجدول والميزانية والموارد)، وخطة إدارة المخاطر، وخطة التواصل."
+        },
+        {
+          "no": "2.1",
+          "qEn": "Discuss the different types of quantitative (numerical) models that are commonly used for selecting projects.",
+          "qAr": "ناقش أنواع النماذج الكمية (العددية) الشائعة في اختيار المشروعات.",
+          "aEn": "1. Net Present Value (NPV): discounts all future cash inflows and outflows at the required rate of return and subtracts the initial investment; a positive NPV means the project is numerically viable.\n2. Internal Rate of Return (IRR): the discount rate at which NPV equals zero, so it is the break-even rate of return; it is compared with the required rate of return.\n3. Payback Period: the time needed for the cash inflows to recover the initial investment; a shorter period is preferred because it means faster recovery and less exposure.\n4. Profitability Index (PI): the present value of future cash inflows divided by the initial investment; a PI above 1 means the project is acceptable.\nThese models evaluate the monetary viability of a project, which is why they are used alongside the non-numerical models rather than instead of them.",
+          "aAr": "1. صافى القيمة الحالية (NPV): بيخصم كل التدفقات الداخلة والخارجة بمعدل العائد المطلوب ويطرح الاستثمار الابتدائى، والـ NPV الموجب معناه إن المشروع مجدى عدديًا.\n2. معدل العائد الداخلى (IRR): معدل الخصم اللي عنده الـ NPV بيساوى صفر، يعنى معدل التعادل، وبيتقارن بمعدل العائد المطلوب.\n3. فترة الاستعادة (Payback Period): الوقت اللازم لحد ما التدفقات تغطى الاستثمار الابتدائى، والفترة الأقصر أفضل لأنها بتعنى استعادة أسرع وتعرّض أقل.\n4. مؤشر الربحية (PI): القيمة الحالية للتدفقات ÷ الاستثمار الابتدائى، ولما يزيد عن ١ المشروع مقبول.\nوالنماذج دى بتقييم الجدوى المالية للمشروع، عشان كده بتستخدم مع النماذج غير العددية مش بدلها."
+        },
+        {
+          "no": "2.2",
+          "qEn": "A company is considering investing in a new project with an initial cost of $150,000. The expected annual cash inflows are: Year 1 $45,000, Year 2 $50,000, Year 3 $40,000, Year 4 $35,000. (a) Calculate the payback period. (b) Evaluate the acceptability of the project based on a required payback period of 3 years. (c) Discuss one limitation of using the payback period as a project selection method.",
+          "qAr": "شركة بتفكر تستثمر في مشروع جديد تكلفته الابتدائية ١٥٠٠٠٠ دولار، والتدفقات السنوية المتوقعة: السنة الأولى ٤٥٠٠٠، والتانية ٥٠٠٠٠، والتالتة ٤٠٠٠٠، والرابعة ٣٥٠٠٠. (أ) احسب فترة الاستعادة. (ب) قيّم قبول المشروع لو المطلوب فترة استعادة ٣ سنين. (ج) اذكر عيب واحد لاستخدام فترة الاستعادة كأسلوب لاختيار المشروعات.",
+          "aEn": "(a) Cumulative inflows: 45,000 after year 1, 95,000 after year 2, 135,000 after year 3, 170,000 after year 4. At the end of year 3, 15,000 of the 150,000 is still outstanding, and year 4 brings 35,000, so the payback period is 3 + 15,000/35,000 = 3.43 years.\n(b) The required payback period is 3 years and the project needs about 3.43 years, so the project is not acceptable on that criterion.\n(c) One limitation: the payback period ignores the time value of money, and it also ignores all cash flows that arrive after the initial investment has been recovered, so a project that pays back slowly but earns far more later can be wrongly rejected.",
+          "aAr": "(أ) التدفقات التراكمية: ٤٥٠٠٠ بعد السنة الأولى، و٩٥٠٠٠ بعد التانية، و١٣٥٠٠٠ بعد التالتة، و١٧٠٠٠٠ بعد الرابعة. في آخر السنة التالتة فاضل ١٥٠٠٠ من الـ ١٥٠٠٠٠، والسنة الرابعة تدفع ٣٥٠٠٠، يبقى فترة الاستعادة = ٣ + ١٥٠٠٠/٣٥٠٠٠ = ٣.٤٣ سنة تقريبًا.\n(ب) المطلوب ٣ سنين بالظبط، والمشروع محتاج حوالي ٣.٤٣ سنة، يبقى المشروع مش مقبول على المعيار ده.\n(ج) من عيوبها: إنها بتتجاهل القيمة الزمنية للنقود، وبتتجاهل كل التدفقات اللي بتجى بعد استعادة الاستثمار الابتدائى، فمشروع بيرجع فلوسه ببطء بس بيكسب أكتر بعدين ممكن يترفض غلط."
+        },
+        {
+          "no": "3.1",
+          "qEn": "Define a Work Breakdown Structure (WBS) and explain its significance in project management.",
+          "qAr": "عرّف هيكل تجزئة العمل (WBS) واشرح أهميته في إدارة المشروعات.",
+          "aEn": "1. Definition: the WBS is a hierarchical decomposition of the work that breaks the whole project scope into smaller, more manageable components called work packages.\n2. It defines the full scope in a clear hierarchical format and is the foundation for planning, executing and controlling the project.\n3. Clarifying scope: it ensures every aspect of the project is identified and translates broad goals into specific, actionable tasks.\n4. Improving estimation: each work package can be estimated separately, which makes cost, resource and time estimates more accurate.\n5. Assigning responsibilities: each work package is assigned to a person or department, so accountability is clear.\n6. Facilitating communication, controlling scope creep, and enabling progress monitoring and control with tools such as CPM and EVM.",
+          "aAr": "1. التعريف: الـ WBS هى تجزئة هرمية للعمل، بتقسّم نطاق المشروع كله لمكونات أصغر وأسهل في الإدارة اسمها حزم العمل.\n2. بتعرّف النطاق الكامل في شكل هرمى واضح، وهى الأساس للتخطيط والتنفيذ والتحكم في المشروع.\n3. توضيح النطاق: بتضمن إن كل جوانب المشروع اتحددت، وبتترجم الأهداف العامة لمهام محددة قابلة للتنفيذ.\n4. تحسين التقديرات: كل حزمة عمل بتتقدّر لوحدها، فتقديرات التكاليف والموارد والوقت تبقى أدق.\n5. توزيع المسؤوليات: كل حزمة عمل بتتخصص لشخص أو قسم، فالمساءلة تبقى واضحة.\n6. تسهيل التواصل، والتحكم في الـ scope creep، ومتابعة التقدم والتحكم بأدوات زى CPM و EVM."
+        },
+        {
+          "no": "3.2",
+          "qEn": "Describe the essential elements that make up a Gantt chart.",
+          "qAr": "اشرح العناصر الأساسية اللي بيتكون منها مخطط جانت.",
+          "aEn": "1. Task list: a vertical column listing every task or phase of the project, broken into subtasks where needed.\n2. Timeline: the horizontal axis at the top, representing the project duration in days, weeks or months.\n3. Task bars: horizontal bars whose length equals each task's duration and whose position fixes its start and end.\n4. Dependencies: arrows or lines showing which tasks must be completed before others can start.\n5. Milestones: significant points or events shown as diamonds or distinct symbols.\n6. Critical path: the longest sequence of dependent tasks, which determines the project completion date.\n7. Resource allocation: the people or resources assigned to each task, used to balance workload and avoid bottlenecks.\nThe lecture adds an eighth element: status indicators such as in progress, completed and at risk.",
+          "aAr": "1. قايمة المهام: عمود رأسى فيه كل مهام المشروع أو مراحله، وبتتقسم لمهام فرعية عند الحاجة.\n2. الخط الزمنى: المحور الأفقى فوق اللي بيمثل مدة المشروع بأيام أو أسابيع أو شهور.\n3. أشرطة المهام: أشرطة أفقية طولها = مدة المهمة وموضعها بيحدد بدايتها ونهايتها.\n4. التبعيات: أسهم أو خطوط بتوضح المهام اللي لازم تخلص قبل غيرها.\n5. المعالم: نقاط أو أحداث مهمة بتترسم معيّن أو برمز مميز.\n6. المسار الحرج: أطول سلسلة مهام مترابطة، وبتحدد ميعاد إنهاء المشروع.\n7. تخصيص الموارد: الأشخاص أو الموارد المخصصة لكل مهمة، لتوازن الحمل ومنع الاختناقات.\nوالمحاضرة بتضيف عنصر تامن: مؤشرات الحالة (شغالة / خلصت / في خطر)."
+        },
+        {
+          "no": "3.3",
+          "qEn": "Define the concept of the critical path and explain its importance in managing projects. Support your explanation with an illustrative example using a Gantt chart.",
+          "qAr": "عرّف المسار الحرج واشرح أهميته في إدارة المشروعات، وادعم الشرح بمثال على مخطط جانت.",
+          "aEn": "1. Definition: the critical path is the longest sequence of dependent tasks in the project, and it determines the project's overall completion time.\n2. Importance: any delay on a task that lies on the critical path delays the whole project, so these tasks must be tracked closely and kept on schedule.\n3. It tells the manager where to concentrate resources and attention, and it is the basis for prioritising when resources are limited.\n4. Example with a Gantt chart: a project with the tasks Design, Development, Testing and Launch. Design runs weeks 1-2, Development weeks 3-4 and depends on Design, Testing runs week 5 and depends on Development, and Launch is a milestone in week 6. The chain Design, Development, Testing, Launch is the longest dependent sequence, so it is the critical path; if Development slips by a week, Testing and the Launch milestone move a week later and the project completion date moves with them.",
+          "aAr": "1. التعريف: المسار الحرج هو أطول سلسلة من المهام المترابطة في المشروع، وهو اللي بيحدد وقت إنهاء المشروع كله.\n2. الأهمية: أى تأخير في مهمة على المسار الحرج بيأخر المشروع كله، فالمهام دى لازم تتابع عن قرب وتفضل في ميعادها.\n3. بيقول للمدير فين يركّز الموارد والانتباه، وهو أساس ترتيب الأولويات لما الموارد تبقى محدودة.\n4. مثال بمخطط جانت: مشروع مهامه التصميم والتطوير والاختبار والإطلاق. التصميم في الأسبوع ١-٢، والتطوير في الأسبوع ٣-٤ ومعتمد على التصميم، والاختبار في الأسبوع ٥ ومعتمد على التطوير، والإطلاق معلم في الأسبوع ٦. سلسلة التصميم ← التطوير ← الاختبار ← الإطلاق هى أطول سلسلة مترابطة، فهى المسار الحرج؛ ولو التطوير اتأخر أسبوع، الاختبار ومعلم الإطلاق بيتأخروا أسبوع وميعاد إنهاء المشروع بيتأخر معاهم."
+        }
+      ]
+    },
+    {
+      "id": "paper-2025",
+      "year": 2025,
+      "titleAr": "امتحان ٢٠٢٥ — إدارة المشروعات",
+      "titleEn": "Project Management — Final Exam 2025",
+      "metaAr": "الورقة الأصلية: امتحان نهائي — ٦٠ درجة — ٣ ساعات",
+      "metaEn": "Original paper: final exam — 60 marks — 3 hours",
+      "questions": [
+        {
+          "no": "1.1",
+          "qEn": "What are the primary responsibilities of a project manager?",
+          "qAr": "إيه المسؤوليات الأساسية لمدير المشروع؟",
+          "aEn": "1. Planning: creating detailed plans with timelines, resources and budgets.\n2. Organizing: ensuring resources are available and tasks are delegated appropriately.\n3. Leading: motivating and leading the team to meet objectives.\n4. Monitoring and controlling: tracking progress, managing risks and taking corrective actions.\n5. Risk management: identifying and mitigating potential risks.\n6. Communication: providing updates to stakeholders and managing expectations.\n7. Project closure: ensuring proper documentation and lessons learned after completion.",
+          "aAr": "1. التخطيط: إعداد خطط تفصيلية بالجداول والموارد والميزانيات.\n2. التنظيم: التأكد من توفر الموارد وتفويض المهام بشكل مناسب.\n3. القيادة: تحفيز الفريق وقيادته ناحية الأهداف.\n4. المراقبة والتحكم: متابعة التقدم وإدارة المخاطر وأخذ إجراءات تصحيحية.\n5. إدارة المخاطر: تحديد المخاطر المحتملة وتخفيفها.\n6. التواصل: تحديث أصحاب المصلحة وإدارة توقعاتهم.\n7. إغلاق المشروع: توثيق الشغل وتسجيل الدروس المستفادة بعد الإنهاء."
+        },
+        {
+          "no": "1.2",
+          "qEn": "Describe the five phases of the project life cycle.",
+          "qAr": "اشرح مراحل دورة حياة المشروع الخمسة.",
+          "aEn": "1. Initiation: formalize the project's authorization and high-level planning; outputs the charter, the stakeholder register and a preliminary budget and timeline.\n2. Planning: develop a detailed plan covering scope, schedule, budget and risks, plus the risk management and communication plans.\n3. Execution: carry out the plan, managing resources and stakeholders; outputs the deliverables, status reports and updated issue and risk logs.\n4. Monitoring and controlling: keep the project on track in scope, time and budget using performance measures such as CPI and SPI, with change control for any change.\n5. Closure: finalize the activities, document lessons learned and hand over the deliverables with formal sign-off.",
+          "aAr": "1. الـ Initiation: تأكيد الاعتماد الرسمى للمشروع والتخطيط المبدئى، ومخرجاتها الـ charter وسجل أصحاب المصلحة وميزانية وجدول مبدئى.\n2. الـ Planning: تطوير خطة تفصيلية للنطاق والجدول والميزانية والمخاطر، مع خطة إدارة المخاطر وخطة التواصل.\n3. الـ Execution: تنفيذ الخطة وإدارة الموارد وأصحاب المصلحة، ومخرجاتها المخرجات نفسها وتقارير الحالة وسجلات المشكلات والمخاطر المحدّثة.\n4. الـ Monitoring & Controlling: الحفاظ على المشروع في مساره من ناحية النطاق والوقت والميزانية بمؤشرات زى CPI و SPI، مع تحكم رسمى في أى تغيير.\n5. الـ Closure: إنهاء الأنشطة وتوثيق الدروس المستفادة وتسليم المخرجات بتوقيع رسمى."
+        },
+        {
+          "no": "1.3",
+          "qEn": "What activities are involved in the planning phase, and what outputs are produced?",
+          "qAr": "إيه الأنشطة اللي بتحصل في مرحلة التخطيط، وإيه مخرجاتها؟",
+          "aEn": "1. Define the detailed scope and create the WBS.\n2. Develop the schedule using Gantt charts or network diagrams.\n3. Plan the budget by estimating the cost of each task.\n4. Identify risks and develop a risk management plan.\n5. Plan resource allocation for people, materials and equipment.\n6. Establish a communication plan for the stakeholders.\n7. Quality planning: define the quality criteria for the deliverables.\nOutputs: the detailed project plan covering scope, schedule, budget and resources; the risk management plan; and the communication plan.",
+          "aAr": "1. تحديد النطاق التفصيلى وعمل الـ WBS.\n2. تطوير الجدول باستخدام مخططات جانت أو مخططات الشبكة.\n3. تخطيط الميزانية بتقدير تكلفة كل مهمة.\n4. تحديد المخاطر وتطوير خطة إدارة المخاطر.\n5. تخطيط تخصيص الموارد من أفراد ومواد ومعدات.\n6. وضع خطة تواصل لأصحاب المصلحة.\n7. تخطيط الجودة وتحديد معايير الجودة للمخرجات.\nوالمخرجات: خطة المشروع التفصيلية بالنطاق والجدول والميزانية والموارد، وخطة إدارة المخاطر، وخطة التواصل."
+        },
+        {
+          "no": "2.1",
+          "qEn": "Describe the types of numerical models used in project selection.",
+          "qAr": "اشرح أنواع النماذج العددية المستخدمة في اختيار المشروعات.",
+          "aEn": "1. NPV: the present value of all future cash inflows and outflows discounted at the required rate of return, minus the initial investment; positive means the project is numerically viable.\n2. IRR: the discount rate at which NPV equals zero, the break-even rate of return.\n3. Payback period: the time the inflows need to recover the initial investment.\n4. Profitability index: the present value of the future inflows divided by the initial investment, acceptable when above 1.",
+          "aAr": "1. الـ NPV: القيمة الحالية لكل التدفقات المستقبلية مخصومة بمعدل العائد المطلوب وناقص الاستثمار الابتدائى، والموجب معناه إن المشروع مجدى عدديًا.\n2. الـ IRR: معدل الخصم اللي عنده الـ NPV بيساوى صفر، يعنى معدل التعادل.\n3. فترة الاستعادة: الوقت اللي التدفقات محتاجاه عشان تغطى الاستثمار الابتدائى.\n4. مؤشر الربحية: القيمة الحالية للتدفقات ÷ الاستثمار الابتدائى، ومقبول لما يزيد عن ١."
+        },
+        {
+          "no": "2.2",
+          "qEn": "A startup is evaluating a project: initial investment (C0) $120,000, discount rate 8%. Cash flows: Year 1 inflow $40,000, Year 2 outflow $10,000, Year 3 inflow $60,000, Year 4 inflow $50,000. Calculate the NPV considering both inflows and outflows, and determine whether the project is viable.",
+          "qAr": "شركة ناشئة بتقيّم مشروع: الاستثمار الابتدائى ١٢٠٠٠٠ دولار، ومعدل الخصم ٨٪. التدفقات: السنة الأولى داخل ٤٠٠٠٠، والتانية خارج ١٠٠٠٠، والتالتة داخل ٦٠٠٠٠، والرابعة داخل ٥٠٠٠٠. احسب صافى القيمة الحالية مع اعتبار الداخل والخارج، وحدد إذا كان المشروع مجدى.",
+          "aEn": "1. Discount every flow at 8%: Year 1 40,000/1.08 = 37,037.04; Year 2 −10,000/1.08² = −8,573.39; Year 3 60,000/1.08³ = 47,629.93; Year 4 50,000/1.08⁴ = 36,751.49.\n2. Sum of the present values = 112,845.08.\n3. NPV = 112,845.08 − 120,000 = −7,154.92.\n4. The NPV is negative, so the project does not cover the required rate of return and is not viable; it should be rejected on this criterion.",
+          "aAr": "1. بنخصم كل تدفق بمعدل ٨٪: السنة الأولى ٤٠٠٠٠/١.٠٨ = ٣٧٠٣٧.٠٤، والسنة التانية −١٠٠٠٠/١.٠٨² = −٨٥٧٣.٣٩، والسنة التالتة ٦٠٠٠٠/١.٠٨³ = ٤٧٦٢٩.٩٣، والسنة الرابعة ٥٠٠٠٠/١.٠٨⁴ = ٣٦٧٥١.٤٩.\n2. مجموع القيم الحالية = ١١٢٨٤٥.٠٨.\n3. الـ NPV = ١١٢٨٤٥.٠٨ − ١٢٠٠٠٠ = −٧١٥٤.٩٢.\n4. الـ NPV سالب، يعنى المشروع مش بيغطى معدل العائد المطلوب ومش مجدى، والرفض هو القرار على المعيار ده."
+        },
+        {
+          "no": "2.3",
+          "qEn": "List five key elements of project scope definition.",
+          "qAr": "اذكر خمسة من العناصر الأساسية لتحديد نطاق المشروع.",
+          "aEn": "1. Project objectives: clear, measurable goals.\n2. Deliverables: the specific products or results the project will produce.\n3. Key milestones: important events or checkpoints in the timeline.\n4. Boundaries: what is included and excluded from the scope.\n5. Constraints: the limits of time, cost and resources.\nOther elements from the lecture's list of nine: tasks and activities, assumptions, acceptance criteria and stakeholder requirements.",
+          "aAr": "1. أهداف المشروع: أهداف واضحة وقابلة للقياس.\n2. المخرجات: المنتجات أو النتائج المحددة اللي المشروع هينتجها.\n3. المعالم الرئيسية: أحداث أو نقاط تفتيش مهمة في الجدول الزمنى.\n4. الحدود: إيه اللي داخل في النطاق وإيه اللي بره.\n5. القيود: حدود الوقت والتكلفة والموارد.\nوباقى العناصر من قايمة التسعة في المحاضرة: المهام والأنشطة، والافتراضات، ومعايير القبول، ومتطلبات أصحاب المصلحة."
+        },
+        {
+          "no": "3.1",
+          "qEn": "What is a Work Breakdown Structure (WBS), and why is it important?",
+          "qAr": "إيه هو هيكل تجزئة العمل (WBS) وليه هو مهم؟",
+          "aEn": "1. The WBS is a hierarchical decomposition of the work that breaks the full project scope into smaller, manageable components called work packages.\n2. It is the foundation for planning, executing and controlling the project.\n3. It clarifies the scope so no part of the work is overlooked.\n4. It improves estimation of cost, resources and time because each package is estimated on its own.\n5. It assigns responsibilities clearly, facilitates communication between the team, the client and management, controls scope creep, and enables progress monitoring with tools such as CPM and EVM.",
+          "aAr": "1. الـ WBS هى تجزئة هرمية للعمل بتقسّم نطاق المشروع الكامل لمكونات أصغر قابلة للإدارة اسمها حزم العمل.\n2. وهى الأساس للتخطيط والتنفيذ والتحكم في المشروع.\n3. بتوضح النطاق فمفيش جزء من الشغل بيتنسى.\n4. بتحسّن تقدير التكاليف والموارد والوقت لأن كل حزمة بتتقدّر لوحدها.\n5. وبتوزّع المسؤوليات بوضوح، وبتسهّل التواصل بين الفريق والعميل والإدارة، وبتتحكم في الـ scope creep، وبتتيح متابعة التقدم بأدوات زى CPM و EVM."
+        },
+        {
+          "no": "3.2",
+          "qEn": "What are the key components of a Gantt chart?",
+          "qAr": "إيه المكونات الأساسية لمخطط جانت؟",
+          "aEn": "1. Task list: the vertical column of tasks or phases on the left.\n2. Timeline: the horizontal axis at the top in days, weeks or months.\n3. Task bars: horizontal bars showing each task's duration and position.\n4. Dependencies: arrows or lines linking tasks that must follow one another.\n5. Milestones: significant points shown as diamonds or distinct symbols.\n6. Critical path: the longest sequence of dependent tasks.\n7. Resource allocation: who or which resources are assigned to each task.\nPlus status indicators such as in progress, completed and at risk.",
+          "aAr": "1. قايمة المهام: العمود الرأسى على الشمال اللي فيه المهام أو المراحل.\n2. الخط الزمنى: المحور الأفقى فوق بأيام أو أسابيع أو شهور.\n3. أشرطة المهام: أشرطة أفقية بتوضح مدة كل مهمة وموضعها.\n4. التبعيات: أسهم أو خطوط بتربط المهام اللي لازم تتبع بعضها.\n5. المعالم: نقاط مهمة بتترسم معيّن أو برمز مميز.\n6. المسار الحرج: أطول سلسلة مهام مترابطة.\n7. تخصيص الموارد: مين أو أنهى موارد مخصصة لكل مهمة.\nوكمان مؤشرات الحالة: شغالة، خلصت، في خطر."
+        },
+        {
+          "no": "3.3",
+          "qEn": "What is the critical path? How does it impact project management? Illustrate your answer with an example using a Gantt chart.",
+          "qAr": "إيه هو المسار الحرج؟ وإيه تأثيره على إدارة المشروعات؟ وضّح بمثال على مخطط جانت.",
+          "aEn": "1. The critical path is the longest sequence of dependent tasks, and it determines the project's completion date.\n2. Impact: any delay on a critical-path task delays the whole project, so those tasks must be watched and resourced first.\n3. It guides prioritisation and resource allocation, and it shows where schedule risk sits.\n4. Example on a Gantt chart: Design (weeks 1-2) → Development (weeks 3-4, depends on design) → Testing (week 5, depends on development) → Launch milestone (week 6). This chain is the longest dependent sequence, so it is the critical path; slipping Development by a week pushes Testing, the Launch milestone and the completion date by a week, while a delay in a task outside the chain would not move the finish date.",
+          "aAr": "1. المسار الحرج هو أطول سلسلة مهام مترابطة، وهو اللي بيحدد ميعاد إنهاء المشروع.\n2. تأثيره: أى تأخير في مهمة على المسار الحرج بيأخر المشروع كله، فالمهام دى بتتابع وتاخد مواردها الأول.\n3. بيساعد في ترتيب الأولويات وتوزيع الموارد، وبيوضح فين مخاطر الجدول.\n4. مثال على مخطط جانت: التصميم (أسبوع ١-٢) ← التطوير (٣-٤ ومعتمد على التصميم) ← الاختبار (٥ ومعتمد على التطوير) ← معلم الإطلاق (٦). السلسلة دى أطول تسلسل مترابط فهى المسار الحرج؛ وتأخير التطوير أسبوع بيأخر الاختبار ومعلم الإطلاق وميعاد الإنهاء أسبوع، أما تأخير مهمة بره السلسلة مش بيحرّك ميعاد الإنهاء."
+        },
+        {
+          "no": "4.1",
+          "qEn": "Define resource management and explain its key aspects.",
+          "qAr": "عرّف إدارة الموارد واشرح جوانبها الأساسية.",
+          "aEn": "1. The lecture's material on resources comes through the Gantt chart's resource allocation component: it shows which team members or resources are assigned to specific tasks.\n2. Its purpose is to ensure team members are not overloaded and to balance workload across the project timeline.\n3. Managers use it to make optimal use of resources and avoid bottlenecks that could delay the project.\n4. Note: the uploaded lectures do not give a separate formal definition of resource management or a full list of its aspects, so anything beyond this would come from outside the four lectures.",
+          "aAr": "1. اللي في المحاضرات عن الموارد بيجى من عنصر تخصيص الموارد في مخطط جانت: بيوضح مين من الفريق أو أنهى موارد مخصصة لكل مهمة.\n2. الهدف منه إن أعضاء الفريق ميتحملوش فوق طاقتهم، وتوزيع الحمل يتوازن على طول الجدول.\n3. المديرين بيستخدموه عشان يستغلوا الموارد أفضل استغلال ويتجنبوا الاختناقات اللي بتأخر المشروع.\n4. ملاحظة: المحاضرات الأربعة المرفوعة مفيهاش تعريف رسمى منفصل لإدارة الموارد ولا قايمة كاملة لجوانبها، فأى زيادة على ده تبقى من بره المحاضرات."
+        },
+        {
+          "no": "4.2",
+          "qEn": "List and describe resource allocation techniques.",
+          "qAr": "اذكر واشرح أساليب تخصيص الموارد.",
+          "aEn": "1. In the four lectures, resource allocation is presented as a Gantt chart component: the chart shows the team members or resources assigned to each task.\n2. It is used to balance workloads across the timeline and to prevent bottlenecks that would delay the project.\n3. The lecture gives no separate list of named allocation techniques, so naming specific techniques such as resource leveling would be adding material the lectures do not contain.",
+          "aAr": "1. في المحاضرات الأربعة، تخصيص الموارد بيتعرض كعنصر من عناصر مخطط جانت: المخطط بيوضح أعضاء الفريق أو الموارد المخصصة لكل مهمة.\n2. وبيستخدم لتوازن الأحمال على طول الجدول ومنع الاختناقات اللي بتأخر المشروع.\n3. المحاضرة مفيهاش قايمة منفصلة بأسماء أساليب التخصيص، فذكر أساليب محددة زى resource leveling يبقى إضافة من بره المحاضرات."
+        },
+        {
+          "no": "4.3",
+          "qEn": "How does resource leveling differ from resource smoothing?",
+          "qAr": "إيه الفرق بين resource leveling و resource smoothing؟",
+          "aEn": "1. This topic is not covered by the four lectures uploaded for this subject: the lectures cover the introduction to project management, project selection, project scope and the WBS, and scheduling with Gantt charts.\n2. The Gantt lecture mentions resource allocation only as a component showing who is assigned to each task, and it does not discuss leveling or smoothing.\n3. An answer would therefore have to come from another source in the course, not from the material on this site.",
+          "aAr": "1. الموضوع ده مش موجود في المحاضرات الأربعة المرفوعة للمادة: المحاضرات بتغطى مقدمة إدارة المشروعات، واختيار المشروعات، ونطاق المشروع والـ WBS، والجدولة بمخططات جانت.\n2. محاضرة الجدولة بتذكر تخصيص الموارد كعنصر بيوضح مين مخصص لكل مهمة، ومبتتكلمش عن الـ leveling ولا الـ smoothing.\n3. فالإجابة لازم تيجى من مصدر تانى في الكورس، مش من المحتوى اللي على الموقع."
+        }
+      ]
+    }
+  ]
+}

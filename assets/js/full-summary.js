@@ -40,6 +40,28 @@
     return 'full-summary.html?subject=' + encodeURIComponent(sub.id) + (lang === 'en' ? '&lang=en' : '');
   }
 
+  /* Summaries that belong with the whole-subject one rather than in the
+     numbered list: a lecture entry flagged hideInList (the doctor's summary in
+     إدارة أعمال). They keep their own reader page and sit in this grid. */
+  function extraCards(sub) {
+    var list = (sub.lectures || []).filter(function (l) { return l.hasSummary && l.hideInList; });
+    return list.map(function (l) {
+      var pdf = l.summaryPdf && l.summaryPdf.pagesAr ? l.summaryPdf.pagesAr.length : 0;
+      var tag = l.tagAr || 'ملخص';
+      var titleAr = (l.summary && l.summary.titleAr) || l.titleAr || '';
+      var titleEn = (l.summary && l.summary.titleEn) || l.titleEn || '';
+      return '<article class="card">'
+        + '<div class="card-top"><div class="card-tags"><span class="tag tag--summary">' + esc(tag) + '</span></div>'
+        + (pdf ? '<span class="meta">' + ar(pdf) + ' صفحات</span>' : '') + '</div>'
+        + '<h3>' + esc(titleAr) + '</h3>'
+        + (titleEn ? '<p class="name-en" dir="ltr">' + esc(titleEn) + '</p>' : '')
+        + '<p>' + esc(nameAr) + ' — ملخص منفصل للمادة.</p>'
+        + '<div class="card-foot"><a class="btn btn--accent" href="lecture.html?subject='
+        + encodeURIComponent(sub.id) + '&lecture=' + encodeURIComponent(l.n) + '&kind=summary">عرض الملخص</a></div>'
+        + '</article>';
+    }).join('');
+  }
+
   /* The one-line description under the card. A maths summary is definitions,
      comparisons and formulas; a writing summary is concepts, rules and
      examples. Kept per subject so the line fits the subject it sits on. */
@@ -77,7 +99,7 @@
         + '<h3>' + esc(full.titleAr) + '</h3>'
         + '<p>' + esc(nameAr) + ' — كل المحاضرات في ملخص واحد.</p>'
         + '<div class="card-foot"><a class="btn btn--accent" href="' + href(subject) + '">عرض الملخص الشامل</a></div>'
-        + '</article></div>';
+        + '</article>' + extraCards(subject) + '</div>';
       panel.appendChild(wrap);   /* below the per-lecture cards, by his request */
     })();
     return;

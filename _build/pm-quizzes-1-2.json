@@ -1,0 +1,194 @@
+{
+  "1": {
+    "titleAr": "كويز مقدمة في إدارة المشروعات",
+    "titleEn": "Quiz: Introduction to Project Management",
+    "questions": [
+      {
+        "qAr": "إيه تعريف إدارة المشروع كما جه في المحاضرة؟",
+        "qEn": "What is the definition of project management given in the lecture?",
+        "cAr": ["تخطيط وتنظيم وقيادة ومراقبة الموارد لتحقيق أهداف محددة جوه إطار محدد من الوقت والنطاق والميزانية", "تنفيذ أنشطة من غير أهداف محددة مسبقًا", "إدارة العمل اليومي للمنظمة من غير ميعاد نهائي", "شراء الموارد وتخزينها لحد ما المشروع يبدأ"],
+        "cEn": ["Planning, organizing, leading and controlling resources to achieve specific objectives within a defined timeline, scope and budget", "Carrying out activities with no predefined objectives", "Managing the organization's daily operations with no deadline", "Buying and storing resources until the project starts"],
+        "correct": 0,
+        "expAr": "المحاضرة بتعرّف إدارة المشروع بأنها تخطيط وتنظيم وقيادة ومراقبة الموارد لتحقيق أهداف محددة جوه إطار محدد: الوقت والنطاق والميزانية.",
+        "expEn": "The lecture defines project management as planning, organizing, leading and controlling resources to achieve specific objectives within a defined timeline, scope and budget."
+      },
+      {
+        "qAr": "أي بند من دول مش من أهداف المشروع كما ذكرتها المحاضرة؟",
+        "qEn": "Which of these is NOT one of the project goals named in the lecture?",
+        "cAr": ["تسليم منتج أو خدمة أو نتيجة فريدة", "الموازنة بين قيود الوقت والتكلفة والجودة", "زيادة عدد المشروعات في المنظمة كل سنة", "تحقيق الأهداف جوه الإطار المحدد"],
+        "cEn": ["Delivering a unique product, service or result", "Balancing the constraints of time, cost and quality", "Increasing the number of projects in the organization every year", "Achieving the objectives within the defined frame"],
+        "correct": 2,
+        "expAr": "المحاضرة ذكرت هدفين: تسليم شيء فريد، والموازنة بين الوقت والتكلفة والجودة. زيادة عدد المشروعات مش من أهداف المشروع.",
+        "expEn": "The lecture names two goals: delivering something unique, and balancing time, cost and quality. Raising the number of projects is not one of them."
+      },
+      {
+        "qAr": "الـ Project Charter بيعمل إيه؟",
+        "qEn": "What does the Project Charter do?",
+        "cAr": ["مستند رسمى بيحدد أهداف المشروع وبيأذن بوجوده", "جدول زمنى تفصيلى لكل مهمة في المشروع", "قايمة بأسماء كل أعضاء الفريق ورواتبهم", "تقرير نهائى بيتكتب بعد تسليم المشروع"],
+        "cEn": ["A formal document that outlines the project objectives and authorizes its existence", "A detailed schedule of every task in the project", "A list of every team member and their salary", "A final report written after the project is delivered"],
+        "correct": 0,
+        "expAr": "الـ charter مستند رسمى بيحدد الأهداف وبيأذن بوجود المشروع، وده بيحصل في مرحلة الـ Initiation.",
+        "expEn": "The charter is the formal document that states the objectives and authorizes the project; it is produced in the Initiation phase."
+      },
+      {
+        "qAr": "إيه الفرق بين الـ Deliverable والـ Milestone؟",
+        "qEn": "What is the difference between a deliverable and a milestone?",
+        "cAr": ["الـ deliverable مخرج بيتسلّم، والـ milestone نقطة مهمة بتدل على التقدم", "الـ deliverable نقطة وقت، والـ milestone ملف بيتسلّم", "الاتنين نفس الحاجة بالظبط", "الـ milestone مخرج بيتسلّم، والـ deliverable تاريخ في الجدول"],
+        "cEn": ["A deliverable is an output produced and handed over; a milestone is a significant point indicating progress", "A deliverable is a point in time; a milestone is a file handed over", "They are exactly the same thing", "A milestone is an output handed over; a deliverable is a date on the schedule"],
+        "correct": 0,
+        "expAr": "المحاضرة نبهت على الفرق: الـ deliverable حاجة بتتعمل وبتتسلّم، والـ milestone نقطة مهمة بتدل على التقدم.",
+        "expEn": "The lecture warns about this trap: a deliverable is something produced and handed over, while a milestone is a significant point that indicates progress."
+      },
+      {
+        "qAr": "الـ Work Breakdown Structure (WBS) هى إيه؟",
+        "qEn": "What is the Work Breakdown Structure (WBS)?",
+        "cAr": ["تجزئة هرمية للعمل", "قايمة بأسماء أصحاب المصلحة", "جدول بأسعار كل مورد", "تقرير بأخطاء المشروع السابقة"],
+        "cEn": ["A hierarchical decomposition of the work", "A list of the stakeholders' names", "A table of the price of every resource", "A report of the project's past mistakes"],
+        "correct": 0,
+        "expAr": "المحاضرة بتعرّف الـ WBS بأنها تجزئة هرمية للعمل، بتقسّم المشروع لمكونات أصغر وأسهل في الإدارة.",
+        "expEn": "The lecture defines the WBS as a hierarchical decomposition of the work, breaking the project into smaller, more manageable components."
+      },
+      {
+        "qAr": "إيه تعريف الـ Critical Path؟",
+        "qEn": "What is the critical path?",
+        "cAr": ["أطول سلسلة من المهام المترابطة اللي بتحدد وقت إنهاء المشروع", "أقصر سلسلة مهام في المشروع", "قايمة المهام اللي مش مترابطة ببعضها", "المهام اللي بتتعمل بعد التسليم"],
+        "cEn": ["The longest sequence of dependent tasks, which determines the project completion time", "The shortest sequence of tasks in the project", "The list of tasks that do not depend on each other", "The tasks carried out after handover"],
+        "correct": 0,
+        "expAr": "الـ critical path هى أطول سلسلة من المهام المترابطة، وهى اللي بتحدد ميعاد إنهاء المشروع.",
+        "expEn": "The critical path is the longest sequence of dependent tasks and it determines when the project will finish."
+      },
+      {
+        "qAr": "إيه الترتيب الصحيح لمراحل دورة حياة المشروع؟",
+        "qEn": "What is the correct order of the project life cycle phases?",
+        "cAr": ["Initiation ← Planning ← Execution ← Monitoring & Controlling ← Closure", "Planning ← Initiation ← Closure ← Execution ← Monitoring & Controlling", "Initiation ← Execution ← Planning ← Monitoring & Controlling ← Closure", "Planning ← Execution ← Initiation ← Closure ← Monitoring & Controlling"],
+        "cEn": ["Initiation → Planning → Execution → Monitoring & Controlling → Closure", "Planning → Initiation → Closure → Execution → Monitoring & Controlling", "Initiation → Execution → Planning → Monitoring & Controlling → Closure", "Planning → Execution → Initiation → Closure → Monitoring & Controlling"],
+        "correct": 0,
+        "expAr": "الخمس مراحل بالترتيب: Initiation ثم Planning ثم Execution ثم Monitoring & Controlling ثم Closure.",
+        "expEn": "The five phases in order are Initiation, Planning, Execution, Monitoring & Controlling, and Closure."
+      },
+      {
+        "qAr": "الـ Project Charter بيتعمل في أنهى مرحلة؟",
+        "qEn": "In which phase is the project charter produced?",
+        "cAr": ["مرحلة الـ Initiation", "مرحلة الـ Planning", "مرحلة الـ Execution", "مرحلة الـ Closure"],
+        "cEn": ["The Initiation phase", "The Planning phase", "The Execution phase", "The Closure phase"],
+        "correct": 0,
+        "expAr": "من مخرجات مرحلة الـ Initiation: الـ Project Charter وسجل أصحاب المصلحة والميزانية والجدول المبدئى.",
+        "expEn": "The Initiation phase outputs the project charter, the stakeholder register, and the preliminary budget and timeline."
+      },
+      {
+        "qAr": "الـ Status Reports من مخرجات أنهى مرحلة؟",
+        "qEn": "Status reports are an output of which phase?",
+        "cAr": ["مرحلة الـ Execution", "مرحلة الـ Initiation", "مرحلة الـ Monitoring & Controlling", "مرحلة الـ Closure"],
+        "cEn": ["The Execution phase", "The Initiation phase", "The Monitoring & Controlling phase", "The Closure phase"],
+        "correct": 0,
+        "expAr": "الـ status reports من مخرجات الـ Execution، أما تقارير الأداء (CPI / SPI) فهى من مخرجات الـ Monitoring & Controlling.",
+        "expEn": "Status reports come out of Execution, while performance reports (CPI and SPI) are outputs of Monitoring & Controlling."
+      },
+      {
+        "qAr": "تحديد معايير الجودة للمخرجات (Quality planning) بيحصل في أنهى مرحلة؟",
+        "qEn": "Defining the quality criteria for deliverables (quality planning) happens in which phase?",
+        "cAr": ["مرحلة الـ Planning", "مرحلة الـ Execution", "مرحلة الـ Monitoring & Controlling", "مرحلة الـ Closure"],
+        "cEn": ["The Planning phase", "The Execution phase", "The Monitoring & Controlling phase", "The Closure phase"],
+        "correct": 0,
+        "expAr": "تخطيط الجودة (تحديد المعايير) في الـ Planning، وإدارة الجودة في الـ Execution، ومراقبة الجودة في الـ Monitoring & Controlling.",
+        "expEn": "Quality planning (defining the criteria) is in Planning, quality management is in Execution, and quality control is in Monitoring & Controlling."
+      }
+    ]
+  },
+  "2": {
+    "titleAr": "كويز اختيار المشروعات",
+    "titleEn": "Quiz: Project Selection",
+    "questions": [
+      {
+        "qAr": "إيه اللي بيحسبه الـ NPV؟",
+        "qEn": "What does NPV calculate?",
+        "cAr": ["القيمة الحالية لكل التدفقات النقدية الداخلة والخارجة بعد خصمها بمعدل العائد المطلوب، وناقص الاستثمار الابتدائى", "المدة اللي المشروع محتاجها لاستعادة الاستثمار", "نسبة القيمة الحالية للتدفقات للاستثمار الابتدائى", "معدل الخصم اللي عنده صافى القيمة الحالية بيساوى صفر"],
+        "cEn": ["The present value of all future cash inflows and outflows, discounted at the required rate of return, minus the initial investment", "The time the project needs to recover the initial investment", "The ratio of the present value of the inflows to the initial investment", "The discount rate at which net present value equals zero"],
+        "correct": 0,
+        "expAr": "الـ NPV بيخصم التدفقات بمعدل العائد المطلوب ويطرح الاستثمار الابتدائى، وبيوضح صافى المكسب أو الخسارة بالقيمة الحالية.",
+        "expEn": "NPV discounts the cash flows at the required rate of return and subtracts the initial investment, showing the net gain or loss in present-value terms."
+      },
+      {
+        "qAr": "لو الـ NPV طلع موجب في مثال المحاضرة، القرار إيه؟",
+        "qEn": "If NPV comes out positive, as in the lecture example, what is the decision?",
+        "cAr": ["المشروع مجدى من الناحية العددية", "المشروع مرفوض فورًا", "لازم نستنى الـ IRR قبل أى قرار", "الـ NPV الموجب مالوش معنى قرار"],
+        "cEn": ["The project is numerically viable", "The project is rejected immediately", "No decision until IRR is known", "A positive NPV carries no decision signal"],
+        "correct": 0,
+        "expAr": "المحاضرة: الـ NPV الموجب معناه إن المشروع مجدى من الناحية العددية، وده اللي حصل في مثال XYZ.",
+        "expEn": "The lecture states that a positive NPV means the project is numerically viable, which is the decision reached in the XYZ example."
+      },
+      {
+        "qAr": "إيه تعريف الـ IRR؟",
+        "qEn": "What is the internal rate of return (IRR)?",
+        "cAr": ["معدل الخصم اللي عنده صافى القيمة الحالية للمشروع بيساوى صفر", "الوقت اللي المشروع بيستعيد فيه استثماره", "نسبة التدفقات الداخلة للاستثمار الابتدائى", "أعلى مبلغ ممكن نقترضه للمشروع"],
+        "cEn": ["The discount rate at which the project's net present value is zero", "The time it takes the project to recover its investment", "The ratio of the inflows to the initial investment", "The maximum amount the project can borrow"],
+        "correct": 0,
+        "expAr": "الـ IRR هو معدل الخصم اللي بيخلى الـ NPV بصفر، يعنى معدل العائد اللي المشروع عنده بيغطى تكلفته بالظبط.",
+        "expEn": "IRR is the discount rate that makes NPV zero, the break-even rate of return."
+      },
+      {
+        "qAr": "الـ Payback Period بيقيس إيه؟",
+        "qEn": "What does the payback period measure?",
+        "cAr": ["الوقت اللي التدفقات الداخلة محتاجاه عشان تغطى الاستثمار الابتدائى", "صافى الربح بالقيمة الحالية", "نسبة القيمة الحالية للتدفقات للاستثمار", "معدل الخصم اللي عنده المشروع بيتعادل"],
+        "cEn": ["The time the cash inflows need to recover the initial investment", "The net profit in present-value terms", "The ratio of the present value of inflows to the investment", "The discount rate at which the project breaks even"],
+        "correct": 0,
+        "expAr": "الـ payback period هو الوقت اللازم لحد ما التدفقات الداخلة تغطى الاستثمار الابتدائى.",
+        "expEn": "The payback period is the time needed for the cash inflows to cover the initial investment."
+      },
+      {
+        "qAr": "في مثال الـ Payback: استثمار ٢٠٠٠٠٠، وتدفقات ٧٠٠٠٠ ثم ٩٠٠٠٠ ثم ٦٠٠٠٠. الاستثمار بيتغطى إمتى؟",
+        "qEn": "In the payback example: investment 200,000, inflows 70,000 then 90,000 then 60,000. When is the investment recovered?",
+        "cAr": ["خلال السنة الثالثة (حوالي ٢.٦٧ سنة)", "بالظبط في آخر السنة الثالثة", "خلال السنة التانية", "المشروع مش بيغطى استثماره خالص"],
+        "cEn": ["During the third year (about 2.67 years)", "Exactly at the end of the third year", "During the second year", "The project never recovers its investment"],
+        "correct": 0,
+        "expAr": "بعد سنتين اتغطى ١٦٠٠٠٠، وفاضل ٤٠٠٠٠ من ٦٠٠٠٠ خلال السنة الثالثة، يعنى ٢ + ٤٠٠٠٠/٦٠٠٠٠ ≈ ٢.٦٧ سنة.",
+        "expEn": "After two years 160,000 is recovered, leaving 40,000 of the third year's 60,000, so 2 + 40,000/60,000 is about 2.67 years."
+      },
+      {
+        "qAr": "الـ Profitability Index (PI) بيتحسب إزاى، وإمتى المشروع مقبول؟",
+        "qEn": "How is the profitability index (PI) calculated, and when is the project acceptable?",
+        "cAr": ["القيمة الحالية للتدفقات ÷ الاستثمار الابتدائى، والمشروع مقبول لما الـ PI أكبر من ١", "الاستثمار الابتدائى ÷ القيمة الحالية للتدفقات، والمشروع مقبول لما الـ PI أقل من ١", "التدفقات ÷ عدد السنين، والمشروع مقبول لما الـ PI يساوى صفر", "الـ NPV ÷ معدل الخصم، والمشروع مقبول لما الـ PI موجب"],
+        "cEn": ["Present value of future cash flows divided by the initial investment; the project is acceptable when PI is greater than 1", "Initial investment divided by the present value of the flows; acceptable when PI is less than 1", "Cash flows divided by the number of years; acceptable when PI equals zero", "NPV divided by the discount rate; acceptable when PI is positive"],
+        "correct": 0,
+        "expAr": "الـ PI = القيمة الحالية للتدفقات ÷ الاستثمار الابتدائى، وبيقول كام قيمة بتتعمل من كل وحدة استثمار. لما يكون أكبر من ١ المشروع مقبول.",
+        "expEn": "PI is the present value of the future inflows divided by the initial investment; it shows the value created per unit invested, and above 1 the project is acceptable."
+      },
+      {
+        "qAr": "الـ Checklist Model بيعتمد على إيه؟",
+        "qEn": "What does the checklist model rely on?",
+        "cAr": ["سلسلة أسئلة بـ نعم/لا حوالين ملاءمة المشروع للاستراتيجية وتوفر الموارد والمخاطر", "حساب القيمة الحالية للتدفقات", "توزيع درجات موزونة على معايير مختارة", "مقارنة المشروع بمنافسين في السوق"],
+        "cEn": ["A series of yes/no questions about strategic fit, resource availability and risk", "Discounting the project's cash flows", "Assigning weighted scores to selected criteria", "Comparing the project with market competitors"],
+        "correct": 0,
+        "expAr": "الـ checklist بيستخدم أسئلة نعم/لا على عوامل زى الملاءمة الاستراتيجية وتوفر الموارد والمخاطر، ولما كل الإجابات تطلع نعم المشروع بيتوافق عليه.",
+        "expEn": "The checklist asks yes/no questions on factors such as strategic fit, resource availability and risk; when every answer is yes the project is approved."
+      },
+      {
+        "qAr": "في مثال الـ Scoring Model (ABC Ltd) مجموع الدرجات طلع كام؟",
+        "qEn": "In the scoring model example (ABC Ltd), what was the total score?",
+        "cAr": ["١٧ من ٢٠", "٢٠ من ٢٠", "١٥ من ٢٠", "١٢ من ٢٠"],
+        "cEn": ["17 out of 20", "20 out of 20", "15 out of 20", "12 out of 20"],
+        "correct": 0,
+        "expAr": "الدرجات كانت ٥ + ٤ + ٣ + ٥ = ١٧ من ٢٠، والمشروع بيتدرس للموافقة عليه.",
+        "expEn": "The scores were 5 + 4 + 3 + 5 = 17 out of 20, and the project is considered for approval."
+      },
+      {
+        "qAr": "في الـ Strategic Alignment Model، DEF Corp اختارت مشروع رقم ١ ليه؟",
+        "qEn": "In the strategic alignment model, why did DEF Corp select project 1?",
+        "cAr": ["لأنه متوافق مع هدف التوسع في السوق، وهو الهدف الاستراتيجى للشركة", "لأنه أرخص المشروعات التلاتة", "لأنه أسرع المشروعات في التنفيذ", "لأنه بيقلل التكلفة أكتر من غيره"],
+        "cEn": ["Because it aligns with the market-expansion goal, the company's strategic objective", "Because it is the cheapest of the three", "Because it can be delivered fastest", "Because it reduces cost more than the others"],
+        "correct": 0,
+        "expAr": "المحاضرة: المشروع ١ هو اللي بيتوافق مع هدف التوسع في السوق، فاتاخد. المشروع ٢ بيقلل التكلفة والمشروع ٣ بيحسّن رضا العملاء.",
+        "expEn": "The lecture says project 1 best aligns with the market-expansion goal, while project 2 focuses on cost reduction and project 3 on customer satisfaction."
+      },
+      {
+        "qAr": "الـ Competitive Necessity Model بيركّز على إيه؟",
+        "qEn": "What does the competitive necessity model focus on?",
+        "cAr": ["مشروعات ضرورية للحفاظ على المركز التنافسى أو تحسينه، حتى لو مش بتدى عائد عددى فورى", "المشروعات اللي بتحقق أعلى NPV", "المشروعات اللي بتقلل التكلفة بس", "المشروعات اللي بتحتاج أقل عدد موظفين"],
+        "cEn": ["Projects essential to keep or improve the organization's competitive position, even without an immediate numerical return", "The projects with the highest NPV", "Only the projects that reduce cost", "The projects that need the fewest employees"],
+        "correct": 0,
+        "expAr": "ده نموذج غير عددى بيركّز على الضرورة التنافسية، زى مثال DEF Telecom اللي اختار ترقية شبكة الـ 5G.",
+        "expEn": "It is a non-numerical model built around competitive necessity, as in the DEF Telecom example that chose the 5G network upgrade."
+      }
+    ]
+  }
+}

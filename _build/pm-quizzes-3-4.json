@@ -1,0 +1,194 @@
+{
+  "3": {
+    "titleAr": "كويز نطاق المشروع وهيكل تجزئة العمل",
+    "titleEn": "Quiz: Project Scope and the WBS",
+    "questions": [
+      {
+        "qAr": "تعريف نطاق المشروع (Project scope definition) بيعمل إيه؟",
+        "qEn": "What does project scope definition do?",
+        "cAr": ["بيحدد ويوثّق كل العمل والمخرجات المطلوبة لإنجاز المشروع بنجاح", "بيحدد ميزانية المشروع بس", "بيختار فريق المشروع", "بيحسب مدة كل مهمة على الجدول"],
+        "cEn": ["It identifies and documents all the work and deliverables required to complete the project successfully", "It only sets the project budget", "It selects the project team", "It calculates each task's duration on the schedule"],
+        "correct": 0,
+        "expAr": "المحاضرة بتعرّف نطاق المشروع بأنه تحديد وتوثيق كل العمل والمخرجات المطلوبة، مع توضيح الحدود: إيه اللي داخل وإيه اللي بره.",
+        "expEn": "The lecture defines scope definition as identifying and documenting all the work and deliverables, while stating the boundaries of what is included and excluded."
+      },
+      {
+        "qAr": "أي بند من دول مش من العناصر التسعة لتحديد نطاق المشروع؟",
+        "qEn": "Which of these is NOT one of the nine elements of project scope definition?",
+        "cAr": ["الخطة التسويقية للمنتج", "الافتراضات (Assumptions)", "معايير القبول (Acceptance criteria)", "القيود (Constraints)"],
+        "cEn": ["The product's marketing plan", "Assumptions", "Acceptance criteria", "Constraints"],
+        "correct": 0,
+        "expAr": "العناصر التسعة: الأهداف، المخرجات، المعالم الرئيسية، المهام والأنشطة، الحدود، الافتراضات، القيود، معايير القبول، متطلبات أصحاب المصلحة.",
+        "expEn": "The nine elements are objectives, deliverables, key milestones, tasks and activities, boundaries, assumptions, constraints, acceptance criteria and stakeholder requirements."
+      },
+      {
+        "qAr": "إيه الفرق بين الـ Assumptions والـ Constraints؟",
+        "qEn": "What is the difference between assumptions and constraints?",
+        "cAr": ["الافتراضات شروط بنتوقعها، والقيود حدود علينا زى الوقت والتكلفة والموارد", "الافتراضات حدود علينا، والقيود شروط بنتوقعها", "الاتنين بيعنوا نفس الحاجة", "الافتراضات مخرجات، والقيود معالم"],
+        "cEn": ["Assumptions are conditions we expect, while constraints are limits on us such as time, cost and resources", "Assumptions are limits on us, while constraints are conditions we expect", "They mean the same thing", "Assumptions are deliverables and constraints are milestones"],
+        "correct": 0,
+        "expAr": "المحاضرة بتفرّق بينهم: الافتراضات شروط متوقعة (زى الموافقات في وقتها)، والقيود حدود (وقت، تكلفة، موارد).",
+        "expEn": "The lecture separates them: assumptions are expected conditions (such as timely permit approvals) and constraints are limits (time, cost, resources)."
+      },
+      {
+        "qAr": "الـ Acceptance Criteria هى إيه؟",
+        "qEn": "What are acceptance criteria?",
+        "cAr": ["المعايير اللي لازم تتحقق عشان المخرجات تتقبل", "شروط بنتوقعها من الجهات الحكومية", "الحدود اللي بتفصل اللي داخل من اللي بره", "قايمة المهام المطلوبة لتنفيذ الشغل"],
+        "cEn": ["The standards that must be met for the deliverables to be accepted", "Conditions we expect from government bodies", "The boundaries separating what is in from what is out", "The list of tasks needed to do the work"],
+        "correct": 0,
+        "expAr": "معايير القبول هى المعايير اللي لازم المخرجات تحققها لحد ما تتقبل.",
+        "expEn": "Acceptance criteria are the standards a deliverable must meet before it is accepted."
+      },
+      {
+        "qAr": "إيه الترتيب الصحيح لخطوات تحديد نطاق المشروع الخمسة؟",
+        "qEn": "What is the correct order of the five steps for defining project scope?",
+        "cAr": ["جمع المتطلبات ← تحديد الحدود ← تجزئة العمل ← التحقق من النطاق ← التحكم في النطاق", "تحديد الحدود ← جمع المتطلبات ← التحكم ← التحقق ← تجزئة العمل", "جمع المتطلبات ← تجزئة العمل ← التحقق ← تحديد الحدود ← التحكم", "تجزئة العمل ← جمع المتطلبات ← التحكم ← تحديد الحدود ← التحقق"],
+        "cEn": ["Collect requirements → define boundaries → break down work → validate scope → control scope", "Define boundaries → collect requirements → control → validate → break down work", "Collect requirements → break down work → validate → define boundaries → control", "Break down work → collect requirements → control → define boundaries → validate"],
+        "correct": 0,
+        "expAr": "الخطوات الخمسة بالترتيب: جمع المتطلبات، تحديد الحدود، تجزئة العمل، التحقق من النطاق، ثم التحكم في النطاق لمنع الـ scope creep.",
+        "expEn": "The five steps in order are collecting requirements, defining boundaries, breaking down the work, validating scope, then controlling scope to prevent scope creep."
+      },
+      {
+        "qAr": "إيه تعريف الـ Scope Creep كما جاء في المحاضرة؟",
+        "qEn": "How does the lecture define scope creep?",
+        "cAr": ["التوسع غير المنضبط في نطاق المشروع من غير تغييرات مقابلة في الموارد أو الوقت أو التكلفة", "تقليل النطاق عشان المشروع يخلص بدري", "تغيير الميزانية بموافقة أصحاب المصلحة", "تأخير التسليم بسبب مورد ناقص"],
+        "cEn": ["The uncontrolled expansion of project scope without corresponding changes to resources, time or cost", "Shrinking the scope so the project finishes early", "Changing the budget with the stakeholders' approval", "A delivery delay caused by a missing resource"],
+        "correct": 0,
+        "expAr": "الـ scope creep هو التوسع غير المنضبط في النطاق من غير تغييرات مقابلة في الموارد أو الوقت أو التكلفة، والـ WBS بيساعد في التحكم فيه.",
+        "expEn": "Scope creep is the uncontrolled expansion of scope without matching changes to resources, time or cost, and the WBS helps keep it under control."
+      },
+      {
+        "qAr": "أي وصف ده مخرج مناسب للـ WBS وأي واحد نشاط مش مخرج؟",
+        "qEn": "Which item is a proper WBS deliverable rather than an activity?",
+        "cAr": ["المخطط النهائى (finalized blueprint)", "حضور الاجتماعات (holding meetings)", "مناقشة الفريق (team discussion)", "مراجعة الإيميلات (checking emails)"],
+        "cEn": ["A finalized blueprint", "Holding meetings", "A team discussion", "Checking emails"],
+        "correct": 0,
+        "expAr": "المحاضرة بتقول ركّز على المخرجات مش الأنشطة: «المخطط النهائى» مخرج، إنما «حضور الاجتماعات» نشاط.",
+        "expEn": "The lecture says to focus on deliverables rather than activities: a finalized blueprint is a deliverable, while holding meetings is an activity."
+      },
+      {
+        "qAr": "أي واحدة من دول مش من أسباب أهمية الـ WBS الستة؟",
+        "qEn": "Which of these is NOT one of the six reasons the WBS matters?",
+        "cAr": ["زيادة عدد أعضاء الفريق", "توضيح نطاق المشروع", "تحسين التقديرات", "التحكم في الـ scope creep"],
+        "cEn": ["Increasing the number of team members", "Clarifying the project scope", "Improving estimation", "Controlling scope creep"],
+        "correct": 0,
+        "expAr": "الأسباب الستة: توضيح النطاق، تحسين التقديرات، توزيع المسؤوليات، تسهيل التواصل، التحكم في الـ scope creep، ومتابعة التقدم والتحكم.",
+        "expEn": "The six reasons are clarifying scope, improving estimation, assigning responsibilities, facilitating communication, controlling scope creep, and progress monitoring and control."
+      },
+      {
+        "qAr": "الـ WBS Dictionary بتحتوى على إيه؟",
+        "qEn": "What does the WBS dictionary contain?",
+        "cAr": ["وصف تفصيلى لكل حزمة عمل: النطاق والمخرجات والمواعيد والمسؤوليات", "أسماء أصحاب المصلحة وتوقعاتهم بس", "ميزانية المشروع الكلية بس", "سجل المخاطر وخطة الاستجابة"],
+        "cEn": ["A detailed description of each work package: scope, deliverables, deadlines and responsibilities", "Only the stakeholders' names and expectations", "Only the total project budget", "The risk register and response plan"],
+        "correct": 0,
+        "expAr": "آخر خطوة من خطوات إنشاء الـ WBS هى عمل الـ WBS Dictionary، وفيها وصف تفصيلى لكل حزمة عمل: النطاق والمخرجات والمواعيد والمسؤوليات.",
+        "expEn": "The last step of creating the WBS is the WBS dictionary, which describes each work package: scope, deliverables, deadlines and responsibilities."
+      },
+      {
+        "qAr": "خطوات إنشاء الـ WBS عددها كام، وبتنتهى بإيه؟",
+        "qEn": "How many steps does creating a WBS take, and what is the last one?",
+        "cAr": ["٨ خطوات، وآخرها عمل الـ WBS Dictionary", "٥ خطوات، وآخرها التحكم في النطاق", "٦ خطوات، وآخرها تحسين التقديرات", "١٠ خطوات، وآخرها تسليم المشروع"],
+        "cEn": ["Eight steps, ending with the WBS dictionary", "Five steps, ending with scope control", "Six steps, ending with improving estimation", "Ten steps, ending with project handover"],
+        "correct": 0,
+        "expAr": "الخطوات ثمانية: تحديد الأهداف، التقسيم لمخرجات رئيسية، التجزئة لحزم عمل، التركيز على المخرجات، تغطية النطاق كامل، الهيكل الهرمى، إشراك الفريق، ثم الـ WBS Dictionary.",
+        "expEn": "There are eight steps: define objectives, break into major deliverables, subdivide into work packages, focus on deliverables, ensure complete scope, use a hierarchical structure, involve the team, and create the WBS dictionary."
+      }
+    ]
+  },
+  "4": {
+    "titleAr": "كويز جدولة المشروع ومخططات جانت",
+    "titleEn": "Quiz: Project Scheduling and Gantt Charts",
+    "questions": [
+      {
+        "qAr": "إيه تعريف مخطط جانت (Gantt chart)؟",
+        "qEn": "What is a Gantt chart?",
+        "cAr": ["أداة إدارة مشروعات بتمثل الجدول الزمنى والمهام والتبعيات والمعالم بأشرطة أفقية", "جدول بأسماء الفريق ورواتبهم", "تقرير نهائى بنتائج المشروع", "قايمة بأصحاب المصلحة وطلباتهم"],
+        "cEn": ["A project management tool that visually represents the timeline, tasks, dependencies and milestones with horizontal bars", "A table of team names and their salaries", "A final report of the project's results", "A list of stakeholders and their requests"],
+        "correct": 0,
+        "expAr": "المحاضرة: مخطط جانت أداة بتمثل الجدول الزمنى والمهام والتبعيات والمعالم، وبتستخدم أشرطة أفقية على خط زمنى.",
+        "expEn": "The lecture defines a Gantt chart as a tool that represents the timeline, tasks, dependencies and milestones using horizontal bars across a timeline."
+      },
+      {
+        "qAr": "طول الشريط (Task bar) في مخطط جانت بيدل على إيه؟",
+        "qEn": "What does the length of a task bar show in a Gantt chart?",
+        "cAr": ["مدة المهمة", "عدد الأشخاص اللي بيشتغلوا على المهمة", "تكلفة المهمة", "أهمية المهمة بالنسبة للمشروع"],
+        "cEn": ["The task's duration", "The number of people working on the task", "The task's cost", "How important the task is to the project"],
+        "correct": 0,
+        "expAr": "طول الشريط بيتناسب مع مدة المهمة، وموضعه على الخط الزمنى بيحدد بدايتها ونهايتها.",
+        "expEn": "The bar's length matches the task's duration, and its position on the timeline fixes when the task starts and ends."
+      },
+      {
+        "qAr": "الـ Timeline في مخطط جانت هى إيه؟",
+        "qEn": "What is the timeline in a Gantt chart?",
+        "cAr": ["المحور الأفقى في الأعلى اللي بيمثل مدة المشروع مقسمة أيام أو أسابيع أو شهور", "العمود الرأسى على الشمال اللي فيه أسماء المهام", "المعالم اللي بتترسم على شكل معيّن", "الأسهم اللي بتربط المهام ببعضها"],
+        "cEn": ["The horizontal axis at the top representing the project's duration in days, weeks or months", "The vertical column on the left holding the task names", "The milestones drawn as diamonds", "The arrows that link dependent tasks"],
+        "correct": 0,
+        "expAr": "الـ timeline هى المحور الأفقى فوق، أما العمود الرأسى على الشمال فهو الـ Task List.",
+        "expEn": "The timeline is the horizontal axis at the top, while the vertical column on the left is the task list."
+      },
+      {
+        "qAr": "الـ Dependency بين مهمتين معناها إيه؟",
+        "qEn": "What does a dependency between two tasks mean?",
+        "cAr": ["إن مهمة لازم تخلص قبل ما التانية تبدأ", "إن المهمتين بيتنفذوا في نفس الوقت دايمًا", "إن المهمتين ليهم نفس المدة", "إن المهمتين بيتنفذوا بعد تسليم المشروع"],
+        "cEn": ["That one task must be completed before the other can start", "That the two tasks always run at the same time", "That the two tasks have the same duration", "That both tasks run after the project is handed over"],
+        "correct": 0,
+        "expAr": "مثال المحاضرة: اختبار المنتج مش بيبدأ قبل ما تطوير المنتج يخلص.",
+        "expEn": "The lecture's example: product testing cannot start before product development is completed."
+      },
+      {
+        "qAr": "لو حصل تأخير يوم في مهمة على الـ Critical Path، إيه اللي بيحصل؟",
+        "qEn": "If a task on the critical path slips by a day, what happens?",
+        "cAr": ["ميعاد إنهاء المشروع كله بيتأخر", "المشروع بيخلص في نفس الميعاد", "المهمة بتتشال من الجدول", "التكلفة بتقل"],
+        "cEn": ["The whole project's completion date is pushed back", "The project still finishes on the same date", "The task is removed from the schedule", "The cost goes down"],
+        "correct": 0,
+        "expAr": "قاعدة المحاضرة الأهم: أى تأخير على الـ critical path معناه تأخير في ميعاد إنهاء المشروع.",
+        "expEn": "The lecture's key rule: any delay on the critical path means the project completion date is delayed."
+      },
+      {
+        "qAr": "إيه الفرق بين الـ Resource Allocation والـ Status Indicators؟",
+        "qEn": "What is the difference between resource allocation and status indicators?",
+        "cAr": ["الـ resource allocation بتوضح مين بيعمل إيه، والـ status indicators بتوضح حالة المهمة: شغالة / خلصت / في خطر", "الـ resource allocation بتوضح حالة المهمة، والـ status indicators بتوضح مين بيعمل إيه", "الاتنين بيعرضوا مدة المهمة", "الاتنين بيعرضوا المعالم بس"],
+        "cEn": ["Resource allocation shows who works on what, while status indicators show how the task is going: in progress, completed or at risk", "Resource allocation shows how the task is going, while status indicators show who works on what", "Both show the task's duration", "Both show milestones only"],
+        "correct": 0,
+        "expAr": "الـ resource allocation عن الأشخاص والموارد وتوزيع الحمل، والـ status indicators عن صحة المهمة (in progress / completed / at risk).",
+        "expEn": "Resource allocation is about people and resources and balancing workload, while status indicators are about the task's health (in progress, completed, at risk)."
+      },
+      {
+        "qAr": "الـ Status Indicators بتيجى في أي ترتيب بالنسبة لقايمة مكونات مخطط جانت؟",
+        "qEn": "Where do status indicators sit relative to the Gantt chart's list of components?",
+        "cAr": ["بتتضاف كعنصر تامن بعد القايمة الأولى اللي فيها سبعة عناصر", "أول عنصر في القايمة", "مش من مكونات مخطط جانت خالص", "العنصر الخامس في القايمة"],
+        "cEn": ["They are added as an eighth component after the opening list of seven", "They are the first item in the list", "They are not a Gantt component at all", "They are the fifth item in the list"],
+        "correct": 0,
+        "expAr": "المحاضرة عددت سبعة عناصر في الأول، وبعدين ضافت الـ Status Indicators كعنصر تامن.",
+        "expEn": "The lecture lists seven components first, then adds status indicators as an eighth."
+      },
+      {
+        "qAr": "المعالم (Milestones) بتترسم إزاى في مخطط جانت؟",
+        "qEn": "How are milestones drawn on a Gantt chart?",
+        "cAr": ["على شكل معيّن (◆) أو رمز بلون مختلف بيمثل نقطة أو حدث مهم", "كشريط طويل بيغطى مدة المهمة", "كعمود رأسى فيه اسم المهمة", "كسهم بين مهمتين"],
+        "cEn": ["As a diamond (◆) or a differently coloured symbol marking a significant point or event", "As a long bar covering the task's duration", "As a vertical column holding the task name", "As an arrow between two tasks"],
+        "correct": 0,
+        "expAr": "المعالم بتترسم معيّن ◆ أو رمز مميز، وبتدل على نقطة أو حدث مهم زى إنهاء مرحلة أو مخرج.",
+        "expEn": "Milestones are drawn as diamonds or distinct symbols and mark a significant point such as a phase completion or a deliverable."
+      },
+      {
+        "qAr": "الـ Task List في مخطط جانت مكانها فين وبتعرض إيه؟",
+        "qEn": "Where is the task list on a Gantt chart and what does it show?",
+        "cAr": ["عمود رأسى على الشمال فيه كل مهام المشروع أو مراحله", "المحور الأفقى فوق اللي فيه الأسابيع", "جزء من أسفل بيعرض التكلفة", "سهم بيوصل بين مهمتين"],
+        "cEn": ["A vertical column on the left listing every task or phase of the project", "The horizontal axis at the top showing the weeks", "A block at the bottom showing cost", "An arrow linking two tasks"],
+        "correct": 0,
+        "expAr": "الـ task list عمود رأسى على الشمال بيعرض المهام أو المراحل، وبتتقسم لمهام فرعية عند الحاجة.",
+        "expEn": "The task list is the vertical column on the left listing the tasks or phases, broken into subtasks where needed."
+      },
+      {
+        "qAr": "مخطط جانت بيفيد أكتر في أنهى نوع من المشروعات؟",
+        "qEn": "Gantt charts are most useful for which kind of project?",
+        "cAr": ["المشروعات المعقدة اللي محتاجة ترتيب مهام وتوزيع موارد ومتابعة مستمرة للتقدم", "المشروعات الصغيرة اللي بتخلص في يوم", "المشروعات اللي مش ليها جدول زمنى", "المشروعات اللي بتعتمد على شخص واحد بس"],
+        "cEn": ["Complex projects that need task sequencing, resource allocation and constant progress monitoring", "Tiny projects that finish in a day", "Projects with no timeline at all", "Projects that depend on a single person"],
+        "correct": 0,
+        "expAr": "المحاضرة: مخططات جانت مفيدة للمشروعات المعقدة اللي محتاجة ترتيب مهام وتوزيع موارد ومتابعة مستمرة.",
+        "expEn": "The lecture says Gantt charts benefit complex projects that require task sequencing, resource allocation and constant progress monitoring."
+      }
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+#!/usr/bin/env python3
+"""Publish Muse's Discrete Structure content: chapter summaries and lecture quizzes.
+
+Source: Muse's JSON in his Drive content folder, downloaded to /downloads
+(0N-summary.json, 0N-quiz.json). Blocks are converted from his snake_case keys
+to the site's camelCase shapes; diagrams pass through untouched because
+diagram.js reads both spellings.
+
+Multiple-choice items keep their marks and are graded. His short, essay and code
+items become written items with «عرض الحل» and no marks, the same rule the rest
+of the site follows (only auto-graded items carry marks).
+"""
+import json
+import os
+import sys
+
+SITE = '/tmp/site'
+CONTENT = os.path.join(SITE, 'assets/js/content.js')
+SUBJECT = 'discrete-structure'
+SRC = '/downloads'
+CHAPTERS = [int(x) for x in os.environ.get('DS_CHAPTERS', '1,2,3,4,5,6,7').split(',')]
+
+
+def conv_block(b):
+    t = b.get('type')
+    out = {'type': t}
+    if t in ('heading', 'text'):
+        out['textAr'] = b.get('text_ar') or b.get('textAr') or ''
+        out['textEn'] = b.get('text_en') or b.get('textEn') or ''
+    elif t == 'steps':
+        out['titleAr'] = b.get('title_ar') or b.get('titleAr') or ''
+        out['titleEn'] = b.get('title_en') or b.get('titleEn') or ''
+        out['stepsAr'] = b.get('steps_ar') or b.get('stepsAr') or []
+        out['stepsEn'] = b.get('steps_en') or b.get('stepsEn') or []
+    elif t == 'bullets':
+        out['titleAr'] = b.get('title_ar') or b.get('titleAr') or ''
+        out['titleEn'] = b.get('title_en') or b.get('titleEn') or ''
+        out['itemsAr'] = b.get('items_ar') or b.get('itemsAr') or []
+        out['itemsEn'] = b.get('items_en') or b.get('itemsEn') or []
+    elif t == 'table':
+        out['titleAr'] = b.get('title_ar') or b.get('titleAr') or ''
+        out['titleEn'] = b.get('title_en') or b.get('titleEn') or ''
+        out['columnsAr'] = b.get('columns_ar') or b.get('columnsAr') or []
+        out['columnsEn'] = b.get('columns_en') or b.get('columnsEn') or []
+        out['rowsAr'] = b.get('rows_ar') or b.get('rowsAr') or []
+        out['rowsEn'] = b.get('rows_en') or b.get('rowsEn') or []
+    elif t == 'callout':
+        out['kind'] = b.get('kind') or 'note'
+        out['textAr'] = b.get('text_ar') or b.get('textAr') or ''
+        out['textEn'] = b.get('text_en') or b.get('textEn') or ''
+    elif t == 'terms':
+        out['titleAr'] = b.get('title_ar') or b.get('titleAr') or ''
+        out['titleEn'] = b.get('title_en') or b.get('titleEn') or ''
+        items = []
+        for it in b.get('items') or []:
+            items.append({
+                'termAr': it.get('term_ar') or it.get('termAr') or '',
+                'termEn': it.get('term_en') or it.get('termEn') or '',
+                'defAr': it.get('definition_ar') or it.get('def_ar') or it.get('defAr') or '',
+                'defEn': it.get('definition_en') or it.get('def_en') or it.get('defEn') or '',
+            })
+        out['items'] = items
+    elif t == 'diagram':
+        return b
+    else:
+        return b
+    return out
+
+
+def conv_summary(spec, n):
+    blocks = [conv_block(b) for b in spec.get('blocks') or []]
+    kinds = [b['type'] for b in blocks]
+    return {
+        'titleAr': spec.get('title_ar') or spec.get('titleAr') or '',
+        'titleEn': spec.get('title_en') or spec.get('titleEn') or '',
+        'keyPointsAr': [],
+        'keyPointsEn': [],
+        'terms': [],
+        'image': None,
+        'comparisons': [],
+        'sequences': [],
+        'blocks': blocks,
+        'schemaVersion': 2,
+        'sections': kinds.count('heading'),
+        'termCount': sum(len(b.get('items') or []) for b in blocks if b['type'] == 'terms'),
+        'blockCount': len(blocks),
+        'figureCount': kinds.count('diagram'),
+        'tableCount': kinds.count('table'),
+    }
+
+
+def conv_quiz(spec, n):
+    qs = []
+    for i, q in enumerate(spec.get('questions') or [], 1):
+        typ = q.get('type')
+        key = '%s/lecture-%d/q%d' % (SUBJECT, n, i)
+        item = {
+            'id': 'q%d' % i,
+            'key': key,
+            'question': {'ar': q.get('question_ar') or '', 'en': q.get('question_en') or ''},
+        }
+        if q.get('image'):
+            item['image'] = q['image']
+        if typ == 'mcq':
+            item['mode'] = 'mcq'
+            item['type'] = 'mcq'
+            item['marks'] = q.get('marks') or 1
+            item['choices'] = {'ar': q.get('choices_ar') or [], 'en': q.get('choices_en') or []}
+            item['correctIndex'] = q.get('correct_index')
+            item['explanation'] = {'ar': q.get('explanation_ar') or '', 'en': q.get('explanation_en') or ''}
+            if not isinstance(item['correctIndex'], int) or not 0 <= item['correctIndex'] < len(item['choices']['ar']):
+                sys.exit('%s: bad correct_index' % key)
+            if len(item['choices']['ar']) != len(item['choices']['en']):
+                sys.exit('%s: choice count differs ar/en' % key)
+        else:
+            item['mode'] = 'essay'
+            item['type'] = 'essay'
+            ans_ar = q.get('model_answer_ar') or q.get('explanation_ar') or ''
+            ans_en = q.get('model_answer_en') or q.get('explanation_en') or ''
+            item['modelAnswer'] = {'ar': ans_ar, 'en': ans_en}
+        qs.append(item)
+    marks = sum(q.get('marks', 0) for q in qs)
+    return {
+        'key': '%s/lecture-%d' % (SUBJECT, n),
+        'titleAr': 'كويز %s' % (spec.get('title_ar') or ''),
+        'titleEn': 'Quiz: %s' % (spec.get('title_en') or ''),
+        'totalMarks': marks,
+        'questions': qs,
+    }
+
+
+def main():
+    src = open(CONTENT, encoding='utf-8').read()
+    start, end = src.find('{'), src.rfind('}')
+    doc = json.loads(src[start:end + 1])
+    sub = [s for s in doc['subjects'] if s['id'] == SUBJECT][0]
+    by_n = {L['n']: L for L in sub['lectures']}
+
+    for n in CHAPTERS:
+        L = by_n.get(n)
+        if L is None:
+            sys.exit('lecture %d not found on the site' % n)
+        spec = json.load(open(os.path.join(SRC, '%02d-summary.json' % n), encoding='utf-8'))
+        qspec = json.load(open(os.path.join(SRC, '%02d-quiz.json' % n), encoding='utf-8'))
+        L['summary'] = conv_summary(spec, n)
+        L['hasSummary'] = True
+        L['quiz'] = conv_quiz(qspec, n)
+        L['hasQuiz'] = True
+        print('L%d %-55s blocks %d (figures %d, tables %d) | quiz %d q, %d marks'
+              % (n, L['summary']['titleEn'][:55], L['summary']['blockCount'],
+                 L['summary']['figureCount'], L['summary']['tableCount'],
+                 len(L['quiz']['questions']), L['quiz']['totalMarks']))
+
+    sub['lectureCount'] = len(sub['lectures'])
+    out = 'window.MZ_CONTENT = ' + json.dumps(doc, ensure_ascii=False, separators=(',', ':')) + ';\n'
+    open(CONTENT, 'w', encoding='utf-8').write(out)
+    print('content.js written', len(out), 'bytes')
+
+
+if __name__ == '__main__':
+    main()

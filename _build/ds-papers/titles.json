@@ -1,0 +1,30 @@
+{
+ "1": {
+  "ar": "‫المجموعات ‪Sets‬‬",
+  "en": "Sets"
+ },
+ "2": {
+  "ar": "‫العالقات ‪Relations‬‬",
+  "en": "Relations"
+ },
+ "3": {
+  "ar": "‫السكشن الثالث‪ :‬العالقة المتع ّ‬ ‫دية بالمصفوفة‬ ‫وشجرة االمتداد الصغرى ‪MST‬‬",
+  "en": "Section 3: Transitive Relations by Matrix and Minimum Spanning Tree (MST)"
+ },
+ "4": {
+  "ar": "‫السكشن الرابع‪ :‬األشجار ‪Trees‬‬ ‫وأنواعها واجتيازها وشجرة البحث الثنائية ‪BST‬‬",
+  "en": "Section 4: Trees, Their Types and Traversals, and the Binary Search Tree (BST)"
+ },
+ "5": {
+  "ar": "‫الشجرة الممتدة الصغرى وأقصر مسار‬",
+  "en": "Minimum Spanning Tree & Shortest Path"
+ },
+ "6": {
+  "ar": "‫االستقراء الرياضي وتعقيد الوقت‬",
+  "en": "Mathematical Induction & Time Complexity"
+ },
+ "7": {
+  "ar": "‫التحليل األولي والـ ‪ GCD‬ودالة أويلر وتشفير ‪RSA‬‬",
+  "en": "Prime Factorization, GCD, Euler φ & RSA"
+ }
+}

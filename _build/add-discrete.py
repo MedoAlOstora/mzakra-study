@@ -25,14 +25,14 @@ QUIZ_SRC = os.path.join(SITE, '_build/ds-quiz-pdf')
 SECTION_TITLES = {
     1: ('المجموعات', 'Sets'),
     2: ('العلاقات', 'Relations'),
-    3: ('العلاقة المتعدية بالمصفوفة والشجرة الممتدة الصغرى',
-        'Transitive Relations by Matrix and Minimum Spanning Tree (MST)'),
-    4: ('الأشجار وأنواعها واجتيازها وشجرة البحث الثنائية',
-        'Trees, Their Types and Traversals, and the Binary Search Tree (BST)'),
+    3: ('السكشن الثالث: العلاقة المتعدية بالمصفوفة وشجرة الامتداد الصغرى MST',
+        'Section 3: Transitive Relations by Matrix and Minimum Spanning Tree (MST)'),
+    4: ('السكشن الرابع: الأشجار Trees وأنواعها واجتيازها وشجرة البحث الثنائية BST',
+        'Section 4: Trees, Their Types and Traversals, and the Binary Search Tree (BST)'),
     5: ('الشجرة الممتدة الصغرى وأقصر مسار', 'Minimum Spanning Tree & Shortest Path'),
     6: ('الاستقراء الرياضي وتعقيد الوقت', 'Mathematical Induction & Time Complexity'),
-    7: ('التحليل الأولي والـGCD ودالة أويلر وتشفير RSA',
-        'Prime Factorization, GCD, Euler phi & RSA'),
+    7: ('التحليل الأولي والـ GCD ودالة أويلر وتشفير RSA',
+        'Prime Factorization, GCD, Euler φ & RSA'),
 }
 CHAPTERS = [int(x) for x in os.environ.get('DS_CHAPTERS', '1,2,3,4,5,6,7').split(',')]
 
@@ -208,7 +208,8 @@ def main():
         qpath = os.path.join(QUIZ_SRC, '%02d.json' % n)
         if not os.path.exists(qpath):
             sys.exit('section %d: no quiz file at %s' % (n, qpath))
-        qspec = {'questions': json.load(open(qpath, encoding='utf-8'))}
+        qspec = {'title_ar': title_ar, 'title_en': title_en,
+                 'questions': json.load(open(qpath, encoding='utf-8'))}
         L = {
             'n': n,
             'hasSummary': True,
@@ -254,7 +255,7 @@ def main():
         'id': 'final-01',
         'key': '%s/final-01' % SUBJECT,
         'titleAr': 'هياكل متقطعة — الامتحان الشامل',
-        'titleEn': 'Discrete Structure — Comprehensive Exam',
+        'titleEn': 'Discrete Structures — Comprehensive Exam',
         'totalMarks': sum(q['marks'] for q in cqs),
         'questions': cqs,
     }]

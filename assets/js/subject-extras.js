@@ -156,6 +156,75 @@
     });
   }
 
+  /* وسم الكارت بيبقى من نص الورقة لو الورقة ليها tagAr: امتحانا إدارة أعمال
+     السنة اتنين مش امتحانات شاملة، فبياخدوا وسم السنة بتاعتهم بدل الوسم
+     العام اللى site.js بيحطه لكل امتحان نهائي. */
+  function markTags() {
+    var finals = subject.finals || [];
+    finals.forEach(function (f) {
+      if (!f.tagAr) return;
+      var links = document.querySelectorAll('#panel-exams a[href]');
+      for (var i = 0; i < links.length; i++) {
+        var href = links[i].getAttribute('href') || '';
+        try { href = decodeURIComponent(href); } catch (e) {}
+        if (href.indexOf('exam=' + f.id) < 0) continue;
+        var card = links[i].closest('.card');
+        var tag = card && card.querySelector('.tag');
+        if (tag) tag.textContent = f.tagAr;
+      }
+    });
+  }
+
+  /* السطر اللى فوق التابات بيحسب الملخصات من المحاضرات بس، والامتحانات من
+     الكويزات والامتحانات الشاملة بس، فماكانش بيطابق كروت التابات: كارت
+     «الملخص الشامل» وكروت hideInList مالهمش عد، والميدتيرم والأوراق السابقة
+     كمان. هنا بنعيد كتابة السطر من نفس اللى الكروت بتعرضه، وبنظبط عدّاد
+     تاب الملخصات على عدد كروته. */
+  var FORMS = {
+    exam: ['امتحان واحد', 'امتحانان', 'امتحانات', 'امتحانًا'],
+    paper: ['امتحان سابق واحد', 'امتحانان سابقان', 'امتحانات سابقة', 'امتحانًا سابقًا']
+  };
+  function phr(n, key) {
+    var f = FORMS[key];
+    if (n === 1) return f[0];
+    if (n === 2) return f[1];
+    if (n >= 3 && n <= 10) return n + ' ' + f[2];
+    return n + ' ' + f[3];
+  }
+  function syncCounts() {
+    var sumPanel = document.getElementById('panel-summaries');
+    var sumCards = sumPanel ? sumPanel.querySelectorAll('.card').length : 0;
+    if (sumCards) {
+      var badge = document.querySelector('#tab-summaries .tab-count');
+      var tab = document.getElementById('tab-summaries');
+      if (!badge && tab) {
+        badge = document.createElement('span');
+        badge.className = 'tab-count';
+        tab.appendChild(badge);
+      }
+      if (badge && String(badge.textContent) !== String(sumCards)) badge.textContent = String(sumCards);
+    }
+
+    var sub = document.getElementById('sub');
+    if (!sub) return;
+    var lectures = (subject.lectures || []).filter(function (l) { return l.file; }).length
+      || subject.lectureCount || 0;
+    var quizzes = (subject.lectures || []).filter(function (l) { return l.quiz; }).length
+      + (subject.finals || []).filter(function (f) { return f.scope === 'quiz'; }).length;
+    var finals = (subject.finals || []).filter(function (f) { return f.scope !== 'quiz'; }).length;
+    var essays = window.MZPractice ? window.MZPractice.count(subject.id) : 0;
+
+    var parts = [subject.book ? 'كتاب المادة' : lectures + ' محاضرات'];
+    parts.push(sumCards ? sumCards + ' ملخصات' : 'لا ملخصات بعد');
+    if (quizzes) parts.push(quizzes + ' كويزات');
+    if (finals) parts.push(phr(finals, 'exam'));
+    if (hasMidterm) parts.push('ورقة الميدتيرم');
+    if (papers.length) parts.push(phr(papers.length, 'paper'));
+    if (essays) parts.push(essays + ' أسئلة مقالية');
+    var text = parts.join(' · ');
+    if (sub.textContent !== text) sub.textContent = text;
+  }
+
   var tries = 0;
   (function place() {
     var panel = document.getElementById('panel-exams');
@@ -175,5 +244,9 @@
     markMidterms();
     markBanks();
     markPastExams();
+    markTags();
+    /* كروت الملخصات بيتأخروا لحظة (full-summary.js بيضيف كارت الملخص الشامل
+       بعد الرسم)، فبنعيد المزامنة كام مرة لحد ما الكروت تستقر. */
+    [0, 120, 350, 700, 1200].forEach(function (d) { setTimeout(syncCounts, d); });
   })();
 })();

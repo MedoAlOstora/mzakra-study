@@ -21,8 +21,12 @@
     if (C.subjects[i].id === subjectId) { subject = C.subjects[i]; break; }
   }
   /* The progress page has no subject, but it still carries the back pill. */
-  var isProgressPageEarly = document.body && document.body.getAttribute('data-page') === 'progress';
-  if (!subject && !isProgressPageEarly) return;
+  var pageEarly = document.body && document.body.getAttribute('data-page');
+  var isProgressPageEarly = pageEarly === 'progress';
+  /* The exam runner keeps its attempt in the URL; if the page is refreshed
+     before the subject is back in the URL the pill must still appear. */
+  var isRunnerPageEarly = pageEarly === 'exam-run';
+  if (!subject && !isProgressPageEarly && !isRunnerPageEarly) return;
 
   function esc(t) {
     return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) {
@@ -116,14 +120,14 @@
   style.appendChild(document.createTextNode(CSS));
   document.head.appendChild(style);
 
-  function pill(href, label) {
+  function pill(href, label, text) {
     var a = document.createElement('a');
     a.className = 'nav-back';
     a.href = href;
     a.setAttribute('aria-label', label);
     a.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" '
       + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>'
-      + '<span>رجوع</span>';
+      + '<span>' + esc(text || 'رجوع') + '</span>';
     return a;
   }
 
@@ -208,10 +212,13 @@
   }
 
   function backArrow() {
-    var a = pill(subjectHref, 'رجوع');
+    /* Inside a running exam the pill leaves the exam, so it says خروج. */
+    var running = document.body && document.body.getAttribute('data-page') === 'exam-run';
+    var a = pill(subjectHref, running ? 'خروج من الامتحان' : 'رجوع', running ? 'خروج' : 'رجوع');
     a.addEventListener('click', function (ev) {
       if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button) return;
       if (sameSiteRef) { ev.preventDefault(); history.back(); }
+      else if (running && !subject && history.length > 1) { ev.preventDefault(); history.back(); }
     });
     return a;
   }

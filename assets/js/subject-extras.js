@@ -149,8 +149,9 @@
         var card = links[i].closest('.card');
         if (card) {
           card.classList.add('card--paper');
+          /* ورقة ليها وسم خاص بيها (امتحان ٢٠٢٦ / ٢٠٢٥) بتحتفظ بيه. */
           var tag = card.querySelector('.tag');
-          if (tag) tag.textContent = 'امتحان سابق';
+          if (tag && !f.tagAr) tag.textContent = 'امتحان سابق';
         }
       }
     });
@@ -211,7 +212,11 @@
       || subject.lectureCount || 0;
     var quizzes = (subject.lectures || []).filter(function (l) { return l.quiz; }).length
       + (subject.finals || []).filter(function (f) { return f.scope === 'quiz'; }).length;
-    var finals = (subject.finals || []).filter(function (f) { return f.scope !== 'quiz'; }).length;
+    var finals = (subject.finals || []).filter(function (f) { return f.scope !== 'quiz' && !f.pastPaper; }).length;
+    /* امتحانات سابقة مسجّلة كامتحانات بدرجات (إدارة أعمال ٢٠٢٥ و٢٠٢٦، الكتابة
+       التقنية) بتتحسب مع الأوراق السابقة زى ما كارت المادة بيحسبها. */
+    var pastFinals = (subject.finals || []).filter(function (f) { return f.scope !== 'quiz' && f.pastPaper; }).length;
+    var paperCards = papers.length + pastFinals;
     var essays = window.MZPractice ? window.MZPractice.count(subject.id) : 0;
 
     var parts = [subject.book ? 'كتاب المادة' : lectures + ' محاضرات'];
@@ -219,7 +224,7 @@
     if (quizzes) parts.push(quizzes + ' كويزات');
     if (finals) parts.push(phr(finals, 'exam'));
     if (hasMidterm) parts.push('ورقة الميدتيرم');
-    if (papers.length) parts.push(phr(papers.length, 'paper'));
+    if (paperCards) parts.push(phr(paperCards, 'paper'));
     if (essays) parts.push(essays + ' أسئلة مقالية');
     var text = parts.join(' · ');
     if (sub.textContent !== text) sub.textContent = text;

@@ -102,6 +102,8 @@ def main():
                   'امتحان إدارة أعمال ٢٠٢٥',
                   'Business Administration — Exam 2025 (2024/2025)')
 
+    p2026['pastPaper'] = True
+    p2025['pastPaper'] = True
     p2026['tagAr'] = 'امتحان ٢٠٢٦'
     p2025['tagAr'] = 'امتحان ٢٠٢٥'
     keep = [f for f in sub.get('finals', []) if f['id'] not in ('paper-2026', 'paper-2025')]

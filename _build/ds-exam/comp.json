@@ -1,0 +1,1202 @@
+[
+ {
+  "chapter": 1,
+  "question_en": "What is the cardinality of \\(A=\\{2,4,6,8\\}\\)?",
+  "question_ar": "ما عدد عناصر المجموعة \\(A=\\{2,4,6,8\\}\\)؟",
+  "choices_en": [
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(8\\)",
+   "\\(2\\)"
+  ],
+  "choices_ar": [
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(8\\)",
+   "\\(2\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Cardinality is the number of distinct elements: \\(2,4,6,8\\), so \\(4\\).",
+  "explanation_ar": "عدد العناصر هو عدد العناصر المختلفة: \\(2,4,6,8\\)، إذن \\(4\\).",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 1,
+  "question_en": "Which interval includes both of its endpoints?",
+  "question_ar": "أي فترة تحتوي طرفيها معًا؟",
+  "choices_en": [
+   "\\((a,b)\\)",
+   "\\([a,b]\\)",
+   "\\(]a,b[\\)",
+   "\\(\\{a,b\\}\\)"
+  ],
+  "choices_ar": [
+   "\\((a,b)\\)",
+   "\\([a,b]\\)",
+   "\\(]a,b[\\)",
+   "\\(\\{a,b\\}\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "A closed interval \\([a,b]\\) includes \\(a\\) and \\(b\\); the open interval \\((a,b)\\), also written \\(]a,b[\\), excludes both.",
+  "explanation_ar": "الفترة المغلقة \\([a,b]\\) تحتوي \\(a\\) و\\(b\\)، أما المفتوحة \\((a,b)\\) وتُكتب أيضًا \\(]a,b[\\) فتستبعدهما.",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 1,
+  "question_en": "A set has \\(4\\) elements. How many proper subsets does it have?",
+  "question_ar": "مجموعة عدد عناصرها \\(4\\). كم عدد مجموعاتها الجزئية الفعلية (proper subsets)؟",
+  "choices_en": [
+   "\\(16\\)",
+   "\\(15\\)",
+   "\\(14\\)",
+   "\\(8\\)"
+  ],
+  "choices_ar": [
+   "\\(16\\)",
+   "\\(15\\)",
+   "\\(14\\)",
+   "\\(8\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Subsets are \\(2^n=16\\), and the proper subsets are \\(2^n-1=15\\) because the set itself is excluded.",
+  "explanation_ar": "عدد المجموعات الجزئية \\(2^n=16\\)، والـproper subsets هي \\(2^n-1=15\\) لأن المجموعة نفسها مستبعدة.",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 1,
+  "question_en": "How many subsets of a \\(3\\)-element set contain exactly \\(2\\) elements?",
+  "question_ar": "كم مجموعة جزئية من مجموعة عدد عناصرها \\(3\\) تحتوي على عنصرين بالضبط؟",
+  "choices_en": [
+   "\\(3\\)",
+   "\\(6\\)",
+   "\\(8\\)",
+   "\\(2\\)"
+  ],
+  "choices_ar": [
+   "\\(3\\)",
+   "\\(6\\)",
+   "\\(8\\)",
+   "\\(2\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The count is \\(C(n,k)=\\frac{n!}{k!(n-k)!}=\\frac{3!}{2!\\,1!}=3\\).",
+  "explanation_ar": "العدد هو \\(C(n,k)=\\frac{n!}{k!(n-k)!}=\\frac{3!}{2!\\,1!}=3\\).",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 1,
+  "question_en": "If \\(A\\subseteq B\\) and \\(B\\subseteq A\\), then:",
+  "question_ar": "إذا كان \\(A\\subseteq B\\) و\\(B\\subseteq A\\) فإن:",
+  "choices_en": [
+   "\\(A\\subset B\\)",
+   "\\(A=B\\)",
+   "\\(B\\subset A\\)",
+   "\\(A\\cap B=\\emptyset\\)"
+  ],
+  "choices_ar": [
+   "\\(A\\subset B\\)",
+   "\\(A=B\\)",
+   "\\(B\\subset A\\)",
+   "\\(A\\cap B=\\emptyset\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "That is the standard way to prove two sets equal: each is a subset of the other, so \\(A=B\\).",
+  "explanation_ar": "هذه هي الطريقة المعتادة لإثبات تساوي مجموعتين: كل واحدة جزئية من الأخرى، إذن \\(A=B\\).",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 1,
+  "question_en": "With \\(U=\\{1,\\dots,10\\}\\), \\(A=\\{1,2,3,4,5\\}\\) and \\(B=\\{4,5,6,7\\}\\), what is \\(A-B\\)?",
+  "question_ar": "إذا كانت \\(U=\\{1,\\dots,10\\}\\) و\\(A=\\{1,2,3,4,5\\}\\) و\\(B=\\{4,5,6,7\\}\\)، فما \\(A-B\\)؟",
+  "choices_en": [
+   "\\(\\{1,2,3\\}\\)",
+   "\\(\\{6,7\\}\\)",
+   "\\(\\{1,2,3,6,7\\}\\)",
+   "\\(\\{4,5\\}\\)"
+  ],
+  "choices_ar": [
+   "\\(\\{1,2,3\\}\\)",
+   "\\(\\{6,7\\}\\)",
+   "\\(\\{1,2,3,6,7\\}\\)",
+   "\\(\\{4,5\\}\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The difference keeps what is in \\(A\\) but not in \\(B\\): \\(4\\) and \\(5\\) are removed, leaving \\(\\{1,2,3\\}\\).",
+  "explanation_ar": "الفرق يحتفظ بما في \\(A\\) وليس في \\(B\\): نستبعد \\(4\\) و\\(5\\) فيبقى \\(\\{1,2,3\\}\\).",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 1,
+  "question_en": "For the same \\(A=\\{1,2,3,4,5\\}\\) and \\(B=\\{4,5,6,7\\}\\), what is the symmetric difference \\(A\\oplus B\\)?",
+  "question_ar": "لنفس \\(A=\\{1,2,3,4,5\\}\\) و\\(B=\\{4,5,6,7\\}\\)، ما الفرق المتماثل \\(A\\oplus B\\)؟",
+  "choices_en": [
+   "\\(\\{1,2,3,6,7\\}\\)",
+   "\\(\\{4,5\\}\\)",
+   "\\(\\{1,2,3\\}\\)",
+   "\\(\\{1,2,3,4,5,6,7\\}\\)"
+  ],
+  "choices_ar": [
+   "\\(\\{1,2,3,6,7\\}\\)",
+   "\\(\\{4,5\\}\\)",
+   "\\(\\{1,2,3\\}\\)",
+   "\\(\\{1,2,3,4,5,6,7\\}\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Symmetric difference is \\((A-B)\\cup(B-A)=\\{1,2,3\\}\\cup\\{6,7\\}=\\{1,2,3,6,7\\}\\): the elements in exactly one of the two sets.",
+  "explanation_ar": "الفرق المتماثل هو \\((A-B)\\cup(B-A)=\\{1,2,3\\}\\cup\\{6,7\\}=\\{1,2,3,6,7\\}\\): العناصر الموجودة في واحدة منهما فقط.",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 2,
+  "question_en": "On \\(A=\\{1,2,3\\}\\) take \\(R=\\{(1,1),(1,2),(1,3),(2,2),(2,3),(3,1)\\}\\). Is \\(R\\) reflexive?",
+  "question_ar": "على \\(A=\\{1,2,3\\}\\) خذ \\(R=\\{(1,1),(1,2),(1,3),(2,2),(2,3),(3,1)\\}\\). هل \\(R\\) reflexive؟",
+  "choices_en": [
+   "No, because \\((3,3)\\) is missing",
+   "Yes, because every element appears in some pair",
+   "Yes, because the matrix has more 1s than 0s",
+   "It cannot be decided from the matrix"
+  ],
+  "choices_ar": [
+   "لا، لأن \\((3,3)\\) غائبة",
+   "نعم، لأن كل عنصر يظهر في زوج ما",
+   "نعم، لأن المصفوفة فيها واحدات أكثر من الأصفار",
+   "لا يمكن الحكم من المصفوفة"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Reflexive needs \\((a,a)\\in R\\) for every \\(a\\in A\\). The diagonal has \\((1,1)\\) and \\((2,2)\\) but not \\((3,3)\\), so it is not reflexive.",
+  "explanation_ar": "الـreflexive تحتاج \\((a,a)\\in R\\) لكل \\(a\\in A\\). القطر فيه \\((1,1)\\) و\\((2,2)\\) لكن \\((3,3)\\) غائبة، فهي ليست reflexive.",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 2,
+  "question_en": "The matrix of the empty relation \\(R=\\varnothing\\) is:",
+  "question_ar": "مصفوفة العلاقة الخالية \\(R=\\varnothing\\) تكون:",
+  "choices_en": [
+   "All zeros",
+   "All ones",
+   "Ones on the diagonal only",
+   "The identity matrix"
+  ],
+  "choices_ar": [
+   "كلها أصفار",
+   "كلها واحدات",
+   "واحدات على القطر فقط",
+   "مصفوفة الوحدة"
+  ],
+  "correct_index": 0,
+  "explanation_en": "No pair belongs to \\(R\\), so no cell holds a 1: the matrix is all zeros, which is also why it is irreflexive.",
+  "explanation_ar": "لا يوجد زوج في \\(R\\)، فلا توجد خانة فيها 1: المصفوفة كلها أصفار، ولهذا أيضًا هي irreflexive.",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 2,
+  "question_en": "A relation forbids every reversed pair of distinct elements but allows loops. It is:",
+  "question_ar": "علاقة تمنع كل زوج معكوس لعنصرين مختلفين وتسمح بالـloops. فهي:",
+  "choices_en": [
+   "Symmetric",
+   "Antisymmetric",
+   "Asymmetric",
+   "Irreflexive"
+  ],
+  "choices_ar": [
+   "Symmetric",
+   "Antisymmetric",
+   "Asymmetric",
+   "Irreflexive"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Antisymmetric only forbids a reversed pair of distinct elements, so loops are allowed; asymmetric forbids the reversed pair altogether, loops included.",
+  "explanation_ar": "الـantisymmetric تمنع الزوج المعكوس لعنصرين مختلفين فقط، فالـloops مسموحة؛ أما asymmetric فتمنع الزوج المعكوس تمامًا حتى الـloops.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 2,
+  "question_en": "On \\(A=\\{1,2\\}\\), take \\(R=\\{(1,1),(2,2)\\}\\). Which statement is true?",
+  "question_ar": "على \\(A=\\{1,2\\}\\) خذ \\(R=\\{(1,1),(2,2)\\}\\). أي عبارة صحيحة؟",
+  "choices_en": [
+   "\\(R\\) is transitive: the only chains are loops that close themselves",
+   "\\(R\\) is not transitive because it has no other pairs",
+   "\\(R\\) is not reflexive",
+   "\\(R\\) is not antisymmetric"
+  ],
+  "choices_ar": [
+   "\\(R\\) transitive: السلاسل الوحيدة loops تُغلق نفسها",
+   "\\(R\\) ليست transitive لأنه لا يوجد غير هذه الأزواج",
+   "\\(R\\) ليست reflexive",
+   "\\(R\\) ليست antisymmetric"
+  ],
+  "correct_index": 0,
+  "explanation_en": "A relation made only of loops is transitive: there is no chain \\((a,b),(b,c)\\) with \\(a\\ne b\\) to close, so it holds vacuously.",
+  "explanation_ar": "العلاقة المكوّنة من loops فقط تكون transitive: لا توجد سلسلة \\((a,b),(b,c)\\) مع \\(a\\ne b\\) تحتاج إغلاقًا، فتتحقق تحققًا ضمنيًا.",
+  "id": "q11",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 2,
+  "question_en": "On \\(A=\\{-1,0,1,2\\}\\) let \\(R\\) be defined by \\(a=-b\\). Why is \\(R\\) not transitive?",
+  "question_ar": "على \\(A=\\{-1,0,1,2\\}\\) لتكن \\(R\\) معرّفة بـ\\(a=-b\\). لماذا \\(R\\) ليست transitive؟",
+  "choices_en": [
+   "Because \\((-1,1)\\) and \\((1,-1)\\) are in \\(R\\) but \\((-1,-1)\\) is not",
+   "Because \\((0,0)\\) is in \\(R\\)",
+   "Because \\(R\\) is symmetric",
+   "Because \\((-1,1)\\) has no reverse"
+  ],
+  "choices_ar": [
+   "لأن \\((-1,1)\\) و\\((1,-1)\\) في \\(R\\) لكن \\((-1,-1)\\) ليست فيها",
+   "لأن \\((0,0)\\) في \\(R\\)",
+   "لأن \\(R\\) symmetric",
+   "لأن \\((-1,1)\\) ليس لها معكوس"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(R=\\{(-1,1),(1,-1),(0,0)\\}\\). The chain \\((-1,1),(1,-1)\\) forces \\((-1,-1)\\), which is absent, so it is not transitive.",
+  "explanation_ar": "\\(R=\\{(-1,1),(1,-1),(0,0)\\}\\). السلسلة \\((-1,1),(1,-1)\\) تفرض \\((-1,-1)\\) وهي غائبة، فهي ليست transitive.",
+  "id": "q12",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 2,
+  "question_en": "A partial order is a relation that is:",
+  "question_ar": "الـpartial order علاقة تكون:",
+  "choices_en": [
+   "Reflexive, antisymmetric and transitive",
+   "Reflexive, symmetric and transitive",
+   "Irreflexive, asymmetric and transitive",
+   "Symmetric, antisymmetric and transitive"
+  ],
+  "choices_ar": [
+   "reflexive وantisymmetric وtransitive",
+   "reflexive وsymmetric وtransitive",
+   "irreflexive وasymmetric وtransitive",
+   "symmetric وantisymmetric وtransitive"
+  ],
+  "correct_index": 0,
+  "explanation_en": "That is the definition in the lecture, with divisibility on the positive integers as the example drawn by a Hasse diagram.",
+  "explanation_ar": "هذا هو التعريف في المحاضرة، ومثاله القسمة على الأعداد الموجبة المرسومة بالـHasse diagram.",
+  "id": "q13",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 3,
+  "question_en": "In this lecture the root has depth \\(1\\), and the deepest node \\(H\\) of the example tree has depth \\(4\\). What is the height of the tree?",
+  "question_ar": "في هذه المحاضرة الـroot عندها depth \\(1\\)، وأعمق node \\(H\\) في شجرة المثال عندها depth \\(4\\). فما ارتفاع الشجرة (height)؟",
+  "choices_en": [
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(8\\)"
+  ],
+  "choices_ar": [
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(8\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Height is taken for the root only and equals the largest depth in the tree, so it is \\(4\\).",
+  "explanation_ar": "الـheight تُحسب للـroot فقط وتساوي أكبر depth في الشجرة، إذن \\(4\\).",
+  "id": "q14",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 3,
+  "question_en": "In the example tree the leaves are:",
+  "question_ar": "في شجرة المثال الـleaves هي:",
+  "choices_en": [
+   "\\(\\{D,E,G,H\\}\\)",
+   "\\(\\{D,E,F,G,H\\}\\)",
+   "\\(\\{H\\}\\)",
+   "\\(\\{A\\}\\)"
+  ],
+  "choices_ar": [
+   "\\(\\{D,E,G,H\\}\\)",
+   "\\(\\{D,E,F,G,H\\}\\)",
+   "\\(\\{H\\}\\)",
+   "\\(\\{A\\}\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "A leaf has no children. \\(F\\) has the child \\(H\\), so \\(F\\) is not a leaf and the leaves are \\(\\{D,E,G,H\\}\\).",
+  "explanation_ar": "الـleaf ليس لها أبناء. \\(F\\) لها الابن \\(H\\)، إذن \\(F\\) ليست leaf والـleaves هي \\(\\{D,E,G,H\\}\\).",
+  "id": "q15",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 3,
+  "question_en": "Which traversal visits the left subtree, then the root, then the right subtree?",
+  "question_ar": "أي traversal يزور الشجرة اليسرى ثم الـroot ثم اليمنى؟",
+  "choices_en": [
+   "Inorder",
+   "Preorder",
+   "Postorder",
+   "Level-order"
+  ],
+  "choices_ar": [
+   "Inorder",
+   "Preorder",
+   "Postorder",
+   "Level-order"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Inorder is left, root, right; preorder is root, left, right; postorder is left, right, root.",
+  "explanation_ar": "الـinorder هو left ثم root ثم right، والـpreorder هو root ثم left ثم right، والـpostorder هو left ثم right ثم root.",
+  "id": "q16",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 3,
+  "question_en": "Which data structure does depth-first search use?",
+  "question_ar": "أي بنية بيانات يستخدمها الـdepth-first search؟",
+  "choices_en": [
+   "A FIFO queue",
+   "A LIFO stack",
+   "A priority queue",
+   "A hash table"
+  ],
+  "choices_ar": [
+   "Queue من نوع FIFO",
+   "Stack من نوع LIFO",
+   "Priority queue",
+   "Hash table"
+  ],
+  "correct_index": 1,
+  "explanation_en": "DFS uses a LIFO stack and corresponds to preorder traversal; BFS uses a FIFO queue.",
+  "explanation_ar": "الـDFS يستخدم stack من نوع LIFO ويقابل الـpreorder traversal، أما BFS فيستخدم queue من نوع FIFO.",
+  "id": "q17",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 3,
+  "question_en": "Which strategy expands the node with the lowest path cost \\(g(n)\\) using a priority queue?",
+  "question_ar": "أي استراتيجية توسّع العقدة صاحبة أقل كلفة طريق \\(g(n)\\) باستخدام priority queue؟",
+  "choices_en": [
+   "Breadth-first search",
+   "Depth-first search",
+   "Uniform-cost search",
+   "Greedy best-first search"
+  ],
+  "choices_ar": [
+   "Breadth-first search",
+   "Depth-first search",
+   "Uniform-cost search",
+   "Greedy best-first search"
+  ],
+  "correct_index": 2,
+  "explanation_en": "UCS orders by \\(g(n)\\) alone and is Dijkstra's algorithm; greedy orders by \\(h(n)\\) and BFS by depth.",
+  "explanation_ar": "الـUCS يرتب بـ\\(g(n)\\) وحدها وهو خوارزمية Dijkstra؛ والـgreedy يرتب بـ\\(h(n)\\)، والـBFS بالعمق.",
+  "id": "q18",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 3,
+  "question_en": "On the lecture's graph, which strategies give the optimal solution?",
+  "question_ar": "على رسم المحاضرة، أي الاستراتيجيات تعطي الحل الأمثل؟",
+  "choices_en": [
+   "BFS and DFS",
+   "Greedy best-first and hill climbing",
+   "Uniform-cost and A* with an admissible heuristic",
+   "DFS and depth-limited search"
+  ],
+  "choices_ar": [
+   "BFS وDFS",
+   "greedy best-first وhill climbing",
+   "uniform-cost وA* مع heuristic admissible",
+   "DFS وdepth-limited search"
+  ],
+  "correct_index": 2,
+  "explanation_en": "In the comparison table only uniform-cost and A* (with admissible \\(h\\)) are marked optimal; both give \\(S\\to B\\to D\\to G\\) with cost \\(8\\).",
+  "explanation_ar": "في جدول المقارنة الـuniform-cost وA* (مع \\(h\\) admissible) فقط مكتوب لهما optimal؛ وكلاهما يعطي \\(S\\to B\\to D\\to G\\) بكلفة \\(8\\).",
+  "id": "q19",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 4,
+  "question_en": "By the master theorem, \\(T(n)=2T(\\frac{n}{2})+n\\) is:",
+  "question_ar": "بـmaster theorem، الحل \\(T(n)=2T(\\frac{n}{2})+n\\) هو:",
+  "choices_en": [
+   "\\(\\Theta(n)\\)",
+   "\\(\\Theta(n\\log n)\\)",
+   "\\(\\Theta(n^{2})\\)",
+   "\\(\\Theta(\\log n)\\)"
+  ],
+  "choices_ar": [
+   "\\(\\Theta(n)\\)",
+   "\\(\\Theta(n\\log n)\\)",
+   "\\(\\Theta(n^{2})\\)",
+   "\\(\\Theta(\\log n)\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(n^{\\log_2 2}=n\\) and \\(f(n)=n\\) is of the same order, so it is case 2 and the answer carries a \\(\\log n\\) factor: merge sort.",
+  "explanation_ar": "\\(n^{\\log_2 2}=n\\) و\\(f(n)=n\\) من نفس الرتبة، فهي الحالة الثانية والجواب يحمل عامل \\(\\log n\\): هذه حالة merge sort.",
+  "id": "q20",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 4,
+  "question_en": "By the master theorem, \\(T(n)=4T(\\frac{n}{2})+n\\) is:",
+  "question_ar": "بـmaster theorem، الحل \\(T(n)=4T(\\frac{n}{2})+n\\) هو:",
+  "choices_en": [
+   "\\(\\Theta(n^{2})\\)",
+   "\\(\\Theta(n\\log n)\\)",
+   "\\(\\Theta(n)\\)",
+   "\\(\\Theta(n^{2}\\log n)\\)"
+  ],
+  "choices_ar": [
+   "\\(\\Theta(n^{2})\\)",
+   "\\(\\Theta(n\\log n)\\)",
+   "\\(\\Theta(n)\\)",
+   "\\(\\Theta(n^{2}\\log n)\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(n^{\\log_2 4}=n^{2}\\) and \\(f(n)=n\\) is smaller, so it is case 1: the leaves dominate and \\(T(n)=\\Theta(n^{2})\\).",
+  "explanation_ar": "\\(n^{\\log_2 4}=n^{2}\\) و\\(f(n)=n\\) أصغر، فهي الحالة الأولى: الأوراق تغلب والحل \\(T(n)=\\Theta(n^{2})\\).",
+  "id": "q21",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 4,
+  "question_en": "When the characteristic equation has a repeated root \\(r\\), the general solution is:",
+  "question_ar": "عندما يكون للمعادلة المميزة جذر مكرر \\(r\\)، فالحل العام هو:",
+  "choices_en": [
+   "\\(Ar^{n}+Br^{n}\\)",
+   "\\((A+Bn)r^{n}\\)",
+   "\\(Ar_{1}^{n}+Br_{2}^{n}\\)",
+   "\\(\\rho^{n}(A\\cos n\\theta+B\\sin n\\theta)\\)"
+  ],
+  "choices_ar": [
+   "\\(Ar^{n}+Br^{n}\\)",
+   "\\((A+Bn)r^{n}\\)",
+   "\\(Ar_{1}^{n}+Br_{2}^{n}\\)",
+   "\\(\\rho^{n}(A\\cos n\\theta+B\\sin n\\theta)\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "The factor \\(n\\) is essential: \\(Ar^{n}\\) alone carries one constant and cannot satisfy two initial conditions.",
+  "explanation_ar": "عامل \\(n\\) ضروري: \\(Ar^{n}\\) وحدها فيها ثابت واحد ولا تكفي لشرطين ابتدائيين.",
+  "id": "q22",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 4,
+  "question_en": "In the induction step of the proof that \\(7\\) divides \\(8^{n}-1\\), which line is used?",
+  "question_ar": "في خطوة الاستقراء لإثبات أن \\(7\\) يقسم \\(8^{n}-1\\)، أي سطر يُستخدم؟",
+  "choices_en": [
+   "\\(8^{k+1}-1=8(8^{k}-1)+7\\)",
+   "\\(8^{k+1}-1=8(8^{k}-1)+1\\)",
+   "\\(8^{k+1}-1=8^{k}(8-1)\\)",
+   "\\(8^{k+1}-1=8(8^{k}+1)-9\\)"
+  ],
+  "choices_ar": [
+   "\\(8^{k+1}-1=8(8^{k}-1)+7\\)",
+   "\\(8^{k+1}-1=8(8^{k}-1)+1\\)",
+   "\\(8^{k+1}-1=8^{k}(8-1)\\)",
+   "\\(8^{k+1}-1=8(8^{k}+1)-9\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Writing it as \\(8(8^{k}-1)+7\\) shows a multiple of \\(7\\) (by the hypothesis) plus \\(7\\), so the sum is divisible by \\(7\\).",
+  "explanation_ar": "كتابتها \\(8(8^{k}-1)+7\\) تُظهر مضاعفًا لـ\\(7\\) (بفرض الاستقراء) زائد \\(7\\)، فالمجموع يقبل القسمة على \\(7\\).",
+  "id": "q23",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 4,
+  "question_en": "What is \\(1^{3}+2^{3}+\\dots+n^{3}\\)?",
+  "question_ar": "ما قيمة \\(1^{3}+2^{3}+\\dots+n^{3}\\)؟",
+  "choices_en": [
+   "\\(\\left[\\frac{n(n+1)}{2}\\right]^{2}\\)",
+   "\\(\\frac{n(n+1)(2n+1)}{6}\\)",
+   "\\(\\frac{n(n+1)(n+2)}{3}\\)",
+   "\\(\\frac{n(n+1)}{2}\\)"
+  ],
+  "choices_ar": [
+   "\\(\\left[\\frac{n(n+1)}{2}\\right]^{2}\\)",
+   "\\(\\frac{n(n+1)(2n+1)}{6}\\)",
+   "\\(\\frac{n(n+1)(n+2)}{3}\\)",
+   "\\(\\frac{n(n+1)}{2}\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The sum of cubes is the square of the sum of the first \\(n\\) integers; the induction step adds \\((k+1)^{3}\\) to \\(\\left[\\frac{k(k+1)}{2}\\right]^{2}\\).",
+  "explanation_ar": "مجموع المكعبات هو مربع مجموع أول \\(n\\) عدد صحيح؛ وخطوة الاستقراء تضيف \\((k+1)^{3}\\) إلى \\(\\left[\\frac{k(k+1)}{2}\\right]^{2}\\).",
+  "id": "q24",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 4,
+  "question_en": "With \\(b_{0}=1\\) and \\(b_{n}=3b_{n-1}+2\\), the closed form is:",
+  "question_ar": "إذا كانت \\(b_{0}=1\\) و\\(b_{n}=3b_{n-1}+2\\)، فالصيغة المغلقة هي:",
+  "choices_en": [
+   "\\(b_{n}=2\\cdot 3^{n}-1\\)",
+   "\\(b_{n}=3^{n}-1\\)",
+   "\\(b_{n}=2\\cdot 3^{n}+1\\)",
+   "\\(b_{n}=3\\cdot 2^{n}-1\\)"
+  ],
+  "choices_ar": [
+   "\\(b_{n}=2\\cdot 3^{n}-1\\)",
+   "\\(b_{n}=3^{n}-1\\)",
+   "\\(b_{n}=2\\cdot 3^{n}+1\\)",
+   "\\(b_{n}=3\\cdot 2^{n}-1\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The values are \\(1,5,17,53\\), and the step \\(3(2\\cdot 3^{k}-1)+2=2\\cdot 3^{k+1}-1\\) confirms \\(b_{n}=2\\cdot 3^{n}-1\\).",
+  "explanation_ar": "القيم \\(1,5,17,53\\)، والخطوة \\(3(2\\cdot 3^{k}-1)+2=2\\cdot 3^{k+1}-1\\) تؤكد \\(b_{n}=2\\cdot 3^{n}-1\\).",
+  "id": "q25",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 5,
+  "question_en": "For the statement «if \\(n\\) is divisible by \\(4\\) then \\(n\\) is even», which of the three is true?",
+  "question_ar": "في العبارة «إذا كان \\(n\\) يقبل القسمة على \\(4\\) فإن \\(n\\) زوجي»، أي الثلاثة صحيح؟",
+  "choices_en": [
+   "The converse",
+   "The inverse",
+   "The contrapositive",
+   "All three"
+  ],
+  "choices_ar": [
+   "العكس (converse)",
+   "المعكوس (inverse)",
+   "النقيض (contrapositive)",
+   "الثلاثة كلهم"
+  ],
+  "correct_index": 2,
+  "explanation_en": "The contrapositive «if \\(n\\) is odd then \\(n\\) is not divisible by \\(4\\)» is true and equivalent to the statement; the converse and inverse fail at \\(n=6\\).",
+  "explanation_ar": "النقيض «إذا كان \\(n\\) فرديًا فإن \\(n\\) لا يقبل القسمة على \\(4\\)» صحيح ومكافئ للعبارة، أما العكس والمعكوس فيفشلان عند \\(n=6\\).",
+  "id": "q26",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 5,
+  "question_en": "To show \\((p\\wedge q)\\rightarrow q\\) is a tautology by the laws, which chain is correct?",
+  "question_ar": "لإثبات أن \\((p\\wedge q)\\rightarrow q\\) tautology بالقوانين، أي سلسلة صحيحة؟",
+  "choices_en": [
+   "\\(\\neg(p\\wedge q)\\vee q\\equiv \\neg p\\vee \\neg q\\vee q\\equiv \\neg p\\vee T\\equiv T\\)",
+   "\\(\\neg(p\\wedge q)\\wedge q\\equiv \\neg p\\vee \\neg q\\wedge q\\equiv F\\)",
+   "\\((p\\wedge q)\\vee q\\equiv q\\)",
+   "\\(\\neg(p\\wedge q)\\vee q\\equiv p\\vee q\\)"
+  ],
+  "choices_ar": [
+   "\\(\\neg(p\\wedge q)\\vee q\\equiv \\neg p\\vee \\neg q\\vee q\\equiv \\neg p\\vee T\\equiv T\\)",
+   "\\(\\neg(p\\wedge q)\\wedge q\\equiv \\neg p\\vee \\neg q\\wedge q\\equiv F\\)",
+   "\\((p\\wedge q)\\vee q\\equiv q\\)",
+   "\\(\\neg(p\\wedge q)\\vee q\\equiv p\\vee q\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Rewrite the conditional as \\(\\neg(p\\wedge q)\\vee q\\), apply De Morgan, then the complement law \\(\\neg q\\vee q\\equiv T\\), then domination.",
+  "explanation_ar": "نكتب الشرطية \\(\\neg(p\\wedge q)\\vee q\\)، ثم De Morgan، ثم قانون المتممة \\(\\neg q\\vee q\\equiv T\\)، ثم قانون الغلبة.",
+  "id": "q27",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 5,
+  "question_en": "What is the DNF of the proposition that is true only when exactly two of \\(p,q,r\\) are true?",
+  "question_ar": "ما الـDNF للعبارة الصحيحة فقط عندما يكون اثنان بالضبط من \\(p,q,r\\) صحيحين؟",
+  "choices_en": [
+   "\\((p\\wedge q\\wedge \\neg r)\\vee (p\\wedge \\neg q\\wedge r)\\vee (\\neg p\\wedge q\\wedge r)\\)",
+   "\\((p\\wedge q\\wedge r)\\)",
+   "\\((p\\vee q\\vee r)\\wedge \\neg(p\\wedge q\\wedge r)\\)",
+   "\\((p\\wedge \\neg q\\wedge \\neg r)\\vee (\\neg p\\wedge q\\wedge \\neg r)\\)"
+  ],
+  "choices_ar": [
+   "\\((p\\wedge q\\wedge \\neg r)\\vee (p\\wedge \\neg q\\wedge r)\\vee (\\neg p\\wedge q\\wedge r)\\)",
+   "\\((p\\wedge q\\wedge r)\\)",
+   "\\((p\\vee q\\vee r)\\wedge \\neg(p\\wedge q\\wedge r)\\)",
+   "\\((p\\wedge \\neg q\\wedge \\neg r)\\vee (\\neg p\\wedge q\\wedge \\neg r)\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "One conjunction per combination with exactly two true variables, joined by OR: the three terms cover \\(pq\\bar r\\), \\(p\\bar q r\\) and \\(\\bar p q r\\).",
+  "explanation_ar": "حد جزئي لكل تركيب فيه متغيران صحيحان بالضبط، موصولة بـOR: الحدود الثلاثة تغطي \\(pq\\bar r\\) و\\(p\\bar q r\\) و\\(\\bar p q r\\).",
+  "id": "q28",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 5,
+  "question_en": "From the premises \\(p\\vee q\\), \\(\\neg q\\vee r\\) and \\(\\neg r\\), does \\(p\\) follow?",
+  "question_ar": "من المقدمات \\(p\\vee q\\) و\\(\\neg q\\vee r\\) و\\(\\neg r\\)، هل يلزم \\(p\\)؟",
+  "choices_en": [
+   "Yes: \\(\\neg q\\) follows from \\(\\neg q\\vee r\\) and \\(\\neg r\\), then \\(p\\) follows from \\(p\\vee q\\) and \\(\\neg q\\)",
+   "No: the premises are consistent with \\(\\neg p\\)",
+   "Yes, but only from \\(p\\vee q\\) alone",
+   "No: \\(r\\) is needed again"
+  ],
+  "choices_ar": [
+   "نعم: \\(\\neg q\\) تلزم من \\(\\neg q\\vee r\\) و\\(\\neg r\\)، ثم \\(p\\) تلزم من \\(p\\vee q\\) و\\(\\neg q\\)",
+   "لا: المقدمات متوافقة مع \\(\\neg p\\)",
+   "نعم، لكن من \\(p\\vee q\\) وحدها",
+   "لا: نحتاج \\(r\\) مرة أخرى"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(\\neg q\\vee r\\) with \\(\\neg r\\) gives \\(\\neg q\\); then \\(p\\vee q\\) with \\(\\neg q\\) gives \\(p\\). The argument is valid.",
+  "explanation_ar": "\\(\\neg q\\vee r\\) مع \\(\\neg r\\) تعطي \\(\\neg q\\)؛ ثم \\(p\\vee q\\) مع \\(\\neg q\\) تعطي \\(p\\). والحجة صحيحة.",
+  "id": "q29",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 5,
+  "question_en": "With \\(p=T\\), \\(q=F\\), \\(r=T\\), what is \\((p\\vee q)\\rightarrow (q\\wedge r)\\)?",
+  "question_ar": "إذا كانت \\(p=T\\) و\\(q=F\\) و\\(r=T\\)، فما قيمة \\((p\\vee q)\\rightarrow (q\\wedge r)\\)؟",
+  "choices_en": [
+   "\\(T\\)",
+   "\\(F\\)",
+   "Undefined",
+   "Both \\(T\\) and \\(F\\)"
+  ],
+  "choices_ar": [
+   "\\(T\\)",
+   "\\(F\\)",
+   "غير معرّفة",
+   "\\(T\\) و\\(F\\) معًا"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(p\\vee q\\) is \\(T\\), while \\(q\\wedge r\\) is \\(F\\); a true hypothesis with a false conclusion makes the conditional false.",
+  "explanation_ar": "\\(p\\vee q\\) تساوي \\(T\\)، و\\(q\\wedge r\\) تساوي \\(F\\)؛ فرض صحيح مع نتيجة خاطئة يجعل الشرطية خاطئة.",
+  "id": "q30",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 5,
+  "question_en": "Which proposition is a contradiction?",
+  "question_ar": "أي عبارة تتناقض (contradiction)؟",
+  "choices_en": [
+   "\\(p\\wedge \\neg p\\)",
+   "\\(p\\vee \\neg p\\)",
+   "\\(p\\rightarrow q\\)",
+   "\\(p\\leftrightarrow q\\)"
+  ],
+  "choices_ar": [
+   "\\(p\\wedge \\neg p\\)",
+   "\\(p\\vee \\neg p\\)",
+   "\\(p\\rightarrow q\\)",
+   "\\(p\\leftrightarrow q\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(p\\wedge \\neg p\\) is false in every row; \\(p\\vee \\neg p\\) is a tautology and the other two are contingencies.",
+  "explanation_ar": "\\(p\\wedge \\neg p\\) خاطئة في كل الصفوف؛ و\\(p\\vee \\neg p\\) tautology، والاثنتان الأخريان contingencies.",
+  "id": "q31",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 6,
+  "question_en": "In Example 1 (seven vertices), the minimum spanning tree found by both methods costs:",
+  "question_ar": "في المثال الأول (سبعة رؤوس)، كلفة الشجرة الصغرى التي تصل إليها الطريقتان:",
+  "choices_en": [
+   "\\(16\\)",
+   "\\(15\\)",
+   "\\(14\\)",
+   "\\(17\\)"
+  ],
+  "choices_ar": [
+   "\\(16\\)",
+   "\\(15\\)",
+   "\\(14\\)",
+   "\\(17\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Kruskal takes \\(b-d=1\\), \\(f-g=1\\), \\(a-b=2\\), \\(d-e=2\\), \\(b-g=4\\), \\(c-g=6\\), and the cost is \\(2+1+2+4+1+6=16\\).",
+  "explanation_ar": "الـKruskal يأخذ \\(b-d=1\\) و\\(f-g=1\\) و\\(a-b=2\\) و\\(d-e=2\\) و\\(b-g=4\\) و\\(c-g=6\\)، والكلفة \\(2+1+2+4+1+6=16\\).",
+  "id": "q32",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 6,
+  "question_en": "In Example 2 (five vertices), which edge does Kruskal reject, and why?",
+  "question_ar": "في المثال الثاني (خمسة رؤوس)، أي حافة يرفضها Kruskal ولماذا؟",
+  "choices_en": [
+   "\\(A-C=4\\), because it closes the cycle \\(A-B-C\\)",
+   "\\(B-C=3\\), because it is heavier than \\(A-B\\)",
+   "\\(C-D=3\\), because \\(C\\) already has two edges",
+   "\\(C-E=4\\), because \\(E\\) is already in the tree"
+  ],
+  "choices_ar": [
+   "\\(A-C=4\\)، لأنها تُغلق الدورة \\(A-B-C\\)",
+   "\\(B-C=3\\)، لأنها أثقل من \\(A-B\\)",
+   "\\(C-D=3\\)، لأن \\(C\\) عندها حافتان بالفعل",
+   "\\(C-E=4\\)، لأن \\(E\\) في الشجرة بالفعل"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The tree takes \\(A-B=2\\), \\(B-C=3\\), \\(C-D=3\\), then \\(A-C=4\\) is rejected as a cycle, and \\(C-E=4\\) completes it: cost \\(12\\).",
+  "explanation_ar": "الشجرة تأخذ \\(A-B=2\\) و\\(B-C=3\\) و\\(C-D=3\\)، ثم تُرفض \\(A-C=4\\) لأنها دورة، وتكملها \\(C-E=4\\): الكلفة \\(12\\).",
+  "id": "q33",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 6,
+  "question_en": "In Example 3 (six vertices), the cost of the minimum spanning tree is:",
+  "question_ar": "في المثال الثالث (ستة رؤوس)، كلفة الشجرة الصغرى:",
+  "choices_en": [
+   "\\(14\\)",
+   "\\(13\\)",
+   "\\(15\\)",
+   "\\(12\\)"
+  ],
+  "choices_ar": [
+   "\\(14\\)",
+   "\\(13\\)",
+   "\\(15\\)",
+   "\\(12\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Both methods give \\(2+2+2+3+5=14\\): \\(A-C\\), \\(B-C\\), \\(B-E\\), \\(C-D\\) and \\(E-F\\).",
+  "explanation_ar": "الطريقتان تعطيان \\(2+2+2+3+5=14\\): \\(A-C\\) و\\(B-C\\) و\\(B-E\\) و\\(C-D\\) و\\(E-F\\).",
+  "id": "q34",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 6,
+  "question_en": "In Example 3, the first edge Prim's algorithm takes from \\(A\\) is:",
+  "question_ar": "في المثال الثالث، أول حافة يأخذها Prim من \\(A\\) هي:",
+  "choices_en": [
+   "\\(A-C=2\\)",
+   "\\(A-B=4\\)",
+   "\\(B-C=2\\)",
+   "\\(C-D=3\\)"
+  ],
+  "choices_ar": [
+   "\\(A-C=2\\)",
+   "\\(A-B=4\\)",
+   "\\(B-C=2\\)",
+   "\\(C-D=3\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Prim starts from \\(A\\) and takes the cheapest edge leaving it, \\(A-C=2\\), so \\(C\\) enters the tree.",
+  "explanation_ar": "يبدأ Prim من \\(A\\) ويأخذ أرخص حافة خارجة منها \\(A-C=2\\)، فيدخل \\(C\\) الشجرة.",
+  "id": "q35",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 6,
+  "question_en": "In the lecture's Dijkstra table, the tentative distance to \\(b\\) is \\(5\\) after expanding \\(S\\). After expanding \\(a\\) it becomes:",
+  "question_ar": "في جدول Dijkstra بالمحاضرة، المسافة المؤقتة إلى \\(b\\) تساوي \\(5\\) بعد توسيع \\(S\\). وبعد توسيع \\(a\\) تصبح:",
+  "choices_en": [
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(\\infty\\)"
+  ],
+  "choices_ar": [
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(\\infty\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Row \\(a\\) of the table reads \\(1,3,3,2,\\infty\\): \\(b\\) improves from \\(5\\) to \\(1+2=3\\) through \\(a\\).",
+  "explanation_ar": "صف \\(a\\) في الجدول هو \\(1,3,3,2,\\infty\\): تتحسن \\(b\\) من \\(5\\) إلى \\(1+2=3\\) عن طريق \\(a\\).",
+  "id": "q36",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 6,
+  "question_en": "In the same table, the final shortest distance from \\(S\\) to \\(e\\) is:",
+  "question_ar": "في نفس الجدول، أقصر مسافة نهائية من \\(S\\) إلى \\(e\\) هي:",
+  "choices_en": [
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(6\\)"
+  ],
+  "choices_ar": [
+   "\\(3\\)",
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(6\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "The final row reads \\(1,3,3,2,4\\), so \\(e\\) is reached at distance \\(4\\), through \\(d\\).",
+  "explanation_ar": "الصف الأخير هو \\(1,3,3,2,4\\)، إذن \\(e\\) تُبلغ بالمسافة \\(4\\) عن طريق \\(d\\).",
+  "id": "q37",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 7,
+  "question_en": "For \\(f:\\mathbb{Z}\\to\\mathbb{Z}\\), \\(f(x)=2x\\), which is true?",
+  "question_ar": "للدالة \\(f:\\mathbb{Z}\\to\\mathbb{Z}\\) حيث \\(f(x)=2x\\)، أي عبارة صحيحة؟",
+  "choices_en": [
+   "Injective and surjective",
+   "Injective but not surjective",
+   "Surjective but not injective",
+   "Neither"
+  ],
+  "choices_ar": [
+   "injective وsurjective",
+   "injective وليست surjective",
+   "surjective وليست injective",
+   "لا هذه ولا تلك"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Doubling never repeats a value, so it is injective; the odd numbers are never reached, so it is not surjective.",
+  "explanation_ar": "الضرب في \\(2\\) لا يكرر قيمة، فهي injective؛ لكن الأعداد الفردية لا تُصاب، فهي ليست surjective.",
+  "id": "q38",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 7,
+  "question_en": "For \\(f:\\mathbb{Z}\\to\\mathbb{Z}\\), \\(f(x)=\\lfloor \\frac{x}{2}\\rfloor\\), which is true?",
+  "question_ar": "للدالة \\(f:\\mathbb{Z}\\to\\mathbb{Z}\\) حيث \\(f(x)=\\lfloor \\frac{x}{2}\\rfloor\\)، أي عبارة صحيحة؟",
+  "choices_en": [
+   "Neither injective nor surjective",
+   "Injective but not surjective",
+   "Surjective but not injective",
+   "Bijective"
+  ],
+  "choices_ar": [
+   "لا injective ولا surjective",
+   "injective وليست surjective",
+   "surjective وليست injective",
+   "bijective"
+  ],
+  "correct_index": 2,
+  "explanation_en": "\\(f(4)=f(5)=2\\), so it is not injective; every \\(y\\) equals \\(f(2y)\\), so it is surjective.",
+  "explanation_ar": "\\(f(4)=f(5)=2\\) فهي ليست injective؛ وكل \\(y\\) يساوي \\(f(2y)\\)، فهي surjective.",
+  "id": "q39",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 7,
+  "question_en": "How many bijections are there from a set of \\(n\\) elements to itself?",
+  "question_ar": "كم عدد الـbijections من مجموعة عدد عناصرها \\(n\\) إلى نفسها؟",
+  "choices_en": [
+   "\\(n!\\)",
+   "\\(n^{n}\\)",
+   "\\(2^{n}\\)",
+   "\\(n^{2}\\)"
+  ],
+  "choices_ar": [
+   "\\(n!\\)",
+   "\\(n^{n}\\)",
+   "\\(2^{n}\\)",
+   "\\(n^{2}\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Bijections between equal finite sets are the permutations of the elements: \\(n!\\) of them.",
+  "explanation_ar": "الـbijections بين مجموعتين متساويتين ومنتهيتين هي تباديل العناصر: عددها \\(n!\\).",
+  "id": "q40",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 7,
+  "question_en": "In this lecture \\(\\log\\) is base \\(2\\). What is \\(\\log 2048\\)?",
+  "question_ar": "في هذه المحاضرة \\(\\log\\) أساسه \\(2\\). فما \\(\\log 2048\\)؟",
+  "choices_en": [
+   "\\(10\\)",
+   "\\(11\\)",
+   "\\(12\\)",
+   "\\(2048\\)"
+  ],
+  "choices_ar": [
+   "\\(10\\)",
+   "\\(11\\)",
+   "\\(12\\)",
+   "\\(2048\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "\\(2^{11}=2048\\), which is the lecture's proof that the logarithm is base \\(2\\).",
+  "explanation_ar": "\\(2^{11}=2048\\)، وبهذا تثبت المحاضرة أن اللوغاريتم أساسه \\(2\\).",
+  "id": "q41",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 7,
+  "question_en": "How many injective functions are there from a \\(3\\)-element set to a \\(4\\)-element set?",
+  "question_ar": "كم عدد الدوال الـinjective من مجموعة عدد عناصرها \\(3\\) إلى مجموعة عدد عناصرها \\(4\\)؟",
+  "choices_en": [
+   "\\(24\\)",
+   "\\(64\\)",
+   "\\(12\\)",
+   "\\(0\\)"
+  ],
+  "choices_ar": [
+   "\\(24\\)",
+   "\\(64\\)",
+   "\\(12\\)",
+   "\\(0\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(\\frac{n!}{(n-m)!}=4\\cdot3\\cdot2=24\\): the first input has \\(4\\) choices, the next \\(3\\), the last \\(2\\).",
+  "explanation_ar": "\\(\\frac{n!}{(n-m)!}=4\\cdot3\\cdot2=24\\): للمدخل الأول \\(4\\) اختيارات، ثم \\(3\\)، ثم \\(2\\).",
+  "id": "q42",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 7,
+  "question_en": "If \\(|A|>|B|\\) for finite sets, then:",
+  "question_ar": "إذا كان \\(|A|>|B|\\) لمجموعتين منتهيتين، فإن:",
+  "choices_en": [
+   "No function \\(A\\to B\\) is injective",
+   "No function \\(A\\to B\\) is surjective",
+   "Every function \\(A\\to B\\) is injective",
+   "Every function \\(A\\to B\\) is a bijection"
+  ],
+  "choices_ar": [
+   "لا توجد دالة \\(A\\to B\\) تكون injective",
+   "لا توجد دالة \\(A\\to B\\) تكون surjective",
+   "كل دالة \\(A\\to B\\) تكون injective",
+   "كل دالة \\(A\\to B\\) تكون bijection"
+  ],
+  "correct_index": 0,
+  "explanation_en": "More inputs than outputs forces two inputs to share an output, so injectivity is impossible; surjectivity is still possible.",
+  "explanation_ar": "مدخلات أكثر من المخرجات تفرض أن مدخلين يشتركان في مخرج، فالـinjectivity مستحيلة، أما الـsurjectivity فما زالت ممكنة.",
+  "id": "q43",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 7,
+  "question_en": "To prove \\(4n^{2}+6n+10=O(n^{2})\\) by the lecture's fast method, the constants are:",
+  "question_ar": "لإثبات \\(4n^{2}+6n+10=O(n^{2})\\) بالطريقة السريعة في المحاضرة، تكون الثوابت:",
+  "choices_en": [
+   "\\(C=20,\\ n_{0}=1\\)",
+   "\\(C=4,\\ n_{0}=1\\)",
+   "\\(C=10,\\ n_{0}=1\\)",
+   "\\(C=20,\\ n_{0}=10\\)"
+  ],
+  "choices_ar": [
+   "\\(C=20,\\ n_{0}=1\\)",
+   "\\(C=4,\\ n_{0}=1\\)",
+   "\\(C=10,\\ n_{0}=1\\)",
+   "\\(C=20,\\ n_{0}=10\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "In the \\(O\\) direction the coefficients are added and \\(n_{0}=1\\) is taken: \\(C=4+6+10=20\\).",
+  "explanation_ar": "في اتجاه \\(O\\) نجمع المعاملات ونأخذ \\(n_{0}=1\\): إذن \\(C=4+6+10=20\\).",
+  "id": "q44",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 8,
+  "question_en": "The gcd by repeated subtraction stops when:",
+  "question_ar": "الـgcd بالطرح المتكرر يتوقف عندما:",
+  "choices_en": [
+   "The two numbers become equal",
+   "One of them becomes \\(0\\)",
+   "Both are even",
+   "The remainder is \\(1\\)"
+  ],
+  "choices_ar": [
+   "يتساوى العددان",
+   "يصبح أحدهما \\(0\\)",
+   "يكون الاثنان زوجيين",
+   "يكون الباقي \\(1\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Subtract the smaller from the larger and repeat until the two numbers are equal; that common value is the gcd.",
+  "explanation_ar": "اطرح الأصغر من الأكبر وكرر حتى يتساوى العددان؛ والقيمة المشتركة هي الـgcd.",
+  "id": "q45",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 8,
+  "question_en": "Using \\(\\phi(p_{1}p_{2})=\\phi(p_{1})\\phi(p_{2})\\), what is \\(\\phi(35)\\)?",
+  "question_ar": "باستخدام \\(\\phi(p_{1}p_{2})=\\phi(p_{1})\\phi(p_{2})\\)، ما قيمة \\(\\phi(35)\\)؟",
+  "choices_en": [
+   "\\(24\\)",
+   "\\(20\\)",
+   "\\(34\\)",
+   "\\(12\\)"
+  ],
+  "choices_ar": [
+   "\\(24\\)",
+   "\\(20\\)",
+   "\\(34\\)",
+   "\\(12\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(35=5\\times7\\) with distinct primes, so \\(\\phi(35)=4\\times6=24\\).",
+  "explanation_ar": "\\(35=5\\times7\\) عددان أوليان مختلفان، إذن \\(\\phi(35)=4\\times6=24\\).",
+  "id": "q46",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 8,
+  "question_en": "Extended Euclid on \\(252\\) and \\(105\\) gives which Bézout identity for \\(21\\)?",
+  "question_ar": "الـextended Euclid على \\(252\\) و\\(105\\) يعطي أي متطابقة Bézout للعدد \\(21\\)؟",
+  "choices_en": [
+   "\\(252\\cdot(-2)+105\\cdot 5=21\\)",
+   "\\(252\\cdot 5+105\\cdot(-2)=21\\)",
+   "\\(252\\cdot(-2)+105\\cdot(-5)=21\\)",
+   "\\(252\\cdot 2+105\\cdot 5=21\\)"
+  ],
+  "choices_ar": [
+   "\\(252\\cdot(-2)+105\\cdot 5=21\\)",
+   "\\(252\\cdot 5+105\\cdot(-2)=21\\)",
+   "\\(252\\cdot(-2)+105\\cdot(-5)=21\\)",
+   "\\(252\\cdot 2+105\\cdot 5=21\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Back-substituting \\(21=105-2\\cdot42\\) and \\(42=252-2\\cdot105\\) gives \\(5\\cdot105-2\\cdot252=21\\); check \\(-504+525=21\\).",
+  "explanation_ar": "بالتعويض الخلفي \\(21=105-2\\cdot42\\) و\\(42=252-2\\cdot105\\) نحصل على \\(5\\cdot105-2\\cdot252=21\\)؛ وتحقّق: \\(-504+525=21\\).",
+  "id": "q47",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 8,
+  "question_en": "Why does \\(6\\) have no inverse modulo \\(26\\)?",
+  "question_ar": "لماذا لا يوجد معكوس للعدد \\(6\\) modulo \\(26\\)؟",
+  "choices_en": [
+   "Because \\(\\gcd(6,26)=2\\), and an inverse exists only when the gcd is \\(1\\)",
+   "Because \\(6\\) is even",
+   "Because \\(26\\) is not prime",
+   "Because \\(6\\cdot 15=90\\)"
+  ],
+  "choices_ar": [
+   "لأن \\(\\gcd(6,26)=2\\)، والمعكوس يوجد فقط عندما يكون الـgcd يساوي \\(1\\)",
+   "لأن \\(6\\) عدد زوجي",
+   "لأن \\(26\\) ليس أوليًا",
+   "لأن \\(6\\cdot 15=90\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "An inverse exists if and only if \\(\\gcd(a,m)=1\\); every multiple of \\(6\\) is even and never \\(\\equiv 1\\pmod{26}\\).",
+  "explanation_ar": "المعكوس يوجد إذا وفقط إذا كان \\(\\gcd(a,m)=1\\)؛ وكل مضاعفات \\(6\\) زوجية ولا تساوي \\(1\\pmod{26}\\) أبدًا.",
+  "id": "q48",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 8,
+  "question_en": "In RSA with \\(n=pq\\) for distinct primes, \\(\\phi(n)\\) equals:",
+  "question_ar": "في RSA حيث \\(n=pq\\) لعددين أوليين مختلفين، فإن \\(\\phi(n)\\) تساوي:",
+  "choices_en": [
+   "\\((p-1)(q-1)\\)",
+   "\\(pq-1\\)",
+   "\\((p+1)(q+1)\\)",
+   "\\(p+q\\)"
+  ],
+  "choices_ar": [
+   "\\((p-1)(q-1)\\)",
+   "\\(pq-1\\)",
+   "\\((p+1)(q+1)\\)",
+   "\\(p+q\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The RSA steps are \\(n=pq\\), then \\(\\phi(n)=(p-1)(q-1)\\), then \\(e\\), then \\(d\\), then \\(m^{e}\\bmod n\\).",
+  "explanation_ar": "خطوات RSA هي \\(n=pq\\) ثم \\(\\phi(n)=(p-1)(q-1)\\) ثم \\(e\\) ثم \\(d\\) ثم \\(m^{e}\\bmod n\\).",
+  "id": "q49",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "chapter": 8,
+  "question_en": "Which factorisation of \\(756\\) is correct?",
+  "question_ar": "أي تحليل للعدد \\(756\\) صحيح؟",
+  "choices_en": [
+   "\\(2^{2}\\cdot 3^{3}\\cdot 7\\)",
+   "\\(2^{2}\\cdot 3^{2}\\cdot 7\\)",
+   "\\(2\\cdot 3^{3}\\cdot 7\\)",
+   "\\(2^{3}\\cdot 3^{2}\\cdot 7\\)"
+  ],
+  "choices_ar": [
+   "\\(2^{2}\\cdot 3^{3}\\cdot 7\\)",
+   "\\(2^{2}\\cdot 3^{2}\\cdot 7\\)",
+   "\\(2\\cdot 3^{3}\\cdot 7\\)",
+   "\\(2^{3}\\cdot 3^{2}\\cdot 7\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(756=2^{2}\\cdot189\\) and \\(189=3^{3}\\cdot7\\), so \\(756=2^{2}\\cdot3^{3}\\cdot7=4\\cdot27\\cdot7\\).",
+  "explanation_ar": "\\(756=2^{2}\\cdot189\\) و\\(189=3^{3}\\cdot7\\)، إذن \\(756=2^{2}\\cdot3^{3}\\cdot7=4\\cdot27\\cdot7\\).",
+  "id": "q50",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

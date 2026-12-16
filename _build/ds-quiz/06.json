@@ -207,23 +207,23 @@
   "marks": 1
  },
  {
-  "question_en": "Dijkstra's algorithm can return a wrong shortest path when the graph contains:",
-  "question_ar": "دايكسترا ممكن ترجع أقصر مسار غلط لو الجراف فيه:",
+  "question_en": "In A* search, what does it mean that the heuristic \\(h\\) is admissible?",
+  "question_ar": "في بحث A*، ما معنى أن تكون الـheuristic \\(h\\) admissible؟",
   "choices_en": [
-   "negative edge weights",
-   "more than one component",
-   "cycles of positive weight",
-   "parallel edges"
+   "It never overestimates the remaining cost to the goal",
+   "It equals the true remaining cost exactly",
+   "It always underestimates the number of nodes left",
+   "It is always zero"
   ],
   "choices_ar": [
-   "أوزان أضلاع سالبة",
-   "أكثر من مكوّن متصل",
-   "دورات كل أوزانها موجبة",
-   "أضلاع متوازية"
+   "أنها لا تبالغ أبدًا في تقدير الكلفة الباقية حتى الـgoal",
+   "أنها تساوي الكلفة الباقية الحقيقية بالضبط",
+   "أنها دائمًا تقلل من عدد العقد الباقية",
+   "أنها دائمًا صفر"
   ],
   "correct_index": 0,
-  "explanation_en": "Dijkstra fixes a vertex assuming no later path can be shorter, and a negative edge breaks that assumption.",
-  "explanation_ar": "دايكسترا بتثبّت الرأس بافتراض إن مفيش مسار أقصر هيظهر، والضلع السالب بيكسر الافتراض ده.",
+  "explanation_en": "Admissible means \\(h\\) never overestimates the true remaining cost; A* is then optimal for tree search, or for graph search when \\(h\\) is consistent.",
+  "explanation_ar": "الـadmissible معناها أن \\(h\\) لا تتجاوز التقدير الحقيقي للكلفة الباقية أبدًا؛ وبهذا يكون A* أمثل في search الشجرة، أو في search الرسم البياني لو كانت \\(h\\) consistent.",
   "id": "q10",
   "type": "mcq",
   "answer_mode": "mcq",

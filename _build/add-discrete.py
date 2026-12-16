@@ -190,6 +190,51 @@ def main():
                  L['summary']['figureCount'], L['summary']['tableCount'],
                  len(L['quiz']['questions']), L['quiz']['totalMarks']))
 
+    # ---- the comprehensive exam: 50 MCQs written from the chapter summaries
+    comp = json.load(open(os.path.join(SITE, '_build/ds-exam/comp.json'), encoding='utf-8'))
+    cqs = []
+    for i, item in enumerate(comp, 1):
+        if len(item['choices_ar']) != len(item['choices_en']):
+            sys.exit('comp q%d: choice count differs ar/en' % i)
+        if not 0 <= item['correct_index'] < len(item['choices_en']):
+            sys.exit('comp q%d: bad correct_index' % i)
+        cqs.append({
+            'id': 'q%d' % i,
+            'key': '%s/final-01/q%d' % (SUBJECT, i),
+            'mode': 'mcq',
+            'type': 'mcq',
+            'marks': item.get('marks', 1),
+            'question': {'ar': item['question_ar'], 'en': item['question_en']},
+            'choices': {'ar': item['choices_ar'], 'en': item['choices_en']},
+            'correctIndex': item['correct_index'],
+            'explanation': {'ar': item['explanation_ar'], 'en': item['explanation_en']},
+        })
+    sub['finals'] = [{
+        'id': 'final-01',
+        'key': '%s/final-01' % SUBJECT,
+        'titleAr': 'هياكل متقطعة — الامتحان الشامل',
+        'titleEn': 'Discrete Structure — Comprehensive Exam',
+        'totalMarks': sum(q['marks'] for q in cqs),
+        'questions': cqs,
+    }]
+    print('final-01: %d MCQs, %d marks' % (len(cqs), sub['finals'][0]['totalMarks']))
+
+    # ---- the 2025 and 2026 past papers, transcribed as printed, all essay, no marks
+    papers = []
+    for name in ('2026', '2025'):
+        paper = json.load(open(os.path.join(SITE, '_build/ds-papers/%s.json' % name), encoding='utf-8'))
+        for qq in paper['questions']:
+            if qq.get('marks') is not None:
+                sys.exit('%s %s: a past-paper item must carry no marks' % (name, qq['no']))
+            if not qq['modelAnswer']['ar'] or not qq['modelAnswer']['en']:
+                sys.exit('%s %s: missing model answer' % (name, qq['no']))
+            img = qq.get('image')
+            if img and not os.path.exists(os.path.join(SITE, img)):
+                sys.exit('%s %s: missing figure %s' % (name, qq['no'], img))
+        papers.append(paper)
+        print('paper %s: %d essay questions' % (name, len(paper['questions'])))
+    sub['papers'] = papers
+
     sub['lectureCount'] = len(sub['lectures'])
     out = 'window.MZ_CONTENT = ' + json.dumps(doc, ensure_ascii=False, separators=(',', ':')) + ';\n'
     open(CONTENT, 'w', encoding='utf-8').write(out)

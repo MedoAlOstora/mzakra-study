@@ -1,0 +1,171 @@
+{
+ "id": "ds-2026",
+ "year": 2026,
+ "tagAr": "امتحان ٢٠٢٦",
+ "tagEn": "2026 paper",
+ "titleAr": "امتحان ٢٠٢٦ — هياكل متقطعة",
+ "titleEn": "Discrete Structure — Final Exam 2026",
+ "metaAr": "الورقة الأصلية: امتحان نهائي — ٦٠ درجة — ٣ ساعات — كلية الحاسبات والمعلومات، جامعة كفر الشيخ — المستوى ٢ — كود CS-201 — واضع الامتحان: د. مصطفى الباز — التاريخ المطبوع على الورقة: 31-12-205",
+ "metaEn": "Original paper: final exam — 60 points — 3 hours — Faculty of Computers and Informatics, Kafr El-Sheikh University — Level 2 — code CS-201 — examiner: Dr. Mustapha Elbaz — date printed on the paper: 31-12-205",
+ "noteAr": "ورقة واحدة — وجهان — أجب عن كل الأسئلة",
+ "noteEn": "One page exam — two sides — answer all questions",
+ "questions": [
+  {
+   "key": "discrete-structure/ds-2026/q1",
+   "no": "1.a",
+   "type": "essay",
+   "question": {
+    "ar": "السؤال الأول: [٢٠ درجة] (أ) أثبت بالاستقراء الرياضي أنه لكل عدد صحيح موجب \\(n\\ge 1\\): \\(1+2+3+4+\\dots+n=\\frac{n(n+1)}{2}\\)",
+    "en": "Question one: [20 marks] (a) Prove by mathematical induction that for all positive integers \\(n\\ge 1\\): \\(1+2+3+4+\\dots+n=\\frac{n(n+1)}{2}\\)"
+   },
+   "modelAnswer": {
+    "ar": "**الأساس \\(n=1\\):** الطرف الأيسر \\(1\\) والطرف الأيمن \\(\\frac{1\\cdot 2}{2}=1\\)، فالعبارة صحيحة.\n\n**فرض الاستقراء:** نفرض أن \\(1+2+\\dots+k=\\frac{k(k+1)}{2}\\) من أجل \\(k\\ge 1\\).\n\n**الخطوة:** نضيف الحد التالي للطرفين.\n\\[1+2+\\dots+k+(k+1)=\\frac{k(k+1)}{2}+(k+1)=\\frac{k(k+1)+2(k+1)}{2}=\\frac{(k+1)(k+2)}{2}\\]\nوهذه هي الصيغة نفسها مع \\(k+1\\) بدلًا من \\(n\\)، إذن بالاستقراء تصح لكل \\(n\\ge 1\\).",
+    "en": "**Basis \\(n=1\\):** the left side is \\(1\\) and the right side is \\(\\frac{1\\cdot 2}{2}=1\\), so it holds.\n\n**Inductive hypothesis:** assume \\(1+2+\\dots+k=\\frac{k(k+1)}{2}\\) for some \\(k\\ge 1\\).\n\n**Step:** add the next term to both sides.\n\\[1+2+\\dots+k+(k+1)=\\frac{k(k+1)}{2}+(k+1)=\\frac{k(k+1)+2(k+1)}{2}=\\frac{(k+1)(k+2)}{2}\\]\nThat is the formula with \\(k+1\\) in place of \\(n\\), so by induction it holds for every \\(n\\ge 1\\)."
+   }
+  },
+  {
+   "key": "discrete-structure/ds-2026/q2",
+   "no": "1.b",
+   "type": "essay",
+   "question": {
+    "ar": "(ب) نفّذ التشفير وفك التشفير بخوارزمية RSA للمعطيات: \\(p=3;\\ q=11;\\ e=7;\\ M=5\\)",
+    "en": "(b) Perform encryption and decryption using the RSA algorithm for the following: \\(p=3;\\ q=11;\\ e=7;\\ M=5\\)"
+   },
+   "modelAnswer": {
+    "ar": "**المفاتيح.** \\(n=pq=3\\cdot 11=33\\) و\\(\\phi(n)=(p-1)(q-1)=2\\cdot 10=20\\). نتحقق من \\(e\\): \\(\\gcd(7,20)=1\\) إذن \\(e=7\\) صالح. والأس الخاص هو معكوس \\(7\\) modulo \\(20\\): \\(7\\cdot 3=21\\equiv 1\\pmod{20}\\)، إذن \\(d=3\\).\n\n**التشفير** \\(C=M^{e}\\bmod n=5^{7}\\bmod 33\\):\n\\(5^{2}=25\\)، و\\(5^{4}=625=18\\cdot 33+31\\equiv 31\\)، إذن \\(5^{7}=5^{4}\\cdot 5^{2}\\cdot 5\\equiv 31\\cdot 25\\cdot 5=3875\\equiv 14\\).\nإذن \\(C=14\\).\n\n**فك التشفير** \\(M=C^{d}\\bmod n=14^{3}\\bmod 33\\): \\(14^{2}=196\\equiv 31\\)، \\(14^{3}\\equiv 31\\cdot 14=434\\equiv 5\\). فرجع النص الأصلي \\(M=5\\)، وهذا يتحقق من المفاتيح.",
+    "en": "**Keys.** \\(n=pq=3\\cdot 11=33\\) and \\(\\phi(n)=(p-1)(q-1)=2\\cdot 10=20\\). Check \\(e\\): \\(\\gcd(7,20)=1\\), so \\(e=7\\) is valid. The private exponent is the inverse of \\(7\\) modulo \\(20\\): \\(7\\cdot 3=21\\equiv 1\\pmod{20}\\), so \\(d=3\\).\n\n**Encryption** \\(C=M^{e}\\bmod n=5^{7}\\bmod 33\\):\n\\(5^{2}=25\\), \\(5^{4}=25^{2}=625=18\\cdot 33+31\\equiv 31\\), so \\(5^{7}=5^{4}\\cdot 5^{2}\\cdot 5\\equiv 31\\cdot 25\\cdot 5=3875\\equiv 3875-117\\cdot 33=3875-3861=14\\).\n\\(C=14\\).\n\n**Decryption** \\(M=C^{d}\\bmod n=14^{3}\\bmod 33\\): \\(14^{2}=196=5\\cdot 33+31\\equiv 31\\), \\(14^{3}\\equiv 31\\cdot 14=434=13\\cdot 33+5\\equiv 5\\). The plaintext \\(M=5\\) comes back, which checks the keys."
+   }
+  },
+  {
+   "key": "discrete-structure/ds-2026/q3",
+   "no": "1.c",
+   "type": "essay",
+   "question": {
+    "ar": "(ج) اكتب دالة phi(n) تحسب دالة أويلر من التعريف: عدد الأعداد من 1 إلى n التي تكون أولية نسبيًا مع n (أي gcd(i, n) = 1)",
+    "en": "(c) Implements a function phi(n) to calculate Euler's totient function using the definition: count of integers from 1 to n that are relatively prime to n (i.e., gcd(i, n) = 1)"
+   },
+   "modelAnswer": {
+    "ar": "الدالة تعدّ، لكل \\(i\\) من \\(1\\) إلى \\(n-1\\)، الأعداد التي \\(\\gcd(i,n)=1\\)، فتحتاج أولًا دالة \\(\\gcd\\) بالطرح المتكرر.\n\n```\nstatic int gcd(int x, int y)\n{\n    if (x == y) return x;\n    if (x > y) return gcd(x - y, y);\n    return gcd(x, y - x);\n}\n\nstatic int Phi(int n)\n{\n    int count = 0;\n    for (int i = 1; i < n; i++)\n    {\n        if (gcd(i, n) == 1) count++;\n    }\n    return count;\n}\n\nstatic void Main()\n{\n    Console.WriteLine(Phi(10));\n}\n```\nالناتج `Phi(10)` يساوي \\(4\\)، لأن \\(1,3,7,9\\) هي الأعداد الأصغر من \\(10\\) والأولية نسبيًا معها، وهذا يطابق \\(\\phi(10)=4\\).",
+    "en": "The function counts, for each \\(i\\) from \\(1\\) to \\(n-1\\), the ones with \\(\\gcd(i,n)=1\\), so it needs the \\(\\gcd\\) written by repeated subtraction first.\n\n```\nstatic int gcd(int x, int y)\n{\n    if (x == y) return x;\n    if (x > y) return gcd(x - y, y);\n    return gcd(x, y - x);\n}\n\nstatic int Phi(int n)\n{\n    int count = 0;\n    for (int i = 1; i < n; i++)\n    {\n        if (gcd(i, n) == 1) count++;\n    }\n    return count;\n}\n\nstatic void Main()\n{\n    Console.WriteLine(Phi(10));\n}\n```\n`Phi(10)` gives \\(4\\), because \\(1,3,7,9\\) are the numbers below \\(10\\) coprime with it, which matches \\(\\phi(10)=4\\)."
+   }
+  },
+  {
+   "key": "discrete-structure/ds-2026/q4",
+   "no": "1.d",
+   "type": "essay",
+   "question": {
+    "ar": "(د) احسب \\(\\gcd(48,18)\\)",
+    "en": "(d) Calculate \\(\\gcd(48,18)\\)"
+   },
+   "modelAnswer": {
+    "ar": "**إقليدس بالقسمة:** \\(48=2\\cdot 18+12\\)؛ \\(18=1\\cdot 12+6\\)؛ \\(12=2\\cdot 6+0\\). آخر باقٍ غير صفري هو \\(6\\)، إذن \\(\\gcd(48,18)=6\\).\n\n**بطريقة الطرح في المحاضرة:** \\(48-18=30\\)، \\(30-18=12\\)، \\(18-12=6\\)، \\(12-6=6\\)، ويتساوى العددان عند \\(6\\).",
+    "en": "**Euclid by division:** \\(48=2\\cdot 18+12\\); \\(18=1\\cdot 12+6\\); \\(12=2\\cdot 6+0\\). The last non-zero remainder is \\(6\\), so \\(\\gcd(48,18)=6\\).\n\n**By the lecture's subtraction method:** \\(48-18=30\\), \\(30-18=12\\), \\(18-12=6\\), \\(12-6=6\\), and the two numbers are equal at \\(6\\)."
+   }
+  },
+  {
+   "key": "discrete-structure/ds-2026/q5",
+   "no": "1.e",
+   "type": "essay",
+   "question": {
+    "ar": "(هـ) احسب \\(\\phi(48)\\)",
+    "en": "(e) Calculate \\(\\phi(48)\\)"
+   },
+   "modelAnswer": {
+    "ar": "\\(48=2^{4}\\cdot 3\\)، إذن بقاعدة قوة العدد الأولي وقاعدة الضرب\n\\[\\phi(48)=48\\left(1-\\frac{1}{2}\\right)\\left(1-\\frac{1}{3}\\right)=48\\cdot\\frac{1}{2}\\cdot\\frac{2}{3}=16 .\\]\nوللتحقق بالعاملين: \\(\\phi(16)=16-8=8\\) و\\(\\phi(3)=2\\)، و\\(8\\cdot 2=16\\).",
+    "en": "\\(48=2^{4}\\cdot 3\\), so by the prime-power rule and the product rule\n\\[\\phi(48)=48\\left(1-\\frac{1}{2}\\right)\\left(1-\\frac{1}{3}\\right)=48\\cdot\\frac{1}{2}\\cdot\\frac{2}{3}=16 .\\]\nCheck with the two factors: \\(\\phi(16)=16-8=8\\) and \\(\\phi(3)=2\\), and \\(8\\cdot 2=16\\)."
+   }
+  },
+  {
+   "key": "discrete-structure/ds-2026/q6",
+   "no": "2.a",
+   "type": "essay",
+   "question": {
+    "ar": "السؤال الثاني: [٢٠ درجة] (أ) استخدم شجرة التكرار لحل \\(T(n)=T\\left(\\frac{n}{3}\\right)+T\\left(\\frac{2n}{3}\\right)+n\\)",
+    "en": "Question two: [20 marks] (a) Use recurrence tree to solve \\(T(n)=T\\left(\\frac{n}{3}\\right)+T\\left(\\frac{2n}{3}\\right)+n\\)"
+   },
+   "modelAnswer": {
+    "ar": "حجما المسألتين مختلفان، فالـmaster theorem لا ينطبق ونستخدم شجرة التكرار.\n\n**كلفة المستوى.** الجذر يكلف \\(n\\)، وابناه يكلفان \\(\\frac{n}{3}+\\frac{2n}{3}=n\\). وكل مستوى يقسّم مجموعه إلى \\(\\frac{1}{3}\\) و\\(\\frac{2}{3}\\)، فكل مستوى يكلف \\(n\\).\n\n**عدد المستويات.** أعمق فرع هو فرع \\(\\frac{2}{3}\\): يصل إلى ثابت بعد \\(\\log_{3/2}n\\) مستوى، لأن \\(\\left(\\frac{2}{3}\\right)^{k}n=1\\) تعطي \\(k=\\log_{3/2}n\\). وفرع \\(\\frac{1}{3}\\) يتوقف قبل ذلك عند \\(\\log_{3}n\\) مستوى.\n\n**المجموع.** بكلفة \\(\\Theta(n)\\) لكل مستوى على \\(\\Theta(\\log n)\\) مستوى:\n\\[T(n)=\\Theta(n\\log n).\\]",
+    "en": "The two subproblem sizes are different, so the master theorem does not apply and a recursion tree is used.\n\n**Level cost.** The root costs \\(n\\). Its two children cost \\(\\frac{n}{3}+\\frac{2n}{3}=n\\). Each level in the same way splits its total into \\(\\frac{1}{3}\\) and \\(\\frac{2}{3}\\), so every level costs \\(n\\).\n\n**Number of levels.** The deepest branch is the \\(\\frac{2}{3}\\) one: it reaches a constant after \\(\\log_{3/2}n\\) levels, because \\(\\left(\\frac{2}{3}\\right)^{k}n=1\\) gives \\(k=\\log_{3/2}n=\\frac{\\log n}{\\log \\frac{3}{2}}\\). The \\(\\frac{1}{3}\\) branch stops earlier, at \\(\\log_{3}n\\) levels.\n\n**Total.** With \\(\\Theta(n)\\) cost per level over \\(\\Theta(\\log n)\\) levels,\n\\[T(n)=\\Theta(n\\log n).\\]"
+   }
+  },
+  {
+   "key": "discrete-structure/ds-2026/q7",
+   "no": "2.b",
+   "type": "essay",
+   "question": {
+    "ar": "(ب) حل المعادلة التكرارية الآتية بالـmaster theorem: \\(T(n)=2T\\left(\\frac{n}{2}\\right)+n\\)",
+    "en": "(b) solve the next recurrence equations using mater theorem: \\(T(n)=2T\\left(\\frac{n}{2}\\right)+n\\)"
+   },
+   "modelAnswer": {
+    "ar": "هنا \\(a=2\\) و\\(b=2\\) و\\(f(n)=n\\)، إذن \\(n^{\\log_{b}a}=n^{\\log_{2}2}=n\\). وبما أن \\(f(n)=\\Theta(n)=\\Theta(n^{\\log_{b}a})\\) فهذه الحالة الثانية، و\n\\[T(n)=\\Theta\\left(n^{\\log_{b}a}\\log n\\right)=\\Theta(n\\log n).\\]\nوهذا هو merge sort: شغل \\(n\\) في كل مستوى على \\(\\log n\\) مستوى.",
+    "en": "Here \\(a=2\\), \\(b=2\\), \\(f(n)=n\\), so \\(n^{\\log_{b}a}=n^{\\log_{2}2}=n\\). Since \\(f(n)=\\Theta(n)=\\Theta(n^{\\log_{b}a})\\), this is case 2, and\n\\[T(n)=\\Theta\\left(n^{\\log_{b}a}\\log n\\right)=\\Theta(n\\log n).\\]\nThis is merge sort: \\(n\\) work per level over \\(\\log n\\) levels."
+   }
+  },
+  {
+   "key": "discrete-structure/ds-2026/q8",
+   "no": "2.c",
+   "type": "essay",
+   "question": {
+    "ar": "(ج) أوجد الشجرة الصغرى (MST) باستخدام Prim وKruskal",
+    "en": "(c) Solve the MST using prim and Kruskal"
+   },
+   "modelAnswer": {
+    "ar": "الرسم هو المطبوع بجانب السؤال.\n\n**Kruskal — ترتيب الحواف بالوزن:** \\(a-b=2\\)، \\(d-e=2\\)، \\(a-c=3\\)، \\(b-d=3\\)، \\(d-f=3\\)، \\(b-e=4\\)، \\(c-e=4\\)، \\(b-c=5\\)، \\(e-f=5\\).\nنأخذ \\(a-b=2\\)، ثم \\(d-e=2\\)، ثم \\(a-c=3\\)، ثم \\(b-d=3\\)، ثم \\(d-f=3\\). صارت الرؤوس الستة موصولة بخمس حواف، فاكتملت الشجرة. وتُرفض الباقية لأن كل واحدة تُغلق دورة: \\(b-e\\) و\\(c-e\\) تُغلقان \\(b-d-e\\) مع \\(d-e\\)، و\\(b-c\\) تُغلق \\(a-b-c\\) مع \\(a-c\\).\nالكلفة \\(=2+2+3+3+3=13\\).\n\n**Prim من \\(a\\):** أرخص حافة خارجة من \\(a\\) هي \\(a-b=2\\) فيدخل \\(b\\)؛ ثم \\(a-c=3\\) فيدخل \\(c\\)؛ ومن \\(\\{a,b,c\\}\\) أرخص حافة خارجة \\(b-d=3\\) فيدخل \\(d\\)؛ ثم \\(d-e=2\\) فيدخل \\(e\\)؛ ثم \\(d-f=3\\) فيدخل \\(f\\).\nالكلفة \\(=2+3+3+2+3=13\\).\n\nالطريقتان تعطيان نفس الشجرة بكلفة \\(13\\).",
+    "en": "The graph is the one printed beside the question.\n\n**Kruskal — sort the edges by weight:** \\(a-b=2\\), \\(d-e=2\\), \\(a-c=3\\), \\(b-d=3\\), \\(d-f=3\\), \\(b-e=4\\), \\(c-e=4\\), \\(b-c=5\\), \\(e-f=5\\).\nTake \\(a-b=2\\); take \\(d-e=2\\); take \\(a-c=3\\); take \\(b-d=3\\); take \\(d-f=3\\). Six vertices are now connected by five edges, so the tree is complete. The remaining edges are rejected because each one closes a cycle: \\(b-e\\) and \\(c-e\\) close \\(b-d-e\\) with \\(d-e\\), and \\(b-c\\) closes \\(a-b-c\\) with \\(a-c\\).\nCost \\(=2+2+3+3+3=13\\).\n\n**Prim from \\(a\\):** the cheapest edge leaving \\(a\\) is \\(a-b=2\\), so \\(b\\) enters; then \\(a-c=3\\), so \\(c\\) enters; from \\(\\{a,b,c\\}\\) the cheapest edge out is \\(b-d=3\\), so \\(d\\) enters; then \\(d-e=2\\), so \\(e\\) enters; then \\(d-f=3\\), so \\(f\\) enters.\nCost \\(=2+3+3+2+3=13\\).\n\nBoth methods give the same tree with cost \\(13\\)."
+   },
+   "image": "assets/papers/ds-mst.svg"
+  },
+  {
+   "key": "discrete-structure/ds-2026/q9",
+   "no": "2.d",
+   "type": "essay",
+   "question": {
+    "ar": "(د) خذ العلاقة \\(R\\) على المجموعة \\(A=\\{1,2,3,4\\}\\) الممثلة بالمصفوفة الآتية:\n\\[\\begin{array}{c|cccc} & 1 & 2 & 3 & 4\\\\ \\hline 1 & 1 & 1 & 0 & 0\\\\ 2 & 1 & 1 & 0 & 0\\\\ 3 & 0 & 0 & 1 & 1\\\\ 4 & 0 & 0 & 1 & 1\\end{array}\\]\nاكتب \\(R\\) كمجموعة أزواج مرتبة — وحدد هل \\(R\\): reflexive، symmetric، transitive",
+    "en": "(d) Consider the relation \\(R\\) on set \\(A=\\{1,2,3,4\\}\\) represented by the following matrix:\n\\[\\begin{array}{c|cccc} & 1 & 2 & 3 & 4\\\\ \\hline 1 & 1 & 1 & 0 & 0\\\\ 2 & 1 & 1 & 0 & 0\\\\ 3 & 0 & 0 & 1 & 1\\\\ 4 & 0 & 0 & 1 & 1\\end{array}\\]\nWrite \\(R\\) as a set of ordered pairs — Determine if \\(R\\) is: Reflexive, Symmetric, Transitive"
+   },
+   "modelAnswer": {
+    "ar": "**الأزواج:** الواحد في الصف \\(i\\) والعمود \\(j\\) يعني \\((i,j)\\in R\\)، إذن\n\\[R=\\{(1,1),(1,2),(2,1),(2,2),(3,3),(3,4),(4,3),(4,4)\\}.\\]\n\n**reflexive:** نعم — القطر كله واحدات، فالأزواج \\((1,1),(2,2),(3,3),(4,4)\\) كلها موجودة.\n\n**symmetric:** نعم — كل زوج له معكوس: \\((1,2)\\) مع \\((2,1)\\)، و\\((3,4)\\) مع \\((4,3)\\)، والـloops معكوسة لنفسها. والمصفوفة متماثلة حول القطر.\n\n**transitive:** نعم — نفحص كل سلسلة: \\((1,2),(2,1)\\) تحتاج \\((1,1)\\) وهي موجودة؛ \\((2,1),(1,2)\\) تحتاج \\((2,2)\\) وهي موجودة؛ \\((3,4),(4,3)\\) تحتاج \\((3,3)\\) وهي موجودة؛ \\((4,3),(3,4)\\) تحتاج \\((4,4)\\) وهي موجودة؛ والسلاسل المارة بـloop تُغلق نفسها. فلا سلسلة ينقصها زوجها المُغلق.\n\nوبما أنها reflexive وsymmetric وtransitive معًا، فإن \\(R\\) علاقة تكافؤ بفئتين: \\(\\{1,2\\}\\) و\\(\\{3,4\\}\\).",
+    "en": "**The pairs:** a 1 in row \\(i\\), column \\(j\\) means \\((i,j)\\in R\\), so\n\\[R=\\{(1,1),(1,2),(2,1),(2,2),(3,3),(3,4),(4,3),(4,4)\\}.\\]\n\n**Reflexive:** yes — the diagonal is all ones, so \\((1,1),(2,2),(3,3),(4,4)\\) are all present.\n\n**Symmetric:** yes — every pair has its reverse: \\((1,2)\\) with \\((2,1)\\), \\((3,4)\\) with \\((4,3)\\), and the loops are their own reverse. The matrix is symmetric about the diagonal.\n\n**Transitive:** yes — check every chain: \\((1,2),(2,1)\\) needs \\((1,1)\\), present; \\((2,1),(1,2)\\) needs \\((2,2)\\), present; \\((3,4),(4,3)\\) needs \\((3,3)\\), present; \\((4,3),(3,4)\\) needs \\((4,4)\\), present; chains through a loop close themselves. No chain is missing its closing pair.\n\nSince it is reflexive, symmetric and transitive together, \\(R\\) is an equivalence relation, with the two classes \\(\\{1,2\\}\\) and \\(\\{3,4\\}\\)."
+   }
+  },
+  {
+   "key": "discrete-structure/ds-2026/q10",
+   "no": "3.a",
+   "type": "essay",
+   "question": {
+    "ar": "السؤال الثالث: [٢٠ درجة] (أ) من أوصاف المجموعات الآتية أجب عن الأسئلة.\n\\(U=\\) كل الأعداد الصحيحة من 1 إلى 10\n\\(A=\\) الأعداد الفردية من 1 إلى 10\n\\(B=\\) الأعداد الزوجية من 1 إلى 10\n\\(C=\\) مضاعفات 2 من 1 إلى 10\n١. اكتب كل مجموعة بصيغة سرد العناصر.\n٢. ما عدد عناصر \\(U\\) و\\(A\\)؟\n٣. هل \\(B\\) و\\(C\\) متساويتان؟\n٤. هل \\(A\\) و\\(C\\) متكافئتان (equivalent)؟\n٥. كم عدد المجموعات الجزئية الفعلية لـ\\(U\\)؟\n٦. أوجد \\(B'\\) و\\(C'\\)\n٧. أوجد \\(A\\cup C'\\)\n٨. أوجد \\(B'\\cap C\\)",
+    "en": "Question Three: [20 marks] (a) Given the set descriptions below, answer the following questions.\n\\(U=\\) All Integers from 1 to 10\n\\(A=\\) Odd Integers from 1 to 10\n\\(B=\\) Even Integers from 1 to 10\n\\(C=\\) Multiples of 2 from 1 to 10\n1. Write each of the sets in roster notation.\n2. What is the cardinality of Sets U and A?\n3. Are Set B and Set C Equal?\n4. Are Set A and Set C Equivalent?\n5. How many Proper Subsets of Set U are there?\n6. Find \\(B'\\) and \\(C'\\)\n7. Find \\(A\\cup C'\\)\n8. Find \\(B'\\cap C\\)"
+   },
+   "modelAnswer": {
+    "ar": "**١.** \\(U=\\{1,2,3,4,5,6,7,8,9,10\\}\\)، \\(A=\\{1,3,5,7,9\\}\\)، \\(B=\\{2,4,6,8,10\\}\\)، \\(C=\\{2,4,6,8,10\\}\\).\n\n**٢.** \\(|U|=10\\) و\\(|A|=5\\).\n\n**٣.** نعم: \\(B\\) و\\(C\\) تحتويان نفس العناصر \\(\\{2,4,6,8,10\\}\\)، إذن \\(B=C\\).\n\n**٤.** نعم: المجموعتان متكافئتان إذا تساوى عدد عناصرهما، و\\(|A|=5=|C|\\). فهما متكافئتان لكن غير متساويتين، لأن العناصر نفسها مختلفة: \\(A\\) عناصرها فردية و\\(C\\) عناصرها مضاعفات \\(2\\).\n\n**٥.** مجموعة من \\(10\\) عناصر لها \\(2^{10}=1024\\) مجموعة جزئية، والـproper subsets تستبعد المجموعة نفسها، إذن \\(2^{10}-1=1023\\).\n\n**٦.** \\(B'=U-B=\\{1,3,5,7,9\\}\\) و\\(C'=U-C=\\{1,3,5,7,9\\}\\).\n\n**٧.** \\(A\\cup C'=\\{1,3,5,7,9\\}\\cup\\{1,3,5,7,9\\}=\\{1,3,5,7,9\\}\\).\n\n**٨.** \\(B'\\cap C=\\{1,3,5,7,9\\}\\cap\\{2,4,6,8,10\\}=\\emptyset\\)، لأنه لا يوجد عدد فردي ومضاعف لـ\\(2\\) معًا.",
+    "en": "**1.** \\(U=\\{1,2,3,4,5,6,7,8,9,10\\}\\), \\(A=\\{1,3,5,7,9\\}\\), \\(B=\\{2,4,6,8,10\\}\\), \\(C=\\{2,4,6,8,10\\}\\).\n\n**2.** \\(|U|=10\\) and \\(|A|=5\\).\n\n**3.** Yes: \\(B\\) and \\(C\\) hold exactly the same elements, \\(\\{2,4,6,8,10\\}\\), so \\(B=C\\).\n\n**4.** Yes: two sets are equivalent when they have the same number of elements, and \\(|A|=5=|C|\\). They are equivalent but not equal, because the elements themselves differ: \\(A\\) holds odd numbers and \\(C\\) holds multiples of \\(2\\).\n\n**5.** A set of \\(10\\) elements has \\(2^{10}=1024\\) subsets, and the proper subsets exclude the set itself, so \\(2^{10}-1=1023\\).\n\n**6.** \\(B'=U-B=\\{1,3,5,7,9\\}\\) and \\(C'=U-C=\\{1,3,5,7,9\\}\\).\n\n**7.** \\(A\\cup C'=\\{1,3,5,7,9\\}\\cup\\{1,3,5,7,9\\}=\\{1,3,5,7,9\\}\\).\n\n**8.** \\(B'\\cap C=\\{1,3,5,7,9\\}\\cap\\{2,4,6,8,10\\}=\\emptyset\\), because no element is both odd and a multiple of \\(2\\)."
+   }
+  },
+  {
+   "key": "discrete-structure/ds-2026/q11",
+   "no": "3.b",
+   "type": "essay",
+   "question": {
+    "ar": "(ب) من جدول التخزين الآتي لشجرة ثنائية: ملاحظة: -1 تعني NULL (لا يوجد ابن)\n\\[\\begin{array}{c|c|c|c}\\text{Node} & \\text{Data} & \\text{Left Child} & \\text{Right Child}\\\\ \\hline 1 & 45 & 2 & 3\\\\ 2 & 25 & 4 & 5\\\\ 3 & 65 & 6 & 7\\\\ 4 & 15 & -1 & -1\\\\ 5 & 35 & 8 & -1\\\\ 6 & 55 & -1 & -1\\\\ 7 & 75 & -1 & 9\\\\ 8 & 30 & -1 & -1\\\\ 9 & 80 & -1 & -1\\end{array}\\]\nأكمل الجدول: المكوّن / القيمة — Root Node؛ Leaf Nodes؛ Height of Tree؛ Total Number of Nodes؛ Total Number of Edges.\nواملأ جدول العلاقات: Node (Data) / Parent / Left Child / Right Child / Sibling(s) / Depth.\nونفّذ كل طرق المرور: In-order، Pre-order، Post-order.",
+    "en": "(b) Given the following memory storage table for a binary tree: Note: -1 indicates NULL (no child exists)\n\\[\\begin{array}{c|c|c|c}\\text{Node} & \\text{Data} & \\text{Left Child} & \\text{Right Child}\\\\ \\hline 1 & 45 & 2 & 3\\\\ 2 & 25 & 4 & 5\\\\ 3 & 65 & 6 & 7\\\\ 4 & 15 & -1 & -1\\\\ 5 & 35 & 8 & -1\\\\ 6 & 55 & -1 & -1\\\\ 7 & 75 & -1 & 9\\\\ 8 & 30 & -1 & -1\\\\ 9 & 80 & -1 & -1\\end{array}\\]\nComplete the following table: Component / Value(s) — Root Node; Leaf Nodes; Height of Tree; Total Number of Nodes; Total Number of Edges.\nFill in the complete relationship table: Node (Data) / Parent / Left Child / Right Child / Sibling(s) / Depth.\nPerform all traversal methods: In-order Traversal, Pre-order Traversal, Post-order Traversal."
+   },
+   "modelAnswer": {
+    "ar": "**الشجرة:** \\(45\\) في الجذر؛ ابنها الأيسر \\(25\\) وله \\(15\\) و\\(35\\)، و\\(35\\) لها الابن الأيسر \\(30\\)؛ وابنها الأيمن \\(65\\) وله \\(55\\) و\\(75\\)، و\\(75\\) لها الابن الأيمن \\(80\\).\n\n**جدول المكوّنات.** Root Node: \\(45\\). Leaf Nodes: \\(15,30,55,80\\). Total Number of Nodes: \\(9\\). Total Number of Edges: \\(9-1=8\\). Height of Tree: المحاضرة تعدّ الجذر عند depth \\(1\\)، فالـdepths هي \\(45\\!:1\\)، \\(25,65\\!:2\\)، \\(15,35,55,75\\!:3\\)، \\(30,80\\!:4\\)، والارتفاع \\(4\\). (ولو عُدّ الجذر عند depth \\(0\\) ينقص كل depth والارتفاع واحدًا فيصير \\(3\\).)\n\n**جدول العلاقات.**\n\n\\[ \\begin{array}{c|c|c|c|c|c}\\text{Node} & \\text{Parent} & \\text{Left} & \\text{Right} & \\text{Sibling} & \\text{Depth}\\\\ \\hline 45 & - & 25 & 65 & - & 1\\\\ 25 & 45 & 15 & 35 & 65 & 2\\\\ 65 & 45 & 55 & 75 & 25 & 2\\\\ 15 & 25 & - & - & 35 & 3\\\\ 35 & 25 & 30 & - & 15 & 3\\\\ 55 & 65 & - & - & 75 & 3\\\\ 75 & 65 & - & 80 & 55 & 3\\\\ 30 & 35 & - & - & - & 4\\\\ 80 & 75 & - & - & - & 4\\end{array}\\]\n\n**المرور.**\n\nIn-order (يسار، جذر، يمين): \\(15,25,30,35,45,55,65,75,80\\) — مرتبة تصاعديًا، وهذا ما تعطيه شجرة BST.\nPre-order (جذر، يسار، يمين): \\(45,25,15,35,30,65,55,75,80\\).\nPost-order (يسار، يمين، جذر): \\(15,30,35,25,55,80,75,65,45\\).",
+    "en": "**The tree:** \\(45\\) at the root; its left child \\(25\\) with children \\(15\\) and \\(35\\), and \\(35\\) has the left child \\(30\\); its right child \\(65\\) with children \\(55\\) and \\(75\\), and \\(75\\) has the right child \\(80\\).\n\n**Component table.** Root Node: \\(45\\). Leaf Nodes: \\(15,30,55,80\\). Total Number of Nodes: \\(9\\). Total Number of Edges: \\(9-1=8\\). Height of Tree: the lecture counts the root at depth \\(1\\), so the depths are \\(45\\!:1\\), \\(25,65\\!:2\\), \\(15,35,55,75\\!:3\\), \\(30,80\\!:4\\), and the height is \\(4\\). (If the root is counted at depth \\(0\\) every depth and the height drop by one, giving \\(3\\).)\n\n**Relationship table.**\n\n\\[ \\begin{array}{c|c|c|c|c|c}\\text{Node} & \\text{Parent} & \\text{Left} & \\text{Right} & \\text{Sibling} & \\text{Depth}\\\\ \\hline 45 & - & 25 & 65 & - & 1\\\\ 25 & 45 & 15 & 35 & 65 & 2\\\\ 65 & 45 & 55 & 75 & 25 & 2\\\\ 15 & 25 & - & - & 35 & 3\\\\ 35 & 25 & 30 & - & 15 & 3\\\\ 55 & 65 & - & - & 75 & 3\\\\ 75 & 65 & - & 80 & 55 & 3\\\\ 30 & 35 & - & - & - & 4\\\\ 80 & 75 & - & - & - & 4\\end{array}\\]\n\n**Traversals.**\n\nIn-order (left, root, right): \\(15,25,30,35,45,55,65,75,80\\) — sorted, which is what a BST gives.\nPre-order (root, left, right): \\(45,25,15,35,30,65,55,75,80\\).\nPost-order (left, right, root): \\(15,30,35,25,55,80,75,65,45\\)."
+   }
+  },
+  {
+   "key": "discrete-structure/ds-2026/q12",
+   "no": "3.d",
+   "type": "essay",
+   "question": {
+    "ar": "(د) نفّذ كل أنواع البحث (مع ترتيب العقد المزارة):\nI. Breadth-First Search (BFS)\nII. Depth-Limited Search (DLS) مع \\(L=2\\)\nIII. Iterative Deepening Search (IDS) — الهدف = 80:\nDepth 0، Depth 1، Depth 2، Depth 3، Goal Found at Depth",
+    "en": "(d) Perform all types of search (show the order of nodes visited):\nI. Breadth-First Search (BFS)\nII. Depth-Limited Search (DLS) with \\(L=2\\)\nIII. Iterative Deepening Search (IDS) — Goal = 80:\nDepth 0, Depth 1, Depth 2, Depth 3, Goal Found at Depth"
+   },
+   "modelAnswer": {
+    "ar": "نعدّ الجذر عند depth \\(0\\) (وهو الاصطلاح المعتاد في حدود البحث):\n\n**I. BFS** — queue من نوع FIFO، مستوى بعد مستوى:\n\\(45,\\ 25,\\ 65,\\ 15,\\ 35,\\ 55,\\ 75,\\ 30,\\ 80\\).\n\n**II. DLS مع \\(L=2\\)** — عمق أولًا لكن لا يتجاوز المستوى \\(2\\):\n\\(45,\\ 25,\\ 15,\\ 35,\\ 65,\\ 55,\\ 75\\). والهدف \\(80\\) عند depth \\(3\\)، إذن DLS مع \\(L=2\\) لا يصل إليه والبحث يفشل.\n\n**III. IDS والهدف \\(80\\):**\nDepth \\(0\\): \\(45\\).\nDepth \\(1\\): \\(45,\\ 25,\\ 65\\).\nDepth \\(2\\): \\(45,\\ 25,\\ 15,\\ 35,\\ 65,\\ 55,\\ 75\\).\nDepth \\(3\\): \\(45,\\ 25,\\ 15,\\ 35,\\ 30,\\ 65,\\ 55,\\ 75,\\ 80\\).\nالهدف عند depth \\(3\\).",
+    "en": "Counting the root as depth \\(0\\) (the usual convention for search limits):\n\n**I. BFS** — a FIFO queue, level by level:\n\\(45,\\ 25,\\ 65,\\ 15,\\ 35,\\ 55,\\ 75,\\ 30,\\ 80\\).\n\n**II. DLS with \\(L=2\\)** — depth-first, but never deeper than level \\(2\\):\n\\(45,\\ 25,\\ 15,\\ 35,\\ 65,\\ 55,\\ 75\\). The goal \\(80\\) sits at depth \\(3\\), so DLS with \\(L=2\\) does not reach it and the search fails.\n\n**III. IDS, goal \\(80\\):**\nDepth \\(0\\): \\(45\\).\nDepth \\(1\\): \\(45,\\ 25,\\ 65\\).\nDepth \\(2\\): \\(45,\\ 25,\\ 15,\\ 35,\\ 65,\\ 55,\\ 75\\).\nDepth \\(3\\): \\(45,\\ 25,\\ 15,\\ 35,\\ 30,\\ 65,\\ 55,\\ 75,\\ 80\\).\nGoal found at depth \\(3\\)."
+   }
+  }
+ ]
+}

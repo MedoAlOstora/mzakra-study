@@ -107,7 +107,7 @@ window.MZPractice = (function () {
           + (q.image
               ? '<figure class="paper-figure" style="margin:0 auto 14px;text-align:center"><img src="' + esc(q.image) + '"'
                 + ' alt="' + esc(q.imageAlt ? pick(q.imageAlt) : 'figure') + '"'
-                + ' style="max-width:100%;height:auto;border-radius:10px"></figure>'
+                + ' style="display:block;margin:0 auto;max-width:100%;height:auto;border-radius:10px"></figure>'
               : '')
           + '<button class="btn btn--accent" type="button" data-sol="' + id + '" aria-expanded="false" aria-controls="sol-' + id + '">'
           + (lang === 'en' ? 'Show answer' : 'عرض الحل') + '</button>'

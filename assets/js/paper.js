@@ -133,13 +133,26 @@
   var objectiveMarks = objective.reduce(function (n, q) { return n + (Number(q.marks) || 0); }, 0);
 
   function head() {
-    var intro = lang === 'en'
-      ? 'Answer the multiple-choice and true/false questions, then press «Check answers». '
-        + 'The written questions carry no marks: press «Show answer» to read the model answer. '
-        + 'This is a past paper, not a site exam: nothing is recorded and there is no leaderboard.'
-      : 'جاوب أسئلة الاختيار وصح/غلط وبعدين اضغط «صحّح الامتحان». '
-        + 'الأسئلة المكتوبة ملهاش درجات: اضغط «عرض الحل» تشوف الإجابة النموذجية. '
-        + 'دى ورقة امتحان سابقة مش امتحان على الموقع: مفيش حاجة بتتسجل ومفيش لوحة متصدرين.';
+    /* الوصلة بتتحكى على اللى فى الورقة فعلًا: ورقة مقالية بس متكلمش عن
+       «صحّح الامتحان»، وورقة اختيارى بس متكلمش عن «عرض الحل». */
+    var hasObjective = objective.length > 0;
+    var hasWritten = qs.some(function (q) { return !scored(q); });
+    var tail = lang === 'en'
+      ? ' This is a past paper, not a site exam: nothing is recorded and there is no leaderboard.'
+      : ' دى ورقة امتحان سابقة مش امتحان على الموقع: مفيش حاجة بتتسجل ومفيش لوحة متصدرين.';
+    var lead = '';
+    if (hasObjective) {
+      lead += lang === 'en'
+        ? 'Answer the multiple-choice and true/false questions, then press «Check answers».'
+        : 'جاوب أسئلة الاختيار وصح/غلط وبعدين اضغط «صحّح الامتحان».';
+    }
+    if (hasWritten) {
+      if (lead) lead += ' ';
+      lead += lang === 'en'
+        ? 'The written questions carry no marks: press «Show answer» to read the model answer.'
+        : 'الأسئلة المكتوبة ملهاش درجات: اضغط «عرض الحل» تشوف الإجابة النموذجية.';
+    }
+    var intro = lead ? lead + tail : tail.trim();
 
     var scoreLine = objective.length
       ? '<p class="meta" id="paper-score">' + t('Marks on the auto-graded questions: ', 'درجات الأسئلة اللى بتتصحح آليًا: ')

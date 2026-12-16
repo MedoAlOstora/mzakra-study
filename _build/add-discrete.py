@@ -59,6 +59,28 @@ def _load_summary_pdfs():
 SUMMARY_PDF = _load_summary_pdfs()
 
 
+def _load_lecture_files():
+    """The lecture PDF each section points at, from content/lecture-files.json."""
+    import json as _json
+    path = os.path.join(SITE, 'content/lecture-files.json')
+    raw = _json.load(open(path, encoding='utf-8'))
+    out = {}
+    for f in raw.get('files') or []:
+        if f.get('subject') != SUBJECT:
+            continue
+        out[int(f['lecture'])] = {
+            'path': f['path'],
+            'name': f.get('original_name') or os.path.basename(f['path']),
+            'bytes': f.get('bytes'),
+            'pages': f.get('pages'),
+            'driveId': f.get('drive_id'),
+        }
+    return out
+
+
+LECTURE_FILES = _load_lecture_files()
+
+
 def conv_block(b):
     t = b.get('type')
     out = {'type': t}
@@ -225,6 +247,7 @@ def main():
             'quiz': conv_quiz(qspec, n),
             'titleAr': title_ar,
             'titleEn': title_en,
+            'file': LECTURE_FILES.get(n),
             'summaryPdf': spec_pdf,
         }
         sub['lectures'].append(L)

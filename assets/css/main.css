@@ -169,3 +169,11 @@
 /* الفوتر: لينكات المواد فى عمودين، وزرار الخروج بالأحمر */
 @media (min-width:640px){.footer-col ul.footer-links--2{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px}}
 .footer-col .footer-signout,.footer-col .footer-signout:hover{color:var(--danger)}
+
+/* تجميعات أسئلة الامتحانات السابقة: بنفسجى عشان تبان لوحدها */
+.card--pack{border-color:rgba(150,116,246,.5)}
+.card--pack:hover{border-color:rgba(150,116,246,.85)}
+.card--pack h3{color:#d8ccff}
+.tag--pack{background:rgba(150,116,246,.18);color:#c7b4ff;border-color:rgba(150,116,246,.45)}
+.card--pack .btn--accent{background:#7c5cf0;border-color:#7c5cf0;color:#fff}
+.card--pack .btn--accent:hover{background:#8a6ef5;border-color:#8a6ef5}

@@ -43,7 +43,17 @@ window.MZPractice = (function () {
     { id: 'pm-intro', ar: 'مقدمة في إدارة المشروعات', en: 'Introduction to Project Management' },
     { id: 'pm-selection', ar: 'اختيار المشروعات', en: 'Project Selection' },
     { id: 'pm-scope', ar: 'نطاق المشروع وهيكل تجزئة العمل', en: 'Project scope and the WBS' },
-    { id: 'pm-schedule', ar: 'جدولة المشروع ومخططات جانت', en: 'Project scheduling and Gantt charts' }
+    { id: 'pm-schedule', ar: 'جدولة المشروع ومخططات جانت', en: 'Project scheduling and Gantt charts' },
+    { id: 'sets', ar: 'المجموعات', en: 'Sets' },
+    { id: 'relations', ar: 'العلاقات', en: 'Relations' },
+    { id: 'transitive-mst', ar: 'العلاقة المتعدية بالمصفوفة والشجرة الممتدة الصغرى', en: 'Transitive relations by matrix and the MST' },
+    { id: 'trees', ar: 'الأشجار وأنواعها واجتيازها وشجرة البحث الثنائية', en: 'Trees, types, traversals and the BST' },
+    { id: 'kruskal-prim', ar: 'Kruskal وPrim', en: 'Kruskal and Prim' },
+    { id: 'dijkstra-astar', ar: 'Dijkstra وA*', en: 'Dijkstra and A*' },
+    { id: 'induction', ar: 'الاستقراء الرياضي', en: 'Mathematical induction' },
+    { id: 'asymptotic', ar: 'الترميز التقاربي', en: 'Asymptotic notation' },
+    { id: 'gcd-phi', ar: 'الـGCD ودالة أويلر', en: 'GCD and Euler φ' },
+    { id: 'rsa', ar: 'تشفير RSA', en: 'RSA' }
   ];
 
   /* Essay questions open in English, question and answer, with a floating

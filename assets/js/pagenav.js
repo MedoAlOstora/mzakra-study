@@ -161,19 +161,30 @@
       }
       if (host.querySelector('.nav-back')) return;
       host.insertBefore(pill(subjectHref, 'رجوع إلى المادة'), host.firstChild);
-      /* Previous goes back to the last lecture summary of the subject, the
-         page he would have come from; there is no next on this page. */
-      var lastSum = null;
-      (subject.lectures || []).forEach(function (L) { if (L.hasSummary) lastSum = L; });
-      var prevHref = lastSum
-        ? 'lecture.html?subject=' + encodeURIComponent(subject.id) + '&lecture=' + lastSum.n + '&kind=summary'
-        : '';
+      /* Previous goes back to the last numbered lecture summary, and the
+         doctor's summary comes after this page, the same order as the cards on
+         the subject page: lectures, then the comprehensive, then the doctor's. */
+      var lastSum = null, docSum = null;
+      (subject.lectures || []).forEach(function (L) {
+        if (!L.hasSummary) return;
+        if (L.hideInList) { if (!docSum) docSum = L; }
+        else lastSum = L;
+      });
+      function sumHref(L) {
+        return 'lecture.html?subject=' + encodeURIComponent(subject.id) + '&lecture=' + L.n + '&kind=summary';
+      }
+      var prevHref = lastSum ? sumHref(lastSum) : '';
+      var nextHref = docSum ? sumHref(docSum) : '';
       var prevLink = prevHref ? '<a class="btn" href="' + esc(prevHref) + '">الملخص السابق ›</a>' : '';
+      var nextLink = nextHref
+        ? '<a class="btn" href="' + esc(nextHref) + '">‹ ' + esc(docSum.summary && docSum.summary.titleAr || docSum.titleAr || 'الملخص التالى') + '</a>'
+        : '';
       if (!host.querySelector('.sum-nav--top')) {
         var ftop = document.createElement('nav');
         ftop.className = 'sum-nav sum-nav--top';
         ftop.setAttribute('aria-label', 'التنقل بين الملخصات');
-        ftop.innerHTML = prevLink + '<span class="sum-nav-gap"></span>';
+        ftop.innerHTML = (prevLink || '<span class="sum-nav-gap"></span>')
+          + '<span class="sum-nav-gap"></span>';
         var froot = document.getElementById('reader-root');
         if (froot) host.insertBefore(ftop, froot); else host.appendChild(ftop);
       }
@@ -185,7 +196,7 @@
         fnav.innerHTML = (prevLink || '<span class="sum-nav-gap"></span>')
           + '<a class="btn btn--accent" href="auth.html?next='
           + esc(encodeURIComponent('exam-run.html?subject=' + subject.id + '&exam=' + fin.id))
-          + '">اختبر نفسك</a><span class="sum-nav-gap"></span>';
+          + '">اختبر نفسك</a>' + (nextLink || '<span class="sum-nav-gap"></span>');
         host.appendChild(fnav);
       }
     })();

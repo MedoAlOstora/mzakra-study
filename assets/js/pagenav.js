@@ -26,6 +26,7 @@
   /* The exam runner keeps its attempt in the URL; if the page is refreshed
      before the subject is back in the URL the pill must still appear. */
   var isRunnerPageEarly = pageEarly === 'exam-run';
+  var isPaperPageEarly = pageEarly === 'paper';
   if (!subject && !isProgressPageEarly && !isRunnerPageEarly) return;
 
   function esc(t) {
@@ -71,10 +72,11 @@
     list.forEach(function (it, n) { if (it.key === lectureParam) { index = n; current = it.lecture; } });
   }
   var isRunnerPage = document.body && document.body.getAttribute('data-page') === 'exam-run';
+  var isPaperPage = document.body && document.body.getAttribute('data-page') === 'paper';
   var isSubjectPage = document.body && document.body.getAttribute('data-page') === 'subject';
   var isFullSummaryPage = document.body && document.body.getAttribute('data-page') === 'full-summary';
   var isProgressPage = document.body && document.body.getAttribute('data-page') === 'progress';
-  if (index < 0 && !isRunnerPage && !isSubjectPage && !isFullSummaryPage && !isProgressPage) return;
+  if (index < 0 && !isRunnerPage && !isSubjectPage && !isFullSummaryPage && !isProgressPage && !isPaperPage) return;
 
   var prev = index > 0 ? list[index - 1] : null;
   var next = index >= 0 && index < list.length - 1 ? list[index + 1] : null;
@@ -214,6 +216,14 @@
   }
 
   function backArrow() {
+    if (isPaperPage && subject) {
+      var back = pill('subject.html?subject=' + encodeURIComponent(subject.id) + '&tab=exams', 'رجوع إلى امتحانات المادة', 'رجوع');
+      back.addEventListener('click', function (ev) {
+        if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button) return;
+        if (sameSiteRef) { ev.preventDefault(); history.back(); }
+      });
+      return back;
+    }
     /* من أول ما صفحة الامتحان تفتح (قبل البدء أو أثناءه) الزرار بيخرج من
        الامتحان، فبيبقى «خروج» وأحمر ومشدود لجوه مع بادنج الصفحة. */
     var page = document.body && document.body.getAttribute('data-page');
@@ -251,13 +261,14 @@
 
   function apply() {
     var main = document.getElementById('main');
-    var root = document.getElementById('reader-root') || document.getElementById('exam-root') || document.getElementById('run-root');
+    var root = document.getElementById('reader-root') || document.getElementById('exam-root')
+      || document.getElementById('run-root') || document.getElementById('paper-root');
     if (!main || !root || !root.children.length) {
       if (tries++ < 60) setTimeout(apply, 75);
       return;
     }
     if (!main.querySelector('.nav-back')) main.insertBefore(backArrow(), main.firstChild);
-    if (isRunner) return;
+    if (isRunner || isPaperPage) return;
     if (kind === 'summary') {
       /* Summary pages: the buttons sit in the page and scroll with it.
          Previous/next above the summary and again below it; the quiz link

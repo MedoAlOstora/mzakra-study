@@ -105,7 +105,7 @@ window.MZPractice = (function () {
           + '<div class="qtext" dir="' + dir + '" lang="' + lang + '" style="font-weight:600;margin:8px 0 14px">'
           + fmt(pick(q.question)) + '</div>'
           + (q.image
-              ? '<figure class="paper-figure" style="margin:0 0 14px"><img src="' + esc(q.image) + '"'
+              ? '<figure class="paper-figure" style="margin:0 auto 14px;text-align:center"><img src="' + esc(q.image) + '"'
                 + ' alt="' + esc(q.imageAlt ? pick(q.imageAlt) : 'figure') + '"'
                 + ' style="max-width:100%;height:auto;border-radius:10px"></figure>'
               : '')

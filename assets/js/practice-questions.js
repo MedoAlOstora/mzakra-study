@@ -132,6 +132,17 @@ window.MZPractice = (function () {
     btn.setAttribute('aria-label', lang === 'en' ? 'ترجمة الأسئلة والإجابات للعربية' : 'Switch questions and answers to English');
   }
 
+  /* الزر العائم بتاع الترجمة بتاع صفحة المقالى بس: بيظهر لما تبويب
+     «أسئلة مقالية» هو المفتوح، وبيختفى مع أى تبويب تانى فى نفس الصفحة. */
+  function syncFloat() {
+    var btn = document.getElementById('essay-lang');
+    if (!btn) return;
+    var tab = document.getElementById('tab-essays');
+    var on = !!tab && tab.getAttribute('aria-selected') === 'true';
+    btn.hidden = !on;
+    if (on) { btn.removeAttribute('hidden'); } else { btn.setAttribute('hidden', ''); }
+  }
+
   function attach(subjectId) {
     if (!document.getElementById('panel-essays')) return;
     var btn = document.getElementById('essay-lang');
@@ -152,6 +163,16 @@ window.MZPractice = (function () {
     }
     btn.setAttribute('data-subject', subjectId);
     paint();
+    syncFloat();
+    if (!window.__mzEssayFloatBound) {
+      window.__mzEssayFloatBound = true;
+      document.addEventListener('click', function (e) {
+        var t = e.target && e.target.closest ? e.target.closest('[data-tab]') : null;
+        if (!t) return;
+        setTimeout(syncFloat, 0);
+      }, true);
+      window.addEventListener('hashchange', function () { setTimeout(syncFloat, 0); });
+    }
   }
 
   /* Delegated, because the panel markup is injected as a string by site.js. */

@@ -1,0 +1,131 @@
+{
+ "id": "math3-2025",
+ "year": 2025,
+ "tagAr": "امتحان ٢٠٢٥",
+ "tagEn": "2025 paper",
+ "titleAr": "امتحان ٢٠٢٥ — رياضيات ٣",
+ "titleEn": "Mathematics III — First Term Exam 2024-2025",
+ "metaAr": "الورقة الأصلية: امتحان الفصل الأول (٢٠٢٤-٢٠٢٥) — الزمن: ٣ ساعات — الفرقة الثانية — Mathematics III — كلية الحاسبات والمعلومات، جامعة كفر الشيخ — واضع الامتحان: Prof. Dr. Osama Abo-Selda — التاريخ المطبوع على الورقة: 1-1-2025 — الورقة مش مطبوع عليها درجات",
+ "metaEn": "Original paper: first term exam (2024-2025) — Time: 3 Hours — Second year — Mathematics III — Faculty of Computers & Information, Kafrelsheikh University — examiner: Prof. Dr. Osama Abo-Selda — date printed on the paper: 1-1-2025 — no marks printed on the paper",
+ "noteAr": "صفحة واحدة مطبوعة — «Answer the following questions» — خمسة أسئلة",
+ "noteEn": "One printed page — \"Answer the following questions\" — five questions",
+ "questions": [
+  {
+   "key": "math-3/math3-2025/q1",
+   "no": "1(a)(i)",
+   "type": "essay",
+   "question": {
+    "ar": "(أ) أوجد تحويل لابلاس لكل من الدوال الآتية:\n(i) \\(f(t)=t\\cosh t\\)",
+    "en": "(a) Find the Laplace transform of each of the following function:\n(i) \\(f(t)=t\\cosh t\\)"
+   },
+   "modelAnswer": {
+    "ar": "\\(\\mathcal{L}\\{\\cosh t\\}=\\frac{s}{s^{2}-1}\\)، والضرب فى \\(t\\) يعنى الاشتقاق فى \\(s\\) بإشارة سالبة:\n\\[\\mathcal{L}\\{t\\cosh t\\}=-\\frac{d}{ds}\\frac{s}{s^{2}-1}=-\\frac{(s^{2}-1)-2s^{2}}{(s^{2}-1)^{2}}=\\frac{s^{2}+1}{(s^{2}-1)^{2}},\\qquad s>1.\\]",
+    "en": "\\(\\mathcal{L}\\{\\cosh t\\}=\\frac{s}{s^{2}-1}\\), and multiplying by \\(t\\) differentiates the transform with a minus sign:\n\\[\\mathcal{L}\\{t\\cosh t\\}=-\\frac{d}{ds}\\frac{s}{s^{2}-1}=-\\frac{(s^{2}-1)-2s^{2}}{(s^{2}-1)^{2}}=\\frac{s^{2}+1}{(s^{2}-1)^{2}},\\qquad s>1.\\]"
+   }
+  },
+  {
+   "key": "math-3/math3-2025/q2",
+   "no": "1(a)(ii)",
+   "type": "essay",
+   "question": {
+    "ar": "(ii) \\(h(t)=3\\sinh(3t)+3\\sin(3t)\\).",
+    "en": "(ii) \\(h(t)=3\\sinh(3t)+3\\sin(3t)\\)."
+   },
+   "modelAnswer": {
+    "ar": "\\(\\mathcal{L}\\{\\sinh 3t\\}=\\frac{3}{s^{2}-9}\\) و\\(\\mathcal{L}\\{\\sin 3t\\}=\\frac{3}{s^{2}+9}\\)، إذن\n\\[\\mathcal{L}\\{h(t)\\}=\\frac{9}{s^{2}-9}+\\frac{9}{s^{2}+9},\\qquad s>3.\\]",
+    "en": "\\(\\mathcal{L}\\{\\sinh 3t\\}=\\frac{3}{s^{2}-9}\\) and \\(\\mathcal{L}\\{\\sin 3t\\}=\\frac{3}{s^{2}+9}\\), so\n\\[\\mathcal{L}\\{h(t)\\}=\\frac{9}{s^{2}-9}+\\frac{9}{s^{2}+9},\\qquad s>3.\\]"
+   }
+  },
+  {
+   "key": "math-3/math3-2025/q3",
+   "no": "1(b)",
+   "type": "essay",
+   "question": {
+    "ar": "(ب) إذا كانت \\(F(s)=\\dfrac{25}{s^{3}(s^{2}+4s+5)}\\) أوجد تحويل لابلاس العكسى للدالة \\(F(s)\\).",
+    "en": "(b) If \\(F(s)=\\dfrac{25}{s^{3}(s^{2}+4s+5)}\\) Find the inverse Laplace transform of the function \\(F(s)\\)."
+   },
+   "modelAnswer": {
+    "ar": "نكتب\n\\[\\frac{25}{s^{3}(s^{2}+4s+5)}=\\frac{A}{s}+\\frac{B}{s^{2}}+\\frac{C}{s^{3}}+\\frac{Ds+E}{s^{2}+4s+5}.\\]\nوبالضرب فى المقام المشترك: \\(25=As^{2}(s^{2}+4s+5)+Bs(s^{2}+4s+5)+C(s^{2}+4s+5)+(Ds+E)s^{3}\\)، ومنه\n\\[5C=25\\Rightarrow C=5,\\qquad 5B+4C=0\\Rightarrow B=-4,\\qquad 5A+4B+C=0\\Rightarrow A=\\frac{11}{5},\\]\n\\[A+D=0\\Rightarrow D=-\\frac{11}{5},\\qquad 4A+B+E=0\\Rightarrow E=-\\frac{24}{5}.\\]\nوحيث \\(s^{2}+4s+5=(s+2)^{2}+1\\) و\\(-\\frac{11s+24}{5}=-\\frac{11}{5}(s+2)-\\frac{2}{5}\\)، إذن\n\\[f(t)=\\frac{11}{5}-4t+\\frac{5}{2}t^{2}-\\frac{11}{5}e^{-2t}\\cos t-\\frac{2}{5}e^{-2t}\\sin t.\\]\nوللتحقق عند \\(t=0\\): \\(f(0)=\\frac{11}{5}-\\frac{11}{5}=0\\)، وهو ما يطابق \\(\\lim_{s\\to\\infty}sF(s)=0\\).",
+    "en": "Write\n\\[\\frac{25}{s^{3}(s^{2}+4s+5)}=\\frac{A}{s}+\\frac{B}{s^{2}}+\\frac{C}{s^{3}}+\\frac{Ds+E}{s^{2}+4s+5}.\\]\nClearing denominators gives \\(25=As^{2}(s^{2}+4s+5)+Bs(s^{2}+4s+5)+C(s^{2}+4s+5)+(Ds+E)s^{3}\\), so\n\\[5C=25\\Rightarrow C=5,\\qquad 5B+4C=0\\Rightarrow B=-4,\\qquad 5A+4B+C=0\\Rightarrow A=\\frac{11}{5},\\]\n\\[A+D=0\\Rightarrow D=-\\frac{11}{5},\\qquad 4A+B+E=0\\Rightarrow E=-\\frac{24}{5}.\\]\nNow \\(s^{2}+4s+5=(s+2)^{2}+1\\) and \\(-\\frac{11s+24}{5}=-\\frac{11}{5}(s+2)-\\frac{2}{5}\\), so\n\\[f(t)=\\frac{11}{5}-4t+\\frac{5}{2}t^{2}-\\frac{11}{5}e^{-2t}\\cos t-\\frac{2}{5}e^{-2t}\\sin t.\\]\nCheck at \\(t=0\\): \\(f(0)=\\frac{11}{5}-\\frac{11}{5}=0\\), which matches \\(\\lim_{s\\to\\infty}sF(s)=0\\)."
+   }
+  },
+  {
+   "key": "math-3/math3-2025/q4",
+   "no": "1(c)",
+   "type": "essay",
+   "question": {
+    "ar": "(ج) أوجد تحويل لابلاس للدالة \\(f(t)=t^{n}\\)، حيث \\(n\\) عدد صحيح موجب.",
+    "en": "(c) Find the Laplace transform of the function \\(f(t)=t^{n}\\), where \\(n\\) is positive integer"
+   },
+   "modelAnswer": {
+    "ar": "نبدأ من \\(\\mathcal{L}\\{1\\}=\\frac{1}{s}\\) ونستخدم \\(\\mathcal{L}\\{t^{n}f(t)\\}=(-1)^{n}\\frac{d^{n}}{ds^{n}}\\mathcal{L}\\{f(t)\\}\\):\n\\[\\mathcal{L}\\{t^{n}\\}=(-1)^{n}\\frac{d^{n}}{ds^{n}}\\left(\\frac{1}{s}\\right)=(-1)^{n}(-1)^{n}\\frac{n!}{s^{n+1}}=\\frac{n!}{s^{n+1}},\\qquad s>0.\\]",
+    "en": "Start from \\(\\mathcal{L}\\{1\\}=\\frac{1}{s}\\) and use \\(\\mathcal{L}\\{t^{n}f(t)\\}=(-1)^{n}\\frac{d^{n}}{ds^{n}}\\mathcal{L}\\{f(t)\\}\\):\n\\[\\mathcal{L}\\{t^{n}\\}=(-1)^{n}\\frac{d^{n}}{ds^{n}}\\left(\\frac{1}{s}\\right)=(-1)^{n}(-1)^{n}\\frac{n!}{s^{n+1}}=\\frac{n!}{s^{n+1}},\\qquad s>0.\\]"
+   }
+  },
+  {
+   "key": "math-3/math3-2025/q5",
+   "no": "2",
+   "type": "essay",
+   "question": {
+    "ar": "٢- أوجد متسلسلة الجيوب التمام (Fourier Cosine series) للدالة \\(f(x)=x\\) عندما \\(x\\in[0,\\pi]\\).",
+    "en": "2- Find the Fourier Cosine series of \\(f(x)=x\\) for \\(x\\in[0,\\pi]\\)"
+   },
+   "modelAnswer": {
+    "ar": "لمتسلسلة الجيوب التمام \\(f(x)=\\frac{a_{0}}{2}+\\sum_{n\\ge1}a_{n}\\cos nx\\):\n\\[a_{0}=\\frac{2}{\\pi}\\int_{0}^{\\pi}x\\,dx=\\pi,\\qquad a_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}x\\cos nx\\,dx=\\frac{2}{\\pi}\\left[\\frac{x\\sin nx}{n}+\\frac{\\cos nx}{n^{2}}\\right]_{0}^{\\pi}=\\frac{2\\big((-1)^{n}-1\\big)}{\\pi n^{2}}.\\]\nإذن \\(a_{n}=0\\) عند \\(n\\) الزوجى و\\(a_{n}=-\\frac{4}{\\pi n^{2}}\\) عند \\(n\\) الفردى، ومنه\n\\[x=\\frac{\\pi}{2}-\\frac{4}{\\pi}\\sum_{k=0}^{\\infty}\\frac{\\cos(2k+1)x}{(2k+1)^{2}},\\qquad 0\\le x\\le\\pi.\\]",
+    "en": "For the cosine series \\(f(x)=\\frac{a_{0}}{2}+\\sum_{n\\ge1}a_{n}\\cos nx\\),\n\\[a_{0}=\\frac{2}{\\pi}\\int_{0}^{\\pi}x\\,dx=\\pi,\\qquad a_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}x\\cos nx\\,dx=\\frac{2}{\\pi}\\left[\\frac{x\\sin nx}{n}+\\frac{\\cos nx}{n^{2}}\\right]_{0}^{\\pi}=\\frac{2\\big((-1)^{n}-1\\big)}{\\pi n^{2}}.\\]\nSo \\(a_{n}=0\\) for even \\(n\\) and \\(a_{n}=-\\frac{4}{\\pi n^{2}}\\) for odd \\(n\\), and\n\\[x=\\frac{\\pi}{2}-\\frac{4}{\\pi}\\sum_{k=0}^{\\infty}\\frac{\\cos(2k+1)x}{(2k+1)^{2}},\\qquad 0\\le x\\le\\pi.\\]"
+   }
+  },
+  {
+   "key": "math-3/math3-2025/q6",
+   "no": "3(a)",
+   "type": "essay",
+   "question": {
+    "ar": "٣- (أ) أثبت أن \\(F_{s}[f^{(n)}(x)](k)=(2\\pi ik)^{n}F_{s}[f(x)](k)\\)، حيث تحويل فورييه \\(F_{s}[f(x)](k)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\).",
+    "en": "3- (a) Prove that \\(F_{s}[f^{(n)}(x)](k)=(2\\pi ik)^{n}F_{s}[f(x)](k)\\), where the Fourier transform \\(F_{s}[f(x)](k)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}\\,dx\\)"
+   },
+   "modelAnswer": {
+    "ar": "نكامل بالأجزاء مع \\(u=e^{-2\\pi ikx}\\) و\\(dv=f'(x)\\,dx\\)، فيكون \\(du=-2\\pi ik\\,e^{-2\\pi ikx}dx\\) و\\(v=f(x)\\):\n\\[F_{s}[f'(x)](k)=\\Big[f(x)e^{-2\\pi ikx}\\Big]_{-\\infty}^{\\infty}+2\\pi ik\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}dx.\\]\nحد النهايات يساوى صفر لأن \\(f(x)\\to0\\) عند \\(x\\to\\pm\\infty\\)، إذن\n\\[F_{s}[f'(x)](k)=2\\pi ik\\,F_{s}[f(x)](k).\\]\nنفرض صحة الصيغة عند \\(n-1\\)، أى \\(F_{s}[f^{(n-1)}](k)=(2\\pi ik)^{n-1}F_{s}[f](k)\\)، ونطبق نتيجة \\(n=1\\) على \\(g=f^{(n-1)}\\):\n\\[F_{s}[f^{(n)}](k)=F_{s}[g'](k)=2\\pi ik\\,F_{s}[g](k)=(2\\pi ik)^{n}F_{s}[f](k).\\]\nوبالاستقراء تصح الصيغة لكل \\(n\\ge1\\).",
+    "en": "Integrate by parts with \\(u=e^{-2\\pi ikx}\\) and \\(dv=f'(x)\\,dx\\), so \\(du=-2\\pi ik\\,e^{-2\\pi ikx}dx\\) and \\(v=f(x)\\):\n\\[F_{s}[f'(x)](k)=\\Big[f(x)e^{-2\\pi ikx}\\Big]_{-\\infty}^{\\infty}+2\\pi ik\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi ikx}dx.\\]\nThe boundary term is zero because \\(f(x)\\to0\\) as \\(x\\to\\pm\\infty\\), so\n\\[F_{s}[f'(x)](k)=2\\pi ik\\,F_{s}[f(x)](k).\\]\nNow assume the formula holds for \\(n-1\\), that is \\(F_{s}[f^{(n-1)}](k)=(2\\pi ik)^{n-1}F_{s}[f](k)\\), and apply the \\(n=1\\) result to \\(g=f^{(n-1)}\\):\n\\[F_{s}[f^{(n)}](k)=F_{s}[g'](k)=2\\pi ik\\,F_{s}[g](k)=(2\\pi ik)^{n}F_{s}[f](k).\\]\nBy induction the formula holds for every \\(n\\ge1\\)."
+   }
+  },
+  {
+   "key": "math-3/math3-2025/q7",
+   "no": "3(b)",
+   "type": "essay",
+   "question": {
+    "ar": "(ب) أوجد معاملات متسلسلة فورييه \\(C_{n}\\).",
+    "en": "(b) Find the Fourier series coefficients \\(C_{n}\\)."
+   },
+   "modelAnswer": {
+    "ar": "الورقة تكتب هذا الجزء من غير تحديد دالة، فتُكتب المعاملات من تعريفها. لدالة \\(f\\) دورتها \\(T\\)، حيث \\(f(x)=\\sum_{n}C_{n}e^{2\\pi inx/T}\\)،\n\\[C_{n}=\\frac{1}{T}\\int_{0}^{T}f(x)\\,e^{-2\\pi inx/T}dx.\\]\nوعندما تكون الدورة \\(2\\pi\\) تصبح \\(C_{n}=\\frac{1}{2\\pi}\\int_{0}^{2\\pi}f(x)e^{-inx}dx\\)، وترتبط المعاملات المركبة بالحقيقية كالآتى:\n\\[C_{0}=\\frac{a_{0}}{2},\\qquad C_{n}=\\frac{a_{n}-ib_{n}}{2},\\qquad C_{-n}=\\frac{a_{n}+ib_{n}}{2}\\quad(n\\ge1).\\]",
+    "en": "The paper prints this part without naming a function, so the coefficients are written from their definition. For a function \\(f\\) of period \\(T\\), with \\(f(x)=\\sum_{n}C_{n}e^{2\\pi inx/T}\\),\n\\[C_{n}=\\frac{1}{T}\\int_{0}^{T}f(x)\\,e^{-2\\pi inx/T}dx.\\]\nFor period \\(2\\pi\\) this reads \\(C_{n}=\\frac{1}{2\\pi}\\int_{0}^{2\\pi}f(x)e^{-inx}dx\\), and the complex coefficients relate to the real ones by\n\\[C_{0}=\\frac{a_{0}}{2},\\qquad C_{n}=\\frac{a_{n}-ib_{n}}{2},\\qquad C_{-n}=\\frac{a_{n}+ib_{n}}{2}\\quad(n\\ge1).\\]"
+   }
+  },
+  {
+   "key": "math-3/math3-2025/q8",
+   "no": "4",
+   "type": "essay",
+   "question": {
+    "ar": "٤- أوجد تحويل Z لمتتابعة الأُسّية \\(X(nT)=e^{-at}\\big|_{t=nT}=e^{-anT}=(e^{-aT})^{n}=K^{n}\\)، حيث \\((a>0)\\) و\\((K=e^{-aT})\\).",
+    "en": "4- Find Z-transform of unit exponential sequence \\(X(nT)=e^{-at}\\big|_{t=nT}=e^{-anT}=(e^{-aT})^{n}=K^{n}\\), where \\((a>0)\\) and \\((K=e^{-aT})\\)"
+   },
+   "modelAnswer": {
+    "ar": "بوضع \\(K=e^{-aT}\\)،\n\\[X(z)=\\sum_{n=0}^{\\infty}K^{n}z^{-n}=1+Kz^{-1}+K^{2}z^{-2}+\\dots=\\frac{1}{1-Kz^{-1}}=\\frac{z}{z-e^{-aT}},\\qquad |z|>e^{-aT}.\\]\nوبما أن \\(a>0\\) فإن \\(K=e^{-aT}<1\\)، فالمتسلسلة الهندسية تتقارب عند \\(|z|>K\\).",
+    "en": "With \\(K=e^{-aT}\\),\n\\[X(z)=\\sum_{n=0}^{\\infty}K^{n}z^{-n}=1+Kz^{-1}+K^{2}z^{-2}+\\dots=\\frac{1}{1-Kz^{-1}}=\\frac{z}{z-e^{-aT}},\\qquad |z|>e^{-aT}.\\]\nSince \\(a>0\\) we have \\(K=e^{-aT}<1\\), so the geometric series converges for \\(|z|>K\\)."
+   }
+  },
+  {
+   "key": "math-3/math3-2025/q9",
+   "no": "5",
+   "type": "essay",
+   "question": {
+    "ar": "٥- أوجد تحويل Z باستخدام symbolic tool box للدالة \\(X(nT)=a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\).",
+    "en": "5- Find Z-transform using symbolic tool box \\(X(nT)=a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\)."
+   },
+   "modelAnswer": {
+    "ar": "نستخدم \\(\\mathcal{Z}\\{a^{n}\\cos\\omega n\\}=\\dfrac{1-az^{-1}\\cos\\omega}{1-2az^{-1}\\cos\\omega+a^{2}z^{-2}}\\) مع \\(\\omega=\\frac{\\pi}{2}\\)، حيث \\(\\cos\\frac{\\pi}{2}=0\\):\n\\[X(z)=\\frac{1}{1+a^{2}z^{-2}}=\\frac{z^{2}}{z^{2}+a^{2}},\\qquad |z|>|a|.\\]\nونفس الناتج من الجمع حدًّا بحد، لأن \\(\\cos\\frac{n\\pi}{2}\\) تساوى \\(0\\) عند \\(n\\) الفردى و\\((-1)^{n/2}\\) عند \\(n\\) الزوجى:\n\\[X(z)=\\sum_{k=0}^{\\infty}(-1)^{k}a^{2k}z^{-2k}=\\frac{1}{1+a^{2}z^{-2}}.\\]",
+    "en": "Use \\(\\mathcal{Z}\\{a^{n}\\cos\\omega n\\}=\\dfrac{1-az^{-1}\\cos\\omega}{1-2az^{-1}\\cos\\omega+a^{2}z^{-2}}\\) with \\(\\omega=\\frac{\\pi}{2}\\), where \\(\\cos\\frac{\\pi}{2}=0\\):\n\\[X(z)=\\frac{1}{1+a^{2}z^{-2}}=\\frac{z^{2}}{z^{2}+a^{2}},\\qquad |z|>|a|.\\]\nThe same answer comes term by term, because \\(\\cos\\frac{n\\pi}{2}\\) is \\(0\\) for odd \\(n\\) and \\((-1)^{n/2}\\) for even \\(n\\):\n\\[X(z)=\\sum_{k=0}^{\\infty}(-1)^{k}a^{2k}z^{-2k}=\\frac{1}{1+a^{2}z^{-2}}.\\]"
+   }
+  }
+ ]
+}

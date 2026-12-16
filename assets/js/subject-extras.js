@@ -72,7 +72,19 @@
      بس، فبنزوّد عليه ورقة الميدتيرم والامتحانات السابقة عشان الرقم يطابق الكروت. */
   function bumpExamsCount() {
     var el = document.querySelector('#tab-exams .tab-count');
-    if (!el) return;
+    /* مادة عندها أوراق سابقة بس (من غير كويزات ولا امتحانات شاملة) مش بيترسم
+       لتبويب الامتحانات عدّاد أصلاً، فبنعمله هنا عشان الرقم يبان. */
+    if (!el) {
+      var added0 = (hasMidterm ? 1 : 0) + papers.length;
+      var tab0 = document.getElementById('tab-exams');
+      if (!added0 || !tab0) return;
+      el = document.createElement('span');
+      el.className = 'tab-count';
+      tab0.appendChild(el);
+      el.textContent = String(added0);
+      el.setAttribute('data-bumped', '1');
+      return;
+    }
     var plain = String(el.textContent).replace(/[٠-٩]/g, function (d) {
       return String('٠١٢٣٤٥٦٧٨٩'.indexOf(d));
     });

@@ -98,6 +98,9 @@
     + 'font:inherit;font-size:13px;line-height:1;text-decoration:none}'
     + '.nav-back:hover,.nav-back:focus-visible{color:var(--text);border-color:var(--accent-line)}'
     + '.nav-back svg{width:14px;height:14px;flex:0 0 auto}'
+    + '.nav-back--exit{margin-inline:24px;color:var(--danger,#D14343);border-color:var(--danger,#D14343);background:transparent}'
+    + '.nav-back--exit:hover,.nav-back--exit:focus-visible{background:rgba(209,67,67,.14);color:var(--danger,#D14343);border-color:var(--danger,#D14343)}'
+    + '@media (max-width:560px){.nav-back--exit{margin-inline:16px}}'
     + '.pnav{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:70;display:grid;'
     + 'grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;'
     + 'padding:10px 14px calc(10px + env(safe-area-inset-bottom, 0px));background:var(--surface);'
@@ -212,9 +215,12 @@
   }
 
   function backArrow() {
-    /* Inside a running exam the pill leaves the exam, so it says خروج. */
-    var running = document.body && document.body.getAttribute('data-page') === 'exam-run';
+    /* من أول ما صفحة الامتحان تفتح (قبل البدء أو أثناءه) الزرار بيخرج من
+       الامتحان، فبيبقى «خروج» وأحمر ومشدود لجوه مع بادنج الصفحة. */
+    var page = document.body && document.body.getAttribute('data-page');
+    var running = page === 'exam-run' || page === 'exam';
     var a = pill(subjectHref, running ? 'خروج من الامتحان' : 'رجوع', running ? 'خروج' : 'رجوع');
+    if (running) a.className = 'nav-back nav-back--exit';
     a.addEventListener('click', function (ev) {
       if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button) return;
       if (sameSiteRef) { ev.preventDefault(); history.back(); }

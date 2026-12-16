@@ -73,6 +73,44 @@
     + '<th class="num">آخر درجة</th><th class="num">المحاولات</th>'
     + '<th class="num">وقت أفضل درجة</th><th>آخر محاولة</th><th></th></tr></thead>';
 
+  /* المحاولات دى محفوظة على الجهاز ده (localStorage) مش على السيرفر، فالزرار ده
+     بيشيلها من الجهاز نفسه، وبيتأكد منه قبل ما يمسح. */
+  var NOTE_ID = 'papers-clear-note';
+  var CLEAR_LABEL = 'امسح محاولات الأوراق السابقة';
+  function addNote(after) {
+    if (!after || document.getElementById(NOTE_ID)) return;
+    var box = document.createElement('div');
+    box.id = NOTE_ID;
+    box.className = 'papers-note';
+    box.setAttribute('dir', 'rtl');
+    box.style.cssText = 'display:flex;flex-wrap:wrap;gap:10px;align-items:center;'
+      + 'justify-content:space-between;margin:12px 0 0;padding:10px 12px;'
+      + 'border:1px solid var(--border,#2a322e);border-radius:var(--radius,12px);'
+      + 'background:var(--raised,#1a211e)';
+    box.innerHTML = '<p class="meta" style="margin:0">محاولات الأوراق السابقة محفوظة على الجهاز ده بس، مش على حسابك.</p>'
+      + '<button class="btn" type="button" id="btn-clear-papers">' + CLEAR_LABEL + '</button>';
+    after.parentNode.insertBefore(box, after.nextSibling);
+    var btn = box.querySelector('#btn-clear-papers');
+    var reset = function () {
+      btn.removeAttribute('data-armed');
+      btn.classList.remove('btn--danger');
+      btn.textContent = CLEAR_LABEL;
+    };
+    btn.addEventListener('click', function () {
+      if (btn.getAttribute('data-armed') !== '1') {
+        btn.setAttribute('data-armed', '1');
+        btn.classList.add('btn--danger');
+        btn.textContent = 'متأكد؟ اضغط تانى للمسح';
+        setTimeout(function () {
+          if (btn.getAttribute('data-armed') === '1') reset();
+        }, 6000);
+        return;
+      }
+      try { localStorage.removeItem(LS); } catch (e) {}
+      safePaint();
+    });
+  }
+
   /* جدول الامتحانات الحقيقى (مش الهيكل اللى بيبان وقت التحميل). */
   function examTable(root) {
     var tables = root.querySelectorAll('table.table');
@@ -87,7 +125,7 @@
   }
 
   function clear(root) {
-    var old = root.querySelectorAll('tr[data-paper-row], [data-papers-table]');
+    var old = root.querySelectorAll('tr[data-paper-row], [data-papers-table], #papers-clear-note');
     for (var i = 0; i < old.length; i++) old[i].parentNode.removeChild(old[i]);
   }
 
@@ -112,7 +150,12 @@
     if (!root) return;
     clear(root);
     var rows = read();
-    if (!rows.length) return;
+    if (!rows.length) {
+      var emptyTable = examTable(root);
+      var emptyBody = emptyTable && emptyTable.querySelector('tbody');
+      if (emptyBody) bumpCount(root, emptyBody.children.length);
+      return;
+    }
     var body = rowsHtml(rows);
 
     var table = examTable(root);
@@ -121,6 +164,7 @@
       if (!tb) return;
       tb.insertAdjacentHTML('beforeend', body);
       bumpCount(root, tb.children.length);
+      addNote(table.closest('.table-wrap') || table);
       return;
     }
 
@@ -129,10 +173,14 @@
     if (root.querySelector('.sk-table') || root.querySelector('.sk-line')) return;
     var anchor = root.querySelector('.empty');
     if (!anchor) return;
-    anchor.insertAdjacentHTML('afterend',
-      '<div class="table-wrap" data-papers-table="1" style="margin-top:18px">'
-      + '<div class="table-scroll"><table class="table">' + HEAD
-      + '<tbody>' + body + '</tbody></table></div></div>');
+    var wrap = document.createElement('div');
+    wrap.className = 'table-wrap';
+    wrap.setAttribute('data-papers-table', '1');
+    wrap.style.marginTop = '18px';
+    wrap.innerHTML = '<div class="table-scroll"><table class="table">' + HEAD
+      + '<tbody>' + body + '</tbody></table></div>';
+    anchor.parentNode.insertBefore(wrap, anchor.nextSibling);
+    addNote(wrap);
   }
 
   var mo = null;

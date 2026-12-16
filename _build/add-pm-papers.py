@@ -1,32 +1,22 @@
 #!/usr/bin/env python3
-"""Add the midterm paper (as it is) and the 2025/2026 papers to إدارة المشروعات.
+"""Add the 2025/2026 papers to إدارة المشروعات.
 
-  midterm  → assets/pdfs/pm-midterm.pdf, shown as-is from the quizzes group
-  papers   → _build/pm-papers.json, rendered by paper.html with a show-answer
-             button per question, no marks, no attempts, no leaderboard
+  papers → _build/pm-papers.json, rendered by paper.html with a show-answer
+           button per question, no marks, no attempts, no leaderboard
+
+The midterm PDF card was dropped from the site and its file deleted, so nothing
+here copies or points at assets/pdfs/pm-midterm.pdf any more.
 """
 import json
 import os
-import shutil
-import subprocess
 import sys
 
 SITE = '/tmp/site'
 CONTENT = os.path.join(SITE, 'assets/js/content.js')
 SUBJECT_ID = 'project-management'
-MIDTERM_SRC = '/downloads/medterm.pdf'
-MIDTERM_REL = 'assets/pdfs/pm-midterm.pdf'
 
 
 def main():
-    src_pdf = os.path.join(SITE, MIDTERM_REL)
-    os.makedirs(os.path.dirname(src_pdf), exist_ok=True)
-    shutil.copyfile(MIDTERM_SRC, src_pdf)
-    pages = 0
-    for line in subprocess.check_output(['pdfinfo', src_pdf], text=True).splitlines():
-        if line.startswith('Pages:'):
-            pages = int(line.split()[1])
-
     spec = json.load(open(os.path.join(SITE, '_build/pm-papers.json'), encoding='utf-8'))
 
     src = open(CONTENT, encoding='utf-8').read()
@@ -65,7 +55,6 @@ def main():
     out = 'window.MZ_CONTENT = ' + json.dumps(doc, ensure_ascii=False, separators=(',', ':')) + ';\n'
     open(CONTENT, 'w', encoding='utf-8').write(out)
 
-    print('midterm: %s, %d pages, %d bytes' % (MIDTERM_REL, pages, os.path.getsize(src_pdf)))
     for p in papers:
         print('paper %s: %d questions' % (p['id'], len(p['questions'])))
 

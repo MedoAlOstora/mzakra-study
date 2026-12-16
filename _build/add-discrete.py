@@ -68,9 +68,17 @@ def _load_lecture_files():
     for f in raw.get('files') or []:
         if f.get('subject') != SUBJECT:
             continue
-        out[int(f['lecture'])] = {
-            'path': f['path'],
-            'name': f.get('original_name') or os.path.basename(f['path']),
+        n = int(f['lecture'])
+        path = f['path']
+        if not os.path.exists(os.path.join(SITE, path)):
+            # lecture-files.json still names the old ds-0N.pdf files; the lecture
+            # PDFs actually published are ds-chN.pdf, so fall back to those.
+            alt = 'assets/lectures/ds-ch%d.pdf' % n
+            if os.path.exists(os.path.join(SITE, alt)):
+                path = alt
+        out[n] = {
+            'path': path,
+            'name': f.get('original_name') or os.path.basename(path),
             'bytes': f.get('bytes'),
             'pages': f.get('pages'),
             'driveId': f.get('drive_id'),

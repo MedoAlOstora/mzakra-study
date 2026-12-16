@@ -108,6 +108,13 @@
     if (q.type) return q.type;
     return q.choices ? 'mcq' : 'essay';
   }
+  var MARK_RE = /[\[\(]\s*([٠-٩0-9]+)\s*(?:درجة|درجات|درجه|mark|marks)\s*[\]\)]/;
+  function printedMark(q) {
+    var qq = q.question || {};
+    var m = String(qq[lang] || '').match(MARK_RE) || String(qq.ar || '').match(MARK_RE)
+      || String(qq.en || '').match(MARK_RE);
+    return m ? m[1] : '';
+  }
   function scored(q) {
     var ty = typeOf(q);
     return ty === 'mcq' || ty === 'tf';
@@ -149,8 +156,8 @@
     if (hasWritten) {
       if (lead) lead += ' ';
       lead += lang === 'en'
-        ? 'The written questions carry no marks: press «Show answer» to read the model answer.'
-        : 'الأسئلة المكتوبة ملهاش درجات: اضغط «عرض الحل» تشوف الإجابة النموذجية.';
+        ? 'The written questions are not graded here: press «Show answer» to read the model answer.'
+        : 'الأسئلة المكتوبة مش بتتصحح على الموقع: اضغط «عرض الحل» تشوف الإجابة النموذجية.';
     }
     var intro = lead ? lead + tail : tail.trim();
 
@@ -205,9 +212,12 @@
       var id = 'q' + (n + 1);
       var label = (lang === 'en' ? 'Question ' : 'سؤال ') + (q.no || (n + 1));
       var dir = lang === 'en' ? 'ltr' : 'rtl';
+      /* الورقة المطبوعة ساعات بتطبع درجة السؤال جوه نصه، زى «[٢٠ درجة]».
+         بنعرضها زى ما هى مطبوعة، ومن غير ما نعدّها على الموقع. */
+      var printed = printedMark(q);
       var marksTxt = scored(q)
         ? '<span class="meta">' + (Number(q.marks) || 0) + ' ' + t('marks', 'درجة') + '</span>'
-        : '<span class="meta">' + t('no marks', 'بدون درجات') + '</span>';
+        : (printed ? '<span class="meta">' + printed + ' ' + t('marks', 'درجة') + '</span>' : '');
 
       html += '<article class="panel' + (scored(q) ? ' paper-q--scored' : ' paper-q--open')
         + '" style="margin-bottom:12px" data-q="' + n + '">'

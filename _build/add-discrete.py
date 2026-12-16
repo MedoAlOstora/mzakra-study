@@ -25,13 +25,13 @@ QUIZ_SRC = os.path.join(SITE, '_build/ds-quiz-pdf')
 SECTION_TITLES = {
     1: ('المجموعات', 'Sets'),
     2: ('العلاقات', 'Relations'),
-    3: ('السكشن الثالث: العلاقة المتعدية بالمصفوفة وشجرة الامتداد الصغرى MST',
-        'Section 3: Transitive Relations by Matrix and Minimum Spanning Tree (MST)'),
-    4: ('السكشن الرابع: الأشجار Trees وأنواعها واجتيازها وشجرة البحث الثنائية BST',
-        'Section 4: Trees, Their Types and Traversals, and the Binary Search Tree (BST)'),
+    3: ('العلاقة المتعدية بالمصفوفة والشجرة الممتدة الصغرى',
+        'Transitive Relations by Matrix and MST'),
+    4: ('الأشجار وأنواعها واجتيازها وشجرة البحث الثنائية',
+        'Trees, Types and Traversals, and the BST'),
     5: ('الشجرة الممتدة الصغرى وأقصر مسار', 'Minimum Spanning Tree & Shortest Path'),
     6: ('الاستقراء الرياضي وتعقيد الوقت', 'Mathematical Induction & Time Complexity'),
-    7: ('التحليل الأولي والـ GCD ودالة أويلر وتشفير RSA',
+    7: ('التحليل الأولي والـGCD ودالة أويلر وRSA',
         'Prime Factorization, GCD, Euler φ & RSA'),
 }
 CHAPTERS = [int(x) for x in os.environ.get('DS_CHAPTERS', '1,2,3,4,5,6,7').split(',')]

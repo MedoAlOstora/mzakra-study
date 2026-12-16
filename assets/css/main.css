@@ -165,3 +165,7 @@
 .paper-figure{margin:0 0 12px}
 .paper-figure img{display:block;max-width:100%;height:auto;border-radius:12px;border:1px solid var(--border);background:#fff}
 .paper-code{margin:0 0 12px;padding:12px 14px;border-radius:12px;background:rgba(127,127,127,.12);overflow-x:auto;direction:ltr;text-align:left;font-size:13px;line-height:1.6;white-space:pre}.sol-part+.sol-part{margin-top:20px;padding-top:16px;border-top:1px dashed var(--border)}.sol-label{display:inline-block;margin:0 0 10px;padding:3px 12px;border-radius:999px;background:rgba(79,169,122,.16);color:var(--accent);font-size:12.5px;font-weight:700;white-space:normal}.sol-text{white-space:pre-wrap}
+
+/* الفوتر: لينكات المواد فى عمودين، وزرار الخروج بالأحمر */
+@media (min-width:640px){.footer-col ul.footer-links--2{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px}}
+.footer-col .footer-signout,.footer-col .footer-signout:hover{color:var(--danger)}

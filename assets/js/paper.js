@@ -200,7 +200,7 @@
         + '" style="margin-bottom:12px" data-q="' + n + '">'
         + '<div class="card-top"><div class="card-tags"><span class="tag tag--summary">'
         + esc(label) + '</span></div>' + marksTxt + '</div>'
-        + '<p dir="' + dir + '" style="margin:8px 0 12px;line-height:1.8">' + fmt(pick(q.question)) + '</p>';
+        + '<div class="paper-q" dir="' + dir + '" style="margin:8px 0 12px;line-height:1.8">' + fmt(pick(q.question)) + '</div>';
 
       /* السؤال ممكن يكون معاه صورة من الورقة المطبوعة: كود أو رسم أو جدول. */
       if (q.image) {

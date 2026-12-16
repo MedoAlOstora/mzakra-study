@@ -146,8 +146,7 @@
         + '<p class="reader-meta">' + esc(en ? nameEn : nameAr) + '</p></div>'
         + '<div class="reader-actions">'
         + '<button class="btn lang-float" type="button" id="full-lang">' + (en ? 'العربية' : 'English') + '</button>'
-        + '<a class="btn btn--accent" id="full-download" href="' + (en ? pdfSpec.en : pdfSpec.ar)
-        + '" target="_blank" rel="noopener">تحميل الملخص</a></div></div>'
+        + '<button class="btn btn--accent" type="button" id="full-download">تحميل الملخص</button></div></div>'
         + '<article class="reader sum-pdf">'
         + list.map(function (src, i) {
             return '<figure class="sum-pdf-page"><img src="' + src + '" alt="'
@@ -158,7 +157,42 @@
         plang = plang === 'ar' ? 'en' : 'ar';
         paintPdf();
       });
+      document.getElementById('full-download').addEventListener('click', askLanguage);
     };
+
+    /* التحميل بيسأل: عربى ولا إنجليزى، وبعدها الملف ينزل على طول. */
+    function grab(l) {
+      var a = document.createElement('a');
+      a.href = l === 'en' ? pdfSpec.en : pdfSpec.ar;
+      a.setAttribute('download', (nameAr || 'ملخص') + ' — الملخص الشامل '
+        + (l === 'en' ? 'English' : 'عربي') + '.pdf');
+      a.setAttribute('rel', 'noopener');
+      a.style.display = 'none';
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () { a.remove(); }, 0);
+    }
+    function askLanguage() {
+      if (document.querySelector('[data-full-dl]')) return;
+      var box = document.createElement('div');
+      box.className = 'dialog-backdrop';
+      box.setAttribute('data-full-dl', '');
+      box.innerHTML = '<div class="dialog" role="dialog" aria-modal="true" aria-labelledby="full-dl-title">'
+        + '<h2 id="full-dl-title">بأى نسخة تحمّل الملخص الشامل؟</h2>'
+        + '<p>ينزل ملف PDF على طول، من غير ما يفتح فى تاب جديدة.</p>'
+        + '<div class="dialog-actions dialog-actions--stack">'
+        + '<button class="btn btn--accent" type="button" id="full-dl-ar">النسخة العربية</button>'
+        + '<button class="btn" type="button" id="full-dl-en">English version</button>'
+        + '<button class="btn btn--ghost" type="button" id="full-dl-no">إلغاء</button>'
+        + '</div></div>';
+      document.body.appendChild(box);
+      function close() { box.remove(); }
+      box.addEventListener('click', function (ev) { if (ev.target === box) close(); });
+      document.getElementById('full-dl-no').addEventListener('click', close);
+      document.getElementById('full-dl-ar').addEventListener('click', function () { close(); grab('ar'); });
+      document.getElementById('full-dl-en').addEventListener('click', function () { close(); grab('en'); });
+    }
+
     paintPdf();
     return;
   }

@@ -54,12 +54,7 @@
         + (lang === 'en' ? 'Page ' : 'صفحة ') + (i + 1) + '" loading="lazy" decoding="async"></figure>';
     }).join('');
     var dl = document.getElementById('sum-download');
-    if (dl) {
-      dl.innerHTML = 'تحميل الملخص';
-      dl.setAttribute('href', pdf(lang));
-      dl.setAttribute('target', '_blank');
-      dl.setAttribute('rel', 'noopener');
-    }
+    if (dl) dl.innerHTML = 'تحميل الملخص';
         var tog = document.getElementById('sum-lang');
     if (tog) {
       tog.textContent = lang === 'en' ? 'العربية' : 'English';
@@ -88,7 +83,44 @@
     if (t.closest('#sum-download')) {
       e.preventDefault();
       e.stopPropagation();
-      window.open(pdf(lang), '_blank', 'noopener');
+      askLanguage();
     }
   }, true);
+
+  /* التحميل بيسأل الأول: عربى ولا إنجليزى، وبعدها ينزل الملف على طول
+     بدل ما يفتحه فى تاب جديدة. */
+  function fileName(l) {
+    var label = l === 'en' ? 'English' : 'عربي';
+    return (subject.nameAr || 'ملخص') + ' — محاضرة ' + n + ' — ملخص ' + label + '.pdf';
+  }
+  function grab(l) {
+    var a = document.createElement('a');
+    a.href = pdf(l);
+    a.setAttribute('download', fileName(l));
+    a.setAttribute('rel', 'noopener');
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { a.remove(); }, 0);
+  }
+  function askLanguage() {
+    if (document.querySelector('[data-sum-dl]')) return;
+    var box = document.createElement('div');
+    box.className = 'dialog-backdrop';
+    box.setAttribute('data-sum-dl', '');
+    box.innerHTML = '<div class="dialog" role="dialog" aria-modal="true" aria-labelledby="sum-dl-title">'
+      + '<h2 id="sum-dl-title">بأى نسخة تحمّل الملخص؟</h2>'
+      + '<p>ينزل ملف PDF على طول، من غير ما يفتح فى تاب جديدة.</p>'
+      + '<div class="dialog-actions dialog-actions--stack">'
+      + '<button class="btn btn--accent" type="button" id="sum-dl-ar">النسخة العربية</button>'
+      + '<button class="btn" type="button" id="sum-dl-en">English version</button>'
+      + '<button class="btn btn--ghost" type="button" id="sum-dl-no">إلغاء</button>'
+      + '</div></div>';
+    document.body.appendChild(box);
+    function close() { box.remove(); }
+    box.addEventListener('click', function (ev) { if (ev.target === box) close(); });
+    document.getElementById('sum-dl-no').addEventListener('click', close);
+    document.getElementById('sum-dl-ar').addEventListener('click', function () { close(); grab('ar'); });
+    document.getElementById('sum-dl-en').addEventListener('click', function () { close(); grab('en'); });
+  }
 })();

@@ -88,9 +88,14 @@ def _load_lecture_files():
             alt = 'assets/lectures/ds-ch%d.pdf' % n
             if os.path.exists(os.path.join(SITE, alt)):
                 path = alt
+        # الأصل كان .docx وبيتنشر PDF، فاسم التحميل لازم يقول .pdf
+        # وإلا المتصفح يحفظ PDF باسم Word والملف يطلع بايظ.
+        name = f.get('original_name') or os.path.basename(path)
+        if not name.lower().endswith('.pdf'):
+            name = os.path.splitext(name)[0] + '.pdf'
         out[n] = {
             'path': path,
-            'name': f.get('original_name') or os.path.basename(path),
+            'name': name,
             'bytes': f.get('bytes'),
             'pages': f.get('pages'),
             'driveId': f.get('drive_id'),

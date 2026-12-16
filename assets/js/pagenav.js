@@ -330,9 +330,7 @@
       if (prev) th += '<a class="btn" href="' + esc(prev.href) + '">' + (prev.href.indexOf('full-summary') >= 0 ? 'الملخص الشامل ›' : 'الملخص السابق ›') + '</a>';
       else th += '<span class="sum-nav-gap"></span>';
       if (next) th += '<a class="btn" href="' + esc(next.href) + '">' + (next.href.indexOf('full-summary') >= 0 ? '‹ الملخص الشامل' : '‹ الملخص التالى') + '</a>';
-      else if (subject && subject.fullSummaryPdf && subject.fullSummaryPdf.pagesAr && subject.fullSummaryPdf.pagesAr.length) {
-        th += '<a class="btn" href="full-summary.html?subject=' + encodeURIComponent(subject.id) + '">‹ الملخص الشامل</a>';
-      } else th += '<span class="sum-nav-gap"></span>';
+      else th += '<span class="sum-nav-gap"></span>';
       top.innerHTML = th;
       main.insertBefore(top, root);
       return;

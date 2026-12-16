@@ -96,11 +96,11 @@ def main():
     sub = [s for s in doc['subjects'] if s['id'] == SUBJECT][0]
 
     p2026 = build('paper-2026', ['M%d' % n for n in range(1, 81)], TF_2026,
-                  'امتحان إدارة أعمال ٢٠٢٦ — الورقة السابقة',
-                  'Business Administration — Past Paper 2026 (2025/2026)')
+                  'امتحان إدارة أعمال ٢٠٢٦',
+                  'Business Administration — Exam 2026 (2025/2026)')
     p2025 = build('paper-2025', MCQ_2025, TF_2025,
-                  'امتحان إدارة أعمال ٢٠٢٥ — الورقة السابقة',
-                  'Business Administration — Past Paper 2025 (2024/2025)')
+                  'امتحان إدارة أعمال ٢٠٢٥',
+                  'Business Administration — Exam 2025 (2024/2025)')
 
     keep = [f for f in sub.get('finals', []) if f['id'] not in ('paper-2026', 'paper-2025')]
     sub['finals'] = keep + [p2026, p2025]

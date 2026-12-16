@@ -59,6 +59,16 @@
       .replace(/&/g, '&amp;').replace(/</g, '&lt;')
       .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
+  /* نص السؤال والإجابة بيتكتب باللاتيك زى باقى الموقع، فبيمر على نفس المنسّق
+     (MZFormat) بدل ما يطلع خام. لو المنسّق مش محمّل بيرجع للنص العادى. */
+  function fmt(t) {
+    if (window.MZFormat && window.MZFormat.prose) return window.MZFormat.prose(t);
+    return esc(t);
+  }
+  function fmtInline(t) {
+    if (window.MZFormat && window.MZFormat.inline) return window.MZFormat.inline(t);
+    return esc(t);
+  }
   function pick(pair) {
     if (!pair) return '';
     return pair[lang] || pair.ar || pair.en || '';
@@ -78,7 +88,7 @@
         chunk = chunk.replace(/^[A-Za-z0-9+#]*\n/, '').replace(/\s+$/, '');
         if (chunk) out += '<pre class="paper-code" dir="ltr">' + esc(chunk) + '</pre>';
       } else if (chunk.trim()) {
-        out += '<div class="sol-text">' + esc(chunk) + '</div>';
+        out += '<div class="sol-text">' + fmt(chunk) + '</div>';
       }
     }
     return out;
@@ -156,7 +166,7 @@
       html += '<label class="paper-choice" data-ci="' + ci + '" dir="' + cdir + '">'
         + '<input type="radio" name="' + name + '" value="' + ci + '"'
         + (answers[idx] === ci ? ' checked' : '') + '>'
-        + '<span>' + esc(c) + '</span></label>';
+        + '<span>' + fmtInline(c) + '</span></label>';
     });
     return html + '</div>';
   }
@@ -170,7 +180,7 @@
       html += '<label class="paper-choice" data-ci="' + ci + '" dir="' + tdir + '">'
         + '<input type="radio" name="q' + idx + '" value="' + v + '"'
         + (answers[idx] === v ? ' checked' : '') + '>'
-        + '<span>' + esc(c) + '</span></label>';
+        + '<span>' + fmtInline(c) + '</span></label>';
     });
     return html + '</div>';
   }
@@ -190,7 +200,7 @@
         + '" style="margin-bottom:12px" data-q="' + n + '">'
         + '<div class="card-top"><div class="card-tags"><span class="tag tag--summary">'
         + esc(label) + '</span></div>' + marksTxt + '</div>'
-        + '<p dir="' + dir + '" style="margin:8px 0 12px;line-height:1.8">' + esc(pick(q.question)) + '</p>';
+        + '<p dir="' + dir + '" style="margin:8px 0 12px;line-height:1.8">' + fmt(pick(q.question)) + '</p>';
 
       /* السؤال ممكن يكون معاه صورة من الورقة المطبوعة: كود أو رسم أو جدول. */
       if (q.image) {
@@ -208,7 +218,7 @@
         html += '<p class="paper-feedback" id="fb-' + n + '" hidden style="margin:10px 0 0"></p>';
         if (q.explanation) {
           html += '<div id="ex-' + n + '" hidden style="margin-top:10px;line-height:1.9" dir="' + dir + '">'
-            + esc(pick(q.explanation)) + '</div>';
+            + fmt(pick(q.explanation)) + '</div>';
         }
       } else {
         html += '<button class="btn btn--accent" type="button" data-sol="' + id

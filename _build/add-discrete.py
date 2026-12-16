@@ -21,6 +21,28 @@ SRC = os.path.join(SITE, 'content/discrete-structure/lectures')
 CHAPTERS = [int(x) for x in os.environ.get('DS_CHAPTERS', '1,2,3,4,5,6,7').split(',')]
 
 
+def _load_summary_pdfs():
+    """Group the rendered page images per summary: ds-l1-ar.pdf -> ds-l1 {ar, en, pagesAr, pagesEn}."""
+    import json as _json
+    path = os.path.join(SITE, '_build/ds-papers/summary-pages.json')
+    if not os.path.exists(path):
+        return {}
+    raw = _json.load(open(path, encoding='utf-8'))
+    out = {}
+    for name, pages in raw.items():
+        lang = 'ar' if name.endswith('-ar.pdf') else 'en' if name.endswith('-en.pdf') else None
+        if not lang:
+            continue
+        base = name[:-(len(lang) + 5)]
+        item = out.setdefault(base, {'ar': None, 'en': None, 'pagesAr': [], 'pagesEn': []})
+        item[lang] = 'assets/summaries/%s.pdf' % name[:-4]
+        item['pages' + ('Ar' if lang == 'ar' else 'En')] = pages
+    return out
+
+
+SUMMARY_PDF = _load_summary_pdfs()
+
+
 def conv_block(b):
     t = b.get('type')
     out = {'type': t}
@@ -184,6 +206,13 @@ def main():
         L['summary'] = conv_summary(spec, n)
         L['hasSummary'] = True
         L['quiz'] = conv_quiz(qspec, n)
+        # Muse's own section summary PDFs, published as they are: the page images
+        # render inline on the summary page and the PDF is the download, the same
+        # way the Information Systems, Technical Writing and Math 3 summaries work.
+        pdf = SUMMARY_PDF.get('ds-l%d' % n)
+        if pdf:
+            L['summaryPdf'] = pdf
+
         L['hasQuiz'] = True
         print('L%d %-55s blocks %d (figures %d, tables %d) | quiz %d q, %d marks'
               % (n, L['summary']['titleEn'][:55], L['summary']['blockCount'],
@@ -234,6 +263,18 @@ def main():
         papers.append(paper)
         print('paper %s: %d essay questions' % (name, len(paper['questions'])))
     sub['papers'] = papers
+
+    # ---- the comprehensive summary PDF, as a card of its own
+    if SUMMARY_PDF.get('ds-full'):
+        sub['fullSummaryPdf'] = SUMMARY_PDF['ds-full']
+        sub['fullSummary'] = {
+            'titleAr': 'الملخص الشامل — هياكل متقطعة',
+            'titleEn': 'Comprehensive Summary — Discrete Structures',
+            'blocks': [], 'schemaVersion': 2, 'sections': 0, 'termCount': 0,
+            'blockCount': 0, 'figureCount': 0, 'tableCount': 0,
+        }
+        print('full summary: %d pages ar, %d pages en'
+              % (len(sub['fullSummaryPdf']['pagesAr']), len(sub['fullSummaryPdf']['pagesEn'])))
 
     sub['lectureCount'] = len(sub['lectures'])
     out = 'window.MZ_CONTENT = ' + json.dumps(doc, ensure_ascii=False, separators=(',', ':')) + ';\n'

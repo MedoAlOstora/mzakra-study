@@ -35,19 +35,9 @@
     return;
   }
 
-  var LS = 'mzakra-papers';
-
-  /* محاولات الأوراق السابقة بتتحفظ على الجهاز نفسه: مفيش ليدر بورد ليها،
-     وبالتالى مش بتروح للباك إند، لكن بتظهر فى «تقدمى» على نفس الجهاز. */
-  function readStore() {
-    try { return JSON.parse(localStorage.getItem(LS) || '[]'); } catch (e) { return []; }
-  }
-  function saveAttempt(rec) {
-    var all = readStore();
-    all.unshift(rec);
-    if (all.length > 200) all = all.slice(0, 200);
-    try { localStorage.setItem(LS, JSON.stringify(all)); } catch (e) {}
-  }
+  /* الأوراق السابقة مش بتتسجل خلاص: مفيش محاولات ولا سجل، ومفيش صفوف ليها
+     فى «تقدمى». اللى كان محفوظ على الجهاز من قبل بيتشال هنا مرة واحدة. */
+  try { localStorage.removeItem('mzakra-papers'); } catch (e) {}
 
   var lang = 'en';
   var answers = {};
@@ -297,21 +287,6 @@
       if (ex) ex.hidden = false;
     });
     lastResult = { got: got, right: right };
-    if (save !== false) {
-      saveAttempt({
-        key: subjectId + '/' + paperId,
-        subjectId: subjectId,
-        paperId: paperId,
-        titleAr: paper.titleAr,
-        titleEn: paper.titleEn,
-        subjectNameAr: subject ? subject.nameAr : '',
-        score: got,
-        total: objectiveMarks,
-        correct: right,
-        questions: objective.length,
-        at: Date.now()
-      });
-    }
     // بعد التسليم الكارت هو اللى بيمسك الأدوات، فبنخفى شريط التسليم/البدء من جديد
     // فوقه عشان مايبقاش فيه زرارين بيعملوا نفس الحاجة.
     var acts = document.getElementById('paper-actions');

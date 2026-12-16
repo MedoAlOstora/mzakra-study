@@ -34,6 +34,18 @@ SECTION_TITLES = {
     7: ('التحليل الأولي والـGCD ودالة أويلر وRSA',
         'Prime Factorization, GCD, Euler φ & RSA'),
 }
+# Each lecture PDF is its own chapter, and it prints its own title on page 1.
+# The cards carry that printed heading, not the section's summary title.
+LECTURE_TITLES = {
+    1: ('المجموعات والمجموعات الجزئية', 'Sets and Subsets'),
+    2: ('العلاقات وخواصها', 'Relations and Their Properties'),
+    3: ('الأشجار والاجتياز والبحث', 'Trees, Traversal and Search'),
+    4: ('الاستقراء الرياضي', 'Mathematical Induction'),
+    5: ('المنطق القضوي', 'Propositional Logic'),
+    6: ('الشجرة الممتدة الصغرى وأقصر المسارات',
+        'Minimum Spanning Trees and Shortest Paths'),
+    7: ('الدوال في علوم الحاسب', 'Functions in Computer Science'),
+}
 CHAPTERS = [int(x) for x in os.environ.get('DS_CHAPTERS', '1,2,3,4,5,6,7').split(',')]
 
 
@@ -231,6 +243,7 @@ def main():
     sub['lectures'] = []
     for n in CHAPTERS:
         title_ar, title_en = SECTION_TITLES[n]
+        lec_ar, lec_en = LECTURE_TITLES[n]
         spec_pdf = SUMMARY_PDF.get('ds-l%d' % n)
         if not spec_pdf:
             sys.exit('section %d: no summary PDF in _build/ds-papers/summary-pages.json' % n)
@@ -253,14 +266,14 @@ def main():
                 'blockCount': 0, 'figureCount': 0, 'tableCount': 0,
             },
             'quiz': conv_quiz(qspec, n),
-            'titleAr': title_ar,
-            'titleEn': title_en,
+            'titleAr': lec_ar,
+            'titleEn': lec_en,
             'file': LECTURE_FILES.get(n),
             'summaryPdf': spec_pdf,
         }
         sub['lectures'].append(L)
         print('L%d %-58s | quiz %d q, %d marks | summary %d pages ar / %d en'
-              % (n, title_en[:58], len(L['quiz']['questions']), L['quiz']['totalMarks'],
+              % (n, lec_en[:58], len(L['quiz']['questions']), L['quiz']['totalMarks'],
                  len(spec_pdf['pagesAr']), len(spec_pdf['pagesEn'])))
 
     # ---- the comprehensive exam: 50 MCQs written from the chapter summaries

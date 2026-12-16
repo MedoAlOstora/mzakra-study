@@ -18,6 +18,22 @@ SITE = '/tmp/site'
 CONTENT = os.path.join(SITE, 'assets/js/content.js')
 SUBJECT = 'discrete-structure'
 SRC = os.path.join(SITE, 'content/discrete-structure/lectures')
+QUIZ_SRC = os.path.join(SITE, '_build/ds-quiz-pdf')
+
+# The seven sections of his Drive «ملخصات» folder. These titles are the section
+# PDFs' own headings; the JSON chapters are no longer the source.
+SECTION_TITLES = {
+    1: ('المجموعات', 'Sets'),
+    2: ('العلاقات', 'Relations'),
+    3: ('العلاقة المتعدية بالمصفوفة والشجرة الممتدة الصغرى',
+        'Transitive Relations by Matrix and Minimum Spanning Tree (MST)'),
+    4: ('الأشجار وأنواعها واجتيازها وشجرة البحث الثنائية',
+        'Trees, Their Types and Traversals, and the Binary Search Tree (BST)'),
+    5: ('الشجرة الممتدة الصغرى وأقصر مسار', 'Minimum Spanning Tree & Shortest Path'),
+    6: ('الاستقراء الرياضي وتعقيد الوقت', 'Mathematical Induction & Time Complexity'),
+    7: ('التحليل الأولي والـGCD ودالة أويلر وتشفير RSA',
+        'Prime Factorization, GCD, Euler phi & RSA'),
+}
 CHAPTERS = [int(x) for x in os.environ.get('DS_CHAPTERS', '1,2,3,4,5,6,7').split(',')]
 
 
@@ -181,43 +197,39 @@ def main():
     sub = [s for s in doc['subjects'] if s['id'] == SUBJECT][0]
     by_n = {L['n']: L for L in sub['lectures']}
 
+    # ---- the seven sections of Muse's «ملخصات» PDFs: summary PDF + our quiz
+    sub['lectures'] = []
     for n in CHAPTERS:
-        L = by_n.get(n)
-        if L is None:
-            # a chapter Muse wrote that has no lecture PDF on the site: it still
-            # gets a card with its summary and quiz, with no lecture file.
-            spec0 = json.load(open(os.path.join(SRC, '%02d-summary.json' % n), encoding='utf-8'))
-            L = {
-                'n': n,
-                'hasSummary': False,
-                'hasQuiz': False,
-                'summary': None,
-                'quiz': None,
-                'file': None,
-                'titleAr': spec0.get('title_ar') or '',
-                'titleEn': spec0.get('title_en') or '',
-            }
-            sub['lectures'].append(L)
-            by_n[n] = L
-        spec = json.load(open(os.path.join(SRC, '%02d-summary.json' % n), encoding='utf-8'))
-        # the quizzes are ours, written from Muse's summary; his old quiz files
-        # were dropped (and trashed in Drive) and are never read here.
-        qspec = {'questions': json.load(open(os.path.join(SITE, '_build/ds-quiz/%02d.json' % n), encoding='utf-8'))}
-        L['summary'] = conv_summary(spec, n)
-        L['hasSummary'] = True
-        L['quiz'] = conv_quiz(qspec, n)
-        # Muse's own section summary PDFs, published as they are: the page images
-        # render inline on the summary page and the PDF is the download, the same
-        # way the Information Systems, Technical Writing and Math 3 summaries work.
-        pdf = SUMMARY_PDF.get('ds-l%d' % n)
-        if pdf:
-            L['summaryPdf'] = pdf
-
-        L['hasQuiz'] = True
-        print('L%d %-55s blocks %d (figures %d, tables %d) | quiz %d q, %d marks'
-              % (n, L['summary']['titleEn'][:55], L['summary']['blockCount'],
-                 L['summary']['figureCount'], L['summary']['tableCount'],
-                 len(L['quiz']['questions']), L['quiz']['totalMarks']))
+        title_ar, title_en = SECTION_TITLES[n]
+        spec_pdf = SUMMARY_PDF.get('ds-l%d' % n)
+        if not spec_pdf:
+            sys.exit('section %d: no summary PDF in _build/ds-papers/summary-pages.json' % n)
+        lec_file = next((L for L in sub['lectures'] if False), None)
+        qpath = os.path.join(QUIZ_SRC, '%02d.json' % n)
+        if not os.path.exists(qpath):
+            sys.exit('section %d: no quiz file at %s' % (n, qpath))
+        qspec = {'questions': json.load(open(qpath, encoding='utf-8'))}
+        L = {
+            'n': n,
+            'hasSummary': True,
+            'hasQuiz': True,
+            'summary': {
+                'titleAr': title_ar,
+                'titleEn': title_en,
+                'keyPointsAr': [], 'keyPointsEn': [], 'terms': [], 'image': None,
+                'comparisons': [], 'sequences': [], 'blocks': [],
+                'schemaVersion': 2, 'sections': 0, 'termCount': 0,
+                'blockCount': 0, 'figureCount': 0, 'tableCount': 0,
+            },
+            'quiz': conv_quiz(qspec, n),
+            'titleAr': title_ar,
+            'titleEn': title_en,
+            'summaryPdf': spec_pdf,
+        }
+        sub['lectures'].append(L)
+        print('L%d %-58s | quiz %d q, %d marks | summary %d pages ar / %d en'
+              % (n, title_en[:58], len(L['quiz']['questions']), L['quiz']['totalMarks'],
+                 len(spec_pdf['pagesAr']), len(spec_pdf['pagesEn'])))
 
     # ---- the comprehensive exam: 50 MCQs written from the chapter summaries
     comp = json.load(open(os.path.join(SITE, '_build/ds-exam/comp.json'), encoding='utf-8'))

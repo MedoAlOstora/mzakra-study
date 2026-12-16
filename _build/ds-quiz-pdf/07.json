@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "A composite number always has:",
+  "question_ar": "العدد المركّب دائمًا له:",
+  "choices_en": [
+   "A prime divisor \\(\\le\\sqrt{n}\\)",
+   "A divisor larger than \\(n\\)",
+   "Exactly two divisors",
+   "No prime divisors"
+  ],
+  "choices_ar": [
+   "قاسم أولي \\(\\le\\sqrt{n}\\)",
+   "قاسم أكبر من \\(n\\)",
+   "قاسمان بالضبط",
+   "لا قواسم أولية"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Divisors come in pairs meeting at \\(\\sqrt{n}\\), so testing up to \\(\\sqrt{n}\\) decides the question.",
+  "explanation_ar": "القواسم تأتي أزواجًا تلتقي عند \\(\\sqrt{n}\\)، فالفحص حتى \\(\\sqrt{n}\\) يحسم الأمر.",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Testing primality up to \\(\\sqrt{n}\\) instead of \\(n-1\\):",
+  "question_ar": "فحص الأولية حتى \\(\\sqrt{n}\\) بدلًا من \\(n-1\\):",
+  "choices_en": [
+   "Gives the same verdict with far less work",
+   "Gives a different verdict",
+   "Only works for even numbers",
+   "Finds the factors themselves"
+  ],
+  "choices_ar": [
+   "يعطي نفس الحكم بعمل أقل بكثير",
+   "يعطي حكمًا مختلفًا",
+   "يعمل للأعداد الزوجية فقط",
+   "يجد العوامل نفسها"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Any divisor above \\(\\sqrt{n}\\) is paired with one below it, so nothing is missed.",
+  "explanation_ar": "أي قاسم فوق \\(\\sqrt{n}\\) له قاسم مقابل تحته، فلا يُفوَّت شيء.",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "The gcd code in the section works by:",
+  "question_ar": "كود الـgcd في السكشن يعمل بـ:",
+  "choices_en": [
+   "Subtracting the smaller from the larger until the two are equal",
+   "Multiplying the two numbers",
+   "Dividing the larger by the smaller once",
+   "Testing every divisor from 2 to \\(n\\)"
+  ],
+  "choices_ar": [
+   "طرح الأصغر من الأكبر حتى يتساوى العددان",
+   "ضرب العددين",
+   "قسمة الأكبر على الأصغر مرة واحدة",
+   "فحص كل قاسم من 2 إلى \\(n\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "That is the subtraction method, the same rule as \\(\\gcd(m,n)=\\gcd(m-n,n)\\).",
+  "explanation_ar": "هذه طريقة الطرح، وهي نفس القاعدة \\(\\gcd(m,n)=\\gcd(m-n,n)\\).",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "\\(\\gcd(0,x)\\) equals:",
+  "question_ar": "\\(\\gcd(0,x)\\) تساوي:",
+  "choices_en": [
+   "\\(x\\)",
+   "\\(0\\)",
+   "\\(1\\)",
+   "\\(x/2\\)"
+  ],
+  "choices_ar": [
+   "\\(x\\)",
+   "\\(0\\)",
+   "\\(1\\)",
+   "\\(x/2\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Zero is divisible by everything, so the other number is the greatest common divisor.",
+  "explanation_ar": "الصفر يقبل القسمة على كل شيء، فيكون العدد الآخر هو القاسم المشترك الأكبر.",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "For a prime \\(p\\) and \\(k\\ge1\\), \\(\\phi(p^{k})\\) equals:",
+  "question_ar": "من أجل عدد أولي \\(p\\) و\\(k\\ge1\\)، فإن \\(\\phi(p^{k})\\) تساوي:",
+  "choices_en": [
+   "\\(p^{k}-p^{k-1}\\)",
+   "\\(p^{k}-1\\)",
+   "\\(p^{k-1}\\)",
+   "\\(p^{k}\\cdot p\\)"
+  ],
+  "choices_ar": [
+   "\\(p^{k}-p^{k-1}\\)",
+   "\\(p^{k}-1\\)",
+   "\\(p^{k-1}\\)",
+   "\\(p^{k}\\cdot p\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Only the multiples of \\(p\\) are disqualified, and they are \\(p^{k-1}\\) of them.",
+  "explanation_ar": "مضاعفات \\(p\\) وحدها هي المستبعدة، وعددها \\(p^{k-1}\\).",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "The general rule for \\(\\phi(n)\\) is:",
+  "question_ar": "القاعدة العامة لـ\\(\\phi(n)\\) هي:",
+  "choices_en": [
+   "\\(n\\prod\\left(1-\\frac{1}{p}\\right)\\) over the distinct primes \\(p\\) dividing \\(n\\)",
+   "\\(n-1\\) always",
+   "\\(n\\prod\\left(1-p\\right)\\)",
+   "The sum of the primes dividing \\(n\\)"
+  ],
+  "choices_ar": [
+   "\\(n\\prod\\left(1-\\frac{1}{p}\\right)\\) على الأعداد الأولية المختلفة \\(p\\) التي تقسم \\(n\\)",
+   "\\(n-1\\) دائمًا",
+   "\\(n\\prod\\left(1-p\\right)\\)",
+   "مجموع الأعداد الأولية التي تقسم \\(n\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Each distinct prime removes its share \\(1/p\\), and the exponent does not enter the factor.",
+  "explanation_ar": "كل عدد أولي مختلف يزيل نصيبه \\(1/p\\)، والأس لا يدخل في العامل.",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "\\(\\phi\\) splits across factors only when:",
+  "question_ar": "\\(\\phi\\) تتوزع على العوامل فقط عندما:",
+  "choices_en": [
+   "The factors are coprime, that is different primes",
+   "The factors are equal",
+   "The number is even",
+   "The number is prime"
+  ],
+  "choices_ar": [
+   "العوامل أولية نسبيًا، أي أعداد أولية مختلفة",
+   "العوامل متساوية",
+   "العدد زوجي",
+   "العدد أولي"
+  ],
+  "correct_index": 0,
+  "explanation_en": "It never splits across the same base, so a prime power is computed whole.",
+  "explanation_ar": "لا تتوزع أبدًا على نفس الأساس، فقوة العدد الأولي تُحسب كاملة.",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In RSA key generation, \\(d\\) is:",
+  "question_ar": "في توليد مفاتيح RSA، الـ\\(d\\) هو:",
+  "choices_en": [
+   "The inverse of \\(e\\) modulo \\(\\phi(n)\\)",
+   "The product \\(pq\\)",
+   "Any number smaller than \\(n\\)",
+   "The inverse of \\(n\\) modulo \\(e\\)"
+  ],
+  "choices_ar": [
+   "معكوس \\(e\\) modulo \\(\\phi(n)\\)",
+   "حاصل الضرب \\(pq\\)",
+   "أي عدد أصغر من \\(n\\)",
+   "معكوس \\(n\\) modulo \\(e\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(d\\cdot e\\bmod\\phi(n)=1\\), found by trying \\(k\\) until \\((\\phi(n)k+1)/e\\) is an integer.",
+  "explanation_ar": "\\(d\\cdot e\\bmod\\phi(n)=1\\)، ويُوجد بتجربة \\(k\\) حتى يصبح \\((\\phi(n)k+1)/e\\) عددًا صحيحًا.",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which pair is published as the public key?",
+  "question_ar": "أي زوج يُنشر كمفتاح عام؟",
+  "choices_en": [
+   "\\(n\\) and \\(e\\)",
+   "\\(p\\) and \\(q\\)",
+   "\\(p\\), \\(q\\) and \\(d\\)",
+   "\\(d\\) and \\(\\phi(n)\\)"
+  ],
+  "choices_ar": [
+   "\\(n\\) و\\(e\\)",
+   "\\(p\\) و\\(q\\)",
+   "\\(p\\) و\\(q\\) و\\(d\\)",
+   "\\(d\\) و\\(\\phi(n)\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The public key locks and is published; \\(p\\), \\(q\\) and \\(d\\) stay private.",
+  "explanation_ar": "المفتاح العام يُغلق ويُنشر، أما \\(p\\) و\\(q\\) و\\(d\\) فتبقى خاصة.",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Modular exponentiation \\(b^{n}\\bmod m\\) is computed by:",
+  "question_ar": "الأس النمطي \\(b^{n}\\bmod m\\) يُحسب بـ:",
+  "choices_en": [
+   "Reducing after every multiplication",
+   "Forming the whole power first",
+   "Dividing \\(n\\) by \\(m\\)",
+   "Adding the exponent to the base"
+  ],
+  "choices_ar": [
+   "الاختزال بعد كل ضرب",
+   "تكوين القوة كاملة أولًا",
+   "قسمة \\(n\\) على \\(m\\)",
+   "جمع الأس مع الأساس"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\((a\\cdot b)\\bmod m=(a\\cdot(b\\bmod m))\\bmod m\\), with squaring for even exponents and one factor split off for odd ones.",
+  "explanation_ar": "\\((a\\cdot b)\\bmod m=(a\\cdot(b\\bmod m))\\bmod m\\)، مع التربيع للأسس الزوجية وفصل عامل للفردية.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "A tree is:",
+  "question_ar": "الشجرة هي:",
+  "choices_en": [
+   "A non-linear structure from one root, with no cycles and one parent per node",
+   "A linear structure of one level",
+   "A graph that may contain cycles",
+   "A structure where a node may have two parents"
+  ],
+  "choices_ar": [
+   "بنية غير خطية من جذر واحد، بلا دورات، ولكل عقدة أب واحد",
+   "بنية خطية من مستوى واحد",
+   "رسم قد يحتوي دورات",
+   "بنية قد يكون للعقدة فيها أبوان"
+  ],
+  "correct_index": 0,
+  "explanation_en": "It branches downward from a single root, and every node except the root has exactly one parent.",
+  "explanation_ar": "تتفرع من جذر واحد، وكل عقدة غير الجذر لها أب واحد بالضبط.",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Siblings are nodes that:",
+  "question_ar": "الـsiblings عقد:",
+  "choices_en": [
+   "Share the same parent",
+   "Are on the same level only",
+   "Have the same value",
+   "Have the same degree"
+  ],
+  "choices_ar": [
+   "تشترك في نفس الأب",
+   "في نفس المستوى فقط",
+   "لها نفس القيمة",
+   "لها نفس الدرجة"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The same parent is required; the same level alone is not enough.",
+  "explanation_ar": "يجب اشتراك الأب؛ المستوى نفسه وحده لا يكفي.",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Height and depth are measured in:",
+  "question_ar": "الـheight والـdepth يُقاسان بـ:",
+  "choices_en": [
+   "Edges, so a leaf has height 0 and the root has depth 0",
+   "Nodes, so a leaf has height 1",
+   "Levels starting at 1",
+   "Degrees"
+  ],
+  "choices_ar": [
+   "الحواف، فالـleaf ارتفاعها 0 والجذر عمقه 0",
+   "العقد، فالـleaf ارتفاعها 1",
+   "المستويات بدءًا من 1",
+   "الدرجات"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Both are counted in edges: height runs from a node down to its deepest leaf, depth from the root down to the node.",
+  "explanation_ar": "كلاهما بالحواف: الارتفاع من العقدة إلى أعمق leaf، والعمق من الجذر إلى العقدة.",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "The degree of a node is:",
+  "question_ar": "درجة العقدة هي:",
+  "choices_en": [
+   "Its number of direct children",
+   "Its depth plus its height",
+   "The number of nodes below it",
+   "Its value"
+  ],
+  "choices_ar": [
+   "عدد أبنائها المباشرين",
+   "عمقها زائد ارتفاعها",
+   "عدد العقد تحتها",
+   "قيمتها"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Degree counts outgoing edges only, so a leaf has degree 0.",
+  "explanation_ar": "الدرجة تعدّ الحواف الخارجة فقط، فالـleaf درجتها 0.",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In the table representation of a tree, the root is:",
+  "question_ar": "في تمثيل الشجرة بجدول، الجذر هو:",
+  "choices_en": [
+   "The ID that never appears in any Left or Right column",
+   "The first row always",
+   "The row with the largest value",
+   "The row with two dashes"
+  ],
+  "choices_ar": [
+   "المعرّف الذي لا يظهر في أي عمود Left أو Right",
+   "الصف الأول دائمًا",
+   "الصف صاحب أكبر قيمة",
+   "الصف الذي فيه شرطتان"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Every node except the root appears as somebody's child; row order does not matter.",
+  "explanation_ar": "كل عقدة غير الجذر تظهر كابن لأحد؛ وترتيب الصفوف لا يؤثر.",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A tree where one node has three children is:",
+  "question_ar": "شجرة فيها عقدة لها ثلاثة أبناء تكون:",
+  "choices_en": [
+   "General, not binary",
+   "Binary",
+   "A BST",
+   "Still binary if the rest has two"
+  ],
+  "choices_ar": [
+   "عامة (general) وليست ثنائية",
+   "ثنائية",
+   "شجرة بحث ثنائية",
+   "ثنائية إن كان الباقي بابنين"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Binarity is tested by every node's degree; more than two children makes it general.",
+  "explanation_ar": "الثنائية تُختبر بدرجة كل عقدة؛ وأكثر من ابنين يجعلها عامة.",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "The BST rule is:",
+  "question_ar": "قاعدة شجرة البحث الثنائية هي:",
+  "choices_en": [
+   "Left subtree \\(\\le\\) parent \\(<\\) right subtree, at every node",
+   "Left subtree \\(<\\) parent \\(<\\) right, for direct children only",
+   "Left subtree \\(>\\) parent \\(>\\) right subtree",
+   "Any order, as long as it is binary"
+  ],
+  "choices_ar": [
+   "الشجرة اليسرى \\(\\le\\) الأب \\(<\\) اليمنى، عند كل عقدة",
+   "اليسرى \\(<\\) الأب \\(<\\) اليمنى، للأبناء المباشرين فقط",
+   "اليسرى \\(>\\) الأب \\(>\\) اليمنى",
+   "أي ترتيب، ما دامت ثنائية"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The order holds for all values in every subtree, and equal values go left.",
+  "explanation_ar": "الترتيب يسري على كل قيم كل شجرة فرعية، والقيم المتساوية تذهب يسارًا.",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Inorder traversal of a BST gives the values:",
+  "question_ar": "المرور Inorder لشجرة بحث ثنائية يعطي القيم:",
+  "choices_en": [
+   "In ascending order",
+   "In descending order",
+   "Starting with the root",
+   "Ending with the root"
+  ],
+  "choices_ar": [
+   "بترتيب تصاعدي",
+   "بترتيب تنازلي",
+   "بدءًا بالجذر",
+   "منتهيًا بالجذر"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Left, then parent, then right on a search tree reads the values from smallest to largest.",
+  "explanation_ar": "يسار ثم الأب ثم يمين في شجرة بحث يقرأ القيم من الأصغر للأكبر.",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which is true of the three traversals?",
+  "question_ar": "أي عبارة صحيحة عن المرور الثلاثة؟",
+  "choices_en": [
+   "Preorder starts with the root and postorder ends with it",
+   "Inorder starts with the root",
+   "Postorder starts with the root",
+   "All three end with the root"
+  ],
+  "choices_ar": [
+   "الـpreorder يبدأ بالجذر والـpostorder ينتهي به",
+   "الـinorder يبدأ بالجذر",
+   "الـpostorder يبدأ بالجذر",
+   "الثلاثة ينتهون بالجذر"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Only the parent's position changes: first in preorder, middle in inorder, last in postorder.",
+  "explanation_ar": "موضع الأب وحده يتغير: أولًا في preorder، ووسطًا في inorder، وأخيرًا في postorder.",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "To rebuild a BST from its preorder sequence:",
+  "question_ar": "لإعادة بناء شجرة بحث من تسلسل preorder:",
+  "choices_en": [
+   "The first value is the root, and the rest splits by comparison with it",
+   "The last value is the root",
+   "The values are copied into postorder directly",
+   "Any value can be the root"
+  ],
+  "choices_ar": [
+   "أول قيمة هي الجذر، والباقي يُقسَّم بالمقارنة معها",
+   "آخر قيمة هي الجذر",
+   "تُنسخ القيم إلى postorder مباشرة",
+   "أي قيمة تصلح جذرًا"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Preorder puts the parent first, so it is the root; smaller values go left, larger right, keeping their order.",
+  "explanation_ar": "الـpreorder يضع الأب أولًا فهو الجذر؛ الأصغر يسارًا والأكبر يمينًا مع حفظ الترتيب.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

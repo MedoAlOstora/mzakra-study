@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "A relation \\(R\\) is transitive when:",
+  "question_ar": "العلاقة \\(R\\) تكون transitive عندما:",
+  "choices_en": [
+   "\\((a,b)\\in R\\) and \\((b,c)\\in R\\) force \\((a,c)\\in R\\)",
+   "Every pair has its reverse",
+   "Every element is related to itself",
+   "No two elements are related"
+  ],
+  "choices_ar": [
+   "\\((a,b)\\in R\\) و\\((b,c)\\in R\\) تفرضان \\((a,c)\\in R\\)",
+   "كل زوج له معكوس",
+   "كل عنصر مرتبط بنفسه",
+   "لا عنصرين مرتبطين"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Every two-step chain must have its direct shortcut.",
+  "explanation_ar": "كل سلسلة من خطوتين يجب أن يكون لها اختصار مباشر.",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In the matrix \\(M_R\\), the row is:",
+  "question_ar": "في المصفوفة \\(M_R\\)، الصف هو:",
+  "choices_en": [
+   "The first element of the pair",
+   "The second element of the pair",
+   "The number of pairs",
+   "Always the diagonal"
+  ],
+  "choices_ar": [
+   "العنصر الأول في الزوج",
+   "العنصر الثاني في الزوج",
+   "عدد الأزواج",
+   "القطر دائمًا"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Rows are the starts and columns the destinations, with one fixed element order.",
+  "explanation_ar": "الصفوف هي البدايات والأعمدة هي النهايات، بترتيب واحد ثابت للعناصر.",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A positive entry \\((i,j)\\) in \\(M_R^{2}\\) means:",
+  "question_ar": "خانة موجبة \\((i,j)\\) في \\(M_R^{2}\\) تعني:",
+  "choices_en": [
+   "Some intermediary \\(k\\) gives the chain \\(i\\to k\\to j\\)",
+   "The pair \\((i,j)\\) is absent",
+   "\\(i\\) and \\(j\\) are equal",
+   "The relation is not transitive"
+  ],
+  "choices_ar": [
+   "يوجد وسيط \\(k\\) يعطي السلسلة \\(i\\to k\\to j\\)",
+   "الزوج \\((i,j)\\) غائب",
+   "\\(i\\) و\\(j\\) متساويان",
+   "العلاقة غير transitive"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The entry counts intermediaries, and their existence is what requires the shortcut.",
+  "explanation_ar": "الخانة تعدّ الوسطاء، ووجودهم هو ما يفرض الاختصار.",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Why is checking two steps enough for transitivity?",
+  "question_ar": "لماذا يكفي فحص خطوتين للـtransitivity؟",
+  "choices_en": [
+   "Longer chains shrink: each two steps are replaced by their shortcut",
+   "Because every relation has at most two steps",
+   "Because the matrix is square",
+   "Because chains longer than two never occur"
+  ],
+  "choices_ar": [
+   "السلاسل الأطول تتقلص: كل خطوتين تُستبدلان باختصارهما",
+   "لأن كل علاقة فيها خطوتان فقط",
+   "لأن المصفوفة مربعة",
+   "لأن السلاسل الأطول من خطوتين لا تحدث"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Replacing pairs of steps by their shortcuts reduces any chain until one pair remains.",
+  "explanation_ar": "استبدال كل خطوتين باختصارهما يقلّص أي سلسلة حتى يبقى زوج واحد.",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "The section writes the test as \\(M_R=M_R^{2}\\). Why is that wrong?",
+  "question_ar": "السكشن يكتب الاختبار \\(M_R=M_R^{2}\\). لماذا هذا خطأ؟",
+  "choices_en": [
+   "Square entries can exceed 1, so positions are compared instead",
+   "Because squaring a matrix is impossible",
+   "Because \\(M_R\\) is not square",
+   "Because transitivity needs three steps"
+  ],
+  "choices_ar": [
+   "خانات المربع قد تتجاوز 1، فتُقارن المواضع بدلًا من القيم",
+   "لأن تربيع المصفوفة مستحيل",
+   "لأن \\(M_R\\) ليست مربعة",
+   "لأن الـtransitivity تحتاج ثلاث خطوات"
+  ],
+  "correct_index": 0,
+  "explanation_en": "An entry counts intermediaries, so the criterion is containment of positive positions.",
+  "explanation_ar": "الخانة تعدّ الوسطاء، فالمعيار هو احتواء المواضع الموجبة.",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A minimum spanning tree of a connected weighted graph has:",
+  "question_ar": "الشجرة الممتدة الصغرى لرسم موصول وموزون لها:",
+  "choices_en": [
+   "\\(V-1\\) edges, no cycle, smallest total cost",
+   "\\(V\\) edges and one cycle",
+   "\\(V-1\\) edges but not necessarily connected",
+   "All the edges of the graph"
+  ],
+  "choices_ar": [
+   "\\(V-1\\) حافة، بلا دورة، وبأقل كلفة كلية",
+   "\\(V\\) حافة ودورة واحدة",
+   "\\(V-1\\) حافة لكن غير موصولة بالضرورة",
+   "كل حواف الرسم"
+  ],
+  "correct_index": 0,
+  "explanation_en": "All vertices connected, no cycles, exactly \\(V-1\\) edges and the minimum total cost.",
+  "explanation_ar": "كل الرؤوس موصولة، بلا دورات، وبالضبط \\(V-1\\) حافة وبأقل كلفة كلية.",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Why is an edge that closes a cycle rejected?",
+  "question_ar": "لماذا تُرفض الحافة التي تُغلق دورة؟",
+  "choices_en": [
+   "Its endpoints are already connected, so it adds nothing new",
+   "It is always the heaviest edge",
+   "It would disconnect the graph",
+   "Because it joins two new components"
+  ],
+  "choices_ar": [
+   "طرفاها موصولان بالفعل، فلا تضيف جديدًا",
+   "لأنها دائمًا الأثقل",
+   "لأنها تفصل الرسم",
+   "لأنها تضم مكوّنين جديدين"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Endpoints already connected means the edge only adds cost, so dropping it keeps connectivity.",
+  "explanation_ar": "طرفان موصولان يعني أن الحافة تزيد الكلفة فقط، وحذفها يحفظ الوصل.",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Kruskal's algorithm scans the edges:",
+  "question_ar": "خوارزمية Kruskal تفحص الحواف:",
+  "choices_en": [
+   "Ascending by cost, accepting those joining two different components",
+   "Descending by cost, accepting the heaviest first",
+   "In the order they appear in the drawing",
+   "Only the edges touching the start vertex"
+  ],
+  "choices_ar": [
+   "تصاعديًا بالكلفة، وتقبل ما يصل مكوّنين مختلفين",
+   "تنازليًا بالكلفة، وتقبل الأثقل أولًا",
+   "بترتيب ظهورها في الرسم",
+   "الحواف الملامسة لرأس البداية فقط"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Cheapest first; an edge is accepted when its endpoints lie in two separate parts.",
+  "explanation_ar": "الأرخص أولًا؛ وتُقبل الحافة عندما يكون طرفاها في جزءين منفصلين.",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Prim's algorithm grows the tree by:",
+  "question_ar": "خوارزمية Prim تنمّي الشجرة بـ:",
+  "choices_en": [
+   "Taking the cheapest edge from a visited vertex to an unvisited one",
+   "Taking the heaviest boundary edge",
+   "Sorting all edges once",
+   "Starting from every vertex at once"
+  ],
+  "choices_ar": [
+   "أخذ أرخص حافة من رأس مزار إلى رأس غير مزار",
+   "أخذ أثقل حافة على الحدود",
+   "ترتيب كل الحواف مرة واحدة",
+   "البدء من كل الرؤوس معًا"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Only the boundary between the tree and the rest is considered, cheapest first.",
+  "explanation_ar": "يُفحص الحد الفاصل بين الشجرة والباقي فقط، والأرخص أولًا.",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which edge is never in a minimum spanning tree?",
+  "question_ar": "أي حافة لا تكون في الشجرة الممتدة الصغرى أبدًا؟",
+  "choices_en": [
+   "The most expensive edge on a cycle",
+   "The cheapest edge in the graph",
+   "Any edge of degree 1",
+   "The edge touching the root"
+  ],
+  "choices_ar": [
+   "أغلى حافة على دورة",
+   "أرخص حافة في الرسم",
+   "أي حافة عند رأس درجته 1",
+   "الحافة الملامسة للجذر"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Dropping the dearest edge of a cycle keeps the graph connected and lowers the cost.",
+  "explanation_ar": "حذف أغلى حافة في دورة يبقي الرسم موصولًا ويقلل الكلفة.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

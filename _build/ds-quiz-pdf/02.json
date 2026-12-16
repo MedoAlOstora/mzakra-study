@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "A relation from \\(A\\) to \\(B\\) is:",
+  "question_ar": "العلاقة من \\(A\\) إلى \\(B\\) هي:",
+  "choices_en": [
+   "A subset of \\(A\\times B\\)",
+   "A subset of \\(A\\)",
+   "A function from \\(B\\) to \\(A\\)",
+   "A subset of \\(B\\times B\\)"
+  ],
+  "choices_ar": [
+   "مجموعة جزئية من \\(A\\times B\\)",
+   "مجموعة جزئية من \\(A\\)",
+   "دالة من \\(B\\) إلى \\(A\\)",
+   "مجموعة جزئية من \\(B\\times B\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "It is a set of ordered pairs \\((a,b)\\) with \\(a\\in A\\) and \\(b\\in B\\).",
+  "explanation_ar": "هي مجموعة أزواج مرتبة \\((a,b)\\) حيث \\(a\\in A\\) و\\(b\\in B\\).",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "The out-degree of an element equals:",
+  "question_ar": "الـout-degree لعنصر يساوي:",
+  "choices_en": [
+   "The sum of its row",
+   "The sum of its column",
+   "The number of loops only",
+   "The number of elements in \\(A\\)"
+  ],
+  "choices_ar": [
+   "مجموع صفه",
+   "مجموع عموده",
+   "عدد الـloops فقط",
+   "عدد عناصر \\(A\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Out-degree counts the arrows leaving, which are the pairs where the element comes first: its row.",
+  "explanation_ar": "الـout-degree يعدّ الأسهم الخارجة، وهي الأزواج التي يكون فيها العنصر أولًا: صفه.",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A relation fails to be reflexive when:",
+  "question_ar": "تفشل العلاقة في أن تكون reflexive عندما:",
+  "choices_en": [
+   "One diagonal pair is missing",
+   "One reversed pair is missing",
+   "One chain is missing its shortcut",
+   "One off-diagonal cell is 1"
+  ],
+  "choices_ar": [
+   "يغيب زوج واحد على القطر",
+   "يغيب زوج معكوس واحد",
+   "سلسلة واحدة بلا اختصار",
+   "خانة واحدة خارج القطر تساوي 1"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Reflexive needs \\((x,x)\\in R\\) for every \\(x\\), so a single missing diagonal pair destroys it.",
+  "explanation_ar": "الـreflexive تحتاج \\((x,x)\\in R\\) لكل \\(x\\)، فغياب زوج واحد على القطر يكسرها.",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Some diagonal pairs are present and some are absent. The relation is:",
+  "question_ar": "بعض أزواج القطر موجود وبعضها غائب. فالعلاقة:",
+  "choices_en": [
+   "Neither reflexive nor irreflexive",
+   "Reflexive",
+   "Irreflexive",
+   "Both reflexive and irreflexive"
+  ],
+  "choices_ar": [
+   "لا reflexive ولا irreflexive",
+   "reflexive",
+   "irreflexive",
+   "reflexive وirreflexive معًا"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The diagonal alone settles it: all present is reflexive, none is irreflexive, a mix is neither.",
+  "explanation_ar": "القطر وحده يحسم الأمر: كله موجود يعني reflexive، ولا شيء يعني irreflexive، والمزيج لا هذه ولا تلك.",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Antisymmetric means:",
+  "question_ar": "الـantisymmetric تعني:",
+  "choices_en": [
+   "For \\(a\\ne b\\), \\((a,b)\\in R\\Rightarrow(b,a)\\notin R\\)",
+   "Every pair has its reverse",
+   "\\((a,a)\\in R\\) for every \\(a\\)",
+   "Every chain is closed"
+  ],
+  "choices_ar": [
+   "من أجل \\(a\\ne b\\): \\((a,b)\\in R\\Rightarrow(b,a)\\notin R\\)",
+   "كل زوج له معكوس",
+   "\\((a,a)\\in R\\) لكل \\(a\\)",
+   "كل سلسلة مغلقة"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Only a reversed pair of distinct elements is forbidden, so loops are allowed.",
+  "explanation_ar": "الممنوع هو الزوج المعكوس لعنصرين مختلفين فقط، فالـloops مسموحة.",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Transitivity fails when:",
+  "question_ar": "تفشل الـtransitivity عندما:",
+  "choices_en": [
+   "A chain exists and its shortcut is missing",
+   "The diagonal is empty",
+   "A pair has no reverse",
+   "The matrix is not symmetric"
+  ],
+  "choices_ar": [
+   "توجد سلسلة ويغيب اختصارها",
+   "القطر خالٍ",
+   "زوج بلا معكوس",
+   "المصفوفة غير متماثلة"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\((a,b)\\) and \\((b,c)\\) require \\((a,c)\\); one missing shortcut is enough to fail.",
+  "explanation_ar": "\\((a,b)\\) و\\((b,c)\\) تفرضان \\((a,c)\\)؛ وغياب اختصار واحد يكفي للفشل.",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "On \\(A=\\{a,b,c\\}\\), \\(R=\\{(a,b)\\}\\). Is \\(R\\) transitive?",
+  "question_ar": "على \\(A=\\{a,b,c\\}\\)، \\(R=\\{(a,b)\\}\\). هل \\(R\\) transitive؟",
+  "choices_en": [
+   "Yes: there is no two-step chain, so it holds vacuously",
+   "No: \\((b,a)\\) is missing",
+   "No: \\((a,a)\\) is missing",
+   "Yes, because it is symmetric"
+  ],
+  "choices_ar": [
+   "نعم: لا توجد سلسلة من خطوتين، فتحقق ضمنيًا",
+   "لا: \\((b,a)\\) غائبة",
+   "لا: \\((a,a)\\) غائبة",
+   "نعم، لأنها symmetric"
+  ],
+  "correct_index": 0,
+  "explanation_en": "If the situation never arises the property holds automatically — vacuous truth.",
+  "explanation_ar": "إذا لم تحدث الحالة أصلًا تتحقق الخاصية تلقائيًا — تحقق ضمني.",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "How is transitivity tested with the matrix \\(M_R\\)?",
+  "question_ar": "كيف تُختبر الـtransitivity بمصفوفة \\(M_R\\)؟",
+  "choices_en": [
+   "The positive positions of \\(M_R^{2}\\) must all be 1s in \\(M_R\\)",
+   "\\(M_R\\) must equal \\(M_R^{2}\\) exactly",
+   "The diagonal must be all 1s",
+   "\\(M_R\\) must be symmetric"
+  ],
+  "choices_ar": [
+   "مواضع القيم الموجبة في \\(M_R^{2}\\) يجب أن تكون 1 في \\(M_R\\)",
+   "يجب أن تتساوى \\(M_R\\) و\\(M_R^{2}\\) بالضبط",
+   "القطر يجب أن يكون كله 1",
+   "\\(M_R\\) يجب أن تكون متماثلة"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Square entries count intermediaries and can exceed 1, so compare positions, not numeric equality.",
+  "explanation_ar": "خانات المربع تعدّ الوسطاء وقد تتجاوز 1، فنقارن المواضع لا التساوي العددي.",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "The empty relation \\(R=\\varnothing\\) on a non-empty set is:",
+  "question_ar": "العلاقة الخالية \\(R=\\varnothing\\) على مجموعة غير خالية:",
+  "choices_en": [
+   "Irreflexive, and symmetric, antisymmetric and transitive vacuously",
+   "Reflexive and symmetric",
+   "Not symmetric and not antisymmetric",
+   "An equivalence relation"
+  ],
+  "choices_ar": [
+   "irreflexive، وsymmetric وantisymmetric وtransitive تحققًا ضمنيًا",
+   "reflexive وsymmetric",
+   "غير symmetric وغير antisymmetric",
+   "علاقة تكافؤ"
+  ],
+  "correct_index": 0,
+  "explanation_en": "No pairs means no loops and nothing to violate, so the three conditional properties hold automatically.",
+  "explanation_ar": "لا أزواج يعني لا loops ولا ما يخالف، فالخصائص الشرطية الثلاث تتحقق تلقائيًا.",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "The full relation \\(R=A\\times A\\) on a set of \\(4\\) elements has:",
+  "question_ar": "العلاقة الكاملة \\(R=A\\times A\\) على مجموعة من \\(4\\) عناصر فيها:",
+  "choices_en": [
+   "\\(16\\) pairs, and it is an equivalence relation",
+   "\\(4\\) pairs, and it is irreflexive",
+   "\\(16\\) pairs, and it is not symmetric",
+   "\\(8\\) pairs, and it is antisymmetric"
+  ],
+  "choices_ar": [
+   "\\(16\\) زوجًا، وهي علاقة تكافؤ",
+   "\\(4\\) أزواج، وهي irreflexive",
+   "\\(16\\) زوجًا، وهي غير symmetric",
+   "\\(8\\) أزواج، وهي antisymmetric"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Every element relates to every element including itself: \\(|A|^{2}=16\\) pairs, reflexive, symmetric and transitive.",
+  "explanation_ar": "كل عنصر مرتبط بكل عنصر بما فيه نفسه: \\(|A|^{2}=16\\) زوجًا، وهي reflexive وsymmetric وtransitive.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

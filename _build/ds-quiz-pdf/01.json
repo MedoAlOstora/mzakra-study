@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "If \\(A=\\{1,2,3\\}\\) and \\(B=\\{3,1,2\\}\\), then:",
+  "question_ar": "إذا كانت \\(A=\\{1,2,3\\}\\) و\\(B=\\{3,1,2\\}\\) فإن:",
+  "choices_en": [
+   "\\(A=B\\)",
+   "\\(A\\subset B\\)",
+   "\\(A\\ne B\\)",
+   "they are equivalent but not equal"
+  ],
+  "choices_ar": [
+   "\\(A=B\\)",
+   "\\(A\\subset B\\)",
+   "\\(A\\ne B\\)",
+   "متكافئتان لكن غير متساويتين"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Order does not change a set, so the two lists are the same set.",
+  "explanation_ar": "الترتيب لا يغيّر المجموعة، فالسردان نفس المجموعة.",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "What is \\(\\left|\\{\\emptyset,\\{\\emptyset\\}\\}\\right|\\)?",
+  "question_ar": "ما قيمة \\(\\left|\\{\\emptyset,\\{\\emptyset\\}\\}\\right|\\)؟",
+  "choices_en": [
+   "\\(0\\)",
+   "\\(1\\)",
+   "\\(2\\)",
+   "\\(3\\)"
+  ],
+  "choices_ar": [
+   "\\(0\\)",
+   "\\(1\\)",
+   "\\(2\\)",
+   "\\(3\\)"
+  ],
+  "correct_index": 2,
+  "explanation_en": "It holds two different elements: the empty set and the set containing it.",
+  "explanation_ar": "فيها عنصران مختلفان: المجموعة الخالية والمجموعة التي تحتويها.",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which form writes a set by the shared property of its elements?",
+  "question_ar": "أي صورة تكتب المجموعة بخاصية مشتركة لعناصرها؟",
+  "choices_en": [
+   "Roster notation \\(A=\\{a_1,\\dots,a_n\\}\\)",
+   "Set-builder notation \\(A=\\{x\\mid P(x)\\}\\)",
+   "Interval notation \\([a,b]\\)",
+   "The power set \\(P(A)\\)"
+  ],
+  "choices_ar": [
+   "سرد العناصر \\(A=\\{a_1,\\dots,a_n\\}\\)",
+   "وصف الخاصية \\(A=\\{x\\mid P(x)\\}\\)",
+   "ترميز الفترات \\([a,b]\\)",
+   "مجموعة القوى \\(P(A)\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Set-builder notation gives the admission test the elements must pass.",
+  "explanation_ar": "وصف الخاصية يعطي اختبار القبول الذي يجتازه العنصر.",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which statement is always true?",
+  "question_ar": "أي عبارة صحيحة دائمًا؟",
+  "choices_en": [
+   "\\(\\emptyset\\subseteq A\\)",
+   "\\(\\{\\emptyset\\}\\subseteq A\\)",
+   "\\(A\\subset A\\)",
+   "\\(\\emptyset\\in A\\)"
+  ],
+  "choices_ar": [
+   "\\(\\emptyset\\subseteq A\\)",
+   "\\(\\{\\emptyset\\}\\subseteq A\\)",
+   "\\(A\\subset A\\)",
+   "\\(\\emptyset\\in A\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The empty set has no element that could offend, so it is a subset of every set; \\(\\{\\emptyset\\}\\subseteq A\\) needs \\(\\emptyset\\in A\\), and no set is a proper subset of itself.",
+  "explanation_ar": "المجموعة الخالية ليس فيها عنصر يخالف، فهي جزئية من أي مجموعة؛ أما \\(\\{\\emptyset\\}\\subseteq A\\) فتحتاج \\(\\emptyset\\in A\\)، ولا مجموعة جزئية فعلية من نفسها.",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Zero belongs to:",
+  "question_ar": "الصفر ينتمي إلى:",
+  "choices_en": [
+   "\\(\\mathbb{N}\\), \\(\\mathbb{Z}\\) and \\(\\mathbb{Q}\\)",
+   "\\(\\mathbb{Z}^{+}\\) only",
+   "\\(\\mathbb{Z}^{-}\\) only",
+   "none of them"
+  ],
+  "choices_ar": [
+   "\\(\\mathbb{N}\\) و\\(\\mathbb{Z}\\) و\\(\\mathbb{Q}\\)",
+   "\\(\\mathbb{Z}^{+}\\) فقط",
+   "\\(\\mathbb{Z}^{-}\\) فقط",
+   "لا شيء منها"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Zero is neither positive nor negative: it is outside \\(\\mathbb{Z}^{+}\\) and \\(\\mathbb{Z}^{-}\\) but inside \\(\\mathbb{N}\\), \\(\\mathbb{Z}\\) and \\(\\mathbb{Q}\\).",
+  "explanation_ar": "الصفر ليس موجبًا ولا سالبًا: خارج \\(\\mathbb{Z}^{+}\\) و\\(\\mathbb{Z}^{-}\\) وداخل \\(\\mathbb{N}\\) و\\(\\mathbb{Z}\\) و\\(\\mathbb{Q}\\).",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A set has \\(5\\) elements. How many proper subsets does it have?",
+  "question_ar": "مجموعة عدد عناصرها \\(5\\). كم عدد مجموعاتها الجزئية الفعلية؟",
+  "choices_en": [
+   "\\(30\\)",
+   "\\(31\\)",
+   "\\(32\\)",
+   "\\(25\\)"
+  ],
+  "choices_ar": [
+   "\\(30\\)",
+   "\\(31\\)",
+   "\\(32\\)",
+   "\\(25\\)"
+  ],
+  "correct_index": 1,
+  "explanation_en": "Subsets are \\(2^{5}=32\\) and the proper subsets exclude the set itself: \\(32-1=31\\).",
+  "explanation_ar": "المجموعات الجزئية \\(2^{5}=32\\)، والفعلية تستبعد المجموعة نفسها: \\(32-1=31\\).",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which identity is correct?",
+  "question_ar": "أي متطابقة صحيحة؟",
+  "choices_en": [
+   "\\(A-B=A-(A\\cap B)\\)",
+   "\\(A-B=B-A\\)",
+   "\\(A-B=A\\cup B\\)",
+   "\\(A-B=A\\cap B\\)"
+  ],
+  "choices_ar": [
+   "\\(A-B=A-(A\\cap B)\\)",
+   "\\(A-B=B-A\\)",
+   "\\(A-B=A\\cup B\\)",
+   "\\(A-B=A\\cap B\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Difference is directional, and removing the shared part gives the same set: \\(A-B=A-(A\\cap B)\\).",
+  "explanation_ar": "الفرق اتجاهي، وإزالة الجزء المشترك تعطي نفس المجموعة: \\(A-B=A-(A\\cap B)\\).",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "If \\(A\\) and \\(B\\) are disjoint, then \\(|A\\cup B|\\) equals:",
+  "question_ar": "إذا كانت \\(A\\) و\\(B\\) منفصلتين (disjoint) فإن \\(|A\\cup B|\\) تساوي:",
+  "choices_en": [
+   "\\(|A|+|B|\\)",
+   "\\(|A|+|B|-|A\\cap B|\\) only",
+   "\\(|A|\\cdot|B|\\)",
+   "\\(|A|\\)"
+  ],
+  "choices_ar": [
+   "\\(|A|+|B|\\)",
+   "\\(|A|+|B|-|A\\cap B|\\) فقط",
+   "\\(|A|\\cdot|B|\\)",
+   "\\(|A|\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Disjoint means \\(|A\\cap B|=0\\), so the counting law collapses to a plain sum — a special case, not the general law.",
+  "explanation_ar": "الانفصال يعني \\(|A\\cap B|=0\\)، فيصير قانون العدّ جمعًا مباشرًا — حالة خاصة لا القانون العام.",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which is true about the complement \\(\\bar{A}\\)?",
+  "question_ar": "أي عبارة صحيحة عن المتممة \\(\\bar{A}\\)؟",
+  "choices_en": [
+   "It is \\(U-A\\) and changes when \\(U\\) changes",
+   "It is always \\(A\\)",
+   "It does not depend on \\(U\\)",
+   "It is \\(A\\cap U\\)"
+  ],
+  "choices_ar": [
+   "هي \\(U-A\\) وتتغير بتغيّر \\(U\\)",
+   "هي \\(A\\) دائمًا",
+   "لا تعتمد على \\(U\\)",
+   "هي \\(A\\cap U\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The complement is everything outside the set but inside the universal set, so a different \\(U\\) gives a different complement.",
+  "explanation_ar": "المتممة كل ما هو خارج المجموعة وداخل \\(U\\)، فإذا تغيرت \\(U\\) تغيرت المتممة.",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In a combined expression, what is computed first?",
+  "question_ar": "في تعبير مركّب، ما الذي يُحسب أولًا؟",
+  "choices_en": [
+   "Complements and parentheses",
+   "Unions from left to right",
+   "Differences first, always",
+   "Whatever is on the right"
+  ],
+  "choices_ar": [
+   "المتممات والأقواس",
+   "الاتحادات من اليسار لليمين",
+   "الفروق أولًا دائمًا",
+   "ما على اليمين"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Work from the inside out: complements and parentheses first, then step by step.",
+  "explanation_ar": "نعمل من الداخل للخارج: المتممات والأقواس أولًا، ثم خطوة بخطوة.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

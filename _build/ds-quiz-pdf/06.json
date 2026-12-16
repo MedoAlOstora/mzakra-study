@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "Why is one half of an induction proof not enough?",
+  "question_ar": "لماذا لا يكفي نصف برهان الاستقراء؟",
+  "choices_en": [
+   "Basis alone proves one case; step alone never starts the chain",
+   "Because the basis is always false",
+   "Because the step is always false",
+   "Because both halves prove the same thing"
+  ],
+  "choices_ar": [
+   "الأساس وحده يثبت حالة واحدة، والخطوة وحدها لا تبدأ السلسلة",
+   "لأن الأساس خاطئ دائمًا",
+   "لأن الخطوة خاطئة دائمًا",
+   "لأن النصفين يثبتان الشيء نفسه"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The basis is the anchor and the step is the relay; each without the other proves nothing.",
+  "explanation_ar": "الأساس هو المرساة والخطوة هي التتابع؛ وكل منهما بلا الآخر لا يثبت شيئًا.",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In the hypothesis part of the proof you:",
+  "question_ar": "في جزء الفرض من البرهان أنت:",
+  "choices_en": [
+   "Assume \\(P(k)\\) for an arbitrary \\(k\\), written out in full",
+   "Assume \\(P(k+1)\\) and derive \\(P(k)\\)",
+   "Substitute \\(n=1\\) only",
+   "Prove \\(P(k)\\) from the basis"
+  ],
+  "choices_ar": [
+   "تفترض \\(P(k)\\) من أجل \\(k\\) عشوائي، مكتوبة كاملة",
+   "تفترض \\(P(k+1)\\) وتستنتج \\(P(k)\\)",
+   "تعوّض \\(n=1\\) فقط",
+   "تثبت \\(P(k)\\) من الأساس"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The hypothesis is borrowed, not proved: it is the substitution rule used in the step.",
+  "explanation_ar": "الفرض مستعار لا مُثبت: وهو قاعدة التعويض المستخدمة في الخطوة.",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "The step \\(P(k)\\Rightarrow P(k+1)\\) starts by:",
+  "question_ar": "الخطوة \\(P(k)\\Rightarrow P(k+1)\\) تبدأ بـ:",
+  "choices_en": [
+   "Splitting the sum to \\(k+1\\) into the sum to \\(k\\) plus the new term",
+   "Replacing \\(k+1\\) by \\(k\\)",
+   "Assuming the conclusion",
+   "Checking the basis again"
+  ],
+  "choices_ar": [
+   "تقسيم المجموع حتى \\(k+1\\) إلى مجموع حتى \\(k\\) زائد الحد الجديد",
+   "استبدال \\(k+1\\) بـ\\(k\\)",
+   "افتراض النتيجة",
+   "إعادة فحص الأساس"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The new term comes from the general term at \\(k+1\\), and the bracket is then replaced by the hypothesis.",
+  "explanation_ar": "الحد الجديد من الحد العام عند \\(k+1\\)، ثم يُستبدل القوس بالفرض.",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which mistake makes an induction proof circular?",
+  "question_ar": "أي خطأ يجعل برهان الاستقراء دائريًا؟",
+  "choices_en": [
+   "Using the goal \\(P(k+1)\\) inside the derivation",
+   "Computing both sides of the basis separately",
+   "Writing the hypothesis in full",
+   "Naming the statement \\(P(n)\\)"
+  ],
+  "choices_ar": [
+   "استخدام الهدف \\(P(k+1)\\) داخل الاستنتاج",
+   "حساب طرفي الأساس منفصلين",
+   "كتابة الفرض كاملًا",
+   "تسمية العبارة \\(P(n)\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Only \\(P(k)\\) may be assumed; aiming the algebra at the target shape is allowed, assuming it is not.",
+  "explanation_ar": "لا يُفترض إلا \\(P(k)\\)؛ ويجوز توجيه الجبر نحو شكل الهدف، لا افتراضه.",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Which order of growth is correct, fastest first?",
+  "question_ar": "أي ترتيب للنمو صحيح، الأسرع أولًا؟",
+  "choices_en": [
+   "\\(1<\\log n<\\sqrt{n}<n<n\\log n<n^{2}<2^{n}\\)",
+   "\\(1<n<\\log n<n^{2}<n\\log n<2^{n}\\)",
+   "\\(2^{n}<n^{2}<n\\log n<n<\\log n<1\\)",
+   "\\(n<\\log n<\\sqrt{n}<1<n^{2}<2^{n}\\)"
+  ],
+  "choices_ar": [
+   "\\(1<\\log n<\\sqrt{n}<n<n\\log n<n^{2}<2^{n}\\)",
+   "\\(1<n<\\log n<n^{2}<n\\log n<2^{n}\\)",
+   "\\(2^{n}<n^{2}<n\\log n<n<\\log n<1\\)",
+   "\\(n<\\log n<\\sqrt{n}<1<n^{2}<2^{n}\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "That is the ladder in the section; a constant is always fastest whatever its value.",
+  "explanation_ar": "هذا هو السلّم في السكشن؛ والثابت أسرع دائمًا مهما كانت قيمته.",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Big-O and Big-Omega are:",
+  "question_ar": "Big-O وBig-Omega هما:",
+  "choices_en": [
+   "An upper bound and a lower bound",
+   "A lower bound and an upper bound",
+   "Both upper bounds",
+   "Both exact fits"
+  ],
+  "choices_ar": [
+   "حد أعلى وحد أدنى",
+   "حد أدنى وحد أعلى",
+   "كلاهما حد أعلى",
+   "كلاهما مطابقة تامة"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(O\\) is the ceiling and \\(\\Omega\\) the floor; \\(\\Theta\\) is the exact order.",
+  "explanation_ar": "\\(O\\) هي السقف و\\(\\Omega\\) هي الأرضية، و\\(\\Theta\\) هي الرتبة نفسها.",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "\\(f=\\Theta(g)\\) means:",
+  "question_ar": "\\(f=\\Theta(g)\\) تعني:",
+  "choices_en": [
+   "\\(f\\) and \\(g\\) have the same order",
+   "\\(f\\) grows strictly slower",
+   "\\(f\\) grows strictly faster",
+   "Nothing about their growth"
+  ],
+  "choices_ar": [
+   "\\(f\\) و\\(g\\) من نفس الرتبة",
+   "\\(f\\) أبطأ تمامًا",
+   "\\(f\\) أسرع تمامًا",
+   "لا شيء عن نموهما"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Theta needs both bounds at the same order, so only the matching order qualifies.",
+  "explanation_ar": "الـTheta تحتاج الحدين بنفس الرتبة، فلا تصلح إلا الرتبة المطابقة.",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "To sort functions quickly you:",
+  "question_ar": "لترتيب الدوال سريعًا أنت:",
+  "choices_en": [
+   "Keep the dominant term and drop coefficients and constants",
+   "Keep every term and its coefficient",
+   "Compare their values at \\(n=1\\)",
+   "Sort them alphabetically"
+  ],
+  "choices_ar": [
+   "تحتفظ بالحد الغالب وتطرح المعاملات والثوابت",
+   "تحتفظ بكل حد ومعامله",
+   "تقارن قيمها عند \\(n=1\\)",
+   "ترتبها أبجديًا"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Simplify, keep the dominant term, and if unsure substitute \\(n=1024\\) so \\(\\log_{2}n=10\\).",
+  "explanation_ar": "بسّط واحتفظ بالحد الغالب، وإن لم تتأكد عوّض \\(n=1024\\) فيكون \\(\\log_{2}n=10\\).",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "How does \\(\\sqrt{n}\\) compare on the ladder?",
+  "question_ar": "كيف يقع \\(\\sqrt{n}\\) على السلّم؟",
+  "choices_en": [
+   "Faster than \\(n\\), slower than \\(\\log n\\)",
+   "Faster than \\(\\log n\\)",
+   "Slower than \\(n^{2}\\) and faster than \\(n\\)",
+   "Equal to \\(n\\)"
+  ],
+  "choices_ar": [
+   "أسرع من \\(n\\) وأبطأ من \\(\\log n\\)",
+   "أسرع من \\(\\log n\\)",
+   "أبطأ من \\(n^{2}\\) وأسرع من \\(n\\)",
+   "تساوي \\(n\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(\\sqrt{n}=n^{1/2}\\) sits between \\(\\log n\\) and \\(n\\).",
+  "explanation_ar": "\\(\\sqrt{n}=n^{1/2}\\) تقع بين \\(\\log n\\) و\\(n\\).",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Substituting \\(n=1024\\) gives:",
+  "question_ar": "التعويض بـ\\(n=1024\\) يعطي:",
+  "choices_en": [
+   "\\(\\log_{2}n=10\\)",
+   "\\(\\log_{2}n=11\\)",
+   "\\(\\log_{2}n=1024\\)",
+   "\\(\\log_{2}n=2\\)"
+  ],
+  "choices_ar": [
+   "\\(\\log_{2}n=10\\)",
+   "\\(\\log_{2}n=11\\)",
+   "\\(\\log_{2}n=1024\\)",
+   "\\(\\log_{2}n=2\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(2^{10}=1024\\), so the logarithm is 10; for 2048 it is 11.",
+  "explanation_ar": "\\(2^{10}=1024\\) فاللوغاريتم 10، ولـ2048 يكون 11.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

@@ -1,0 +1,232 @@
+[
+ {
+  "question_en": "The MST question and the shortest-path question differ because:",
+  "question_ar": "سؤال الشجرة الممتدة الصغرى وسؤال أقصر مسار يختلفان لأن:",
+  "choices_en": [
+   "The MST minimises the total cost of connecting every vertex, the path minimises one route",
+   "The MST minimises one route, the path connects every vertex",
+   "Both minimise the same total",
+   "Both work on one route only"
+  ],
+  "choices_ar": [
+   "الشجرة الصغرى تقلل كلفة توصيل كل الرؤوس، والمسار يقلل طريقًا واحدًا",
+   "الشجرة تقلل طريقًا واحدًا والمسار يوصّل كل الرؤوس",
+   "كلاهما يقلل نفس المجموع",
+   "كلاهما يعمل على طريق واحد"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Cheapest network to build is a different question from cheapest route to travel.",
+  "explanation_ar": "أرخص شبكة تُبنى سؤال مختلف عن أرخص طريق للسفر.",
+  "id": "q1",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A spanning tree needs \\(n-1\\) edges because:",
+  "question_ar": "الشجرة الممتدة تحتاج \\(n-1\\) حافة لأن:",
+  "choices_en": [
+   "Each accepted edge joining two groups reduces the group count by one",
+   "Each vertex needs two edges",
+   "The last edge must close a cycle",
+   "\\(n-1\\) is the number of vertices"
+  ],
+  "choices_ar": [
+   "كل حافة مقبولة تصل مجموعتين تقلل عدد المجموعات بواحد",
+   "كل رأس يحتاج حافتين",
+   "الحافة الأخيرة يجب أن تغلق دورة",
+   "\\(n-1\\) هو عدد الرؤوس"
+  ],
+  "correct_index": 0,
+  "explanation_en": "From \\(n\\) separate vertices to one group takes exactly \\(n-1\\) joins.",
+  "explanation_ar": "من \\(n\\) رأسًا منفصلًا إلى مجموعة واحدة يلزم بالضبط \\(n-1\\) وصلة.",
+  "id": "q2",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Kruskal rejects an edge when:",
+  "question_ar": "Kruskal يرفض الحافة عندما:",
+  "choices_en": [
+   "Its endpoints are already connected",
+   "It is the cheapest remaining edge",
+   "It touches the start vertex",
+   "It has the largest weight on the graph"
+  ],
+  "choices_ar": [
+   "طرفاها موصولان بالفعل",
+   "تكون أرخص حافة متبقية",
+   "تلامس رأس البداية",
+   "تكون أكبر وزن في الرسم"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Connected endpoints mean the edge would form a cycle, adding nothing.",
+  "explanation_ar": "طرفان موصولان يعني أن الحافة تُغلق دورة ولا تضيف شيئًا.",
+  "id": "q3",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Prim's frontier is:",
+  "question_ar": "حدود Prim هي:",
+  "choices_en": [
+   "Edges from visited vertices to unvisited ones",
+   "All edges of the graph",
+   "Edges inside the tree",
+   "The edges of the last vertex added"
+  ],
+  "choices_ar": [
+   "الحواف من الرؤوس المزارة إلى غير المزارة",
+   "كل حواف الرسم",
+   "الحواف داخل الشجرة",
+   "حواف آخر رأس أُضيف"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Only edges crossing from the tree to the outside are candidates, and the cheapest wins.",
+  "explanation_ar": "الحواف العابرة من الشجرة للخارج فقط هي المرشحة، والأرخص يفوز.",
+  "id": "q4",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Dijkstra starts with:",
+  "question_ar": "Dijkstra يبدأ بـ:",
+  "choices_en": [
+   "\\(\\mathrm{dist}(S)=0\\) and every other distance \\(\\infty\\)",
+   "Every distance \\(0\\)",
+   "Every distance \\(\\infty\\) including the source",
+   "\\(\\mathrm{dist}(S)=1\\)"
+  ],
+  "choices_ar": [
+   "\\(\\mathrm{dist}(S)=0\\) وكل المسافات الأخرى \\(\\infty\\)",
+   "كل المسافات \\(0\\)",
+   "كل المسافات \\(\\infty\\) بما فيها المصدر",
+   "\\(\\mathrm{dist}(S)=1\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "The source is at zero and every other vertex has no known route yet.",
+  "explanation_ar": "المصدر عند صفر وكل رأس آخر بلا طريق معروف بعد.",
+  "id": "q5",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "Dijkstra requires non-negative weights because:",
+  "question_ar": "Dijkstra يشترط أوزانًا غير سالبة لأن:",
+  "choices_en": [
+   "Finalising a vertex assumes no later route can be shorter",
+   "Negative weights make the graph disconnected",
+   "The matrix cannot hold negatives",
+   "Negative weights create cycles"
+  ],
+  "choices_ar": [
+   "تثبيت رأس يفترض ألا يكون هناك طريق أقصر لاحقًا",
+   "الأوزان السالبة تفصل الرسم",
+   "المصفوفة لا تحمل سالبًا",
+   "الأوزان السالبة تُنشئ دورات"
+  ],
+  "correct_index": 0,
+  "explanation_en": "A negative edge could beat a distance already declared final, so the guarantee collapses.",
+  "explanation_ar": "حافة سالبة قد تتفوق على مسافة ثُبّتت بالفعل، فيسقط الضمان.)",
+  "id": "q6",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "A neighbour's distance is updated when:",
+  "question_ar": "مسافة الجار تُحدَّث عندما:",
+  "choices_en": [
+   "\\(\\mathrm{dist}(u)+w(u,v)<\\mathrm{dist}(v)\\)",
+   "\\(\\mathrm{dist}(u)+w(u,v)>\\mathrm{dist}(v)\\)",
+   "\\(w(u,v)<\\mathrm{dist}(u)\\)",
+   "Always, at every step"
+  ],
+  "choices_ar": [
+   "\\(\\mathrm{dist}(u)+w(u,v)<\\mathrm{dist}(v)\\)",
+   "\\(\\mathrm{dist}(u)+w(u,v)>\\mathrm{dist}(v)\\)",
+   "\\(w(u,v)<\\mathrm{dist}(u)\\)",
+   "دائمًا، في كل خطوة"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Only an improving candidate replaces the stored distance, and the previous vertex is recorded.",
+  "explanation_ar": "المرشح الأفضل وحده يستبدل المسافة المسجلة، ويُسجَّل الرأس السابق.",
+  "id": "q7",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "In A* and greedy best-first, the score compared is:",
+  "question_ar": "في A* وgreedy best-first، القيمة المقارَنة هي:",
+  "choices_en": [
+   "\\(f=g+h\\) for A* and \\(f=h\\) for greedy",
+   "\\(f=h\\) for A* and \\(f=g+h\\) for greedy",
+   "\\(f=g\\) for both",
+   "\\(f=h-g\\) for both"
+  ],
+  "choices_ar": [
+   "\\(f=g+h\\) في A* و\\(f=h\\) في greedy",
+   "\\(f=h\\) في A* و\\(f=g+h\\) في greedy",
+   "\\(f=g\\) في الاثنين",
+   "\\(f=h-g\\) في الاثنين"
+  ],
+  "correct_index": 0,
+  "explanation_en": "A* adds the cost already paid to the estimate; greedy uses the estimate alone.",
+  "explanation_ar": "A* يجمع الكلفة المدفوعة مع التقدير، وgreedy يستخدم التقدير وحده.",
+  "id": "q8",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "The cost of the answer path is:",
+  "question_ar": "كلفة المسار الناتج هي:",
+  "choices_en": [
+   "The sum of the edge weights on the chosen path",
+   "The final value of \\(f\\)",
+   "The value of \\(h\\) at the goal",
+   "The number of nodes expanded"
+  ],
+  "choices_ar": [
+   "مجموع أوزان الحواف على المسار المختار",
+   "القيمة النهائية لـ\\(f\\)",
+   "قيمة \\(h\\) عند الهدف",
+   "عدد العقد الموسَّعة"
+  ],
+  "correct_index": 0,
+  "explanation_en": "\\(f\\) and \\(h\\) only guide the search; the cost is the weights of the chosen path.",
+  "explanation_ar": "\\(f\\) و\\(h\\) يوجّهان البحث فقط؛ والكلفة هي أوزان المسار المختار.",
+  "id": "q9",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ },
+ {
+  "question_en": "With a heuristic table, the value at the target is:",
+  "question_ar": "مع جدول heuristic، قيمة الهدف تكون:",
+  "choices_en": [
+   "\\(h=0\\)",
+   "\\(h=1\\)",
+   "The largest value in the table",
+   "Equal to \\(g\\)"
+  ],
+  "choices_ar": [
+   "\\(h=0\\)",
+   "\\(h=1\\)",
+   "أكبر قيمة في الجدول",
+   "تساوي \\(g\\)"
+  ],
+  "correct_index": 0,
+  "explanation_en": "Nothing remains to travel at the target, so its estimate is zero; from coordinates \\(h\\) is the straight-line distance.",
+  "explanation_ar": "لا يبقى شيء للسير عند الهدف فتكون تقديره صفرًا؛ ومن الإحداثيات \\(h\\) هي المسافة المستقيمة.",
+  "id": "q10",
+  "type": "mcq",
+  "answer_mode": "mcq",
+  "marks": 1
+ }
+]

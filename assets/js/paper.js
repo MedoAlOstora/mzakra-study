@@ -173,7 +173,7 @@
       + (paper.noteAr || paper.noteEn
         ? '<p class="group-sub" dir="auto">' + esc(pick({ ar: paper.noteAr, en: paper.noteEn })) + '</p>'
         : '')
-      + '<p class="group-sub">' + intro + '</p>' + scoreLine;
+      + '<p class="group-sub" dir="' + (lang === 'en' ? 'ltr' : 'rtl') + '">' + intro + '</p>' + scoreLine;
   }
 
   function choiceList(q, idx) {
@@ -215,9 +215,10 @@
       /* الورقة المطبوعة ساعات بتطبع درجة السؤال جوه نصه، زى «[٢٠ درجة]».
          بنعرضها زى ما هى مطبوعة، ومن غير ما نعدّها على الموقع. */
       var printed = printedMark(q);
+      var mdir = lang === 'en' ? 'ltr' : 'rtl';
       var marksTxt = scored(q)
-        ? '<span class="meta">' + (Number(q.marks) || 0) + ' ' + t('marks', 'درجة') + '</span>'
-        : (printed ? '<span class="meta">' + printed + ' ' + t('marks', 'درجة') + '</span>' : '');
+        ? '<span class="meta" dir="' + mdir + '">' + (Number(q.marks) || 0) + ' ' + t('marks', 'درجة') + '</span>'
+        : (printed ? '<span class="meta" dir="' + mdir + '">' + printed + ' ' + t('marks', 'درجة') + '</span>' : '');
 
       html += '<article class="panel' + (scored(q) ? ' paper-q--scored' : ' paper-q--open')
         + '" style="margin-bottom:12px" data-q="' + n + '">'

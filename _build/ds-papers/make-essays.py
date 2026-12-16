@@ -13,9 +13,13 @@ P = os.path.join(SITE, 'assets/js/practice-questions.js')
 E = []
 
 
-def e(topic, en, ar, aen, aar):
-    E.append({'topic': topic, 'question': {'en': en, 'ar': ar},
-              'modelAnswer': {'en': aen, 'ar': aar}})
+def e(topic, en, ar, aen, aar, image=None, alt_en='', alt_ar=''):
+    item = {'topic': topic, 'question': {'en': en, 'ar': ar},
+            'modelAnswer': {'en': aen, 'ar': aar}}
+    if image:
+        item['image'] = image
+        item['imageAlt'] = {'en': alt_en, 'ar': alt_ar}
+    E.append(item)
 
 
 e('sets',
@@ -122,6 +126,59 @@ e('rsa',
   r"**لماذا النشر آمن:** ضرب عددين أوليين كبيرين سهل، أما استرجاعهما من \(n\) فمستحيل عمليًا، فيبقى \(\phi(n)\) مخفيًا؛ وبدون \(\phi(n)\) لا يمكن حساب \(d\). فالإغلاق بـ\(e\) ليس فتحًا.\n\n"
   r"**المثال:** \(n=3\cdot 11=33\)، و\(\phi=2\cdot 10=20\)، و\(e=7\) حيث \(\gcd(7,20)=1\)، و\(d=3\) لأن \(7\cdot 3=21\equiv1\pmod{20}\). ثم \(C=P^{e}\bmod n=5^{7}\bmod 33\): \(5^{2}=25\) و\(5^{4}=625\equiv31\)، إذن \(5^{7}\equiv31\cdot25\cdot5=3875\equiv14\). النص المشفّر \(14\)، و\(14^{3}\bmod33=5\) يعيد النص الأصلي.")
 
+e('relations',
+  r"The digraph shows a relation \(R\) on \(A=\{1,2,3,4\}\). Write \(R\) as a set of ordered pairs, give its matrix, and decide whether it is reflexive, symmetric, antisymmetric and transitive, with one reason for each verdict.",
+  r"الـdigraph يوضح علاقة \(R\) على \(A=\{1,2,3,4\}\). اكتب \(R\) كمجموعة أزواج مرتبة، وأعطِ مصفوفتها، وحدد هل هي reflexive وsymmetric وantisymmetric وtransitive، مع سبب لكل حكم.",
+  r"**Pairs:** each arrow is one pair, and the loop at \(1\) is \((1,1)\): "
+  r"\[R=\{(1,1),(1,2),(2,3),(3,2),(3,4),(4,1)\}.\]" "\n\n"
+  r"**Matrix:** row = start, column = destination." "\n"
+  r"\[\begin{array}{c|cccc} & 1 & 2 & 3 & 4\\ \hline 1 & 1 & 1 & 0 & 0\\ 2 & 0 & 0 & 1 & 0\\ 3 & 0 & 1 & 0 & 1\\ 4 & 1 & 0 & 0 & 0\end{array}\]" "\n\n"
+  r"**Reflexive?** No: only \((1,1)\) is on the diagonal, and \((2,2),(3,3),(4,4)\) are missing. It is not irreflexive either, so it is a mix." "\n\n"
+  r"**Symmetric?** No: \((1,2)\in R\) but \((2,1)\notin R\)." "\n\n"
+  r"**Antisymmetric?** No: \((2,3)\) and \((3,2)\) are both present between two distinct elements." "\n\n"
+  r"**Transitive?** No: \((1,2)\) and \((2,3)\) are present but \((1,3)\notin R\), so a chain lacks its shortcut.",
+  r"**الأزواج:** كل سهم زوج واحد، والـloop عند \(1\) هو \((1,1)\): "
+  r"\[R=\{(1,1),(1,2),(2,3),(3,2),(3,4),(4,1)\}.\]" "\n\n"
+  r"**المصفوفة:** الصف البداية والعمود النهاية." "\n"
+  r"\[\begin{array}{c|cccc} & 1 & 2 & 3 & 4\\ \hline 1 & 1 & 1 & 0 & 0\\ 2 & 0 & 0 & 1 & 0\\ 3 & 0 & 1 & 0 & 1\\ 4 & 1 & 0 & 0 & 0\end{array}\]" "\n\n"
+  r"**reflexive؟** لا: الموجود على القطر \((1,1)\) فقط، و\((2,2),(3,3),(4,4)\) غائبة. وهي ليست irreflexive أيضًا، فهي مزيج." "\n\n"
+  r"**symmetric؟** لا: \((1,2)\in R\) لكن \((2,1)\notin R\)." "\n\n"
+  r"**antisymmetric؟** لا: \((2,3)\) و\((3,2)\) موجودان بين عنصرين مختلفين." "\n\n"
+  r"**transitive؟** لا: \((1,2)\) و\((2,3)\) موجودان و\((1,3)\notin R\)، فسلسلة بلا اختصار.",
+  image='assets/papers/ds-relation-digraph.svg',
+  alt_en='A digraph on the nodes 1, 2, 3 and 4: a loop at 1, and arrows 1 to 2, 2 to 3, 3 to 2, 3 to 4 and 4 to 1.',
+  alt_ar='digraph على العقد 1 و2 و3 و4: loop عند 1، وأسهم من 1 إلى 2 ومن 2 إلى 3 ومن 3 إلى 2 ومن 3 إلى 4 ومن 4 إلى 1.')
+
+e('trees',
+  r"For the binary tree shown, list the leaves, give the height of the tree and the depth of every node counting the root at depth 0, then write the inorder, preorder and postorder traversals.",
+  r"للشجرة الثنائية الموضحة، اذكر الـleaves، وارتفاع الشجرة، وعمق كل عقدة بعدّ الجذر عند depth 0، ثم اكتب المرور inorder وpreorder وpostorder.",
+  r"**Leaves:** \(2,6,10,14\), the nodes with no children." "\n\n"
+  r"**Depths** (root at 0): \(8\) at \(0\); \(4,12\) at \(1\); \(2,6,10,14\) at \(2\). The height is the largest depth, so \(2\)." "\n\n"
+  r"**Inorder** (left, root, right): \(2,4,6,8,10,12,14\), ascending because the tree is a BST." "\n"
+  r"**Preorder** (root, left, right): \(8,4,2,6,12,10,14\)." "\n"
+  r"**Postorder** (left, right, root): \(2,6,4,10,14,12,8\).",
+  r"**الـleaves:** \(2,6,10,14\)، وهي العقد التي بلا أبناء." "\n\n"
+  r"**الأعماق** (الجذر عند 0): \(8\) عند \(0\)؛ و\(4,12\) عند \(1\)؛ و\(2,6,10,14\) عند \(2\). والارتفاع أكبر عمق، فهو \(2\)." "\n\n"
+  r"**inorder** (يسار، جذر، يمين): \(2,4,6,8,10,12,14\)، تصاعديًا لأن الشجرة BST." "\n"
+  r"**preorder** (جذر، يسار، يمين): \(8,4,2,6,12,10,14\)." "\n"
+  r"**postorder** (يسار، يمين، جذر): \(2,6,4,10,14,12,8\).",
+  image='assets/papers/ds-tree-traversal.svg',
+  alt_en='A binary tree: 8 at the root, 4 and 12 below it, then 2 and 6 under 4, and 10 and 14 under 12.',
+  alt_ar='شجرة ثنائية: 8 جذر، وتحته 4 و12، ثم 2 و6 تحت 4، و10 و14 تحت 12.')
+
+e('kruskal-prim',
+  r"From the weighted graph shown, run Kruskal and Prim from \(a\), list the edges each one accepts and the edges it rejects, and give the total cost.",
+  r"من الرسم الموزون الموضح، شغّل Kruskal وPrim من \(a\)، واذكر الحواف التي يقبلها كل منهما والحواف التي يرفضها، وأعطِ الكلفة الكلية.",
+  r"**Kruskal** sorts the edges: \(a-b=2\), \(d-e=2\), \(a-c=3\), \(b-d=3\), \(d-f=3\), \(b-e=4\), \(c-e=4\), \(b-c=5\), \(e-f=5\). It takes \(a-b\), \(d-e\), \(a-c\), \(b-d\), \(d-f\), and six vertices are then joined by five edges. The rest are rejected as cycles: \(b-e\) and \(c-e\) close \(b-d-e\) together with \(d-e\), and \(b-c\) closes \(a-b-c\) together with \(a-c\)." "\n\n"
+  r"**Prim from \(a\):** \(a-b=2\), \(a-c=3\), then \(b-d=3\), then \(d-e=2\), then \(d-f=3\); every other edge has both ends already inside the tree." "\n\n"
+  r"**Cost:** \(2+2+3+3+3=13\), and both methods give the same tree.",
+  r"**Kruskal** يرتب الحواف: \(a-b=2\)، \(d-e=2\)، \(a-c=3\)، \(b-d=3\)، \(d-f=3\)، \(b-e=4\)، \(c-e=4\)، \(b-c=5\)، \(e-f=5\). ويأخذ \(a-b\) و\(d-e\) و\(a-c\) و\(b-d\) و\(d-f\)، فتصبح الرؤوس الستة موصولة بخمس حواف. والباقي يُرفض لأنه يُغلق دورات: \(b-e\) و\(c-e\) تُغلقان \(b-d-e\) مع \(d-e\)، و\(b-c\) تُغلق \(a-b-c\) مع \(a-c\)." "\n\n"
+  r"**Prim من \(a\):** \(a-b=2\) ثم \(a-c=3\) ثم \(b-d=3\) ثم \(d-e=2\) ثم \(d-f=3\)؛ وكل حافة أخرى طرفاها داخل الشجرة بالفعل." "\n\n"
+  r"**الكلفة:** \(2+2+3+3+3=13\)، والطريقتان تعطيان نفس الشجرة.",
+  image='assets/papers/ds-mst.svg',
+  alt_en='A weighted graph on the vertices a to f: a-b 2, a-c 3, b-c 5, b-d 3, b-e 4, c-e 4, d-e 2, d-f 3, e-f 5.',
+  alt_ar='رسم موزون على الرؤوس a إلى f: a-b 2، a-c 3، b-c 5، b-d 3، b-e 4، c-e 4، d-e 2، d-f 3، e-f 5.')
+
 
 def main():
     src = open(P, encoding='utf-8').read()
@@ -130,14 +187,18 @@ def main():
     data = json.loads(src[i + len('var DATA = '):j])
     items = []
     for n, item in enumerate(E, 1):
-        items.append({
+        q = {
             'key': 'discrete-structure/essay/%d' % n,
             'mode': 'essay',
             'marks': 5,
             'topic': item['topic'],
             'question': item['question'],
             'modelAnswer': item['modelAnswer'],
-        })
+        }
+        if item.get('image'):
+            q['image'] = item['image']
+            q['imageAlt'] = item['imageAlt']
+        items.append(q)
     data['discrete-structure'] = items
     out = src[:i] + 'var DATA = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + src[j:]
     open(P, 'w', encoding='utf-8').write(out)

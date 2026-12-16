@@ -60,7 +60,10 @@
     return a;
   }
 
-  window.MZNav = { back: pill, css: ensureCss };
+  window.MZNav = {
+    back: function (href, label, text) { ensureCss(); return pill(href, label, text); },
+    css: ensureCss
+  };
 
   var params = new URLSearchParams(location.search);
   var subjectId = params.get('subject');

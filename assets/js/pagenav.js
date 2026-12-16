@@ -116,11 +116,30 @@
     list.forEach(function (it, n) { if (it.key === examId) index = n; });
   } else if (kindParam === 'summary' || kindParam === 'lecture') {
     kind = kindParam;
-    subject.lectures.forEach(function (L) {
-      if (kind === 'summary' ? L.hasSummary : L.file) {
+    if (kind === 'summary') {
+      /* Same order as the cards on the subject page: the numbered lecture
+         summaries, then the comprehensive summary, then any flagged extra
+         (the doctor's summary) last. */
+      var numbered = [], extras = [];
+      subject.lectures.forEach(function (L) {
+        if (!L.hasSummary) return;
+        if (L.hideInList) extras.push(L); else numbered.push(L);
+      });
+      numbered.forEach(function (L) {
         list.push({ key: L.n, label: lectureLabel(L), href: lectureHref(L, kind), lecture: L });
+      });
+      var hasFull = !!(subject.fullSummaryPdf && subject.fullSummaryPdf.pagesAr && subject.fullSummaryPdf.pagesAr.length);
+      if (hasFull) {
+        list.push({ key: 'full', label: 'الملخص الشامل', href: 'full-summary.html?subject=' + encodeURIComponent(subject.id) });
       }
-    });
+      extras.forEach(function (L) {
+        list.push({ key: L.n, label: lectureLabel(L), href: lectureHref(L, kind), lecture: L });
+      });
+    } else {
+      subject.lectures.forEach(function (L) {
+        if (L.file) list.push({ key: L.n, label: lectureLabel(L), href: lectureHref(L, kind), lecture: L });
+      });
+    }
     list.forEach(function (it, n) { if (it.key === lectureParam) { index = n; current = it.lecture; } });
   }
   var isRunnerPage = document.body && document.body.getAttribute('data-page') === 'exam-run';
@@ -308,9 +327,9 @@
       top.className = 'sum-nav sum-nav--top';
       top.setAttribute('aria-label', 'التنقل بين الملخصات');
       var th = '';
-      if (prev) th += '<a class="btn" href="' + esc(prev.href) + '">الملخص السابق ›</a>';
+      if (prev) th += '<a class="btn" href="' + esc(prev.href) + '">' + (prev.href.indexOf('full-summary') >= 0 ? 'الملخص الشامل ›' : 'الملخص السابق ›') + '</a>';
       else th += '<span class="sum-nav-gap"></span>';
-      if (next) th += '<a class="btn" href="' + esc(next.href) + '">‹ الملخص التالى</a>';
+      if (next) th += '<a class="btn" href="' + esc(next.href) + '">' + (next.href.indexOf('full-summary') >= 0 ? '‹ الملخص الشامل' : '‹ الملخص التالى') + '</a>';
       else if (subject && subject.fullSummaryPdf && subject.fullSummaryPdf.pagesAr && subject.fullSummaryPdf.pagesAr.length) {
         th += '<a class="btn" href="full-summary.html?subject=' + encodeURIComponent(subject.id) + '">‹ الملخص الشامل</a>';
       } else th += '<span class="sum-nav-gap"></span>';

@@ -216,9 +216,10 @@
          بنعرضها زى ما هى مطبوعة، ومن غير ما نعدّها على الموقع. */
       var printed = printedMark(q);
       var mdir = lang === 'en' ? 'ltr' : 'rtl';
+      function markWord(v) { return String(v) === '1' ? t('mark', 'درجة') : t('marks', 'درجة'); }
       var marksTxt = scored(q)
-        ? '<span class="meta" dir="' + mdir + '">' + (Number(q.marks) || 0) + ' ' + t('marks', 'درجة') + '</span>'
-        : (printed ? '<span class="meta" dir="' + mdir + '">' + printed + ' ' + t('marks', 'درجة') + '</span>' : '');
+        ? '<span class="meta" dir="' + mdir + '">' + (Number(q.marks) || 0) + ' ' + markWord(Number(q.marks) || 0) + '</span>'
+        : (printed ? '<span class="meta" dir="' + mdir + '">' + printed + ' ' + markWord(printed) + '</span>' : '');
 
       html += '<article class="panel' + (scored(q) ? ' paper-q--scored' : ' paper-q--open')
         + '" style="margin-bottom:12px" data-q="' + n + '">'

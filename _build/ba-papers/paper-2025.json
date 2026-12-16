@@ -1,0 +1,3690 @@
+{
+ "id": "paper-2025",
+ "key": "business-administration/paper-2025",
+ "scope": "final",
+ "titleAr": "امتحان إدارة أعمال ٢٠٢٥ — الورقة السابقة",
+ "titleEn": "Business Administration — Past Paper 2025 (2024/2025)",
+ "totalMarks": 60,
+ "questions": [
+  {
+   "key": "business-administration/paper-2025/q1",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى نوع من المهارات بيساعد على تصور المنظمة كلها؟",
+    "en": "Which type of skill helps visualize the entire organization?"
+   },
+   "choices": {
+    "ar": [
+     "تقنية",
+     "علاقات إنسانية",
+     "مفاهيمية",
+     "تكيّفية"
+    ],
+    "en": [
+     "Technical",
+     "Human relations",
+     "Conceptual",
+     "Coping"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "المهارة المفاهيمية هى القدرة على رؤية المنظمة ككل وكيف تتركب أجزاؤها.",
+    "en": "Conceptual skill is the ability to see the organisation as a whole and how its parts fit."
+   },
+   "id": "business-administration-paper-2025-q1"
+  },
+  {
+   "key": "business-administration/paper-2025/q2",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه اللى لازم لتطوير أى مهارة؟",
+    "en": "What is necessary for developing a skill?"
+   },
+   "choices": {
+    "ar": [
+     "موهبة فطرية",
+     "قراءة كتير",
+     "التدريب والخبرة الشخصية",
+     "التعليم الرسمى"
+    ],
+    "en": [
+     "Inborn talent",
+     "Extensive reading",
+     "Practice and personal experience",
+     "Formal education"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "المهارة بتيجى من التدريب والخبرة، مش من الموهبة أو القراءة بس.",
+    "en": "Skills come from practice and experience, not from talent or reading alone."
+   },
+   "id": "business-administration-paper-2025-q2"
+  },
+  {
+   "key": "business-administration/paper-2025/q3",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى مهارة تشمل فهم الأدوات والأساليب اللى بيحتاجها الموظفون؟",
+    "en": "Which skill involves understanding the tools and techniques needed by employees?"
+   },
+   "choices": {
+    "ar": [
+     "مهارة العلاقات الإنسانية",
+     "المهارة المفاهيمية",
+     "المهارة التقنية",
+     "مهارة التكيّف"
+    ],
+    "en": [
+     "Human relations skill",
+     "Conceptual skill",
+     "Technical skill",
+     "Coping skill"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "المهارة التقنية هى فهم واستخدام أدوات وأساليب العمل نفسه.",
+    "en": "Technical skill is understanding and using the tools and techniques of the work itself."
+   },
+   "id": "business-administration-paper-2025-q3"
+  },
+  {
+   "key": "business-administration/paper-2025/q4",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه خصيصة مهارة العلاقات الإنسانية؟",
+    "en": "What is a characteristic of human relations skill?"
+   },
+   "choices": {
+    "ar": [
+     "إتقان أساليب العمل",
+     "القدرة على التفاعل الفعّال مع الناس",
+     "تخطيط استراتيجيات المنظمة",
+     "توزيع الموارد بكفاءة"
+    ],
+    "en": [
+     "Mastery of job-related techniques",
+     "The ability to interact effectively with people",
+     "Planning organizational strategies",
+     "Allocating resources efficiently"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "مهارة العلاقات الإنسانية هى التعامل مع الناس وبيهم بفاعلية.",
+    "en": "Human relations skill is working with and through people effectively."
+   },
+   "id": "business-administration-paper-2025-q4"
+  },
+  {
+   "key": "business-administration/paper-2025/q5",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى مهارة ضرورية للإدارة العليا؟",
+    "en": "What skill is vital for top managers?"
+   },
+   "choices": {
+    "ar": [
+     "مهارة العلاقات الإنسانية",
+     "المهارة التقنية",
+     "المهارة المفاهيمية",
+     "مهارة التكيّف"
+    ],
+    "en": [
+     "Human relations skill",
+     "Technical skill",
+     "Conceptual skill",
+     "Coping skill"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "الإدارة العليا شغلها الرؤية والاستراتيجية، فالمهارة المفاهيمية أهم عندها.",
+    "en": "Top management works on vision and strategy, so conceptual skill matters most there."
+   },
+   "id": "business-administration-paper-2025-q5"
+  },
+  {
+   "key": "business-administration/paper-2025/q6",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى مهارة بتخليك تدرك مشاعر الآخرين؟",
+    "en": "Which skill allows recognizing others’ feelings?"
+   },
+   "choices": {
+    "ar": [
+     "المهارة المفاهيمية",
+     "المهارة التقنية",
+     "مهارة العلاقات الإنسانية",
+     "مهارة التكيّف"
+    ],
+    "en": [
+     "Conceptual skill",
+     "Technical skill",
+     "Human relations skill",
+     "Coping skill"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "إدراك مشاعر الناس والاستجابة ليها هى مهارة العلاقات الإنسانية.",
+    "en": "Reading and responding to people’s feelings is the human relations skill."
+   },
+   "id": "business-administration-paper-2025-q6"
+  },
+  {
+   "key": "business-administration/paper-2025/q7",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "ليه الصبر مهم للمديرين؟",
+    "en": "Why is patience important for managers?"
+   },
+   "choices": {
+    "ar": [
+     "لتجنب الخلافات تمامًا",
+     "لإدارة الموارد بشكل أفضل",
+     "للفرق بين الصبر والفعل المطلوب",
+     "لتقييد حرية الموظفين"
+    ],
+    "en": [
+     "To avoid conflicts entirely",
+     "To manage resources better",
+     "To differentiate between patience and action",
+     "To limit employee freedom"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "الصبر لازم يتوازن مع الفعل؛ المدير لازم يعرف امتى يستنى وامتى يتحرك.",
+    "en": "Patience has to be balanced with action; the manager must know when to wait and when to act."
+   },
+   "id": "business-administration-paper-2025-q7"
+  },
+  {
+   "key": "business-administration/paper-2025/q8",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى دور بيشمل تعليم وتدريب العاملين؟",
+    "en": "What role involves educating and training staff?"
+   },
+   "choices": {
+    "ar": [
+     "معالج الاضطرابات",
+     "مستوعب الضغط",
+     "مدرب العاملين",
+     "موزع الموارد"
+    ],
+    "en": [
+     "Disturbance handler",
+     "Pressure absorber",
+     "Staff trainer",
+     "Resource allocator"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "تعليم الناس وتطويرهم هو دور مدرب العاملين.",
+    "en": "Training and developing people is the staff trainer role."
+   },
+   "id": "business-administration-paper-2025-q8"
+  },
+  {
+   "key": "business-administration/paper-2025/q9",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى دور بيستوعب الضغط داخل المنظمة؟",
+    "en": "Which role involves absorbing stress within the organization?"
+   },
+   "choices": {
+    "ar": [
+     "المفاوض",
+     "موزع الموارد",
+     "مستوعب الضغط",
+     "معالج الاضطرابات"
+    ],
+    "en": [
+     "Negotiator",
+     "Resource allocator",
+     "Pressure absorber",
+     "Disturbance handler"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "مستوعب الضغط بياخد الضغط عشان ما ينتشرش فى الوحدة.",
+    "en": "The pressure absorber takes the stress so it does not spread through the unit."
+   },
+   "id": "business-administration-paper-2025-q9"
+  },
+  {
+   "key": "business-administration/paper-2025/q10",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إزاى المدير يحافظ على سير عمل المنظمة؟",
+    "en": "How does a manager maintain organizational functionality?"
+   },
+   "choices": {
+    "ar": [
+     "بتقليل التواصل",
+     "بتشغيل الدورات بسلاسة",
+     "بتجاهل الاضطرابات",
+     "بتفويض القرارات بالكامل"
+    ],
+    "en": [
+     "By minimizing communication",
+     "By running cycles smoothly",
+     "By ignoring disturbances",
+     "By delegating decisions entirely"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الحفاظ على عمل المنظمة معناه إن دوراتها تفضل شغالة بسلاسة.",
+    "en": "Keeping the organisation working means keeping its cycles running smoothly."
+   },
+   "id": "business-administration-paper-2025-q10"
+  },
+  {
+   "key": "business-administration/paper-2025/q11",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه اللى بيستخدمه المدير للحفاظ على روابط المعلومات الداخلية والخارجية؟",
+    "en": "What does a manager use to maintain external and internal information links?"
+   },
+   "choices": {
+    "ar": [
+     "إتقان مهارات التواصل",
+     "الخبرة التقنية",
+     "إرشادات تقارير صارمة",
+     "مستشارين خارجيين"
+    ],
+    "en": [
+     "Mastery of communication skills",
+     "Technical expertise",
+     "Strict reporting guidelines",
+     "External consultants"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "روابط المعلومات بتتحفظ بمهارة التواصل.",
+    "en": "Information links are kept through communication skill."
+   },
+   "id": "business-administration-paper-2025-q11"
+  },
+  {
+   "key": "business-administration/paper-2025/q12",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى دور بيشمل متابعة أداء الموظفين؟",
+    "en": "Which role includes inspecting employee performance?"
+   },
+   "choices": {
+    "ar": [
+     "معالج الاضطرابات",
+     "المراقب",
+     "الباحث عن المعلومات",
+     "المفاوض"
+    ],
+    "en": [
+     "Disturbance handler",
+     "Monitor",
+     "Information seeker",
+     "Negotiator"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "دور المراقب بيتابع الأداء والمعلومات اللى بتوضحه.",
+    "en": "The monitor role watches performance and the information that shows it."
+   },
+   "id": "business-administration-paper-2025-q12"
+  },
+  {
+   "key": "business-administration/paper-2025/q13",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إزاى المدير يتعامل مع الخلافات داخل المنظمة؟",
+    "en": "How does a manager handle disputes within the organization?"
+   },
+   "choices": {
+    "ar": [
+     "بتوزيع الموارد",
+     "بإدارة الاضطرابات",
+     "بتقليل التواصل",
+     "بتجنب الخلافات"
+    ],
+    "en": [
+     "By allocating resources",
+     "By managing disturbances",
+     "By minimizing communication",
+     "By avoiding conflicts"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الخلافات اضطرابات، والمدير بيعالجها بدور معالج الاضطرابات.",
+    "en": "Disputes are disturbances, and the manager handles them as the disturbance handler."
+   },
+   "id": "business-administration-paper-2025-q13"
+  },
+  {
+   "key": "business-administration/paper-2025/q14",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "توزيع التمويل والعاملين يقع تحت أى دور إدارى؟",
+    "en": "Allocating funding and staff falls under which managerial role?"
+   },
+   "choices": {
+    "ar": [
+     "معالج الاضطرابات",
+     "موزع الموارد",
+     "المفاوض",
+     "المدرب"
+    ],
+    "en": [
+     "Disturbance handler",
+     "Resource allocator",
+     "Negotiator",
+     "Trainer"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الفلوس والناس موارد، فده دور موزع الموارد.",
+    "en": "Money and people are resources, so this is the resource allocator role."
+   },
+   "id": "business-administration-paper-2025-q14"
+  },
+  {
+   "key": "business-administration/paper-2025/q15",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه اللى لازم المدير يحلله لتحسين أداء الفريق؟",
+    "en": "What should a manager analyze to improve team performance?"
+   },
+   "choices": {
+    "ar": [
+     "السير الذاتية للموظفين",
+     "التقارير ومؤشرات الأداء",
+     "سياسات المنظمة بس",
+     "بيانات المنافسين الخارجيين"
+    ],
+    "en": [
+     "Employee resumes",
+     "Reports and performance metrics",
+     "Organizational policies only",
+     "External competitors’ data"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الأداء بيتقاس من التقارير والمؤشرات، وده دور المراقبة.",
+    "en": "Performance is judged from reports and metrics, which is the monitoring function."
+   },
+   "id": "business-administration-paper-2025-q15"
+  },
+  {
+   "key": "business-administration/paper-2025/q16",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إزاى الـnegotiator بيساهم فى المنظمة؟",
+    "en": "How does a negotiator contribute to the organization?"
+   },
+   "choices": {
+    "ar": [
+     "بإعادة توزيع الموارد",
+     "بإتمام الاتفاقات المهمة",
+     "بمراقبة الموظفين بس",
+     "بتجنب الخلافات"
+    ],
+    "en": [
+     "By reallocating resources",
+     "By finalizing important deals",
+     "By monitoring staff only",
+     "By avoiding disputes"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "دور الـnegotiator هو التفاوض وإتمام الاتفاقات باسم المنظمة.",
+    "en": "The negotiator role is about bargaining and closing deals on the organisation’s behalf."
+   },
+   "id": "business-administration-paper-2025-q16"
+  },
+  {
+   "key": "business-administration/paper-2025/q17",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه أهم خصيصة فى توزيع الموارد؟",
+    "en": "What is a key feature of resource allocation?"
+   },
+   "choices": {
+    "ar": [
+     "المرونة فى اتخاذ القرار",
+     "تجاهل أمور التمويل",
+     "توزيع الموارد عشوائيًا",
+     "توزيع التمويل والعاملين بالشكل الأمثل"
+    ],
+    "en": [
+     "Flexibility in decision-making",
+     "Ignoring funding issues",
+     "Assigning resources randomly",
+     "Allocating funding and staff optimally"
+    ]
+   },
+   "correctIndex": 3,
+   "explanation": {
+    "ar": "توزيع الموارد معناه تحديد مين ياخد الفلوس والعاملين والوقت، وبالشكل الأمثل.",
+    "en": "Allocating resources means deciding who gets money, people and time, and doing it optimally."
+   },
+   "id": "business-administration-paper-2025-q17"
+  },
+  {
+   "key": "business-administration/paper-2025/q18",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه المهم وقت الاضطرابات غير المتوقعة؟",
+    "en": "What is crucial during unexpected disturbances?"
+   },
+   "choices": {
+    "ar": [
+     "التشديد على القواعد",
+     "تجنب اتخاذ القرار",
+     "الإجراء التصحيحى",
+     "تفويض مستشارين خارجيين"
+    ],
+    "en": [
+     "Strict rule enforcement",
+     "Avoiding decision-making",
+     "Corrective action",
+     "Delegation to external consultants"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "الـdisturbance handler بياخد إجراء تصحيحى لما الوحدة تتلخبط.",
+    "en": "The disturbance handler takes corrective action when the unit is disrupted."
+   },
+   "id": "business-administration-paper-2025-q18"
+  },
+  {
+   "key": "business-administration/paper-2025/q19",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إزاى المدير يضمن رضا الموظفين؟",
+    "en": "How does a manager ensure satisfaction among employees?"
+   },
+   "choices": {
+    "ar": [
+     "بخلق مناخ متصلب",
+     "بتشجيع الانضباط والرضا",
+     "بتقييد حرية التعبير",
+     "بالاعتماد على الأوامر من فوق لتحت"
+    ],
+    "en": [
+     "By creating a rigid climate",
+     "By fostering discipline and satisfaction",
+     "By limiting freedom of expression",
+     "By focusing on top-down directives"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "المدير بيوازن بين الانضباط والرضا عشان مناخ العمل يفضل سليم.",
+    "en": "A manager balances discipline with satisfaction so the work climate stays healthy."
+   },
+   "id": "business-administration-paper-2025-q19"
+  },
+  {
+   "key": "business-administration/paper-2025/q20",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إزاى المرونة بتساعد المدير يتعامل مع؟",
+    "en": "How does flexibility help managers cope with?"
+   },
+   "choices": {
+    "ar": [
+     "المواقف الثابتة",
+     "البيئات المتغيرة وعدم اليقين",
+     "الروتين الصارم",
+     "أقل قدر من البيانات"
+    ],
+    "en": [
+     "Fixed situations",
+     "Changing environments and uncertainty",
+     "Strict routines",
+     "Minimal data volumes"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "المرونة بتخلى المدير يتأقلم مع التغيير وعدم اليقين بدل ما يتكسر.",
+    "en": "Flexibility lets a manager adapt to change and uncertainty instead of breaking."
+   },
+   "id": "business-administration-paper-2025-q20"
+  },
+  {
+   "key": "business-administration/paper-2025/q21",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه اللى بيخلى المدير كويس فى إدارة الضغط؟",
+    "en": "What makes managers effective at stress management?"
+   },
+   "choices": {
+    "ar": [
+     "تجنب الخلافات",
+     "إتقان التواصل",
+     "استيعاب الضغط",
+     "تفويض مسؤولياتهم"
+    ],
+    "en": [
+     "Avoiding conflicts",
+     "Mastery of communication",
+     "Absorbing pressure",
+     "Delegating their responsibilities"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "المدير بيستوعب الضغط عشان ما يوصلش لباقى الوحدة.",
+    "en": "The manager absorbs pressure so it does not reach the rest of the unit."
+   },
+   "id": "business-administration-paper-2025-q21"
+  },
+  {
+   "key": "business-administration/paper-2025/q22",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "ليه الإبداع ضرورى للمديرين؟",
+    "en": "Why is creativity necessary for managers?"
+   },
+   "choices": {
+    "ar": [
+     "للحفاظ على استراتيجيات جامدة",
+     "لتنفيذ المشروعات بشكل مبتكر عند الحاجة",
+     "لتجنب اتخاذ القرار",
+     "للتركيز على الجانب التقنى بس"
+    ],
+    "en": [
+     "To maintain rigid strategies",
+     "To handle projects innovatively when needed",
+     "To avoid decision-making",
+     "To focus solely on technical aspects"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "التفكير الإبداعى هو اللى بيستخدمه المدير لما المشروع يحتاج أسلوب جديد.",
+    "en": "Creative thinking is what a manager uses when a project needs a new approach."
+   },
+   "id": "business-administration-paper-2025-q22"
+  },
+  {
+   "key": "business-administration/paper-2025/q23",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه الهدف الأساسى من تحليل SWOT؟",
+    "en": "What is the primary purpose of SWOT analysis?"
+   },
+   "choices": {
+    "ar": [
+     "تقييم كفاءة الإنتاج",
+     "التقييم الاستراتيجى لنقاط القوة والضعف والفرص والتهديدات",
+     "تحليل أداء الموظفين",
+     "تقييم الحصة السوقية"
+    ],
+    "en": [
+     "To evaluate production efficiency",
+     "To strategically assess strengths, weaknesses, opportunities, and threats",
+     "To analyze employee performance",
+     "To evaluate market share"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "SWOT بيقيّم القوة والضعف الداخليين والفرص والتهديدات الخارجية.",
+    "en": "SWOT assesses internal strengths and weaknesses and external opportunities and threats."
+   },
+   "id": "business-administration-paper-2025-q23"
+  },
+  {
+   "key": "business-administration/paper-2025/q24",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى مما يلى ليس جزءًا من تحليل SWOT؟",
+    "en": "Which of the following is NOT part of SWOT analysis?"
+   },
+   "choices": {
+    "ar": [
+     "نقاط القوة",
+     "نقاط الضعف",
+     "المخاطر",
+     "الفرص"
+    ],
+    "en": [
+     "Strengths",
+     "Weaknesses",
+     "Risks",
+     "Opportunities"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "SWOT هى القوة والضعف والفرص والتهديدات؛ المخاطر مش واحدة من الأربعة.",
+    "en": "SWOT is strengths, weaknesses, opportunities and threats; risks are not one of its four parts."
+   },
+   "id": "business-administration-paper-2025-q24"
+  },
+  {
+   "key": "business-administration/paper-2025/q25",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه هى نقاط القوة فى تحليل SWOT؟",
+    "en": "What are strengths in a SWOT analysis?"
+   },
+   "choices": {
+    "ar": [
+     "ظروف خارجية مساعدة لتحقيق الأهداف",
+     "صفات داخلية ضارة بالأهداف",
+     "صفات داخلية مساعدة لتحقيق الأهداف",
+     "ظروف خارجية ضارة بالأهداف"
+    ],
+    "en": [
+     "External conditions helpful to achieving objectives",
+     "Internal attributes harmful to objectives",
+     "Internal attributes helpful to achieving objectives",
+     "External conditions harmful to objectives"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "القوة داخلية ومفيدة؛ والخارجى المفيد يبقى فرصة.",
+    "en": "Strengths are internal and helpful; external and helpful would be opportunities."
+   },
+   "id": "business-administration-paper-2025-q25"
+  },
+  {
+   "key": "business-administration/paper-2025/q26",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إزاى تتجمع المعلومات لتحليل الموقف؟",
+    "en": "How can information for situational analysis be collected?"
+   },
+   "choices": {
+    "ar": [
+     "الملاحظة والمقابلات",
+     "الاستبيانات وفحص المستندات",
+     "الاثنان معًا",
+     "البحث الخارجى بس"
+    ],
+    "en": [
+     "Observation and interviews",
+     "Questionnaires and checking documents",
+     "Both A and B",
+     "External research only"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "تحليل الموقف بيجمع المعلومات بالملاحظة والمقابلات والاستبيانات والمستندات.",
+    "en": "Situational analysis gathers information by observation, interviews, questionnaires and documents."
+   },
+   "id": "business-administration-paper-2025-q26"
+  },
+  {
+   "key": "business-administration/paper-2025/q27",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه الناتج الأساسى من تحليل الموقف؟",
+    "en": "What is the main output of a situational analysis?"
+   },
+   "choices": {
+    "ar": [
+     "قائمة بالقضايا الحرجة",
+     "مؤشرات أداء الموظفين",
+     "تحليل المنافسين",
+     "أهداف استراتيجية"
+    ],
+    "en": [
+     "A list of critical issues",
+     "Employee performance metrics",
+     "Competitor analysis",
+     "Strategic goals"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "التحليل بينتهى بقائمة القضايا الحرجة اللى المنظمة لازم تواجهها.",
+    "en": "The analysis ends with the critical issues the organisation has to face."
+   },
+   "id": "business-administration-paper-2025-q27"
+  },
+  {
+   "key": "business-administration/paper-2025/q28",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "على إيه بيركز التدقيق الموقفى (situational audit)؟",
+    "en": "What does the situational audit focus on?"
+   },
+   "choices": {
+    "ar": [
+     "الاتجاهات المستقبلية بس",
+     "العمليات الداخلية بس",
+     "جوانب المنظمة فى الماضى والحاضر والمستقبل",
+     "تقييم مهارات الموظفين"
+    ],
+    "en": [
+     "Future trends only",
+     "Internal processes exclusively",
+     "Past, present, and future organizational aspects",
+     "Employee skill assessments"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "التدقيق بيبص على المنظمة فين كانت وفين هى دلوقتى وفين رايحة.",
+    "en": "The audit looks at where the organisation has been, where it is and where it is going."
+   },
+   "id": "business-administration-paper-2025-q28"
+  },
+  {
+   "key": "business-administration/paper-2025/q29",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى مما يلى مثال على تهديد فى SWOT؟",
+    "en": "Which of the following is an example of a threat in SWOT?"
+   },
+   "choices": {
+    "ar": [
+     "نقص العاملين المهرة",
+     "التقدم التكنولوجى",
+     "توسيع تنوع المنتجات",
+     "منافسة خارجية بتنتج بتكلفة أقل"
+    ],
+    "en": [
+     "Skilled personnel shortage",
+     "Technological advancements",
+     "Expanding product diversity",
+     "Overseas competition producing at lower costs"
+    ]
+   },
+   "correctIndex": 3,
+   "explanation": {
+    "ar": "التهديد ظرف خارجى بيضر الأهداف، زى منافس أجنبى أرخص.",
+    "en": "A threat is an external condition that harms objectives, such as cheaper foreign competitors."
+   },
+   "id": "business-administration-paper-2025-q29"
+  },
+  {
+   "key": "business-administration/paper-2025/q30",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "ليه مقارنة الرسالة (mission) بالـSWOT مهمة؟",
+    "en": "Why is comparing a mission with SWOT important?"
+   },
+   "choices": {
+    "ar": [
+     "لتحسين الاستراتيجيات المالية",
+     "لموائمة الأهداف مع القوة والضعف والفرص والتهديدات",
+     "لزيادة كفاءة المبيعات",
+     "لتطوير التواصل الداخلى"
+    ],
+    "en": [
+     "To refine financial strategies",
+     "To align objectives with strengths, weaknesses, opportunities, and threats",
+     "To increase sales efficiency",
+     "To develop internal communication"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الرسالة بتتقارن بالـSWOT عشان الأهداف تناسب اللى المنظمة تقدر عليه واللى ما تقدرش.",
+    "en": "The mission is checked against the SWOT so objectives fit what the organisation can and cannot do."
+   },
+   "id": "business-administration-paper-2025-q30"
+  },
+  {
+   "key": "business-administration/paper-2025/q31",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه أول خطوة فى تحليل الموقف؟",
+    "en": "What step comes first in situational analysis?"
+   },
+   "choices": {
+    "ar": [
+     "تقييم بيان الرسالة",
+     "حصر القضايا الحرجة",
+     "جمع المعلومات الأساسية",
+     "تحديد الفرص الخارجية"
+    ],
+    "en": [
+     "Assessing mission statement",
+     "Listing critical issues",
+     "Collecting background information",
+     "Identifying external opportunities"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "المعلومات الأساسية بتتجمع الأول، ومنها تطلع القضايا والفرص.",
+    "en": "Background information is collected first; the issues and opportunities come out of it."
+   },
+   "id": "business-administration-paper-2025-q31"
+  },
+  {
+   "key": "business-administration/paper-2025/q32",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى عامل يعتبر فرصة خارجية؟",
+    "en": "Which factor is considered an external opportunity?"
+   },
+   "choices": {
+    "ar": [
+     "زيادة طاقة الإنتاج",
+     "اتجاهات اجتماعية مواتية لنمو الأعمال",
+     "نقص العاملين المهرة",
+     "موارد مالية محدودة"
+    ],
+    "en": [
+     "Increased production capacity",
+     "Social trends favorable to business growth",
+     "Lack of skilled personnel",
+     "Limited financial resources"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الفرصة ظرف خارجى بيساعد، زى اتجاه اجتماعى مواتى.",
+    "en": "An opportunity is an external condition that helps, such as a favourable social trend."
+   },
+   "id": "business-administration-paper-2025-q32"
+  },
+  {
+   "key": "business-administration/paper-2025/q33",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه اللى بيميز التدقيق الموقفى عن تحليل الموقف؟",
+    "en": "What distinguishes a situational audit from a situational analysis?"
+   },
+   "choices": {
+    "ar": [
+     "التدقيق بيركز على العوامل الداخلية بس",
+     "التدقيق أكثر رسمية وتنظيمًا",
+     "التحليل موجّه للمستقبل بس",
+     "التحليل بيستبعد التهديدات الخارجية"
+    ],
+    "en": [
+     "The audit focuses on internal factors exclusively",
+     "The audit is more formal and structured",
+     "The analysis is only future-oriented",
+     "The analysis excludes external threats"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "التدقيق هو الفحص الأكثر رسمية وتنظيمًا لموقف المنظمة.",
+    "en": "The audit is the more formal, structured examination of the organisation’s situation."
+   },
+   "id": "business-administration-paper-2025-q33"
+  },
+  {
+   "key": "business-administration/paper-2025/q34",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه اللى لازم يتراعى عند تقييم بيان الرسالة؟",
+    "en": "What should be considered while assessing mission statements?"
+   },
+   "choices": {
+    "ar": [
+     "الجدوى المالية بس",
+     "التوافق مع غرض المنظمة",
+     "مستويات رضا الموظفين",
+     "استراتيجيات المنافسين"
+    ],
+    "en": [
+     "Financial viability only",
+     "Alignment with the organization’s purpose",
+     "Employee satisfaction levels",
+     "Competition strategies"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الرسالة بتتقيّم بمقدار وضوحها لغرض المنظمة وتوافقها معاه.",
+    "en": "A mission is judged by whether it states the organisation’s purpose clearly and fits it."
+   },
+   "id": "business-administration-paper-2025-q34"
+  },
+  {
+   "key": "business-administration/paper-2025/q35",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه اللى يعتبر ضعف فى تحليل SWOT؟",
+    "en": "Which is a weakness in SWOT analysis?"
+   },
+   "choices": {
+    "ar": [
+     "مكانة سوقية قوية",
+     "موارد إنتاج محدودة",
+     "ظروف سياسية مواتية",
+     "طلب عالى على المنتجات"
+    ],
+    "en": [
+     "A strong market position",
+     "Limited production resources",
+     "Favorable political conditions",
+     "High demand for products"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الضعف داخلى وضار، زى محدودية موارد الإنتاج.",
+    "en": "A weakness is internal and harmful, such as limited production resources."
+   },
+   "id": "business-administration-paper-2025-q35"
+  },
+  {
+   "key": "business-administration/paper-2025/q36",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه هدف التدقيق الموقفى؟",
+    "en": "What is a situational audit’s objective?"
+   },
+   "choices": {
+    "ar": [
+     "توثيق الأداء المالى التاريخى",
+     "تحديد الاتجاهات والأحداث المؤثرة فى المنظمة",
+     "تطوير استراتيجيات التسويق",
+     "تحسين المهارات التقنية للموظفين"
+    ],
+    "en": [
+     "To document historical financial performance",
+     "To identify key trends and events affecting the organization",
+     "To develop marketing strategies",
+     "To improve technical skills of employees"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "التدقيق بيحدد الاتجاهات والأحداث حوالين المنظمة واللى بتشكل مستقبلها.",
+    "en": "The audit identifies the trends and events around the organisation that shape its future."
+   },
+   "id": "business-administration-paper-2025-q36"
+  },
+  {
+   "key": "business-administration/paper-2025/q37",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "ليه بنصنّف القضايا الحرجة فى تحليل الموقف؟",
+    "en": "Why categorize critical issues in situational analysis?"
+   },
+   "choices": {
+    "ar": [
+     "لتحديد احتياجات تدريب العاملين",
+     "لإعداد خطة استراتيجية رسمية",
+     "لتحليل مزايا المنافسين",
+     "لتحديد مجالات تحسين المنتج"
+    ],
+    "en": [
+     "To determine staff training needs",
+     "To prepare a formal strategic plan",
+     "To analyze competitor advantages",
+     "To identify product improvement areas"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "القضايا بتترتب عشان تدخل فى الخطة الاستراتيجية.",
+    "en": "The issues are sorted so they can feed the strategic plan."
+   },
+   "id": "business-administration-paper-2025-q37"
+  },
+  {
+   "key": "business-administration/paper-2025/q38",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه اللى بتشمله وظيفة التخطيط أساسًا؟",
+    "en": "What does the planning function of management primarily involve?"
+   },
+   "choices": {
+    "ar": [
+     "توزيع الأعمال على الموظفين",
+     "قياس الأداء مقابل الأهداف",
+     "تحديد الأهداف المستقبلية وطرق العمل",
+     "إبلاغ المهام"
+    ],
+    "en": [
+     "Assigning jobs to employees",
+     "Measuring performance against goals",
+     "Deciding future objectives and courses of action",
+     "Communicating tasks"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "التخطيط بيحدد مقدمًا إيه اللى هيتحقق وإزاى.",
+    "en": "Planning decides in advance what to achieve and how."
+   },
+   "id": "business-administration-paper-2025-q38"
+  },
+  {
+   "key": "business-administration/paper-2025/q39",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى مما يلى ليس مكوّنًا من مكونات التخطيط؟",
+    "en": "Which of the following is not a component of planning?"
+   },
+   "choices": {
+    "ar": [
+     "تحديد الأهداف",
+     "تطوير الاستراتيجيات",
+     "تفويض السلطة",
+     "صياغة السياسات"
+    ],
+    "en": [
+     "Determination of objectives",
+     "Development of strategies",
+     "Delegation of authority",
+     "Formulation of policies"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "تفويض السلطة من التنظيم مش من التخطيط.",
+    "en": "Delegation of authority belongs to organising, not to planning."
+   },
+   "id": "business-administration-paper-2025-q39"
+  },
+  {
+   "key": "business-administration/paper-2025/q40",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التنظيم بيشمل:",
+    "en": "Organizing involves:"
+   },
+   "choices": {
+    "ar": [
+     "تحديد الانحرافات عن الأهداف",
+     "ربط الموارد فى علاقات إنتاجية",
+     "تحفيز الموظفين",
+     "قياس الأداء"
+    ],
+    "en": [
+     "Determining deviations from goals",
+     "Combining resources in productive relationships",
+     "Motivating employees",
+     "Measuring performance"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "التنظيم بيرتّب الناس والموارد فى علاقات عمل.",
+    "en": "Organising puts people and resources into working relationships."
+   },
+   "id": "business-administration-paper-2025-q40"
+  },
+  {
+   "key": "business-administration/paper-2025/q41",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى مما يلى ليس خطوة فى التنظيم؟",
+    "en": "Which is not a step in organizing?"
+   },
+   "choices": {
+    "ar": [
+     "تحديد الأنشطة",
+     "تجميع الأنشطة",
+     "قياس أداء الموظفين",
+     "تفويض السلطة"
+    ],
+    "en": [
+     "Identifying activities",
+     "Grouping activities",
+     "Measuring employee performance",
+     "Delegating authority"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "قياس الأداء من المراقبة مش من التنظيم.",
+    "en": "Measuring performance is controlling, not organising."
+   },
+   "id": "business-administration-paper-2025-q41"
+  },
+  {
+   "key": "business-administration/paper-2025/q42",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التوظيف بيركز أساسًا على:",
+    "en": "Staffing primarily focuses on:"
+   },
+   "choices": {
+    "ar": [
+     "جذب العاملين المناسبين",
+     "قياس الأداء",
+     "تفويض السلطة",
+     "تحفيز الموظفين"
+    ],
+    "en": [
+     "Attracting suitable personnel",
+     "Measuring performance",
+     "Delegating authority",
+     "Motivating employees"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "التوظيف بيجيب الناس المناسبين وبيطورهم.",
+    "en": "Staffing brings the right people in and develops them."
+   },
+   "id": "business-administration-paper-2025-q42"
+  },
+  {
+   "key": "business-administration/paper-2025/q43",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى مما يلى ليس وظيفة فرعية من وظائف التوجيه؟",
+    "en": "Which is not a sub-function of directing?"
+   },
+   "choices": {
+    "ar": [
+     "التواصل",
+     "التحفيز",
+     "القيادة",
+     "التنظيم"
+    ],
+    "en": [
+     "Communication",
+     "Motivation",
+     "Leadership",
+     "Organizing"
+    ]
+   },
+   "correctIndex": 3,
+   "explanation": {
+    "ar": "التنظيم وظيفة قائمة بذاتها؛ والتوجيه بيشمل التواصل والتحفيز والقيادة.",
+    "en": "Organising is its own function; directing covers communication, motivation and leadership."
+   },
+   "id": "business-administration-paper-2025-q43"
+  },
+  {
+   "key": "business-administration/paper-2025/q44",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التنسيق بيهدف لإيه؟",
+    "en": "What does coordinating aim to achieve?"
+   },
+   "choices": {
+    "ar": [
+     "توظيف العاملين",
+     "إقامة علاقات بين أجزاء المنظمة",
+     "عمل خطط طويلة الأجل",
+     "صياغة السياسات"
+    ],
+    "en": [
+     "Recruitment of employees",
+     "Establishing relationships among parts of the organization",
+     "Creating long-term plans",
+     "Formulating policies"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "التنسيق بيربط أجزاء المنظمة ببعض عشان المجهود ما يتكررش.",
+    "en": "Coordination ties the parts of the organisation together so effort is not duplicated."
+   },
+   "id": "business-administration-paper-2025-q44"
+  },
+  {
+   "key": "business-administration/paper-2025/q45",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "المراقبة بتضمن إن:",
+    "en": "Controlling ensures that:"
+   },
+   "choices": {
+    "ar": [
+     "الموارد متجمعة بشكل منتج",
+     "أداء الأقسام والأفراد متوافق مع الأهداف",
+     "السلطة متفوضة بفاعلية",
+     "الموظفين متحفزين"
+    ],
+    "en": [
+     "Resources are combined productively",
+     "Divisional and individual performances align with objectives",
+     "Authority is delegated effectively",
+     "Employees are motivated"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "المراقبة بتقارن الأداء الفعلى بالأهداف وتصحح الفرق.",
+    "en": "Control compares actual performance with the objectives and corrects the gap."
+   },
+   "id": "business-administration-paper-2025-q45"
+  },
+  {
+   "key": "business-administration/paper-2025/q46",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه أول خطوة فى عملية المراقبة؟",
+    "en": "What is the first step in the controlling process?"
+   },
+   "choices": {
+    "ar": [
+     "اتخاذ إجراءات تصحيحية",
+     "تحديد الانحرافات",
+     "قياس الأداء مقابل الأهداف",
+     "تنسيق الجهود"
+    ],
+    "en": [
+     "Taking corrective actions",
+     "Identifying deviations",
+     "Measuring performance against goals",
+     "Coordinating efforts"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "بتقيس الأداء الأول، بعدين تقارن، بعدين تصحح.",
+    "en": "You measure performance first, then compare it, then correct."
+   },
+   "id": "business-administration-paper-2025-q46"
+  },
+  {
+   "key": "business-administration/paper-2025/q47",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الإدارة بتوصف بأنها:",
+    "en": "Management is described as:"
+   },
+   "choices": {
+    "ar": [
+     "عملية متتابعة",
+     "عملية متكاملة",
+     "عملية عشوائية",
+     "عملية تقنية"
+    ],
+    "en": [
+     "A sequential process",
+     "An integral process",
+     "A random process",
+     "A technical process"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الإدارة عملية متكاملة: الوظائف بتشتغل مع بعض مش كل واحدة لوحدها.",
+    "en": "Management is an integral process: the functions work together, not one after another in isolation."
+   },
+   "id": "business-administration-paper-2025-q47"
+  },
+  {
+   "key": "business-administration/paper-2025/q48",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الإدارة الإدارية (administrative management) بتختص أساسًا بـ:",
+    "en": "Administrative management is primarily concerned with:"
+   },
+   "choices": {
+    "ar": [
+     "تنفيذ السياسات",
+     "الوظائف \"الفكرية\" زى التخطيط ووضع المعايير",
+     "تنسيق المهام اليومية",
+     "قياس الأداء"
+    ],
+    "en": [
+     "Implementation of policies",
+     "\"Thinking\" functions like planning and setting standards",
+     "Coordinating daily tasks",
+     "Measuring performance"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الإدارة الإدارية هى الجانب الفكرى: التخطيط ووضع المعايير.",
+    "en": "Administrative management is the thinking side: planning and setting standards."
+   },
+   "id": "business-administration-paper-2025-q48"
+  },
+  {
+   "key": "business-administration/paper-2025/q49",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الإدارة التشغيلية بتركز على:",
+    "en": "Operating management focuses on:"
+   },
+   "choices": {
+    "ar": [
+     "تخطيط الاستراتيجيات",
+     "تنفيذ السياسات",
+     "تحديد أهداف المنظمة",
+     "تقييم أداء الموظفين"
+    ],
+    "en": [
+     "Planning strategies",
+     "Implementation of policies",
+     "Setting organizational objectives",
+     "Evaluating employee performance"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الإدارة التشغيلية بتنفذ السياسات يوم بيوم.",
+    "en": "Operating management carries the policies out day to day."
+   },
+   "id": "business-administration-paper-2025-q49"
+  },
+  {
+   "key": "business-administration/paper-2025/q50",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه وظيفة أساسية للإدارة العليا؟",
+    "en": "What is a key function of top management?"
+   },
+   "choices": {
+    "ar": [
+     "جذب الموظفين المحتملين",
+     "تحديد أهداف المنظمة",
+     "تنسيق المهام اليومية",
+     "تقييم أداء العاملين"
+    ],
+    "en": [
+     "Attracting potential employees",
+     "Establishing organizational objectives",
+     "Coordinating daily tasks",
+     "Evaluating worker performance"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الإدارة العليا بتحدد أهداف وسياسات المنظمة كلها.",
+    "en": "Top management sets the objectives and policies of the whole organisation."
+   },
+   "id": "business-administration-paper-2025-q50"
+  },
+  {
+   "key": "business-administration/paper-2025/q51",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الإدارة الوسطى مسؤولة عن:",
+    "en": "Middle management is responsible for:"
+   },
+   "choices": {
+    "ar": [
+     "تحديد خطط تشغيلية قصيرة المدى",
+     "توفير القيادة العامة",
+     "ترجمة الخطط للإدارة الدنيا",
+     "الإشراف المباشر على العاملين"
+    ],
+    "en": [
+     "Determining short-range operating plans",
+     "Providing overall leadership",
+     "Interpreting plans for lower management",
+     "Supervising workers directly"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "الإدارة الوسطى بتاخد خطة الإدارة العليا وتترجمها للإدارة الدنيا.",
+    "en": "Middle management takes the top-level plan and interprets it for the lower level."
+   },
+   "id": "business-administration-paper-2025-q51"
+  },
+  {
+   "key": "business-administration/paper-2025/q52",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الإدارة الدنيا بتركز أساسًا على:",
+    "en": "Lower management primarily focuses on:"
+   },
+   "choices": {
+    "ar": [
+     "وضع السياسات",
+     "التخطيط طويل المدى",
+     "تنسيق المهام اليومية",
+     "تطوير الاستراتيجيات"
+    ],
+    "en": [
+     "Establishing policies",
+     "Long-term planning",
+     "Coordinating daily tasks",
+     "Developing strategies"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "الإدارة الدنيا بتدير العمل اليومى وبتنسقه.",
+    "en": "Lower management runs the daily work and coordinates it."
+   },
+   "id": "business-administration-paper-2025-q52"
+  },
+  {
+   "key": "business-administration/paper-2025/q53",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "أى مما يلى ليس وظيفة معتادة للإدارة الدنيا؟",
+    "en": "Which is not a typical function of lower management?"
+   },
+   "choices": {
+    "ar": [
+     "تنسيق المهام اليومية",
+     "الرفع للإدارة الوسطى",
+     "وضع رؤية الشركة",
+     "تقسيم الخطط لخطط تشغيلية قصيرة"
+    ],
+    "en": [
+     "Coordinating daily tasks",
+     "Reporting to middle management",
+     "Establishing the company’s vision",
+     "Dividing plans into short-term operating plans"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "الرؤية من اختصاص الإدارة العليا مش الإدارة الدنيا.",
+    "en": "The vision belongs to top management, not to the lower level."
+   },
+   "id": "business-administration-paper-2025-q53"
+  },
+  {
+   "key": "business-administration/paper-2025/q54",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط الاستراتيجى بيشمل أساسًا:",
+    "en": "Strategic planning primarily involves:"
+   },
+   "choices": {
+    "ar": [
+     "معالجة المشكلات الفورية",
+     "تطوير رؤية طويلة المدى",
+     "تنفيذ السياسات",
+     "توزيع المهام اليومية"
+    ],
+    "en": [
+     "Addressing immediate issues",
+     "Developing a long-term vision",
+     "Implementing policies",
+     "Assigning daily tasks"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "التخطيط الاستراتيجى بيبنى الاتجاه طويل المدى للمنظمة.",
+    "en": "Strategic planning builds the long-term direction of the organisation."
+   },
+   "id": "business-administration-paper-2025-q54"
+  },
+  {
+   "key": "business-administration/paper-2025/q55",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه خصيصة التخطيط قصير المدى؟",
+    "en": "What is a characteristic of short-term planning?"
+   },
+   "choices": {
+    "ar": [
+     "استهداف نتائج خلال سنة",
+     "معالجة أهداف متوسطة المدى",
+     "صياغة سياسات طويلة المدى",
+     "التوافق مع رؤية الشركة"
+    ],
+    "en": [
+     "Aiming for results within a year",
+     "Addressing medium-term targets",
+     "Formulating long-term policies",
+     "Aligning with the company’s vision"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "الخطط قصيرة المدى بتغطى سنة أو أقل.",
+    "en": "Short-term plans cover a year or less."
+   },
+   "id": "business-administration-paper-2025-q55"
+  },
+  {
+   "key": "business-administration/paper-2025/q56",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط متوسط المدى عادةً:",
+    "en": "Medium-term planning typically:"
+   },
+   "choices": {
+    "ar": [
+     "بيركز على العمليات اليومية",
+     "بيهدف لنتائج خلال عدة سنوات",
+     "بيحدد أهدافًا كلية لخمس سنوات",
+     "بينفذ السياسات الاستراتيجية"
+    ],
+    "en": [
+     "Focuses on daily operations",
+     "Aims to achieve results in several years",
+     "Sets overall goals for five years",
+     "Implements strategic policies"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الخطط متوسطة المدى بتستمر كام سنة، بين القصير والطويل.",
+    "en": "Medium-term plans run for a few years, between the short-term and the long-term."
+   },
+   "id": "business-administration-paper-2025-q56"
+  },
+  {
+   "key": "business-administration/paper-2025/q57",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط طويل المدى بيقوم على:",
+    "en": "Long-term planning is based on:"
+   },
+   "choices": {
+    "ar": [
+     "معالجة أعطال المعدات الفورية",
+     "التوافق مع أهداف متوسطة المدى",
+     "تحديد أهداف لسنة واحدة",
+     "تطوير حلول قصيرة المدى"
+    ],
+    "en": [
+     "Addressing immediate equipment failures",
+     "Aligning with medium-term targets",
+     "Setting goals for one year",
+     "Developing short-term solutions"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "التخطيط طويل المدى بيبص لسنين قدام وبيتنزل من خلال الخطط متوسطة المدى.",
+    "en": "Long-term planning looks years ahead and is worked down through the medium-term plans."
+   },
+   "id": "business-administration-paper-2025-q57"
+  },
+  {
+   "key": "business-administration/paper-2025/q58",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "مثال على استجابة متوسطة المدى:",
+    "en": "An example of a medium-term response is:"
+   },
+   "choices": {
+    "ar": [
+     "إصلاح ماكينة",
+     "تعديل برنامج لضبط الجودة",
+     "عمل رؤية للمستقبل",
+     "تطوير خطط تشغيل قصيرة المدى"
+    ],
+    "en": [
+     "Reparing a machine",
+     "Revising a quality control program",
+     "Creating a vision for the future",
+     "Developing short-range operating plans"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "تعديل برنامج ضبط الجودة بياخد شهور، فده استجابة متوسطة المدى.",
+    "en": "Revising a quality control programme takes months, so it is a medium-term response."
+   },
+   "id": "business-administration-paper-2025-q58"
+  },
+  {
+   "key": "business-administration/paper-2025/q59",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه مثال على التخطيط طويل المدى؟",
+    "en": "What is an example of long-term planning?"
+   },
+   "choices": {
+    "ar": [
+     "عمل عقود خدمة",
+     "شراء معدات تتفق مع أهداف الشركة",
+     "تعديل الإجراءات لمشكلات فورية",
+     "الرفع بالأداء الأسبوعى"
+    ],
+    "en": [
+     "Setting up service contracts",
+     "Purchasing equipment to match company goals",
+     "Revising procedures for immediate issues",
+     "Reporting weekly performance"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "شراء معدات تتفق مع أهداف الشركة بعيدة المدى هو تخطيط طويل المدى.",
+    "en": "Buying equipment that matches long-run company goals is long-term planning."
+   },
+   "id": "business-administration-paper-2025-q59"
+  },
+  {
+   "key": "business-administration/paper-2025/q60",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط الاستراتيجى بيساعد المنظمات بـ:",
+    "en": "Strategic planning helps organizations by:"
+   },
+   "choices": {
+    "ar": [
+     "معالجة المشكلات قصيرة المدى",
+     "التركيز على مهام متوسطة المدى بس",
+     "ضمان البقاء والنمو",
+     "تقييم العمليات اليومية"
+    ],
+    "en": [
+     "Addressing short-term problems",
+     "Focusing only on medium-term tasks",
+     "Ensuring survival and growth",
+     "Evaluating daily operations"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "هدفه بقاء المنظمة ونموها.",
+    "en": "Its purpose is the survival and growth of the organisation."
+   },
+   "id": "business-administration-paper-2025-q60"
+  },
+  {
+   "key": "business-administration/paper-2025/q61",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه الفايدة المثبتة من التركيز على التخطيط الاستراتيجى طويل المدى؟",
+    "en": "What is a proven benefit of focusing on long-term strategic planning?"
+   },
+   "choices": {
+    "ar": [
+     "نتائج فورية",
+     "أداء أفضل من الخطط قصيرة المدى",
+     "تقليل العمالة",
+     "إلغاء الأهداف متوسطة المدى"
+    ],
+    "en": [
+     "Immediate results",
+     "Improved performance over short-term plans",
+     "Reduction in workforce",
+     "Elimination of medium-term goals"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "المنظمات اللى بتخطط طويل المدى أداؤها أحسن من اللى بتخطط قصير المدى بس.",
+    "en": "Organisations that plan long-term perform better than those that only plan short-term."
+   },
+   "id": "business-administration-paper-2025-q61"
+  },
+  {
+   "key": "business-administration/paper-2025/q62",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط قصير المدى بيتعامل أساسًا مع:",
+    "en": "Short-term planning primarily deals with:"
+   },
+   "choices": {
+    "ar": [
+     "حلول وتحسينات فورية",
+     "مواءمة السياسات مع الرؤية",
+     "تنفيذ التخطيط الاستراتيجى",
+     "تطوير برامج ضبط الجودة"
+    ],
+    "en": [
+     "Immediate solutions and improvements",
+     "Aligning policies with vision statements",
+     "Implementing strategic planning",
+     "Developing quality control programs"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "التخطيط قصير المدى بيتعامل مع المشكلات الفورية والتحسينات السريعة.",
+    "en": "Short-term planning handles the immediate problems and quick improvements."
+   },
+   "id": "business-administration-paper-2025-q62"
+  },
+  {
+   "key": "business-administration/paper-2025/q63",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الإدارة الدنيا بتقيّم أداء العاملين عشان:",
+    "en": "Lower-level management evaluates workers’ performance to:"
+   },
+   "choices": {
+    "ar": [
+     "ترفع للإدارة الوسطى",
+     "تنفذ السياسات",
+     "تطور أهدافًا استراتيجية",
+     "تضع رؤية الشركة"
+    ],
+    "en": [
+     "Report to middle management",
+     "Implement policies",
+     "Develop strategic goals",
+     "Establish the company’s vision"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "الإدارة الدنيا بتقيس وترفع لفوق؛ ما بتضعش استراتيجية.",
+    "en": "The lower level measures and reports upward; it does not set strategy."
+   },
+   "id": "business-administration-paper-2025-q63"
+  },
+  {
+   "key": "business-administration/paper-2025/q64",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التنسيق داخل المنظمة بيشمل:",
+    "en": "Coordinating within an organization involves:"
+   },
+   "choices": {
+    "ar": [
+     "عمل خطط قصيرة المدى",
+     "ربط كل القرارات والجهود مع بعض",
+     "توظيف العاملين",
+     "قياس الأداء مقابل الأهداف"
+    ],
+    "en": [
+     "Establishing short-term plans",
+     "Tying together all decisions and efforts",
+     "Recruiting employees",
+     "Measuring performance against goals"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "التنسيق بيخلى القرارات والجهود المنفصلة تشد فى اتجاه واحد.",
+    "en": "Coordination makes the separate decisions and efforts pull in one direction."
+   },
+   "id": "business-administration-paper-2025-q64"
+  },
+  {
+   "key": "business-administration/paper-2025/q65",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه وظيفة أساسية للإدارة الوسطى؟",
+    "en": "What is an essential function of middle management?"
+   },
+   "choices": {
+    "ar": [
+     "عمل خطط تشغيل يومية",
+     "رفع الأداء للإدارة العليا",
+     "تحفيز العاملين مباشرة",
+     "وضع رؤية الشركة"
+    ],
+    "en": [
+     "Creating daily operating plans",
+     "Reporting performance to top management",
+     "Motivating workers directly",
+     "Establishing the vision of the company"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الإدارة الوسطى بترفع الأداء لفوق وبتترجم الخطط لتحت.",
+    "en": "Middle management reports performance upward and interprets plans downward."
+   },
+   "id": "business-administration-paper-2025-q65"
+  },
+  {
+   "key": "business-administration/paper-2025/q66",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط الاستراتيجى:",
+    "en": "Strategic planning is:"
+   },
+   "choices": {
+    "ar": [
+     "ثابت وجامد",
+     "متقبّل للتغيير",
+     "حل مضمون للأزمات",
+     "بيركز على الاستقرار المالى بس"
+    ],
+    "en": [
+     "Static and rigid",
+     "Receptive to change",
+     "A guaranteed solution to crises",
+     "Focused solely on financial stability"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "التخطيط الاستراتيجى عملية ديناميكية بتتكيف مع تغير الظروف.",
+    "en": "Strategic planning is a dynamic process that adapts as conditions change."
+   },
+   "id": "business-administration-paper-2025-q66"
+  },
+  {
+   "key": "business-administration/paper-2025/q67",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط الاستراتيجى ما يقدرش يحل:",
+    "en": "Strategic planning cannot resolve:"
+   },
+   "choices": {
+    "ar": [
+     "الأهداف المستقبلية",
+     "التهديدات الحرجة للمنظمة",
+     "تحفيز الموظفين",
+     "قضايا ضبط الجودة"
+    ],
+    "en": [
+     "Future goals",
+     "Critical threats to the organization",
+     "Employee motivation",
+     "Quality control issues"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الخطة الاستراتيجية بتحدد الاتجاه؛ والتهديدات الحرجة والمشكلات التشغيلية لسه محتاجة معالجة لوحدها.",
+    "en": "A strategic plan sets direction; the critical day-to-day threats and operational problems still need their own handling."
+   },
+   "id": "business-administration-paper-2025-q67"
+  },
+  {
+   "key": "business-administration/paper-2025/q68",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "من مشكلات التخطيط الاستراتيجى إنه:",
+    "en": "One problem associated with strategic planning is that:"
+   },
+   "choices": {
+    "ar": [
+     "دائمًا ناجح",
+     "مش محتاج إبداع",
+     "بياخد وقت طويل",
+     "بيتجنب إعادة توزيع الموارد"
+    ],
+    "en": [
+     "It is always successful",
+     "It does not require creativity",
+     "It is time-consuming",
+     "It avoids resource reallocation"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "التخطيط الاستراتيجى بياخد وقت ومجهود كبير، وده من عيوبه.",
+    "en": "Strategic planning takes a long time and much effort, which is one of its drawbacks."
+   },
+   "id": "business-administration-paper-2025-q68"
+  },
+  {
+   "key": "business-administration/paper-2025/q69",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الخطط الاستراتيجية ممكن تفشل بسبب:",
+    "en": "Strategic plans can fail due to:"
+   },
+   "choices": {
+    "ar": [
+     "قيادة قوية",
+     "افتراضات واضحة",
+     "افتراضات ضعيفة وتوقعات مفرطة فى التفاؤل",
+     "قنوات تواصل مفتوحة"
+    ],
+    "en": [
+     "Strong leadership",
+     "Clear assumptions",
+     "Poor assumptions and overly optimistic projections",
+     "Open communication channels"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "الافتراضات الغلط والتوقعات المتفائلة زيادة من أشهر أسباب فشل الخطط.",
+    "en": "Bad assumptions and over-optimistic forecasts are a common reason plans fail."
+   },
+   "id": "business-administration-paper-2025-q69"
+  },
+  {
+   "key": "business-administration/paper-2025/q70",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "ليه الناس بتقاوم التخطيط الاستراتيجى؟",
+    "en": "Why do people resist strategic planning?"
+   },
+   "choices": {
+    "ar": [
+     "قلة فهم هدفه",
+     "وقت فراغ كتير",
+     "الثقة فى الاستراتيجيات الحالية",
+     "عدم مقاومة التغيير"
+    ],
+    "en": [
+     "Lack of understanding of its purpose",
+     "Too much free time",
+     "Confidence in current strategies",
+     "Lack of resistance to change"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "المقاومة عادةً بتيجى من عدم فهم ليه الخطة مطلوبة.",
+    "en": "Resistance usually comes from not understanding why the plan is needed."
+   },
+   "id": "business-administration-paper-2025-q70"
+  },
+  {
+   "key": "business-administration/paper-2025/q71",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "لتقليل مقاومة التغيير، المنظمات لازم:",
+    "en": "To reduce resistance to change, organizations should:"
+   },
+   "choices": {
+    "ar": [
+     "تتجنب إشراك الموظفين",
+     "تتأكد إن الناس فاهمة ليه التغيير ضرورى",
+     "تهدد الأمان الوظيفى",
+     "تنفذ التغيير فى السر"
+    ],
+    "en": [
+     "Avoid employee involvement",
+     "Ensure people understand why change is necessary",
+     "Threaten job security",
+     "Implement changes secretly"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الناس بتقاوم أقل لما تفهم السبب وتتشارك.",
+    "en": "People resist less when they understand the reason and are involved."
+   },
+   "id": "business-administration-paper-2025-q71"
+  },
+  {
+   "key": "business-administration/paper-2025/q72",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إيه أول خطوة فى إعداد خطة استراتيجية؟",
+    "en": "What is the first step in developing a strategic plan?"
+   },
+   "choices": {
+    "ar": [
+     "توزيع المسؤوليات",
+     "تحديد احتياجات الموارد",
+     "تحديد التوقعات وإبلاغها",
+     "تشكيل لجنة تخطيط"
+    ],
+    "en": [
+     "Assigning responsibilities",
+     "Determining resource requirements",
+     "Defining expectations and communicating them",
+     "Forming a planning committee"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "التوقعات بتتحدد وتتبلغ قبل أى خطوة تخطيط.",
+    "en": "Expectations are defined and communicated before anything else is planned."
+   },
+   "id": "business-administration-paper-2025-q72"
+  },
+  {
+   "key": "business-administration/paper-2025/q73",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "قبل ما تبدأ عملية التخطيط الاستراتيجى، المنظمة لازم:",
+    "en": "Before starting the strategic planning process, an organization should:"
+   },
+   "choices": {
+    "ar": [
+     "يكون عندها إدارة كويسة وقنوات تواصل سليمة",
+     "تكون جامدة ومقاومة للأفكار الجديدة",
+     "تتجنب إشراك الموظفين",
+     "تفرض قواعد وبيروقراطية زيادة"
+    ],
+    "en": [
+     "Have good management and communication channels",
+     "Be rigid and resistant to new ideas",
+     "Avoid involving employees",
+     "Implement excessive rules and bureaucracy"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "الإدارة السليمة والتواصل هما الأساس اللى بتقف عليه عملية التخطيط.",
+    "en": "Sound management and communication are the base the planning process stands on."
+   },
+   "id": "business-administration-paper-2025-q73"
+  },
+  {
+   "key": "business-administration/paper-2025/q74",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط الاستراتيجى لازم يكون:",
+    "en": "Strategic planning should be:"
+   },
+   "choices": {
+    "ar": [
+     "رسمى وطقسى",
+     "مفتوح ومرن",
+     "للمنظمات الكبيرة بس",
+     "متجنَّب فى المنظمات الصغيرة"
+    ],
+    "en": [
+     "Formal and ritualistic",
+     "Open and flexible",
+     "Focused only on large organizations",
+     "Avoided in small organizations"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "لازم يفضل مفتوح ومرن عشان يقدر يرد على التغيير.",
+    "en": "It has to stay open and flexible so it can respond to change."
+   },
+   "id": "business-administration-paper-2025-q74"
+  },
+  {
+   "key": "business-administration/paper-2025/q75",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إمتى يُفضَّل تأجيل التخطيط الاستراتيجى؟",
+    "en": "When is it advisable to postpone strategic planning?"
+   },
+   "choices": {
+    "ar": [
+     "فى فترة استقرار",
+     "لما يكون فيه حاجات كتير أوى بتحصل جوه المنظمة",
+     "لما القيادة تكون واثقة",
+     "لما الموارد تكون وفيرة"
+    ],
+    "en": [
+     "During a stable period",
+     "When too much is happening within the organization",
+     "When leadership is confident",
+     "When resources are abundant"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "لما المنظمة تكون غرقانة فى أحداث، الأفضل تأجيل التخطيط لحد ما تهدى.",
+    "en": "When the organisation is overloaded with events, planning is better postponed until it settles."
+   },
+   "id": "business-administration-paper-2025-q75"
+  },
+  {
+   "key": "business-administration/paper-2025/q76",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "عملية التخطيط فى المنظمات الصغيرة أفضل وصف ليها إنها:",
+    "en": "The planning process in small organizations is best described as:"
+   },
+   "choices": {
+    "ar": [
+     "جامدة ورسمية جدًا",
+     "غير رسمية وموجهة للفريق",
+     "غير فعّالة وغير منظمة",
+     "طقسية وبيروقراطية"
+    ],
+    "en": [
+     "Rigid and highly formalized",
+     "Informal and team-oriented",
+     "Inefficient and unstructured",
+     "Ritualistic and bureaucratic"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "المنظمات الصغيرة بتخطط بشكل غير رسمى وكتفريق.",
+    "en": "Small organisations plan informally and as a team."
+   },
+   "id": "business-administration-paper-2025-q76"
+  },
+  {
+   "key": "business-administration/paper-2025/q77",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط الاستراتيجى بيحاول يحدد إيه؟",
+    "en": "What does strategic planning attempt to identify?"
+   },
+   "choices": {
+    "ar": [
+     "كل مشكلات المنظمة الممكنة",
+     "أهم القضايا اللى بتواجه المنظمة",
+     "المشكلات التشغيلية الصغيرة",
+     "أهداف غير مهمة"
+    ],
+    "en": [
+     "All possible organizational issues",
+     "The most significant issues facing the organization",
+     "Minor operational problems",
+     "Unimportant goals"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "بيحدد القضايا المهمة، مش كل مشكلة صغيرة.",
+    "en": "It picks out the significant issues, not every small problem."
+   },
+   "id": "business-administration-paper-2025-q77"
+  },
+  {
+   "key": "business-administration/paper-2025/q78",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "ليه التغييرات لازم تتجنب تهديد أمان الناس؟",
+    "en": "Why should changes avoid threatening people’s security?"
+   },
+   "choices": {
+    "ar": [
+     "للحفاظ على الاستقرار التشغيلى",
+     "لتجنب مقاومة الموظفين",
+     "لتقليل تكاليف التدريب",
+     "لتأجيل التخطيط الاستراتيجى"
+    ],
+    "en": [
+     "To maintain operational stability",
+     "To avoid employee resistance",
+     "To reduce training costs",
+     "To delay strategic planning"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الناس لما تحس بالتهديد بتقاوم، فالتغيير اللى بيحمى أمانهم بيعدى أسهل.",
+    "en": "Threatened people resist, so change that protects their security goes through more easily."
+   },
+   "id": "business-administration-paper-2025-q78"
+  },
+  {
+   "key": "business-administration/paper-2025/q79",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "مين اللى بيدير عملية التخطيط الاستراتيجى؟",
+    "en": "Who manages the strategic planning process?"
+   },
+   "choices": {
+    "ar": [
+     "مستشار خارجى",
+     "الحكومة",
+     "أفراد محددون أو لجنة تخطيط",
+     "موظفون مختارون عشوائيًا"
+    ],
+    "en": [
+     "An external consultant",
+     "The government",
+     "Assigned individuals or a planning committee",
+     "Randomly selected employees"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "العملية بيديرها أفراد محددون أو لجنة تخطيط.",
+    "en": "The process is run by assigned individuals or a planning committee."
+   },
+   "id": "business-administration-paper-2025-q79"
+  },
+  {
+   "key": "business-administration/paper-2025/q80",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "تحديد فترة التخطيط جزء من:",
+    "en": "Determining the planning period is part of:"
+   },
+   "choices": {
+    "ar": [
+     "تحديد التوقعات",
+     "جمع المعلومات الأولية",
+     "تحديد نطاق الخطة",
+     "توزيع المسؤوليات"
+    ],
+    "en": [
+     "Defining expectations",
+     "Gathering preliminary information",
+     "Determining the scope of the plan",
+     "Assigning responsibilities"
+    ]
+   },
+   "correctIndex": 2,
+   "explanation": {
+    "ar": "مدى وصول الخطة، ومنه فترتها، هو نطاق الخطة.",
+    "en": "How far the plan reaches, including its period, is its scope."
+   },
+   "id": "business-administration-paper-2025-q80"
+  },
+  {
+   "key": "business-administration/paper-2025/q81",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط بيشمل تحديد أهداف طويلة المدى وقصيرة المدى مع بعض.",
+    "en": "Planning involves setting both long-term and short-term objectives."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "التخطيط بيحدد أهداف على أكتر من مدى، مش قصير بس.",
+    "en": "Planning sets objectives over more than one horizon, not only the short one."
+   },
+   "id": "business-administration-paper-2025-q81"
+  },
+  {
+   "key": "business-administration/paper-2025/q82",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التنظيم بيركز على إدارة الموارد البشرية بس.",
+    "en": "Organizing focuses solely on human resources management."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "التنظيم بيرتب كل الموارد، فلوس ومواد وناس كمان.",
+    "en": "Organising arranges all resources, money and materials as well as people."
+   },
+   "id": "business-administration-paper-2025-q82"
+  },
+  {
+   "key": "business-administration/paper-2025/q83",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التوظيف بيشمل اختيار الموظفين وتدريبهم.",
+    "en": "Staffing includes selecting and training employees."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "التوظيف بيشمل الاستقطاب والاختيار والتدريب والتطوير.",
+    "en": "Staffing covers recruitment, selection, training and development."
+   },
+   "id": "business-administration-paper-2025-q83"
+  },
+  {
+   "key": "business-administration/paper-2025/q84",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التنسيق بيضمن وحدة المجهود بين أنشطة المنظمة.",
+    "en": "Coordination ensures unity of effort among organizational activities."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "التنسيق بيخلى الأنشطة المنفصلة تشد مع بعض كمجهود واحد.",
+    "en": "Coordination makes the separate activities pull together as one effort."
+   },
+   "id": "business-administration-paper-2025-q84"
+  },
+  {
+   "key": "business-administration/paper-2025/q85",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "المراقبة بتركز على تحديد الانحرافات بس من غير إجراءات تصحيحية.",
+    "en": "Controlling focuses only on identifying deviations without taking corrective actions."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "المراقبة ما بتوقفش عند اكتشاف الانحراف، لازم تصححه.",
+    "en": "Control does not stop at finding deviations; it corrects them."
+   },
+   "id": "business-administration-paper-2025-q85"
+  },
+  {
+   "key": "business-administration/paper-2025/q86",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط والتنظيم عمليتان متتابعتان من غير تداخل.",
+    "en": "Planning and organizing are sequential processes with no overlaps."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الإدارة عملية متكاملة؛ الوظائف بتتداخل وبتتفاعل.",
+    "en": "Management is an integral process; the functions overlap and interact."
+   },
+   "id": "business-administration-paper-2025-q86"
+  },
+  {
+   "key": "business-administration/paper-2025/q87",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "القيادة الفعّالة ضرورية لوظيفة التوجيه.",
+    "en": "Effective leadership is essential for the directing function."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "التوجيه بيشتغل بالقيادة والتواصل والتحفيز.",
+    "en": "Directing works through leadership, communication and motivation."
+   },
+   "id": "business-administration-paper-2025-q87"
+  },
+  {
+   "key": "business-administration/paper-2025/q88",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الإدارة الوسطى مسؤولة عن تحديد أهداف المنظمة.",
+    "en": "Middle management is responsible for establishing organizational goals."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "تحديد أهداف المنظمة شغل الإدارة العليا؛ والوسطى بتترجمها.",
+    "en": "Establishing the organisation’s goals is top management’s job; middle management interprets them."
+   },
+   "id": "business-administration-paper-2025-q88"
+  },
+  {
+   "key": "business-administration/paper-2025/q89",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الإدارة الدنيا بتنسق المهام اليومية وبتقيّم أداء العاملين.",
+    "en": "Lower management coordinates daily tasks and evaluates worker performance."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "الإدارة الدنيا بتدير العمل اليومى وبتقيسه.",
+    "en": "The lower level runs the daily work and measures it."
+   },
+   "id": "business-administration-paper-2025-q89"
+  },
+  {
+   "key": "business-administration/paper-2025/q90",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الإدارة الإدارية بتركز على تنفيذ السياسات.",
+    "en": "Administrative management focuses on implementing policies."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الإدارة الإدارية هى الجانب الفكرى؛ وتنفيذ السياسات إدارة تشغيلية.",
+    "en": "Administrative management is the thinking side; implementing policies is operating management."
+   },
+   "id": "business-administration-paper-2025-q90"
+  },
+  {
+   "key": "business-administration/paper-2025/q91",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الإدارة العليا بتضع السياسات وبتجمّع الموارد.",
+    "en": "Top management handles setting policies and assembling resources."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "الإدارة العليا بتضع السياسة وبتأمّن الموارد اللى المنظمة محتاجاها.",
+    "en": "Top management sets policy and secures the resources the organisation needs."
+   },
+   "id": "business-administration-paper-2025-q91"
+  },
+  {
+   "key": "business-administration/paper-2025/q92",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الإدارة التشغيلية بتتعامل أساسًا مع الوظائف \"الفكرية\".",
+    "en": "Operating management deals mainly with the \"thinking\" functions."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الوظائف الفكرية من اختصاص الإدارة الإدارية.",
+    "en": "The thinking functions belong to administrative management."
+   },
+   "id": "business-administration-paper-2025-q92"
+  },
+  {
+   "key": "business-administration/paper-2025/q93",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "وظائف الإدارة مستقلة وما بتأثرش فى بعض.",
+    "en": "Management functions are independent and do not influence each other."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "دى عملية واحدة متكاملة وكل وظيفة بتغذى التانية.",
+    "en": "They are one integral process and each one feeds the others."
+   },
+   "id": "business-administration-paper-2025-q93"
+  },
+  {
+   "key": "business-administration/paper-2025/q94",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "قياس الأداء جزء من عملية المراقبة.",
+    "en": "Measurement of performance is part of the controlling process."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "المراقبة بتبدأ بقياس الأداء مقابل الأهداف.",
+    "en": "Control starts with measuring performance against the goals."
+   },
+   "id": "business-administration-paper-2025-q94"
+  },
+  {
+   "key": "business-administration/paper-2025/q95",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الإجراءات التصحيحية مش ضرورية لتحقيق أهداف المنظمة.",
+    "en": "Corrective actions are not necessary for achieving organizational goals."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "من غير تصحيح الانحراف بيفضل والهدف بيضيع.",
+    "en": "Without correction the deviation stays and the goal is missed."
+   },
+   "id": "business-administration-paper-2025-q95"
+  },
+  {
+   "key": "business-administration/paper-2025/q96",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط الاستراتيجى بيركز على التحسينات قصيرة المدى بس.",
+    "en": "Strategic planning focuses only on short-term improvements."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "التخطيط الاستراتيجى طويل المدى؛ والقصير هو التخطيط قصير المدى.",
+    "en": "Strategic planning is long-term; short-term work is short-term planning."
+   },
+   "id": "business-administration-paper-2025-q96"
+  },
+  {
+   "key": "business-administration/paper-2025/q97",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الخطط متوسطة المدى ممكن تاخد كام سنة لحد ما تتحقق.",
+    "en": "Medium-term plans may take several years to complete."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "الخطط متوسطة المدى بتستمر كام سنة.",
+    "en": "Medium-term plans run for a few years."
+   },
+   "id": "business-administration-paper-2025-q97"
+  },
+  {
+   "key": "business-administration/paper-2025/q98",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الخطط طويلة المدى بتستهدف أهداف على أربع أو خمس سنين قدام.",
+    "en": "Long-term plans aim to address goals set four to five years ahead."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "التخطيط طويل المدى بيبص أربع لخمس سنين قدام.",
+    "en": "Long-term planning looks four to five years ahead."
+   },
+   "id": "business-administration-paper-2025-q98"
+  },
+  {
+   "key": "business-administration/paper-2025/q99",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الاستجابات قصيرة المدى عادةً بتعالج مشكلات فورية زى عطل المعدات.",
+    "en": "Short-term responses typically address immediate problems like equipment failure."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "الاستجابات قصيرة المدى بتصلّح اللى بيحصل دلوقتى.",
+    "en": "Short-term responses fix what is happening now."
+   },
+   "id": "business-administration-paper-2025-q99"
+  },
+  {
+   "key": "business-administration/paper-2025/q100",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط الاستراتيجى ما يقدرش يحل الأزمات جوه المنظمة.",
+    "en": "Strategic planning cannot resolve crises within an organization."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "الخطة الاستراتيجية بتحدد الاتجاه؛ والأزمة محتاجة معالجة فورية لوحدها.",
+    "en": "A strategic plan sets direction; a crisis needs immediate handling of its own."
+   },
+   "id": "business-administration-paper-2025-q100"
+  },
+  {
+   "key": "business-administration/paper-2025/q101",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الشركات اللى عندها خطط استراتيجية طويلة المدى عادةً بتتفوق على اللى ما عندها.",
+    "en": "Companies with long-term strategic plans tend to outperform those without them."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "التخطيط طويل المدى مرتبط بأداء أحسن.",
+    "en": "Long-term planning is linked with better performance."
+   },
+   "id": "business-administration-paper-2025-q101"
+  },
+  {
+   "key": "business-administration/paper-2025/q102",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "تعديل برنامج ضبط الجودة مثال على استجابة متوسطة المدى.",
+    "en": "Revising a quality control program is an example of a medium-term response."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "بياخد شهور لحد ما يتصمم ويتطبق، فمكانه متوسط المدى.",
+    "en": "It takes months to redesign and apply, so it sits in the medium term."
+   },
+   "id": "business-administration-paper-2025-q102"
+  },
+  {
+   "key": "business-administration/paper-2025/q103",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط قصير المدى ما يقدرش يحسّن مهارات الموظفين واتجاهاتهم.",
+    "en": "Short-term planning cannot improve employee skills and attitudes."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "المهارات والاتجاهات بتتغير على المدى الطويل، مش فى خطة قصيرة المدى.",
+    "en": "Skills and attitudes move over the longer term, not inside a short-term plan."
+   },
+   "id": "business-administration-paper-2025-q103"
+  },
+  {
+   "key": "business-administration/paper-2025/q104",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط الاستراتيجى بيتجاهل رؤية المنظمة ورسالتها.",
+    "en": "Strategic planning ignores organizational vision and mission."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "الرؤية والرسالة هما اللى بتتبنى عليهم الخطة الاستراتيجية.",
+    "en": "The vision and mission are what the strategic plan is built on."
+   },
+   "id": "business-administration-paper-2025-q104"
+  },
+  {
+   "key": "business-administration/paper-2025/q105",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "تنفيذ سياسات تمنع تكرار المشكلات جزء من التخطيط متوسط المدى.",
+    "en": "Implementing policies to prevent recurring problems is part of medium-term planning."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "منع التكرار إجراء متوسط المدى، مش حل سريع.",
+    "en": "Preventing recurrence is a medium-term measure, unlike a quick fix."
+   },
+   "id": "business-administration-paper-2025-q105"
+  },
+  {
+   "key": "business-administration/paper-2025/q106",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط الاستراتيجى عملية ديناميكية بتتكيف مع التغيير.",
+    "en": "Strategic planning is a dynamic process that adapts to change."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "بيفضل مفتوح ومرن عشان يقدر يتكيف.",
+    "en": "It stays open and flexible so it can adapt."
+   },
+   "id": "business-administration-paper-2025-q106"
+  },
+  {
+   "key": "business-administration/paper-2025/q107",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "المنظمات لازم تكون مستقرة قبل ما تبدأ التخطيط الاستراتيجى.",
+    "en": "Organizations must be stable before starting strategic planning."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "المطلوب إدارة وتواصل سليمين، مش الاستقرار.",
+    "en": "What is needed is sound management and communication, not stability."
+   },
+   "id": "business-administration-paper-2025-q107"
+  },
+  {
+   "key": "business-administration/paper-2025/q108",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الخطط الاستراتيجية دائمًا بتحل القضايا الحرجة من غير استثناء.",
+    "en": "Strategic plans always resolve critical issues without exception."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "مفيش خطة بتحل كل القضايا الحرجة، وكلمة \"دائمًا\" غلط.",
+    "en": "No plan resolves every critical issue, and \"always\" is wrong."
+   },
+   "id": "business-administration-paper-2025-q108"
+  },
+  {
+   "key": "business-administration/paper-2025/q109",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الخطة الاستراتيجية الضعيفة ممكن تؤدى لمشكلات خطيرة فى المنظمة.",
+    "en": "A poor strategic plan can lead to serious organizational problems."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "الافتراضات الغلط والخطط الضعيفة بتعمل ضرر حقيقى.",
+    "en": "Bad assumptions and poor plans produce real damage."
+   },
+   "id": "business-administration-paper-2025-q109"
+  },
+  {
+   "key": "business-administration/paper-2025/q110",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "ندرة الموارد ممكن تخلى التخطيط الاستراتيجى أصعب.",
+    "en": "Resource scarcity can make strategic planning more difficult."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "موارد أقل معناها خيارات أقل للخطة.",
+    "en": "Fewer resources mean fewer options for the plan."
+   },
+   "id": "business-administration-paper-2025-q110"
+  },
+  {
+   "key": "business-administration/paper-2025/q111",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الموظفين كتير بيقاوموا التغييرات اللى بتيجى من الخطط الاستراتيجية.",
+    "en": "Employees often resist changes introduced through strategic plans."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "مقاومة التغيير حاجة شائعة ومتوقعة.",
+    "en": "Resistance to change is common and expected."
+   },
+   "id": "business-administration-paper-2025-q111"
+  },
+  {
+   "key": "business-administration/paper-2025/q112",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "إشراك الموظفين فى التخطيط بيقلل مقاومة التغيير.",
+    "en": "Involving employees in planning reduces resistance to change."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "الإشراك بيدى الناس فهم وملكية للتغيير.",
+    "en": "Involvement gives people understanding and ownership."
+   },
+   "id": "business-administration-paper-2025-q112"
+  },
+  {
+   "key": "business-administration/paper-2025/q113",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط الاستراتيجى بيركز على القضايا الداخلية بس، مش العوامل الخارجية.",
+    "en": "Strategic planning focuses only on internal issues, not external factors."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "العوامل الخارجية زى المنافسة والتكنولوجيا جزء منه.",
+    "en": "External factors such as competition and technology are part of it."
+   },
+   "id": "business-administration-paper-2025-q113"
+  },
+  {
+   "key": "business-administration/paper-2025/q114",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "العمليات الرسمية أنفع للمنظمات الكبيرة من غير الرسمية.",
+    "en": "Formal processes are more effective for larger organizations than informal ones."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "المنظمات الكبيرة محتاجة العملية الرسمية؛ والصغيرة بتشتغل بغير رسمى.",
+    "en": "Large organisations need the formal process; small ones work informally."
+   },
+   "id": "business-administration-paper-2025-q114"
+  },
+  {
+   "key": "business-administration/paper-2025/q115",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التفكير الإبداعى مش مطلوب لتخطيط استراتيجى فعّال.",
+    "en": "Creative thinking is not required for effective strategic planning."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "التفكير الإبداعى جزء من عمل التخطيط الاستراتيجى كويس.",
+    "en": "Creative thinking is part of doing strategic planning well."
+   },
+   "id": "business-administration-paper-2025-q115"
+  },
+  {
+   "key": "business-administration/paper-2025/q116",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "الخطط الاستراتيجية لازم تغطى المنظمة كلها، مش أقسام معينة بس.",
+    "en": "Strategic plans should cover the entire organization, not just certain divisions."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "الخطة للمنظمة كلها.",
+    "en": "The plan is for the whole organisation."
+   },
+   "id": "business-administration-paper-2025-q116"
+  },
+  {
+   "key": "business-administration/paper-2025/q117",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "لجنة التخطيط هى اللى بتدير العملية الاستراتيجية.",
+    "en": "The planning committee manages the strategic process."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "أفراد محددون أو لجنة تخطيط هما اللى بيديروها.",
+    "en": "Assigned individuals or a planning committee run it."
+   },
+   "id": "business-administration-paper-2025-q117"
+  },
+  {
+   "key": "business-administration/paper-2025/q118",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "التخطيط الاستراتيجى الفعّال محتاج تواصل واتفاق بين المشاركين.",
+    "en": "Effective strategic planning requires communication and agreement among participants."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "التواصل والاتفاق هما اللى ماسكين العملية.",
+    "en": "Communication and agreement are what hold the process together."
+   },
+   "id": "business-administration-paper-2025-q118"
+  },
+  {
+   "key": "business-administration/paper-2025/q119",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "العوامل الخارجية زى المنافسة والتكنولوجيا بتأثر فى الخطط الاستراتيجية.",
+    "en": "External factors such as competition and technology impact strategic plans."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 0,
+   "explanation": {
+    "ar": "الخطة بتتبنى فى مواجهة البيئة الخارجية كمان.",
+    "en": "The plan is built against the outside environment too."
+   },
+   "id": "business-administration-paper-2025-q119"
+  },
+  {
+   "key": "business-administration/paper-2025/q120",
+   "mode": "mcq",
+   "type": "mcq",
+   "marks": 0.5,
+   "image": null,
+   "diagram": null,
+   "question": {
+    "ar": "تحليل SWOT بيقيّم نقاط القوة والضعف الداخلية بس.",
+    "en": "SWOT analysis evaluates internal strengths and weaknesses only."
+   },
+   "choices": {
+    "ar": [
+     "صح",
+     "غلط"
+    ],
+    "en": [
+     "True",
+     "False"
+    ]
+   },
+   "correctIndex": 1,
+   "explanation": {
+    "ar": "SWOT بيشمل كمان الفرص والتهديدات الخارجية.",
+    "en": "SWOT also covers the external opportunities and threats."
+   },
+   "id": "business-administration-paper-2025-q120"
+  }
+ ]
+}

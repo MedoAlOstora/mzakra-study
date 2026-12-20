@@ -48,7 +48,10 @@
 
   function paperCard(p) {
     var n = (p.questions || []).length;
-    return '<article class="card card--paper" data-paper="' + esc(p.id) + '">'
+    /* ورقة الميدتيرم بلونها هى (الكهرمانى الموجود أصلاً لكروت الميدتيرم)،
+       وأوراق السنين بلون الورق البنفسجى، عشان تفرق عنهم فى القايمة. */
+    var midterm = /midterm/.test(String(p.id)) || p.tagAr === 'ميدتيرم';
+    return '<article class="card ' + (midterm ? 'card--midterm' : 'card--paper') + '" data-paper="' + esc(p.id) + '">'
       + '<div class="card-top"><div class="card-tags"><span class="tag tag--summary">'
       + esc(p.tagAr || ('امتحان ' + p.year)) + '</span></div>'
       + '<span class="meta">' + String(n) + ' سؤال</span></div>'

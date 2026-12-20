@@ -128,6 +128,13 @@
   var qs = paper.questions || [];
   var objective = qs.filter(scored);
   var objectiveMarks = objective.reduce(function (n, q) { return n + (Number(q.marks) || 0); }, 0);
+  /* ورقة ممكن تتنشر من غير إجابات نموذجية (زى ورقة مطبوعة مش فيها حلول).
+     ساعتها مفيش زر «عرض الحل» خالص بدل ما يفتح صندوق فاضى. */
+  function hasAnswer(q) {
+    if (q.solutions && q.solutions.length) return true;
+    return !!(q.modelAnswer && (q.modelAnswer.ar || q.modelAnswer.en));
+  }
+  var anyAnswer = qs.some(hasAnswer);
 
   function head() {
     /* الوصلة بتتحكى على اللى فى الورقة فعلًا: ورقة مقالية بس متكلمش عن
@@ -145,9 +152,13 @@
     }
     if (hasWritten) {
       if (lead) lead += ' ';
-      lead += lang === 'en'
-        ? 'The written questions are not graded here: press «Show answer» to read the model answer.'
-        : 'الأسئلة المكتوبة مش بتتصحح على الموقع: اضغط «عرض الحل» تشوف الإجابة النموذجية.';
+      lead += !anyAnswer
+        ? (lang === 'en'
+          ? 'The written questions are not graded here, and this paper prints no model answers.'
+          : 'الأسئلة المكتوبة مش بتتصحح على الموقع، والورقة دى مش مطبوعة بإجابات نموذجية.')
+        : (lang === 'en'
+          ? 'The written questions are not graded here: press «Show answer» to read the model answer.'
+          : 'الأسئلة المكتوبة مش بتتصحح على الموقع: اضغط «عرض الحل» تشوف الإجابة النموذجية.');
     }
     var intro = lead ? lead + tail : tail.trim();
 
@@ -235,7 +246,7 @@
           html += '<div id="ex-' + n + '" hidden style="margin-top:10px;line-height:1.9" dir="' + dir + '">'
             + fmt(pick(q.explanation)) + '</div>';
         }
-      } else {
+      } else if (hasAnswer(q)) {
         html += '<button class="btn btn--accent" type="button" data-sol="' + id
           + '" aria-expanded="false">' + t('Show answer', 'عرض الحل') + '</button>'
           + '<div id="sol-' + id + '" hidden style="margin-top:14px;padding:14px 16px;'

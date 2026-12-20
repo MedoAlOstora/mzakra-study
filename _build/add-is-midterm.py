@@ -76,8 +76,9 @@ def main():
             'type': 'essay',
             'question': {'ar': item['ar'], 'en': item['en']},
             'modelAnswer': {
-                'ar': '(أ)\n' + a_ar + '\n\n(ب)\n' + b_ar,
-                'en': '(a)\n' + a_en + '\n\n(b)\n' + b_en,
+                # كل جزء فى ملف الإجابات بيبدأ بعنوانه (أ) أو (ب)، فمفيش داعى نضيفه تانى هنا.
+                'ar': a_ar + '\n\n' + b_ar,
+                'en': a_en + '\n\n' + b_en,
             },
         })
     paper = {

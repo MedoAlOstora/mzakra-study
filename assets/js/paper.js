@@ -41,6 +41,7 @@
 
   var lang = 'en';
   var answers = {};
+  var openSols = {};
   var graded = false;
   var lastResult = null;
 
@@ -325,6 +326,7 @@
 
   function reset() {
     answers = {};
+    openSols = {};
     graded = false;
     lastResult = null;
     paint();
@@ -334,6 +336,18 @@
     root.innerHTML = body();
     var btn = document.getElementById('paper-lang');
     if (btn) btn.textContent = lang === 'en' ? 'العربية' : 'English';
+    /* ترجمة الصفحة بتعيد رسمها، فالإجابة اللى كانت مفتوحة بتفضل مفتوحة
+       وتترجم مع باقى الصفحة بدل ما تتقفل من نفسها. */
+    for (var k in openSols) {
+      if (!openSols[k]) continue;
+      var box = document.getElementById('sol-' + k);
+      var tg = document.querySelector('[data-sol="' + k + '"]');
+      if (box) box.removeAttribute('hidden');
+      if (tg) {
+        tg.textContent = t('Hide answer', 'إخفاء الحل');
+        tg.setAttribute('aria-expanded', 'true');
+      }
+    }
   }
 
   document.addEventListener('change', function (e) {
@@ -354,6 +368,7 @@
       var box = document.getElementById('sol-' + toggle.getAttribute('data-sol'));
       if (!box) return;
       var open = !box.hasAttribute('hidden');
+      openSols[toggle.getAttribute('data-sol')] = !open;
       if (open) {
         box.setAttribute('hidden', '');
         toggle.textContent = t('Show answer', 'عرض الحل');

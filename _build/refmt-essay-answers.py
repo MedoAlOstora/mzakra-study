@@ -30,7 +30,7 @@ def keep_list(run):
         return False
     labelled = 0
     for item in run:
-        head = ' '.join(item.split()[:7])
+        head = ' '.join(item.split()[:4])
         if ':' in head:
             labelled += 1
     avg = sum(len(i.split()) for i in run) / float(len(run))
@@ -67,6 +67,40 @@ def refmt(text):
     return res, changed
 
 
+
+def denumber(text):
+    """Drop every leading line number, keep each sentence its own paragraph."""
+    lines = text.split('\n')
+    out = []
+    for line in lines:
+        m = NUM.match(line)
+        if m:
+            out.append(m.group(1).strip())
+            out.append('')
+        else:
+            out.append(line)
+    return re.sub(r'\n{3,}', '\n\n', '\n'.join(out)).strip()
+
+
+def numbered_count(text):
+    return sum(1 for line in text.split('\n') if NUM.match(line))
+
+
+def align_pair(pair):
+    """Arabic and English must look the same: if one is numbered and the other
+    is not, drop the numbers from both."""
+    if not pair:
+        return 0
+    ar, en = pair.get('ar'), pair.get('en')
+    if not ar or not en:
+        return 0
+    if numbered_count(ar) == numbered_count(en):
+        return 0
+    pair['ar'] = denumber(ar)
+    pair['en'] = denumber(en)
+    return 1
+
+
 def main():
     src = open(CONTENT, encoding='utf-8').read()
     head = src[:src.find('{')]
@@ -95,6 +129,10 @@ def main():
                             if ch:
                                 txt[lang] = new
                                 n_changed += 1
+            for q in paper.get('questions') or []:
+                n_changed += align_pair(q.get('modelAnswer'))
+                for sol in q.get('solutions') or []:
+                    n_changed += align_pair(sol.get('text'))
             report.append((sub['id'], paper['id'], n_changed))
     out = head + json.dumps(doc, ensure_ascii=False, separators=(',', ':')) + tail
     open(CONTENT, 'w', encoding='utf-8').write(out)

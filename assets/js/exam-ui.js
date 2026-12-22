@@ -37,7 +37,46 @@ var RAIL_GROUPS=[{id:"mcq",ar:"اختيار من متعدد",en:"Multiple choice
 function railGroupOf(k){for(var i=0;i<RAIL_GROUPS.length;i++)if(RAIL_GROUPS[i].id===k)return RAIL_GROUPS[i];return{id:k,ar:k,en:k}}
 function railMap(st){if(st.__rail&&st.__railN===st.d.questions.length)return st.__rail;var b={},order=[];st.d.questions.forEach(function(q,i){var k=railKind(q);if(!b[k]){b[k]=[];order.push(k)}b[k].push(i)});st.__rail={b:b,order:order,multi:order.length>1};st.__railN=st.d.questions.length;return st.__rail}
 function secOf(st,i){var m=railMap(st);for(var j=0;j<m.order.length;j++){var k=m.order[j],arr=m.b[k],pos=arr.indexOf(i);if(pos>=0)return{kind:k,pos:pos,total:arr.length,group:railGroupOf(k)}}return null}
-function A(){var e=s("nav-grid");if(!e)return;var m=railMap(c),lang=c.lang,present=m.order.map(function(k){return{id:k,group:railGroupOf(k),idxs:m.b[k]}});var btn=function(i){var q=c.d.questions[i],sec=secOf(c,i),lbl=sec?sec.pos+1:i+1,secName=sec?("ar"===lang?sec.group.ar:sec.group.en):"";return'<button class="qbtn'+(p(q,c.answers[q.key])?" is-answered":"")+(i===c.cur?" is-current":"")+'" type="button" data-i="'+i+'" aria-label="'+(secName?t(secName)+" · ":"")+("ar"===lang?"سؤال ":"Question ")+n(lbl)+'">'+n(lbl)+"</button>"};var curSec=secOf(c,c.cur);if(m.multi){var aside=e.parentNode,tabs=s("qnav-tabs");if(!tabs&&aside){tabs=document.createElement("div");tabs.className="qnav-tabs";tabs.id="qnav-tabs";aside.insertBefore(tabs,e)}if(tabs){tabs.innerHTML=present.map(function(g){return'<button class="qnav-tab'+(curSec&&curSec.kind===g.id?" is-on":"")+'" type="button" data-jump="'+g.idxs[0]+'">'+t("ar"===lang?g.group.ar:g.group.en)+'<span class="qnav-tab-n">'+n(g.idxs.length)+"</span></button>"}).join("");Array.prototype.forEach.call(tabs.querySelectorAll("[data-jump]"),function(b){b.addEventListener("click",function(){c.cur=Number(b.getAttribute("data-jump"));L();try{var tgt=e.querySelector('[data-g="'+railKind(c.d.questions[c.cur])+'"]');tgt&&tgt.scrollIntoView&&tgt.scrollIntoView({block:"nearest"})}catch(x){}})})}e.innerHTML=present.map(function(g){return'<button class="qnav-group" type="button" data-g="'+g.id+'" data-jump="'+g.idxs[0]+'"><span class="qnav-group-label">'+t("ar"===lang?g.group.ar:g.group.en)+'</span><span class="qnav-group-count">'+n(g.idxs.length)+"</span></button>"+g.idxs.map(btn).join("")}).join("");Array.prototype.forEach.call(e.querySelectorAll(".qnav-group"),function(b){b.addEventListener("click",function(){c.cur=Number(b.getAttribute("data-jump"));L()})})}else{var tabs0=s("qnav-tabs");tabs0&&tabs0.parentNode&&tabs0.parentNode.removeChild(tabs0);e.innerHTML=c.d.questions.map(function(q,i){return btn(i)}).join("")}var y=c.d.questions.filter(function(q){var mm=r(q);return"typed"!==mm&&"photo"!==mm}),ansN=y.filter(function(q){return p(q,c.answers[q.key])}).length;s("nav-count").textContent="أجبت على "+n(ansN)+" من "+n(y.length),Array.prototype.forEach.call(e.querySelectorAll("[data-i]"),function(el){el.addEventListener("click",function(){c.cur=Number(el.getAttribute("data-i")),L()})})}
+function A(){
+  var e=s("nav-grid");
+  if(!e)return;
+  var m=railMap(c),lang=c.lang;
+  var present=m.order.map(function(k){return{id:k,group:railGroupOf(k),idxs:m.b[k]}});
+  var btn=function(i){
+    var q=c.d.questions[i],sec=secOf(c,i),lbl=sec?sec.pos+1:i+1;
+    var secName=sec?("ar"===lang?sec.group.ar:sec.group.en):"";
+    return '<button class="qbtn'+(p(q,c.answers[q.key])?" is-answered":"")+(i===c.cur?" is-current":"")+'" type="button" data-i="'+i+'" aria-label="'+(secName?t(secName)+" · ":"")+("ar"===lang?"سؤال ":"Question ")+n(lbl)+'">'+n(lbl)+"</button>";
+  };
+  var curSec=secOf(c,c.cur);
+  if(m.multi){
+    var aside=e.parentNode,tabs=s("qnav-tabs");
+    if(!tabs&&aside){tabs=document.createElement("div");tabs.className="qnav-tabs";tabs.id="qnav-tabs";aside.insertBefore(tabs,e);}
+    if(tabs){
+      tabs.innerHTML=present.map(function(g){return '<button class="qnav-tab'+(curSec&&curSec.kind===g.id?" is-on":"")+'" type="button" data-jump="'+g.idxs[0]+'">'+t("ar"===lang?g.group.ar:g.group.en)+'<span class="qnav-tab-n">'+n(g.idxs.length)+"</span></button>";}).join("");
+      Array.prototype.forEach.call(tabs.querySelectorAll("[data-jump]"),function(b){
+        b.addEventListener("click",function(){
+          c.cur=Number(b.getAttribute("data-jump"));
+          L();
+          try{var tgt=e.querySelector('[data-g="'+railKind(c.d.questions[c.cur])+'"]');if(tgt&&tgt.scrollIntoView)tgt.scrollIntoView({block:"nearest"});}catch(x){}
+        });
+      });
+    }
+    e.innerHTML=present.map(function(g){return '<button class="qnav-group" type="button" data-g="'+g.id+'" data-jump="'+g.idxs[0]+'"><span class="qnav-group-label">'+t("ar"===lang?g.group.ar:g.group.en)+'</span><span class="qnav-group-count">'+n(g.idxs.length)+"</span></button>"+g.idxs.map(btn).join("");}).join("");
+    Array.prototype.forEach.call(e.querySelectorAll(".qnav-group"),function(b){
+      b.addEventListener("click",function(){c.cur=Number(b.getAttribute("data-jump"));L();});
+    });
+  }else{
+    var tabs0=s("qnav-tabs");
+    if(tabs0&&tabs0.parentNode)tabs0.parentNode.removeChild(tabs0);
+    e.innerHTML=c.d.questions.map(function(q,i){return btn(i)}).join("");
+  }
+  var y=c.d.questions.filter(function(q){var mm=r(q);return"typed"!==mm&&"photo"!==mm});
+  var ansN=y.filter(function(q){return p(q,c.answers[q.key])}).length;
+  s("nav-count").textContent="أجبت على "+n(ansN)+" من "+n(y.length);
+  Array.prototype.forEach.call(e.querySelectorAll("[data-i]"),function(el){
+    el.addEventListener("click",function(){c.cur=Number(el.getAttribute("data-i"));L();});
+  });
+}
 
 function L(){var e=c.d.questions[c.cur],i=c.lang,o="ar"===i?"rtl":"ltr",l=c.answers[e.key];s("q-slot").innerHTML='<div class="qcard"><div class="qhead"><span class="qnum">'+("ar"===i?"سؤال ":"Question ")+n(function(){var sec=secOf(c,c.cur);return sec&&railMap(c).multi?sec.pos+1:c.cur+1}())+(function(){var sec=secOf(c,c.cur);return sec&&railMap(c).multi?'<span class="qnum-sec"> · '+t("ar"===i?sec.group.ar:sec.group.en)+"</span>":""}())+'</span><span class="meta">'+(Number(e.marks)>0?("ar"===i?a(e.marks,"mark"):n(e.marks)+" marks"):("ar"===i?"بدون درجات":"no marks"))+"</span></div>"+h(e,i)+function(e,t,n){var a=null==e?"":String(e);return a.indexOf("```")<0?'<h2 class="qtext" dir="'+n+'" lang="'+t+'">'+m(a)+"</h2>":'<div class="qtext qtext--code" dir="'+n+'" lang="'+t+'">'+m(a)+"</div>"}(e.question[i],i,o)+function(e,a,s,i,o){var l="ar"===s,c=r(e);if("fields"===c){var p=Array.isArray(a)?a:[];return'<div class="field-answers" dir="'+i+'" lang="'+s+'">'+(e.fields||[]).map(function(n,a){var i=g(n.label&&(l?n.label.ar:n.label.en)||"",e,s),r=n.hint&&(l?n.hint.ar:n.hint.en);return'<label class="field-answer"><span class="fa-label">'+m(i)+'</span><input class="fa-input" type="text" data-fi="'+a+'" dir="ltr" autocomplete="off" spellcheck="false" value="'+t(null==p[a]?"":p[a])+'">'+(r?'<span class="fa-hint">'+t(r)+"</span>":"")+"</label>"}).join("")+"</div>"}if("typed"===c)return(e.modelAnswer&&e.modelAnswer[s]?'<details class="sol-reveal"><summary class="btn btn--accent">'+(l?"عرض الحل":"Show answer")+'</summary><div class="sol-body" dir="'+i+'" lang="'+s+'">'+m(e.modelAnswer[s])+"</div></details>":"");if("photo"===c)return"";return'<ul class="choices">'+(e.choices&&e.choices[s]||[]).map(function(e,t){var n=a===t;return'<li><label class="choice'+(n?" is-selected":"")+'"><input type="radio" name="choice" value="'+t+'"'+(n?" checked":"")+'><span class="choice-mark">'+function(e,t){return("ar"===t?d:u)[e]||String(e+1)}(t,s)+'</span><span class="choice-text" dir="'+i+'" lang="'+s+'">'+m(e)+"</span></label></li>"}).join("")+"</ul>"}(e,l,i,o,c.previews[e.key]||"")+'<div class="pager"><button class="btn" type="button" id="btn-prev"'+(0===c.cur?" disabled":"")+'>السابق</button><span class="spacer"></span><span class="meta">'+n(function(){var sec=secOf(c,c.cur);return sec&&railMap(c).multi?sec.pos+1:c.cur+1}())+" / "+n(function(){var sec=secOf(c,c.cur);return sec&&railMap(c).multi?sec.total:c.d.questions.length}())+'</span><span class="spacer"></span><button class="btn" type="button" id="btn-next"'+(c.cur===c.d.questions.length-1?" disabled":"")+">التالى</button></div></div>",Array.prototype.forEach.call(s("q-slot").querySelectorAll('input[name="choice"]'),function(t){t.addEventListener("change",function(){w(),c.answers[e.key]=Number(t.value),Array.prototype.forEach.call(s("q-slot").querySelectorAll(".choice"),function(e){e.classList.remove("is-selected")}),t.closest(".choice").classList.add("is-selected"),A(),M()})}),Array.prototype.forEach.call(s("q-slot").querySelectorAll("[data-fi]"),function(t){t.addEventListener("input",function(){w();var n=Array.isArray(c.answers[e.key])?c.answers[e.key].slice():[];n[Number(t.getAttribute("data-fi"))]=t.value,c.answers[e.key]=n,A(),M()})});var f=s("typed-input");f&&f.addEventListener("input",function(){w(),c.answers[e.key]=f.value,A(),M()}),s("btn-prev").addEventListener("click",function(){c.cur>0&&(c.cur--,L())}),s("btn-next").addEventListener("click",function(){c.cur<c.d.questions.length-1&&(c.cur++,L())}),A()}function submitPaper(){
     if(!c.d.local)return MZApi.submit(c.d.attemptId,c.answers,x());

@@ -40,6 +40,11 @@ def main():
     ar = json.load(io.open(os.path.join(SRC, 'written-ar.json'), encoding='utf-8'))
     assert len(en) == 15 and len(ar) == 15
 
+    def tidy(text):
+        # "1) …" lines become "1. …" so the site renders them as a numbered list
+        text = re.sub(r'(?m)^[ \t]*(\d{1,2})\)[ \t]*', r'\1. ', text)
+        return text
+
     items = []
     for q in en:
         a = ar[str(q['n'])]
@@ -48,8 +53,8 @@ def main():
             'mode': 'essay',
             'marks': 0,
             'topic': TOPIC_OF[q['n']],
-            'question': {'ar': a['q'], 'en': q['q']},
-            'modelAnswer': {'ar': a['a'], 'en': q['a']},
+            'question': {'ar': tidy(a['q']), 'en': tidy(q['q'])},
+            'modelAnswer': {'ar': tidy(a['a']), 'en': tidy(q['a'])},
         })
 
     raw = io.open(FILE, encoding='utf-8').read()

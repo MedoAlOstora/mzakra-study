@@ -177,3 +177,4 @@
 .tag--pack{background:rgba(150,116,246,.18);color:#c7b4ff;border-color:rgba(150,116,246,.45)}
 .card--pack .btn--accent{background:#7c5cf0;border-color:#7c5cf0;color:#fff}
 .card--pack .btn--accent:hover{background:#8a6ef5;border-color:#8a6ef5}
+.exam-select{display:block;margin-bottom:18px}.exam-select-label{display:block;font-size:12.5px;font-weight:700;color:var(--muted-text);margin-bottom:6px}.exam-select-input{display:block;width:100%;max-width:560px;font:inherit;font-size:16px;font-weight:600;line-height:1.6;color:var(--text);background:var(--raised);border:1px solid var(--border);border-radius:12px;padding:11px 14px;cursor:pointer}.exam-select-input:hover{border-color:var(--accent-line)}@media (max-width:560px){.exam-select-input{max-width:none;padding:12px 14px}}

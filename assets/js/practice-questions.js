@@ -69,6 +69,10 @@ window.MZPractice = (function () {
      subject, the old banks included. */
   var lang = 'en';
 
+  /* الإجابات اللى اتفتحت بتفضل مفتوحة لما اللغة تتغير: بنسجل الـ id
+     وبنعيد فتحه في الرسم الجديد. */
+  var revealed = {};
+
   function pick(pair) {
     if (!pair) return '';
     return pair[lang] || pair.ar || pair.en || '';
@@ -127,9 +131,9 @@ window.MZPractice = (function () {
                 + ' alt="' + esc(q.imageAlt ? pick(q.imageAlt) : 'figure') + '"'
                 + ' style="display:block;margin:0 auto;max-width:100%;height:auto;border-radius:10px"></figure>'
               : '')
-          + '<button class="btn btn--accent" type="button" data-sol="' + id + '" aria-expanded="false" aria-controls="sol-' + id + '">'
-          + (lang === 'en' ? 'Show answer' : 'عرض الحل') + '</button>'
-          + '<div id="sol-' + id + '" hidden style="margin-top:14px;border-top:1px solid var(--border,#2a322e);padding-top:14px">'
+          + '<button class="btn btn--accent" type="button" data-sol="' + id + '" aria-expanded="' + (revealed[id] ? 'true' : 'false') + '" aria-controls="sol-' + id + '">'
+          + (revealed[id] ? (lang === 'en' ? 'Hide answer' : 'إخفاء الحل') : (lang === 'en' ? 'Show answer' : 'عرض الحل')) + '</button>'
+          + '<div id="sol-' + id + '"' + (revealed[id] ? '' : ' hidden') + ' style="margin-top:14px;border-top:1px solid var(--border,#2a322e);padding-top:14px">'
           + note
           + (answer
               ? '<div dir="' + dir + '" lang="' + lang + '">' + fmt(answer) + '</div>'
@@ -173,8 +177,12 @@ window.MZPractice = (function () {
         lang = lang === 'en' ? 'ar' : 'en';
         var box = document.getElementById('panel-essays');
         var sid = btn.getAttribute('data-subject') || '';
+        /* الصفحة بتترسم من الأول، فبنرجّع مكان التمرير زى ما كان
+           والإجابات المفتوحة بتفضل مفتوحة بالترجمة الجديدة. */
+        var y = window.pageYOffset || document.documentElement.scrollTop || 0;
         if (box && sid) box.innerHTML = render(sid);
         paint();
+        window.scrollTo(0, y);
       });
       document.body.appendChild(btn);
       document.body.classList.add('has-lang-float');
@@ -200,6 +208,7 @@ window.MZPractice = (function () {
     var box = document.getElementById('sol-' + btn.getAttribute('data-sol'));
     if (!box) return;
     var open = !box.hasAttribute('hidden');
+    revealed[btn.getAttribute('data-sol')] = !open;
     if (open) {
       box.setAttribute('hidden', '');
       btn.textContent = lang === 'en' ? 'Show answer' : 'عرض الحل';

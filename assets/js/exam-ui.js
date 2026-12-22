@@ -51,7 +51,8 @@ function A(){
     var aside=e.parentNode,tabs=s("qnav-tabs");
     if(!tabs&&aside){tabs=document.createElement("div");tabs.className="qnav-tabs";tabs.id="qnav-tabs";aside.insertBefore(tabs,e);}
     if(tabs){
-      tabs.innerHTML=present.map(function(g){return '<button class="qnav-tab'+(curSec&&curSec.kind===g.id?" is-on":"")+'" type="button" data-jump="'+g.idxs[0]+'">'+t("ar"===lang?g.group.ar:g.group.en)+'<span class="qnav-tab-n">'+n(g.idxs.length)+"</span></button>";}).join("");
+      var SHORT={mcq:{ar:"اختيار",en:"MCQ"},tf:{ar:"صح/غلط",en:"T/F"},written:{ar:"مقالي",en:"Written"}};
+      tabs.innerHTML=present.map(function(g){var full="ar"===lang?g.group.ar:g.group.en,sh=SHORT[g.id]?("ar"===lang?SHORT[g.id].ar:SHORT[g.id].en):full;return '<button class="qnav-tab'+(curSec&&curSec.kind===g.id?" is-on":"")+'" type="button" data-jump="'+g.idxs[0]+'" title="'+t(full)+'" aria-label="'+t(full)+'">'+t(sh)+'<span class="qnav-tab-n">'+n(g.idxs.length)+"</span></button>";}).join("");
       Array.prototype.forEach.call(tabs.querySelectorAll("[data-jump]"),function(b){
         b.addEventListener("click",function(){
           c.cur=Number(b.getAttribute("data-jump"));
@@ -60,10 +61,8 @@ function A(){
         });
       });
     }
-    e.innerHTML=present.map(function(g){return '<button class="qnav-group" type="button" data-g="'+g.id+'" data-jump="'+g.idxs[0]+'"><span class="qnav-group-label">'+t("ar"===lang?g.group.ar:g.group.en)+'</span><span class="qnav-group-count">'+n(g.idxs.length)+"</span></button>"+g.idxs.map(btn).join("");}).join("");
-    Array.prototype.forEach.call(e.querySelectorAll(".qnav-group"),function(b){
-      b.addEventListener("click",function(){c.cur=Number(b.getAttribute("data-jump"));L();});
-    });
+    var shown=curSec?m.b[curSec.kind]:m.b[m.order[0]];
+    e.innerHTML=shown.map(btn).join("");
   }else{
     var tabs0=s("qnav-tabs");
     if(tabs0&&tabs0.parentNode)tabs0.parentNode.removeChild(tabs0);

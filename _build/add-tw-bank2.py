@@ -9,6 +9,7 @@ Written questions carry no marks; their model answer is shown instead.
 import io
 import json
 import os
+import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, 'tw-bank2')
@@ -20,6 +21,42 @@ TITLE_AR = 'الكتابة التقنية — بنك الأسئلة ٢'
 TITLE_EN = 'Technical Writing — Question Bank 2'
 MCQ_MARK = 1
 TF_MARK = 0.5
+
+
+TOPIC_OF = {1: 'tw-basics', 2: 'tw-basics', 3: 'tw-tools', 4: 'tw-cc', 5: 'tw-cc',
+            6: 'tw-report', 7: 'tw-report', 8: 'tw-research', 9: 'tw-cite',
+            10: 'tw-journal', 11: 'tw-journal', 12: 'tw-plag', 13: 'tw-plag',
+            14: 'tw-proposal', 15: 'tw-thesis'}
+
+TOPIC_AR = {'tw-basics': 'أساسيات الكتابة التقنية وأنواع المستندات', 'tw-tools': 'أدوات الكتابة التقنية',
+            'tw-cc': "الـ C's الأربعة والوضوح", 'tw-report': 'التقرير التقني',
+            'tw-research': 'الورقة البحثية', 'tw-cite': 'أنماط الاستشهاد',
+            'tw-journal': 'مراجعة الدوريات واختيارها', 'tw-plag': 'الانتحال والاقتباس وإعادة الصياغة',
+            'tw-proposal': 'مقترح البحث', 'tw-thesis': 'الرسالة والتقرير النهائي'}
+
+TOPIC_EN = {'tw-basics': 'Technical writing basics and document types', 'tw-tools': 'Tools of technical writing',
+            'tw-cc': "The four C's and clarity", 'tw-report': 'The technical report',
+            'tw-research': 'The research paper', 'tw-cite': 'Citation styles',
+            'tw-journal': 'Journal review and selection', 'tw-plag': 'Plagiarism, quoting and paraphrasing',
+            'tw-proposal': 'The research proposal', 'tw-thesis': 'Thesis and final report'}
+
+
+def tidy(text):
+    """Numbered items: "1)" becomes "1.", and a wrapped item is joined onto one
+    line, because a line break inside an item restarts the list at 1."""
+    text = re.sub(r'(?m)^[ \t]*(\d{1,2})\)[ \t]*', r'\1. ', text)
+    out = []
+    in_item = False
+    for line in text.split('\n'):
+        if re.match(r'^\d{1,2}\. ', line):
+            in_item = True
+            out.append(line.rstrip())
+        elif in_item and line.strip() and not re.match(r'^[-*#>]|^```', line):
+            out[-1] = out[-1].rstrip() + ' ' + line.strip()
+        else:
+            in_item = False
+            out.append(line)
+    return '\n'.join(out)
 
 
 def load_json(name):
@@ -85,10 +122,24 @@ def build():
                             'ar': 'الإجابة المطبوعة: ' + ('صح' if ci == 0 else 'غلط') + '.'},
         })
 
-    # The fifteen written questions are not in the exam: the server holds any
-    # attempt that contains an essay out of the leaderboard until it is marked,
-    # and these carry no marks to mark. They live in the subject's essay bank
-    # (_build/add-tw-bank2-essays.py), answers shown, no marks.
+    # Part III: the fifteen written questions sit inside the exam exactly as the
+    # 2026 paper does it - the question is there, it cannot be answered, it
+    # carries no marks, and the answer is behind a reveal.
+    for item in wr_en:
+        n = str(item['n'])
+        ar = wr_ar[n]
+        questions.append({
+            'id': 'w%d' % item['n'],
+            'key': '%s/w%d' % (EXAM_KEY, item['n']),
+            'mode': 'essay',
+            'type': 'essay',
+            'marks': 0,
+            'topic': {'ar': TOPIC_AR[TOPIC_OF[item['n']]], 'en': TOPIC_EN[TOPIC_OF[item['n']]]},
+            'question': {'en': tidy(item['q']), 'ar': tidy(ar['q'])},
+            'image': None,
+            'diagram': None,
+            'modelAnswer': {'en': tidy(item['a']), 'ar': tidy(ar['a'])},
+        })
 
     total = sum(q['marks'] for q in questions)
     exam = {
@@ -108,8 +159,8 @@ def build():
     finals.insert(pos, exam)
     save_content(raw, doc)
 
-    print('published %s: %d questions (%d mcq, %d true/false), total %s marks'
-          % (EXAM_KEY, len(questions), len(mcq_en), len(tf_en), total))
+    print('published %s: %d questions (%d mcq, %d true/false, %d written), total %s marks'
+          % (EXAM_KEY, len(questions), len(mcq_en), len(tf_en), len(wr_en), total))
 
 
 if __name__ == '__main__':

@@ -24,6 +24,13 @@
 
   var hasMidterm = !!subject.midterm;
   var papers = subject.papers || [];
+  /* ورقة الميدتيرم مش ورقة سابقة: هى أقرب لكويز على المحاضرات اللى قبلها،
+     فبتروح مع مجموعة الكويزات مش مع مجموعة الامتحانات السابقة. */
+  function isMidtermPaper(p) {
+    return /midterm|ميد/i.test(String(p.id) + ' ' + String(p.tagAr) + ' ' + String(p.titleAr));
+  }
+  var midtermPapers = papers.filter(isMidtermPaper);
+  var pastPapers = papers.filter(function (p) { return !isMidtermPaper(p); });
   /* مفيش رجوع بدري هنا: subjects تانية عندها ميدتيرم (زى OOP) ومش عندها
      لا ورقة PDF ولا امتحانات سابقة، وبرضه محتاجة كارت الميدتيرم ياخد لونه. */
 
@@ -63,12 +70,28 @@
       + '">افتح الأسئلة</a></div></article>';
   }
 
+  /* كارت ورقة الميدتيرم وهى رايحة مع الكويزات: نفس شكل كارت الكويز،
+     بس بلون الميدتيرم وبنفس صفحة الأسئلة. */
+  function midtermQuizCard(p) {
+    var n = (p.questions || []).length;
+    return '<article class="card card--midterm" data-paper-midterm="' + esc(p.id) + '">'
+      + '<div class="card-top"><div class="card-tags"><span class="tag tag--quiz">كويز</span></div>'
+      + '<span class="meta">' + String(n) + ' أسئلة</span></div>'
+      + '<h3>' + esc(p.titleAr) + '</h3>'
+      + (p.titleEn ? '<p class="name-en" dir="ltr">' + esc(p.titleEn) + '</p>' : '')
+      + '<p>' + esc(p.noteAr || 'أسئلة الميدتيرم زى ما هى، وكل سؤال جنبه زر إظهار الإجابة. مفيش درجات ولا لوحة متصدرين.') + '</p>'
+      + '<div class="card-foot"><a class="btn btn--accent" href="paper.html?subject='
+      + encodeURIComponent(subject.id) + '&paper=' + encodeURIComponent(p.id)
+      + '">افتح الأسئلة</a></div></article>';
+  }
+
   function papersGroup() {
+    if (!pastPapers.length) return '';
     return '<section class="group" data-papers><div class="group-head"><h2>امتحانات سابقة</h2>'
-      + '<span class="count">' + String(papers.length) + ' ورقة</span></div>'
+      + '<span class="count">' + String(pastPapers.length) + ' ورقة</span></div>'
       + '<p class="group-sub">أوراق الامتحانات السابقة زى ما هى: الأسئلة ومعاها زر إظهار الإجابة. '
       + 'مفيش درجات ولا محاولات ولا لوحة متصدرين.</p>'
-      + '<div class="grid">' + papers.map(paperCard).join('') + '</div></section>';
+      + '<div class="grid">' + pastPapers.map(paperCard).join('') + '</div></section>';
   }
 
   /* العدّاد جنب تبويب الامتحانات بيرسمه site.js من الكويزات والامتحانات الشاملة
@@ -78,7 +101,7 @@
     /* مادة عندها أوراق سابقة بس (من غير كويزات ولا امتحانات شاملة) مش بيترسم
        لتبويب الامتحانات عدّاد أصلاً، فبنعمله هنا عشان الرقم يبان. */
     if (!el) {
-      var added0 = (hasMidterm ? 1 : 0) + papers.length;
+      var added0 = (hasMidterm ? 1 : 0) + pastPapers.length;
       var tab0 = document.getElementById('tab-exams');
       if (!added0 || !tab0) return;
       el = document.createElement('span');
@@ -93,7 +116,7 @@
     });
     var base = parseInt(plain, 10);
     if (isNaN(base)) return;
-    var added = (hasMidterm ? 1 : 0) + papers.length;
+    var added = (hasMidterm ? 1 : 0) + pastPapers.length;
     if (el.getAttribute('data-bumped') === '1') return;
     el.textContent = String(base + added);
     el.setAttribute('data-bumped', '1');
@@ -245,7 +268,12 @@
       var grid = groups.length ? groups[0].querySelector('.grid') : null;
       if (grid) grid.insertAdjacentHTML('beforeend', midtermCard(subject.midterm));
     }
-    if (papers.length && !panel.querySelector('[data-papers]')) {
+    if (midtermPapers.length && !panel.querySelector('[data-paper-midterm]')) {
+      var mgroups = panel.querySelectorAll('section.group');
+      var mgrid = mgroups.length ? mgroups[0].querySelector('.grid') : null;
+      if (mgrid) mgrid.insertAdjacentHTML('beforeend', midtermPapers.map(midtermQuizCard).join(''));
+    }
+    if (pastPapers.length && !panel.querySelector('[data-papers]')) {
       panel.insertAdjacentHTML('beforeend', papersGroup());
     }
     bumpExamsCount();

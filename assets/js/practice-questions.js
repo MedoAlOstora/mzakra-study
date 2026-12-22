@@ -123,7 +123,7 @@ window.MZPractice = (function () {
         var note = '';
         var answer = pick(q.modelAnswer);
         html += '<article class="panel" style="margin-bottom:12px">'
-          + '<div class="qreview-head"><span class="qnum">' + (q.mode === 'code' ? 'كود' : 'مقالى') + '</span></div>'
+          + '<div class="qreview-head"><span class="qnum">' + (q.mode === 'code' ? (lang === 'en' ? 'Code' : 'كود') : (lang === 'en' ? 'Essay' : 'مقالى')) + '</span></div>'
           + '<div class="qtext" dir="' + dir + '" lang="' + lang + '" style="font-weight:600;margin:8px 0 14px">'
           + fmt(pick(q.question)) + '</div>'
           + (q.image
@@ -137,7 +137,7 @@ window.MZPractice = (function () {
           + note
           + (answer
               ? '<div dir="' + dir + '" lang="' + lang + '">' + fmt(answer) + '</div>'
-              : '<p class="meta">لا يوجد حل نموذجى مكتوب لهذا السؤال.</p>')
+              : '<p class="meta">' + (lang === 'en' ? 'No written model answer for this question.' : 'لا يوجد حل نموذجى مكتوب لهذا السؤال.') + '</p>')
           + '</div></article>';
       });
     });

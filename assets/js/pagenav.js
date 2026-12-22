@@ -272,7 +272,7 @@
     /* من أول ما صفحة الامتحان تفتح (قبل البدء أو أثناءه) الزرار بيخرج من
        الامتحان، فبيبقى «خروج» وأحمر ومشدود لجوه مع بادنج الصفحة. */
     var page = document.body && document.body.getAttribute('data-page');
-    var running = page === 'exam-run' || page === 'exam';
+    var running = page === 'exam-run';
     var a = pill(subjectHref, running ? 'خروج من الامتحان' : 'رجوع', running ? 'خروج' : 'رجوع');
     if (running) a.className = 'nav-back nav-back--exit';
     a.addEventListener('click', function (ev) {

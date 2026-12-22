@@ -41,9 +41,22 @@ def main():
     assert len(en) == 15 and len(ar) == 15
 
     def tidy(text):
-        # "1) …" lines become "1. …" so the site renders them as a numbered list
+        # "1) …" lines become "1. …" so the site renders them as a numbered list,
+        # and a wrapped list item is joined onto one line: a line break inside an
+        # item ends the list and restarts the numbering at 1.
         text = re.sub(r'(?m)^[ \t]*(\d{1,2})\)[ \t]*', r'\1. ', text)
-        return text
+        out = []
+        in_item = False
+        for line in text.split('\n'):
+            if re.match(r'^\d{1,2}\. ', line):
+                in_item = True
+                out.append(line.rstrip())
+            elif in_item and line.strip() and not re.match(r'^[-*#>]|^```', line):
+                out[-1] = out[-1].rstrip() + ' ' + line.strip()
+            else:
+                in_item = False
+                out.append(line)
+        return '\n'.join(out)
 
     items = []
     for q in en:

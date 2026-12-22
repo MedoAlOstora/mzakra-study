@@ -1,0 +1,1993 @@
+[
+ {
+  "n": 1,
+  "q": "According to the Society definition, communicating through web pages, help files, or social media sites counts as technical writing because it:",
+  "opts": {
+   "A": "Communicates through technology",
+   "B": "Avoids instructions",
+   "C": "Is always written for children",
+   "D": "Uses informal language"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 2,
+  "q": "Which document describes the purpose of a project, the tasks, the methods used, and the cost of the project?",
+  "opts": {
+   "A": "Resume",
+   "B": "Proposal",
+   "C": "Press release",
+   "D": "Description"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 3,
+  "q": "Applying to a research project is an example of writing a:",
+  "opts": {
+   "A": "Case study",
+   "B": "Memo",
+   "C": "Specification",
+   "D": "Proposal"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 4,
+  "q": "A technical writer authors a document that shows the effects of greenhouse gases. This document is a:",
+  "opts": {
+   "A": "Press release",
+   "B": "Specification",
+   "C": "Description",
+   "D": "Proposal"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 5,
+  "q": "Descriptions are best defined as:",
+  "opts": {
+   "A": "Legal contracts between two companies",
+   "B": "Documents written only for manufacturers",
+   "C": "Shorter explanations of instructions and processes that help readers understand how something works",
+   "D": "Lists of a person's skills and qualifications"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 6,
+  "q": "A document used by a person to present their background, skills, credentials, and qualifications is a:",
+  "opts": {
+   "A": "Specification",
+   "B": "Resume / job application",
+   "C": "White paper",
+   "D": "Case study"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 7,
+  "q": "A published report about a person, group, or situation that has been studied over time is a:",
+  "opts": {
+   "A": "Case study",
+   "B": "Press release",
+   "C": "Specification",
+   "D": "Memo"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 8,
+  "q": "White papers are mainly written for:",
+  "opts": {
+   "A": "Employees' families",
+   "B": "Children",
+   "C": "Readers with no background at all",
+   "D": "Experts in a field"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 9,
+  "q": "A document that leads the user to another site, or to another part of the same document, when the user clicks on a certain place is called:",
+  "opts": {
+   "A": "A press release",
+   "B": "Hypertext",
+   "C": "A memo",
+   "D": "A specification"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 10,
+  "q": "The advent of hypertext changed the way documents are read, organized, and accessed. This mainly affected:",
+  "opts": {
+   "A": "Printed memos",
+   "B": "Press releases",
+   "C": "Web sites",
+   "D": "Handwritten letters"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 11,
+  "q": "Technical reports are written to:",
+  "opts": {
+   "A": "Present the writer's feelings",
+   "B": "Entertain the readers",
+   "C": "Advertise products only",
+   "D": "Provide readers with information, instructions, and analysis on tasks"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 12,
+  "q": "Microsoft Word, Apple Pages, Scrivener, and Open Office Writer are examples of:",
+  "opts": {
+   "A": "Word processors / desktop publishing tools",
+   "B": "Help authoring tools",
+   "C": "Graphing software",
+   "D": "Screen capture tools"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 13,
+  "q": "Compared with basic word processors, desktop publishing tools:",
+  "opts": {
+   "A": "Handle images only",
+   "B": "Are used only for websites",
+   "C": "Provide more options for the document's design and automate much of the formatting",
+   "D": "Cannot print documents"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 14,
+  "q": "Adobe RoboHelp, MadCap Flare, and HelpNDoc are examples of:",
+  "opts": {
+   "A": "Collaborative software",
+   "B": "Web development tools",
+   "C": "Graphing software",
+   "D": "Help authoring tools (HAT)"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 15,
+  "q": "MediaWiki, Atlassian Confluence, Microsoft SharePoint, and Google Docs are examples of:",
+  "opts": {
+   "A": "Collaborative software",
+   "B": "Graphing software",
+   "C": "Help authoring tools",
+   "D": "Screen capture tools"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 16,
+  "q": "Technical writers use collaborative software because:",
+  "opts": {
+   "A": "It replaces the need for writers",
+   "B": "Technical writing involves communication between multiple individuals who may work for different companies",
+   "C": "It draws statistical graphs",
+   "D": "It records the screen"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 17,
+  "q": "ASP.NET, PHP, HTML, CSS, and JavaScript are examples of:",
+  "opts": {
+   "A": "Word processors",
+   "B": "Screen capture tools",
+   "C": "Help authoring tools",
+   "D": "Web development tools"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 18,
+  "q": "Technical writers use web development tools mainly to:",
+  "opts": {
+   "A": "Manage references",
+   "B": "Record videos of software",
+   "C": "Produce content for corporate and other professional websites",
+   "D": "Check spelling"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 19,
+  "q": "To portray statistical information, such as the number of visits to a restaurant, a technical writer uses:",
+  "opts": {
+   "A": "Graphing software",
+   "B": "Screen capture tools",
+   "C": "Collaborative software",
+   "D": "Help authoring tools"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 20,
+  "q": "Camtasia Studio and Snagit are examples of:",
+  "opts": {
+   "A": "Web development tools",
+   "B": "Screen capture tools",
+   "C": "Graphing software",
+   "D": "Help authoring tools"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 21,
+  "q": "Which of the following is NOT expected from a technical writer?",
+  "opts": {
+   "A": "Editing and proofreading documents",
+   "B": "Writing content without considering the audience",
+   "C": "Organizing the structure of technical documents",
+   "D": "Determining the needs of the audience"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 22,
+  "q": "The goal of technical writing is to provide information that is:",
+  "opts": {
+   "A": "Relevant, useful, and accurate, and geared to specifically targeted audiences",
+   "B": "As long as possible",
+   "C": "Entertaining and emotional",
+   "D": "Written for the writer only"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 23,
+  "q": "Technical writing aims to enable:",
+  "opts": {
+   "A": "A debate between readers",
+   "B": "An emotional reaction",
+   "C": "A set of actions on the part of the audience in pursuit of a defined goal",
+   "D": "Memorization of the text"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 24,
+  "q": "Which of the following is an example of a goal of technical writing?",
+  "opts": {
+   "A": "Telling a fictional story",
+   "B": "Writing a love poem",
+   "C": "Writing a personal diary",
+   "D": "Operating industrial equipment"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 25,
+  "q": "Businesses deliver technical writing to:",
+  "opts": {
+   "A": "Avoid communication with customers",
+   "B": "Explain internal instructions, design products, implement processes, and define policies",
+   "C": "Publish novels",
+   "D": "Replace their employees"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 26,
+  "q": "The technical writing development lifecycle often parallels:",
+  "opts": {
+   "A": "The financial year",
+   "B": "The writer's personal schedule",
+   "C": "The academic calendar",
+   "D": "The product development lifecycle of an organization"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 27,
+  "q": "What is the first stage of the technical writing development lifecycle?",
+  "opts": {
+   "A": "Planning",
+   "B": "Delivery / production",
+   "C": "Identification of audience needs and scope",
+   "D": "Disposition"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 28,
+  "q": "Which lifecycle stage comes directly before Delivery / production?",
+  "opts": {
+   "A": "Testing / review and revision",
+   "B": "Planning",
+   "C": "Evaluation and feedback",
+   "D": "Disposition"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 29,
+  "q": "In the lifecycle, Evaluation and feedback comes directly after:",
+  "opts": {
+   "A": "Planning",
+   "B": "Identification of audience needs",
+   "C": "Delivery / production",
+   "D": "Disposition"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 30,
+  "q": "In which lifecycle stage is the document reviewed and revised before it is released?",
+  "opts": {
+   "A": "Identification of audience needs and scope",
+   "B": "Disposition",
+   "C": "Planning",
+   "D": "Testing / review and revision"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 31,
+  "q": "Using HTML editors, XML editors, and Adobe Photoshop is part of a technical writer's:",
+  "opts": {
+   "A": "Disposition stage",
+   "B": "Computer skills",
+   "C": "Grammar skills",
+   "D": "Audience analysis"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 32,
+  "q": "Careful planning before beginning to write:",
+  "opts": {
+   "A": "Pays off both during and after the writing process",
+   "B": "Wastes the writer's time",
+   "C": "Replaces the review stage",
+   "D": "Is needed only for short documents"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 33,
+  "q": "Outlining the manuscript:",
+  "opts": {
+   "A": "Is done after publishing",
+   "B": "Sets the tone for the entire writing project",
+   "C": "Increases superfluous material",
+   "D": "Is only needed for memos"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 34,
+  "q": "\"No part of the text should contradict any other part\" describes:",
+  "opts": {
+   "A": "Emphasis",
+   "B": "Conciseness",
+   "C": "Internal consistency",
+   "D": "Disposition"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 35,
+  "q": "According to the fundamentals of good technical writing, long and heavy words:",
+  "opts": {
+   "A": "Burden the sentence with semantic noise and bore the reader",
+   "B": "Increase credibility",
+   "C": "Are preferred in manuals",
+   "D": "Make the text clearer"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 36,
+  "q": "For proper grammar in technical writing, the writer should:",
+  "opts": {
+   "A": "Use the longest words available",
+   "B": "Prefer passive verbs",
+   "C": "Avoid nouns",
+   "D": "Stick to active verbs"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 37,
+  "q": "A diversity of perspective can be valuable in:",
+  "opts": {
+   "A": "Non-technical writing",
+   "B": "Technical manuscripts",
+   "C": "Instructions",
+   "D": "Specifications"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 38,
+  "q": "Product manuals and guides are generally written by:",
+  "opts": {
+   "A": "Shareholders",
+   "B": "Lawyers",
+   "C": "Customers",
+   "D": "Technical writers"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 39,
+  "q": "Technical writers specialize in:",
+  "opts": {
+   "A": "Persuasive speeches",
+   "B": "Precise, unambiguous writing",
+   "C": "Creative fiction",
+   "D": "Poetry"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 40,
+  "q": "Inserting headings as signposts and breaking up long paragraphs help achieve:",
+  "opts": {
+   "A": "Disposition",
+   "B": "Planning",
+   "C": "Clarity",
+   "D": "Ethos"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 41,
+  "q": "\"Be concrete\" means:",
+  "opts": {
+   "A": "Use abstract words",
+   "B": "Write very long paragraphs",
+   "C": "Use words that give clear, direct images to the reader",
+   "D": "Avoid examples"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 42,
+  "q": "\"Never use a big word when a small one will do\" relates to:",
+  "opts": {
+   "A": "Consistency of numbers",
+   "B": "Avoiding vague and ambiguous terms",
+   "C": "Using sufficient detail",
+   "D": "Disposition"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 43,
+  "q": "A group of words punctuated as a sentence but missing a subject or a main verb is a:",
+  "opts": {
+   "A": "Fragment",
+   "B": "Comma splice",
+   "C": "Run-on sentence",
+   "D": "Faulty modifier"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 44,
+  "q": "\"The results of the test was positive.\" This sentence contains an error in:",
+  "opts": {
+   "A": "Comma splice",
+   "B": "Spelling",
+   "C": "Fragment",
+   "D": "Subject-verb agreement"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 45,
+  "q": "\"The team members submitted its report.\" This sentence contains an error in:",
+  "opts": {
+   "A": "Spelling",
+   "B": "Fragment",
+   "C": "Pronoun-mismatching numbers",
+   "D": "Run-on sentence"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 46,
+  "q": "Two independent clauses joined with no punctuation or connecting word form a:",
+  "opts": {
+   "A": "Run-on sentence",
+   "B": "Spelling error",
+   "C": "Faulty modifier",
+   "D": "Fragment"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 47,
+  "q": "\"Avoid false starts\" is a guideline of:",
+  "opts": {
+   "A": "Disposition",
+   "B": "Correctness",
+   "C": "Clarity of audience",
+   "D": "Conciseness"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 48,
+  "q": "Which of the following helps achieve conciseness?",
+  "opts": {
+   "A": "Adding superfluous detail",
+   "B": "Avoiding wordy expressions",
+   "C": "Repeating the same idea",
+   "D": "Writing very long sentences"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 49,
+  "q": "Replacing \"due to the fact that\" with \"because\" is an example of:",
+  "opts": {
+   "A": "Changing the tone",
+   "B": "Adding examples",
+   "C": "Avoiding wordy expressions",
+   "D": "Using analogies"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 50,
+  "q": "Consistency in technical writing covers:",
+  "opts": {
+   "A": "Font colour only",
+   "B": "The number of pages only",
+   "C": "Spelling only",
+   "D": "Format, pattern, word use, abbreviations, numbers, headings, and data"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 51,
+  "q": "Writing \"Fig.\" in Chapter 1 and \"Figure\" in Chapter 2 of the same report violates:",
+  "opts": {
+   "A": "Disposition",
+   "B": "Consistency",
+   "C": "Ethos",
+   "D": "Clarity of tone"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 52,
+  "q": "A research paper read by AI specialists targets which type of audience?",
+  "opts": {
+   "A": "Highly technical",
+   "B": "Children",
+   "C": "Semi-technical",
+   "D": "Non-technical"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 53,
+  "q": "A user guide for a children's educational app targets which type of audience?",
+  "opts": {
+   "A": "Non-technical",
+   "B": "Semi-technical",
+   "C": "Highly technical",
+   "D": "Technical experts"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 54,
+  "q": "Technical writing helps organizations create helpful documents for:",
+  "opts": {
+   "A": "Nobody in particular",
+   "B": "Employees and customers",
+   "C": "The writer only",
+   "D": "Competitors only"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 55,
+  "q": "Providing examples and analogies is a way of achieving:",
+  "opts": {
+   "A": "Ethos",
+   "B": "Disposition",
+   "C": "Fragmentation",
+   "D": "Clarity"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 56,
+  "q": "The aim of design and usability in documentation is to:",
+  "opts": {
+   "A": "Make documents longer",
+   "B": "Replace the writer",
+   "C": "Produce documentation that is useful to users",
+   "D": "Use as many colours as possible"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 57,
+  "q": "How many Documentation Usability heuristics are there?",
+  "opts": {
+   "A": "Four",
+   "B": "Six",
+   "C": "Seven",
+   "D": "Ten"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 58,
+  "q": "Documentation Usability heuristics help developers:",
+  "opts": {
+   "A": "Catch most structural errors and gain insight into the actual user experience",
+   "B": "Avoid writing headings",
+   "C": "Translate documents",
+   "D": "Print documents faster"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 59,
+  "q": "How many design strategies do technical writers use to plan and create technical communication?",
+  "opts": {
+   "A": "Ten",
+   "B": "Seven",
+   "C": "Six",
+   "D": "Four"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 60,
+  "q": "Low contrast ratios, overly complex charts or graphs, and illegible fonts are examples of:",
+  "opts": {
+   "A": "Emphasis",
+   "B": "Visual noise",
+   "C": "Arrangement",
+   "D": "Ethos"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 61,
+  "q": "Which design strategy helps the receiver decode the message quickly and completely?",
+  "opts": {
+   "A": "Ethos",
+   "B": "Clarity",
+   "C": "Tone",
+   "D": "Arrangement"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 62,
+  "q": "The \"visual bulk and intricacy\" of a design (number of headings, lines, boxes, ornateness, text spacing) relates to:",
+  "opts": {
+   "A": "Conciseness",
+   "B": "Ethos",
+   "C": "Tone",
+   "D": "Emphasis"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 63,
+  "q": "The literal meaning of \"Ethos\" is:",
+  "opts": {
+   "A": "The order of visual elements",
+   "B": "The size of the text",
+   "C": "The characteristic nature of a people or community",
+   "D": "The sound of a document"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 64,
+  "q": "Which of the following is NOT one of the six design strategies?",
+  "opts": {
+   "A": "Tone",
+   "B": "Arrangement",
+   "C": "Ethos",
+   "D": "Correctness"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 65,
+  "q": "Conciseness, as a design strategy, is defined as:",
+  "opts": {
+   "A": "The quality of being brief and comprehensive",
+   "B": "The credibility of the document",
+   "C": "The feel of the document",
+   "D": "The order of elements"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 66,
+  "q": "A technical document is designed for optimal:",
+  "opts": {
+   "A": "Length",
+   "B": "Decoration",
+   "C": "Printing cost",
+   "D": "Readability and usability"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 67,
+  "q": "Which two items appear BOTH in the four C's and in the six design strategies?",
+  "opts": {
+   "A": "Consistency and Correctness",
+   "B": "Arrangement and Emphasis",
+   "C": "Clarity and Conciseness",
+   "D": "Tone and Ethos"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 68,
+  "q": "\"Importance that is attached to something; accent or stress placed on a word or words\" defines:",
+  "opts": {
+   "A": "Ethos",
+   "B": "Emphasis",
+   "C": "Arrangement",
+   "D": "Conciseness"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 69,
+  "q": "Which design strategy is mainly concerned with reducing visual noise?",
+  "opts": {
+   "A": "Tone",
+   "B": "Clarity",
+   "C": "Ethos",
+   "D": "Arrangement"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 70,
+  "q": "Documentation Usability heuristics are best described as:",
+  "opts": {
+   "A": "Screen capture tools",
+   "B": "Types of plagiarism",
+   "C": "Citation styles",
+   "D": "Rules of thumb to design, evaluate, and course-correct technical content"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 71,
+  "q": "Before writing a technical report, which question should the writer ask?",
+  "opts": {
+   "A": "Who is the target audience?",
+   "B": "How many colours can I use?",
+   "C": "How long can the title be?",
+   "D": "Which font is the most decorative?"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 72,
+  "q": "Which part of a technical report does nearly everybody read?",
+  "opts": {
+   "A": "The appendix",
+   "B": "The acknowledgements",
+   "C": "The abstract",
+   "D": "The references"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 73,
+  "q": "\"Sell your paper!\" is advice for writing the:",
+  "opts": {
+   "A": "Survey",
+   "B": "Abstract",
+   "C": "References",
+   "D": "Acknowledgements"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 74,
+  "q": "Which of the following does NOT belong in an abstract?",
+  "opts": {
+   "A": "What the experiment results show",
+   "B": "The problem you solved",
+   "C": "The full pseudo-code of the method",
+   "D": "Your contribution"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 75,
+  "q": "According to the title rules, a title should NOT be cryptic, although:",
+  "opts": {
+   "A": "A nice acronym helps",
+   "B": "Long titles are better",
+   "C": "Symbols are preferred",
+   "D": "Abbreviations must be avoided"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 76,
+  "q": "A good title should:",
+  "opts": {
+   "A": "Hide the topic of the report",
+   "B": "Contain as many symbols as possible",
+   "C": "Be at least 30 words",
+   "D": "Grab the attention of the audience immediately"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 77,
+  "q": "The first paragraph of the Introduction should answer:",
+  "opts": {
+   "A": "Which references were used?",
+   "B": "What is the problem, and why is it important?",
+   "C": "What future work is planned?",
+   "D": "Who funded the work?"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 78,
+  "q": "For the problem \"Develop an algorithm to find the median of a large data set quickly\", the slides advise the writer to:",
+  "opts": {
+   "A": "Move it to the references",
+   "B": "Add more symbols",
+   "C": "Delete the problem statement",
+   "D": "Quantify what \"large\" and \"quickly\" mean"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 79,
+  "q": "When describing existing solutions in the Introduction, the writer should:",
+  "opts": {
+   "A": "Ignore them completely",
+   "B": "Say they are useless",
+   "C": "Be nice, e.g., \"the current algorithm, while impressive, does have room for improvement\"",
+   "D": "Copy them into the report"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 80,
+  "q": "Which sentence follows the \"be humble\" rule?",
+  "opts": {
+   "A": "\"We believe this algorithm is worthwhile because …\"",
+   "B": "\"No one has ever done anything like this.\"",
+   "C": "\"All previous works are wrong.\"",
+   "D": "\"This algorithm is much better than others.\""
+  },
+  "ans": "A"
+ },
+ {
+  "n": 81,
+  "q": "In the Introduction, opinions must be:",
+  "opts": {
+   "A": "Stated without evidence",
+   "B": "Written in the references",
+   "C": "Hidden from the reader",
+   "D": "Backed up by facts and sound argument"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 82,
+  "q": "The Survey section is mainly a:",
+  "opts": {
+   "A": "Summary of work by others",
+   "B": "Table of experimental results",
+   "C": "List of the writer's hobbies",
+   "D": "Copy of the abstract"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 83,
+  "q": "The Survey section can be divided into:",
+  "opts": {
+   "A": "Title and keywords",
+   "B": "Acknowledgements and references",
+   "C": "Other people's attempts at the problem, and other instances where your methods are used",
+   "D": "Graphs and tables"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 84,
+  "q": "In the Proposed Solution section, pseudo-code must be clear about:",
+  "opts": {
+   "A": "The grant number",
+   "B": "Its input and output",
+   "C": "The writer's name",
+   "D": "The publisher"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 85,
+  "q": "In the Proposed Solution section, a running example is good, and sometimes it is useful to also show:",
+  "opts": {
+   "A": "Unrelated images",
+   "B": "A negative case",
+   "C": "The acknowledgements",
+   "D": "A copy of the abstract"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 86,
+  "q": "If the experiments use a synthetic data set, the writer should specify its:",
+  "opts": {
+   "A": "Price",
+   "B": "Colour",
+   "C": "Publisher",
+   "D": "Distribution and size"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 87,
+  "q": "If the experiments use a real data set, the writer should specify its:",
+  "opts": {
+   "A": "Source and URL",
+   "B": "Font",
+   "C": "Author's age",
+   "D": "Line spacing"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 88,
+  "q": "When comparing your method with other methods in the Experiments section, you should:",
+  "opts": {
+   "A": "Hide the compared methods",
+   "B": "Avoid explaining the choice",
+   "C": "Argue that the comparison is fair",
+   "D": "Compare with random methods"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 89,
+  "q": "When showing experimental results with only a few cases:",
+  "opts": {
+   "A": "Results should be hidden",
+   "B": "Only text is allowed",
+   "C": "Graphs must never be used",
+   "D": "Tables are acceptable"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 90,
+  "q": "In the Discussion part of the Experiments section, the writer should:",
+  "opts": {
+   "A": "List the references",
+   "B": "Argue why the results are good for the proposed work",
+   "C": "Thank the proofreaders",
+   "D": "Repeat the title"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 91,
+  "q": "The Conclusion should NOT:",
+  "opts": {
+   "A": "Simply rewrite the abstract",
+   "B": "Summarize the results",
+   "C": "Point out future work",
+   "D": "Summarize the methods"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 92,
+  "q": "In the Conclusion, points that can still be improved should be listed as:",
+  "opts": {
+   "A": "Keywords",
+   "B": "Acknowledgements",
+   "C": "Future work",
+   "D": "References"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 93,
+  "q": "Which of the following should be mentioned in the Acknowledgements?",
+  "opts": {
+   "A": "The problem definition",
+   "B": "Where the grant support came from",
+   "C": "The pseudo-code",
+   "D": "The full results"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 94,
+  "q": "A software tool used in MS Word to maintain a reference directory (not free) is:",
+  "opts": {
+   "A": "RoboHelp",
+   "B": "BibTeX",
+   "C": "Snagit",
+   "D": "EndNote"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 95,
+  "q": "A free tool used with LaTeX to maintain references is:",
+  "opts": {
+   "A": "MadCap Flare",
+   "B": "EndNote",
+   "C": "BibTeX",
+   "D": "Camtasia"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 96,
+  "q": "The correct order of a conference paper reference is:",
+  "opts": {
+   "A": "Authors, title of article, where it comes from, pages, location of conference, year/month",
+   "B": "Title, year, authors, pages",
+   "C": "Location, title, pages, authors",
+   "D": "Pages, authors, title, location"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 97,
+  "q": "When citing a book, the writer must specify:",
+  "opts": {
+   "A": "The URL only",
+   "B": "The author's phone number",
+   "C": "The publication date and the publisher",
+   "D": "The page colour"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 98,
+  "q": "In \"ACM Transactions on Database Systems, 28(4), pp. 337-389, December 2003\", the part \"pp. 337-389\" refers to:",
+  "opts": {
+   "A": "The page numbers",
+   "B": "The volume number",
+   "C": "The issue number",
+   "D": "The year"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 99,
+  "q": "Running examples, diagrams, and complexity analysis belong to which section of a technical report?",
+  "opts": {
+   "A": "References",
+   "B": "Abstract",
+   "C": "Acknowledgements",
+   "D": "Proposed solution"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 100,
+  "q": "Which section must state who did the coding, in which language, and whether the sources are available?",
+  "opts": {
+   "A": "Keywords",
+   "B": "Experiments / Discussion",
+   "C": "Title",
+   "D": "Acknowledgements"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 101,
+  "q": "Unlike an essay, a research paper:",
+  "opts": {
+   "A": "Uses only what you personally know",
+   "B": "Never uses references",
+   "C": "Is always shorter than a page",
+   "D": "Builds on what you know and makes a deliberate attempt to find out what experts know"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 102,
+  "q": "Narrowing a topic from \"biodiversity\" to \"biodiversity in Bengaluru\" is an example of:",
+  "opts": {
+   "A": "Choosing a controversial topic",
+   "B": "Making the topic broader",
+   "C": "Focusing on a limited aspect of the topic",
+   "D": "Avoiding research"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 103,
+  "q": "Which kind of topic should be avoided when choosing a research paper topic?",
+  "opts": {
+   "A": "A topic with limited access to data",
+   "B": "A topic that interests you",
+   "C": "A topic approved by the faculty",
+   "D": "A topic you can manage"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 104,
+  "q": "The four main stages of writing a research paper are:",
+  "opts": {
+   "A": "Printing, binding, selling, reviewing",
+   "B": "Choosing a topic, researching it, making an outline, and doing the actual writing",
+   "C": "Planning, coding, testing, deploying",
+   "D": "Reading, sleeping, writing, publishing"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 105,
+  "q": "A narrower research paper generally consists of how many major sections?",
+  "opts": {
+   "A": "Six",
+   "B": "Four",
+   "C": "Ten",
+   "D": "Twelve"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 106,
+  "q": "A research paper generally comprises up to:",
+  "opts": {
+   "A": "50 to 60 pages",
+   "B": "8 to 10 pages",
+   "C": "100 pages",
+   "D": "1 to 2 pages"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 107,
+  "q": "An abstract always appears:",
+  "opts": {
+   "A": "At the beginning of a manuscript, as the point of entry",
+   "B": "In the appendix",
+   "C": "Inside the references",
+   "D": "At the end of the paper"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 108,
+  "q": "Which section of a research paper explains why we are writing this research?",
+  "opts": {
+   "A": "Methodology",
+   "B": "References",
+   "C": "Abstract",
+   "D": "Objectives"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 109,
+  "q": "Collecting data by personally going to the field or by using a questionnaire is called the:",
+  "opts": {
+   "A": "Simulation method",
+   "B": "Primary method",
+   "C": "Secondary method",
+   "D": "Citation method"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 110,
+  "q": "Census data, books, journals, newspapers, and Ph.D. theses are sources used in the:",
+  "opts": {
+   "A": "Jump Start approach",
+   "B": "Abstract",
+   "C": "Primary method",
+   "D": "Secondary method"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 111,
+  "q": "The research elaboration approach that works best with the guidance of fellow researchers is:",
+  "opts": {
+   "A": "Bits and Pieces together",
+   "B": "Secondary method",
+   "C": "Jump Start",
+   "D": "Use of simulation software"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 112,
+  "q": "Combining all researched information and using already accomplished work as a starting building block is the approach called:",
+  "opts": {
+   "A": "Bits and Pieces together",
+   "B": "Jump Start",
+   "C": "Peer review",
+   "D": "Primary method"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 113,
+  "q": "Cesim Bank simulation and Simarch are examples used in which approach?",
+  "opts": {
+   "A": "Jump Start",
+   "B": "Questionnaire method",
+   "C": "Use of simulation software",
+   "D": "Bits and Pieces together"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 114,
+  "q": "Suggestions for future studies and recommendations so that a government or NGO can solve the problem appear in:",
+  "opts": {
+   "A": "Abstract",
+   "B": "Suggestions and Recommendations",
+   "C": "Introduction",
+   "D": "References"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 115,
+  "q": "Most research papers conclude with:",
+  "opts": {
+   "A": "A restated (reworded) thesis statement",
+   "B": "A new unrelated topic",
+   "C": "The questionnaire",
+   "D": "The full reference list only"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 116,
+  "q": "Adding a study area to a research paper makes the research:",
+  "opts": {
+   "A": "Longer only",
+   "B": "Controversial",
+   "C": "Broader",
+   "D": "Narrower"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 117,
+  "q": "APA citation style is mainly used for:",
+  "opts": {
+   "A": "Music scores",
+   "B": "Humanities and English",
+   "C": "IEEE Transactions",
+   "D": "Social science studies"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 118,
+  "q": "In MLA style, the entire source information is included at the end of the paper in a:",
+  "opts": {
+   "A": "Table of contents",
+   "B": "Works Cited page",
+   "C": "Footnote only",
+   "D": "Title page"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 119,
+  "q": "The citation style that does not use superscripts, so reordering the text does not require renumbering notes, is:",
+  "opts": {
+   "A": "Author-date",
+   "B": "Chicago",
+   "C": "MLA",
+   "D": "IEEE"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 120,
+  "q": "IEEE citation style is used for:",
+  "opts": {
+   "A": "Social science studies",
+   "B": "Novels",
+   "C": "IEEE Transactions, Journals, and Letters",
+   "D": "Humanities studies"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 121,
+  "q": "Chicago format papers are:",
+  "opts": {
+   "A": "Limited to one page",
+   "B": "Double-spaced and left-aligned",
+   "C": "Single-spaced and centred",
+   "D": "Written without a bibliography"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 122,
+  "q": "MLA style is mainly used for:",
+  "opts": {
+   "A": "Humanities, foreign language, English, and rhetoric studies",
+   "B": "Medicine only",
+   "C": "Engineering journals",
+   "D": "Social sciences only"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 123,
+  "q": "The purpose of a thesis is to allow students to:",
+  "opts": {
+   "A": "Replace the exams",
+   "B": "Advertise a product",
+   "C": "Showcase their knowledge and expertise in the subject they have studied",
+   "D": "Write fiction"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 124,
+  "q": "A dissertation is:",
+  "opts": {
+   "A": "A master's course assignment",
+   "B": "A one-page summary",
+   "C": "A press release",
+   "D": "A comparatively lengthier scholarly work covering research throughout the doctoral program"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 125,
+  "q": "In a thesis, which part comes directly after the Title page?",
+  "opts": {
+   "A": "Abstract",
+   "B": "Table of Contents",
+   "C": "Chapters",
+   "D": "Student's Declaration and Certificate"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 126,
+  "q": "In a thesis, the Abstract comes directly after:",
+  "opts": {
+   "A": "List of Tables",
+   "B": "References and Bibliography",
+   "C": "Title page",
+   "D": "Chapters"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 127,
+  "q": "The last part of a thesis is:",
+  "opts": {
+   "A": "Table of Contents",
+   "B": "Appendix (if any)",
+   "C": "Abstract",
+   "D": "Acknowledgements"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 128,
+  "q": "In a thesis report, a chapter heading is written in size:",
+  "opts": {
+   "A": "20, underlined",
+   "B": "12, italic",
+   "C": "16, bold, uppercase",
+   "D": "10, regular"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 129,
+  "q": "In a thesis report, a sub-heading such as 1.1 is written in size:",
+  "opts": {
+   "A": "12, underlined",
+   "B": "10, regular",
+   "C": "16, italic",
+   "D": "14, bold, uppercase"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 130,
+  "q": "In a thesis report, a subtitle such as 1.1.1.1 is written in size:",
+  "opts": {
+   "A": "16, bold, uppercase",
+   "B": "14, italic",
+   "C": "12, bold, title case",
+   "D": "10, regular"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 131,
+  "q": "The font and line spacing required in a thesis report are:",
+  "opts": {
+   "A": "Times New Roman with 1½ line spacing",
+   "B": "Calibri with double spacing",
+   "C": "Arial with single spacing",
+   "D": "Any font with any spacing"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 132,
+  "q": "According to the thesis guidelines, writers should avoid:",
+  "opts": {
+   "A": "Headings",
+   "B": "Underlines and colons",
+   "C": "Figures",
+   "D": "References"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 133,
+  "q": "All figures and tables in a thesis should be:",
+  "opts": {
+   "A": "Placed in the appendix only",
+   "B": "Explained in the abstract only",
+   "C": "Left without captions",
+   "D": "Mentioned, referred to, or explained in the adjoining paragraphs"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 134,
+  "q": "Instead of writing in the first person, a thesis writer should write:",
+  "opts": {
+   "A": "\"My friend …\"",
+   "B": "\"The author …\"",
+   "C": "\"I …\"",
+   "D": "\"We all …\""
+  },
+  "ans": "B"
+ },
+ {
+  "n": 135,
+  "q": "References in thesis chapters are placed in the form [1] in the order of:",
+  "opts": {
+   "A": "Publication year",
+   "B": "Alphabet",
+   "C": "Occurrence",
+   "D": "Page length"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 136,
+  "q": "If a chapter heading is placed at the centre of the page in one chapter, then:",
+  "opts": {
+   "A": "It should be at the centre in all chapters",
+   "B": "It must be underlined",
+   "C": "It should be moved to the right",
+   "D": "Other chapters can use any position"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 137,
+  "q": "The table of contents of a thesis should:",
+  "opts": {
+   "A": "Be written after the references",
+   "B": "Use different titles from the text",
+   "C": "Include only chapter numbers",
+   "D": "Exactly match the headings and the page numbers in the text"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 138,
+  "q": "Which of the following should NOT appear in a pre-thesis report?",
+  "opts": {
+   "A": "Title page",
+   "B": "Chapters",
+   "C": "Acknowledgment, certificate, and list of figures",
+   "D": "Table of contents"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 139,
+  "q": "In the References and Bibliography of a thesis, each paper should list:",
+  "opts": {
+   "A": "All authors' names, title, journal or proceedings, place, volume and number, pages, and month and year",
+   "B": "The title only",
+   "C": "The first author only",
+   "D": "The URL only"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 140,
+  "q": "The journal reviewing process involves:",
+  "opts": {
+   "A": "Printing staff only",
+   "B": "Journal editors and independent expert reviewers",
+   "C": "Authors only",
+   "D": "Readers only"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 141,
+  "q": "After clearing the initial screening, an article is sent to:",
+  "opts": {
+   "A": "Two or more independent peer reviewers",
+   "B": "One reader from the public",
+   "C": "The author's friends",
+   "D": "The printing house"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 142,
+  "q": "During initial screening, editors check whether the manuscript:",
+  "opts": {
+   "A": "Is longer than 100 pages",
+   "B": "Conforms to the aims and scope of the journal and follows the author instructions",
+   "C": "Has a colourful cover",
+   "D": "Is written by a famous author"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 143,
+  "q": "One benefit of the initial screening is that:",
+  "opts": {
+   "A": "Reviewers read more papers",
+   "B": "All papers are accepted",
+   "C": "Authors never receive a decision",
+   "D": "Peer reviewers' time is not wasted on clearly inferior manuscripts"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 144,
+  "q": "Articles that are unsuitable may be:",
+  "opts": {
+   "A": "Sent to fifty reviewers",
+   "B": "Published immediately",
+   "C": "Rejected without peer review at the editor's discretion",
+   "D": "Returned without any decision"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 145,
+  "q": "Why can highly technical papers or papers from niche areas take longer to review?",
+  "opts": {
+   "A": "Reviewers refuse all of them",
+   "B": "They are always rejected",
+   "C": "Editors need more time to find appropriate reviewers",
+   "D": "They have no references"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 146,
+  "q": "Why is it hard to predict how long peer review will take?",
+  "opts": {
+   "A": "Editors do not read papers",
+   "B": "All journals publish in one day",
+   "C": "Reviewers are never given deadlines",
+   "D": "Few journals have a mechanism to enforce the reviewing deadline"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 147,
+  "q": "For the author, peer review is beneficial because it:",
+  "opts": {
+   "A": "Can alert the author to errors or gaps in the literature",
+   "B": "Shortens the paper automatically",
+   "C": "Removes the need for references",
+   "D": "Guarantees acceptance"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 148,
+  "q": "An excellent place to start when looking for peer reviewers is:",
+  "opts": {
+   "A": "The journal's printing house",
+   "B": "The reference section of the submitted article",
+   "C": "Social media advertisements",
+   "D": "The author's family"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 149,
+  "q": "Publons' Reviewer Connect, JANE, and Web of Science are used to:",
+  "opts": {
+   "A": "Draw graphs",
+   "B": "Find researchers working on similar topics to act as reviewers",
+   "C": "Capture screenshots",
+   "D": "Check spelling"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 150,
+  "q": "The first step of the journal selection process is to:",
+  "opts": {
+   "A": "Ask a friend to review",
+   "B": "Pay the publication fee",
+   "C": "Choose the cover colour",
+   "D": "Define the research scope and audience"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 151,
+  "q": "Misspellings, grammar errors, and lack of clarity in a journal's publications indicate:",
+  "opts": {
+   "A": "A lack of editorial oversight",
+   "B": "A high impact factor",
+   "C": "Good scientific rigor",
+   "D": "Strong peer review"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 152,
+  "q": "Full disclosure of how reviewers are selected and how long reviews take is a benchmark of:",
+  "opts": {
+   "A": "Predatory publishing",
+   "B": "A poor journal",
+   "C": "A transparent peer review process",
+   "D": "Plagiarism"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 153,
+  "q": "COPE stands for:",
+  "opts": {
+   "A": "Council of Paper Editors",
+   "B": "Centre of Publishing Education",
+   "C": "Committee of Peer Experts",
+   "D": "Committee on Publication Ethics"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 154,
+  "q": "Editorial board members of a quality journal should be:",
+  "opts": {
+   "A": "Students with no experience",
+   "B": "Anonymous people",
+   "C": "Established experts affiliated with known institutions",
+   "D": "Advertisers"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 155,
+  "q": "Copyright is:",
+  "opts": {
+   "A": "A reviewing method",
+   "B": "A bundle of rights that allows authors to use, disseminate, display, or modify the work",
+   "C": "A citation style",
+   "D": "A type of plagiarism"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 156,
+  "q": "If a journal does not allow compliance with public access mandates (e.g., NIH or NSF), authors should:",
+  "opts": {
+   "A": "Consider another journal",
+   "B": "Ignore the mandate",
+   "C": "Publish twice",
+   "D": "Remove their names"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 157,
+  "q": "MEDLINE® is produced by:",
+  "opts": {
+   "A": "Google",
+   "B": "IEEE",
+   "C": "Taylor & Francis",
+   "D": "The National Library of Medicine (NLM)"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 158,
+  "q": "The JCR Impact Factor score was developed in the:",
+  "opts": {
+   "A": "Early 2000s",
+   "B": "1990s",
+   "C": "Early 1960s",
+   "D": "2016"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 159,
+  "q": "CiteScore was launched in:",
+  "opts": {
+   "A": "1995",
+   "B": "2016",
+   "C": "2008",
+   "D": "1960"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 160,
+  "q": "PORTICO and JSTOR are platforms used for:",
+  "opts": {
+   "A": "Archiving articles",
+   "B": "Writing help files",
+   "C": "Capturing screens",
+   "D": "Detecting plagiarism"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 161,
+  "q": "An irregular publication schedule, excessive advertising, and missing issues indicate:",
+  "opts": {
+   "A": "Strong ethics",
+   "B": "Unstable journal management",
+   "C": "Fast peer review",
+   "D": "A highly reputable journal"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 162,
+  "q": "Email invitations from questionable journals are usually:",
+  "opts": {
+   "A": "Personalized and realistic",
+   "B": "Sent only by known editors",
+   "C": "Free of any fees",
+   "D": "Generic, with stilted or archaic language and unrealistic promises"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 163,
+  "q": "DOI stands for:",
+  "opts": {
+   "A": "Digital Open Information",
+   "B": "Data Object Indexing",
+   "C": "Digital Object Identifier",
+   "D": "Document Online Index"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 164,
+  "q": "ISSN stands for:",
+  "opts": {
+   "A": "International Standard Serial Number",
+   "B": "Internal Standard Search Number",
+   "C": "International Scientific Study Name",
+   "D": "Indexed Serial Source Number"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 165,
+  "q": "To find a journal's formatting guidelines on Taylor & Francis Online, the author should open the:",
+  "opts": {
+   "A": "Instructions for authors tab",
+   "B": "Reviewer list",
+   "C": "Advertisement page",
+   "D": "Impact factor page"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 166,
+  "q": "A research proposal describes:",
+  "opts": {
+   "A": "The journal's impact factor",
+   "B": "The final published results only",
+   "C": "The author's biography",
+   "D": "What you will investigate, why it is important, and how you will conduct the research"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 167,
+  "q": "A research proposal serves as:",
+  "opts": {
+   "A": "A peer review report",
+   "B": "A citation style",
+   "C": "A blueprint and guide for the research plan",
+   "D": "A final published paper"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 168,
+  "q": "Writing a formal research proposal should start:",
+  "opts": {
+   "A": "After the defence",
+   "B": "By the time one has decided on the topic for the study",
+   "C": "Only after peer review",
+   "D": "After publishing the paper"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 169,
+  "q": "In a research proposal, the research design can be:",
+  "opts": {
+   "A": "Only financial",
+   "B": "Qualitative, quantitative, or mixed",
+   "C": "Only fictional",
+   "D": "Only graphical"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 170,
+  "q": "Consent forms and questionnaires in a research proposal are placed in the:",
+  "opts": {
+   "A": "Title page",
+   "B": "Introduction",
+   "C": "Abstract",
+   "D": "Appendices"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 171,
+  "q": "The word \"plagiarism\" comes from the Latin \"plagiarus\", meaning:",
+  "opts": {
+   "A": "Writer",
+   "B": "Reader",
+   "C": "Kidnapper",
+   "D": "Teacher"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 172,
+  "q": "Copying a friend's work is an example of:",
+  "opts": {
+   "A": "Intentional plagiarism",
+   "B": "Paraphrasing",
+   "C": "Summarizing",
+   "D": "Unintentional plagiarism"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 173,
+  "q": "If you translate something from another language into your paper, you must:",
+  "opts": {
+   "A": "Still give a citation",
+   "B": "Remove the author's name",
+   "C": "Not cite it",
+   "D": "Cite it only if the author is alive"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 174,
+  "q": "Using a picture from the Internet in your report requires you to:",
+  "opts": {
+   "A": "Change its colours",
+   "B": "Cite the source",
+   "C": "Remove the caption",
+   "D": "Do nothing"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 175,
+  "q": "Rephrasing an author's words and putting his or her thoughts in your own words is called:",
+  "opts": {
+   "A": "Quoting",
+   "B": "Summarizing",
+   "C": "Paraphrasing",
+   "D": "Plagiarizing"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 176,
+  "q": "A writer should use quotations when they want to:",
+  "opts": {
+   "A": "Avoid citing",
+   "B": "Shorten the paper",
+   "C": "Hide the source",
+   "D": "Disagree with an author's argument"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 177,
+  "q": "A writer should summarize when they want to:",
+  "opts": {
+   "A": "Avoid citations",
+   "B": "Disagree with a phrase",
+   "C": "Copy the exact words",
+   "D": "Establish background or offer an overview of a topic"
+  },
+  "ans": "D"
+ },
+ {
+  "n": 178,
+  "q": "A writer should paraphrase when they want to:",
+  "opts": {
+   "A": "Copy text word for word",
+   "B": "Make the text longer",
+   "C": "Avoid overusing quotations",
+   "D": "Avoid citing the source"
+  },
+  "ans": "C"
+ },
+ {
+  "n": 179,
+  "q": "Failure to use your own \"voice\" is a form of:",
+  "opts": {
+   "A": "Unintentional plagiarism",
+   "B": "Summarizing",
+   "C": "Quoting",
+   "D": "Intentional plagiarism"
+  },
+  "ans": "A"
+ },
+ {
+  "n": 180,
+  "q": "Publishing content on the web without the permission of its creators is:",
+  "opts": {
+   "A": "Summarizing",
+   "B": "Intentional plagiarism",
+   "C": "Paraphrasing",
+   "D": "Unintentional plagiarism"
+  },
+  "ans": "B"
+ },
+ {
+  "n": 181,
+  "q": "Plagiarism is described as:",
+  "opts": {
+   "A": "A peer review step",
+   "B": "A citation style",
+   "C": "A type of research proposal",
+   "D": "Theft of intellectual property"
+  },
+  "ans": "D"
+ }
+]

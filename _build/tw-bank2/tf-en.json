@@ -1,0 +1,152 @@
+[
+ {
+  "n": 1,
+  "q": "Technical writing applies only to highly technical subjects such as engineering.",
+  "ans": "False"
+ },
+ {
+  "n": 2,
+  "q": "Specifications describe an object or process in enough detail that another party can reconstruct it.",
+  "ans": "True"
+ },
+ {
+  "n": 3,
+  "q": "Help authoring tools deliver help systems only on paper.",
+  "ans": "False"
+ },
+ {
+  "n": 4,
+  "q": "In technical writing, presenting several interpretations of the same facts is encouraged.",
+  "ans": "False"
+ },
+ {
+  "n": 5,
+  "q": "A comma splice joins two independent clauses with only a comma.",
+  "ans": "True"
+ },
+ {
+  "n": 6,
+  "q": "Clarity is one of the four C's and also one of the six design strategies.",
+  "ans": "True"
+ },
+ {
+  "n": 7,
+  "q": "Technical writers set the tone of a document only through language choice.",
+  "ans": "False"
+ },
+ {
+  "n": 8,
+  "q": "Illegible fonts are a form of visual noise.",
+  "ans": "True"
+ },
+ {
+  "n": 9,
+  "q": "A title should contain symbols to look more technical.",
+  "ans": "False"
+ },
+ {
+  "n": 10,
+  "q": "In the Survey section, the writer should be harsh toward other people's work.",
+  "ans": "False"
+ },
+ {
+  "n": 11,
+  "q": "In the Proposed Solution, pseudo-code can be broken down into subroutines if necessary.",
+  "ans": "True"
+ },
+ {
+  "n": 12,
+  "q": "When there are only a few cases, tables are acceptable for showing results.",
+  "ans": "True"
+ },
+ {
+  "n": 13,
+  "q": "BibTeX is a paid reference tool for MS Word.",
+  "ans": "False"
+ },
+ {
+  "n": 14,
+  "q": "References to books should specify the publication date and the publisher.",
+  "ans": "True"
+ },
+ {
+  "n": 15,
+  "q": "A research paper should focus on a broad topic rather than a limited aspect.",
+  "ans": "False"
+ },
+ {
+  "n": 16,
+  "q": "MLA style lists the full source information in a Works Cited page.",
+  "ans": "True"
+ },
+ {
+  "n": 17,
+  "q": "The Author-date citation style uses superscripts.",
+  "ans": "False"
+ },
+ {
+  "n": 18,
+  "q": "In a thesis report, the text is written in Times New Roman, size 12.",
+  "ans": "True"
+ },
+ {
+  "n": 19,
+  "q": "Figures and tables in a thesis do not need to be referred to in the text.",
+  "ans": "False"
+ },
+ {
+  "n": 20,
+  "q": "The table of contents of a thesis must exactly match the headings and page numbers.",
+  "ans": "True"
+ },
+ {
+  "n": 21,
+  "q": "A journal editor may reject an article without sending it for peer review.",
+  "ans": "True"
+ },
+ {
+  "n": 22,
+  "q": "All journals strictly enforce the 3–4 week reviewing deadline.",
+  "ans": "False"
+ },
+ {
+  "n": 23,
+  "q": "A title that is not descriptive can be a warning sign about a journal's editorial quality.",
+  "ans": "True"
+ },
+ {
+  "n": 24,
+  "q": "An email promising publication within days is a sign of a reputable journal.",
+  "ans": "False"
+ },
+ {
+  "n": 25,
+  "q": "Impact factor scores are calculated for journals indexed in Web of Science and Scopus.",
+  "ans": "True"
+ },
+ {
+  "n": 26,
+  "q": "Plagiarism rules do not apply if the original author is dead.",
+  "ans": "False"
+ },
+ {
+  "n": 27,
+  "q": "Summaries are significantly shorter than the original source.",
+  "ans": "True"
+ },
+ {
+  "n": 28,
+  "q": "Paraphrased material does not need a citation because it is in your own words.",
+  "ans": "False"
+ },
+ {
+  "n": 29,
+  "q": "Quoting excessively is a form of unintentional plagiarism.",
+  "ans": "True"
+ },
+ {
+  "n": 30,
+  "q": "A research proposal should describe ethical considerations, including informed consent.",
+  "ans": "True"
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "n": 1,
+  "q": "Define technical writing according to the Society definition, and list its three characteristics.",
+  "a": "Any form of communication that has one or more of these characteristics:\n1) Communicating about technical or specialized topics (computer applications, medical\ninstructions, environmental regulations).\n2) Communicating through technology (web pages, help files, social media sites).\n3) Providing instructions about how to do something, regardless of the task's technical\nnature."
+ },
+ {
+  "n": 2,
+  "q": "List and briefly describe any SIX types of technical documents.",
+  "a": "Any six of: Instructions (user manuals, troubleshooting guides); Proposals (purpose, tasks,\nmethods, cost); Emails, letters and memos; Press releases (new product to the public);\nSpecifications (enough detail to reconstruct an object); Descriptions (how something works);\nResumes and job applications; Technical reports (information, instructions, analysis); Case\nstudies; White papers (solutions for experts); Web sites (hypertext)."
+ },
+ {
+  "n": 3,
+  "q": "List any FIVE tools of technical writing, giving one example of each.",
+  "a": "Any five of: Word processors / desktop publishing (MS Word, Apple Pages); Help authoring\ntools (RoboHelp, MadCap Flare, HelpNDoc); Collaborative software (MediaWiki,\nConfluence, SharePoint, Google Docs); Web development tools (HTML, CSS, JavaScript,\nPHP); Graphing software (MS Excel); Screen capture tools (Camtasia Studio, Snagit)."
+ },
+ {
+  "n": 4,
+  "q": "Explain the four C's of technical writing.",
+  "a": "Clarity: simple, effective information (good visual impression, headings as signposts,\nlanguage suited to the audience, short paragraphs).\nConciseness: arrange information in the smallest possible space (identify and focus the\nmessage, avoid false starts, one idea per paragraph).\nConsistency: format, pattern, word use, abbreviations, numbers, headings, and data are\nconsistent throughout.\nCorrectness: adhere to appropriate grammatical rules."
+ },
+ {
+  "n": 5,
+  "q": "List the six ways of achieving clarity, and name the common mechanical errors a writer should avoid.",
+  "a": "Achieving clarity: know your audience; be concrete; avoid vague and ambiguous terms; use\nsufficient detail; avoid common mechanical errors; provide examples and analogies.\nMechanical errors: run-on sentence, comma splice, fragment, subject-verb agreement,\npronoun-mismatching numbers, faulty modifiers, spelling."
+ },
+ {
+  "n": 6,
+  "q": "What should the Introduction of a technical report contain?",
+  "a": "What the problem is and why it is important (define it clearly and quantify it); assumptions\nand why they are reasonable; existing solutions and why they are not good enough (be nice);\nthe proposed solution at a high level, highlighting novelty (be humble, back opinions with\nfacts); and an overview of the structure of the rest of the paper."
+ },
+ {
+  "n": 7,
+  "q": "What should the Experiments / Discussion section of a technical report describe?",
+  "a": "The machine used; the data set (synthetic: distribution and size; real: source and URL) and\nwhy it is enough; what you compare with and why, arguing the comparison is fair; who did\nthe coding, in which language, and whether the sources are available; clear results using\nlabelled graphs or tables; and a discussion arguing why the results are good."
+ },
+ {
+  "n": 8,
+  "q": "List the ten major sections of a narrower research paper.",
+  "a": "Abstract; Introduction; Review of Literature; Objectives; Methodology and database used;\nResearch Analysis or Discussion; Results or Findings; Recommendations / Suggestions;\nConclusions; References / Citations."
+ },
+ {
+  "n": 9,
+  "q": "Compare the APA, MLA, Chicago, and IEEE citation styles.",
+  "a": "APA: social sciences; in-text citation uses the author's last name and the year in parentheses.\nMLA: humanities, languages, English; in-text citation uses the author's name and page\nnumber; full sources in a Works Cited page.\nChicago: based on the Chicago Manual of Style; double-spaced, left-aligned, with specific\ntitle-page and bibliography requirements.\nIEEE: used for IEEE Transactions, Journals, and Letters; guides dividing the paper, citing\nfigures and tables, and grammar."
+ },
+ {
+  "n": 10,
+  "q": "Explain the initial screening stage of the journal reviewing process and its benefits.",
+  "a": "The editor screens the manuscript and decides whether to send it for full peer review,\nchecking: quality, conformity to the aims and scope and author instructions, and significant\ncontribution. Unsuitable papers may be rejected without review.\nBenefits: a quick decision for authors (they can submit elsewhere sooner), and reviewers'\ntime is not wasted on clearly inferior manuscripts."
+ },
+ {
+  "n": 11,
+  "q": "List any FIVE ways an editor can find peer reviewers.",
+  "a": "Any five of: check the references in the article; use search tools and databases (Publons'\nReviewer Connect, JANE, Web of Science); use the editorial board; consider previous\nauthors and guest editors; ask reviewers who decline for suggestions; use predefined\nkeywords; use previous reviewers; use the editor's personal network; consider early career\nresearchers."
+ },
+ {
+  "n": 12,
+  "q": "Define plagiarism, and explain its two types with examples.",
+  "a": "Plagiarism is presenting another's work or ideas as your own.\nIntentional: copying a friend's work, buying or borrowing papers, cutting and pasting\nwithout documenting, media borrowing without documentation, web publishing without\npermission.\nUnintentional: careless paraphrasing, poor documentation, quoting excessively, failure to use\nyour own voice."
+ },
+ {
+  "n": 13,
+  "q": "Differentiate between quoting, paraphrasing, and summarizing, and state when each is used.",
+  "a": "Quoting: the author's exact words; used to add power to an argument, disagree with an\nauthor, highlight eloquent phrases, compare viewpoints, or note important prior research.\nParaphrasing: the author's ideas in your own words; used to avoid plagiarism, avoid\noverusing quotations, and use your own voice.\nSummarizing: only the main ideas, significantly shorter; used for background, an overview,\nor the main ideas of a source. All three must be cited."
+ },
+ {
+  "n": 14,
+  "q": "What does an effective research proposal typically include?",
+  "a": "Title page (concise, descriptive title); Introduction and literature review (problem and\nsignificance, what is known and the gaps, research questions or hypotheses); Methodology\n(design and rationale, data collection and analysis, sample, procedures, ethics and informed\nconsent, instruments with validity and reliability, analysis plan and limitations); References\nand appendices (citations, consent forms, questionnaires)."
+ },
+ {
+  "n": 15,
+  "q": "List any EIGHT guidelines for writing a pre-thesis / final thesis report.",
+  "a": "Any eight of: chapter heading 16 bold uppercase; sub-headings 14 bold uppercase; text size\n12; Times New Roman with 1½ spacing; uniform headings; avoid underlines and colons;\nfigure captions below as Fig. 1.5; table captions above as Table 1.5; captions 12 bold title\ncase; refer to all figures and tables in the text; no first person; cite as \"Chatterji et al. in [1]\";\nreferences numbered in order of occurrence; a concluding paragraph at the end of each\nchapter; check spelling; the table of contents matches headings and page numbers."
+ }
+]

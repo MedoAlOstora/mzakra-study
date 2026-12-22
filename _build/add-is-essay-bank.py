@@ -1,5 +1,9 @@
 # -*- coding: utf-8 -*-
-"""Publish the Information Systems essay-question bank.
+"""RETIRED 23 Dec 2026: the IS essay questions now live in assets/js/practice-questions.js
+(the same essay section the other subjects use), not as a standalone exam. This script is
+kept only as the record of how the 35 questions were assembled.
+
+Publish the Information Systems essay-question bank.
 
 Every question is an essay: no marks, no answer box, the model answer behind
 «عرض الحل» on the exam page and open on the review page.
@@ -97,6 +101,7 @@ def save_content(raw, doc):
 
 
 def build():
+    raise SystemExit('retired: the IS essay questions live in assets/js/practice-questions.js now')
     own = {}
     for name in ('a.json', 'b.json'):
         for item in json.load(io.open(os.path.join(SRC, name), encoding='utf-8')):

@@ -37,7 +37,6 @@ L4 = ('محاضرة ٤ — الميزة التنافسية وسلاسل القي
 L5 = ('محاضرة ٥ — تقييم الاستثمارات في نظم المعلومات', 'Lecture 5 — Valuing and evaluating IS investments')
 L6 = ('محاضرة ٦ — الأعمال الإلكترونية وتطبيقات المؤسسات', 'Lecture 6 — E-business and enterprise applications')
 L8 = ('محاضرة ٨ — أمن نظم المعلومات', 'Lecture 8 — Security of information systems')
-SDLC = ('تطوير الأنظمة (SDLC) — من امتحان ٢٠٢٥', 'Systems development (SDLC) — from the 2025 paper')
 
 # (source, topic). source is ('paper', paper_id, question_key) or ('own', item_id).
 ORDER = [
@@ -82,10 +81,6 @@ ORDER = [
     (('own', 'l8-target-managerial'), L8),
     (('own', 'l8-controls'), L8),
     (('own', 'l8-framework-usability-cloud-law'), L8),
-
-    (('paper', 'paper-2025', 'information-systems/paper-2025/q13'), SDLC),
-    (('paper', 'paper-2025', 'information-systems/paper-2025/q17'), SDLC),
-    (('paper', 'paper-2025', 'information-systems/paper-2025/q14'), SDLC),
 ]
 
 

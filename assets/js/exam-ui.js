@@ -56,7 +56,7 @@ function A(){
         b.addEventListener("click",function(){
           c.cur=Number(b.getAttribute("data-jump"));
           L();
-          try{var tgt=e.querySelector('[data-g="'+railKind(c.d.questions[c.cur])+'"]');if(tgt&&tgt.scrollIntoView)tgt.scrollIntoView({block:"nearest"});}catch(x){}
+          try{if(window.innerWidth<900){var card=s("q-slot");card&&card.scrollIntoView&&card.scrollIntoView({block:"start"});}}catch(x){}
         });
       });
     }

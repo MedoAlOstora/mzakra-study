@@ -8,250 +8,250 @@
       "key": "information-systems/6/q1",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company lets individual customers book appointments and pay inside its app. Which e-business model is this?",
-      "question_ar": "تتيح شركة لعملائها الأفراد حجز المواعيد والدفع داخل تطبيقها. ما نموذج e-business هنا؟",
+      "question_en": "What is the difference between e-commerce and e-business?",
+      "question_ar": "إيه الفرق بين الـ e-commerce والـ e-business؟",
       "image": null,
       "choices_en": [
-        "B2C",
-        "B2B",
-        "B2G",
-        "Extranet"
+        "E-business is only online selling",
+        "They are exactly the same thing",
+        "E-commerce is buying and selling online; e-business is digital technology across the whole firm, and e-commerce is one part of it",
+        "E-commerce is broader than e-business"
       ],
       "choices_ar": [
-        "B2C",
-        "B2B",
-        "B2G",
-        "extranet"
+        "الـ e-business بيع أونلاين بس",
+        "الاتنين نفس الحاجة بالظبط",
+        "الـ e-commerce بيع وشراء أونلاين، والـ e-business استخدام التكنولوجيا الرقمية فى الشركة كلها والـ e-commerce جزء منها",
+        "الـ e-commerce أشمل من الـ e-business"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Selling directly to individual customers is B2C. B2B is trade between businesses, and B2G is a business dealing with government.",
-      "explanation_ar": "البيع مباشرة للأفراد هو نموذج B2C. أما B2B فهو تعامل بين الشركات، وB2G تعامل شركة مع الحكومة."
+      "explanation_en": "E-commerce focuses on the customer transaction; e-business covers internal processes, suppliers and partners. Every e-commerce firm needs e-business behind it.",
+      "explanation_ar": "الـ e-commerce بتركّز على معاملة العميل، والـ e-business بتشمل العمليات الداخلية والموردين والشركاء. وكل شركة e-commerce محتاجة e-business وراها."
     },
     {
       "id": "q2",
       "key": "information-systems/6/q2",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A business orders supplies from its suppliers through an online portal. Which model is this?",
-      "question_ar": "تطلب شركة الإمدادات من مورديها عبر بوابة إلكترونية. ما نموذج e-business هنا؟",
+      "question_en": "Which type of e-commerce is the largest by value?",
+      "question_ar": "أنهى نوع تجارة إلكترونية أكبر من حيث القيمة؟",
       "image": null,
       "choices_en": [
-        "B2C",
         "G2C",
-        "B2B",
-        "Intranet"
+        "B2C",
+        "C2C",
+        "B2B"
       ],
       "choices_ar": [
-        "B2C",
         "G2C",
-        "B2B",
-        "intranet"
+        "B2C",
+        "C2C",
+        "B2B"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "Trade between two businesses is B2B. B2C sells to consumers, and G2C is government delivering services to citizens.",
-      "explanation_ar": "التعامل بين شركتين هو نموذج B2B. أما B2C فيبيع للمستهلكين، وG2C حكومة تقدم خدمات للمواطنين."
+      "explanation_en": "B2B is far larger than B2C in value; examples are e-procurement with approvals, industry marketplaces and EDI.",
+      "explanation_ar": "B2B أكبر بكتير من B2C فى القيمة، وأمثلته الشراء الإلكترونى بكталوجات وموافقات، والأسواق الصناعية، والـ EDI."
     },
     {
       "id": "q3",
       "key": "information-systems/6/q3",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is the difference between an intranet and an extranet?",
-      "question_ar": "ما الفرق بين intranet وextranet؟",
+      "question_en": "What distinguishes a marketplace from an e-tailer?",
+      "question_ar": "إيه اللى بيميّز الـ marketplace عن الـ e-tailer؟",
       "image": null,
       "choices_en": [
-        "An intranet is faster than an extranet",
-        "An extranet is free, while an intranet is paid",
-        "An intranet is for citizens, while an extranet is for employees",
-        "An intranet serves employees only, while an extranet opens selected systems to outside partners"
+        "A marketplace only sells its own stock",
+        "A marketplace hosts many sellers for a fee and scales without owning stock; an e-tailer sells its own stock and controls price and quality",
+        "An e-tailer hosts other sellers",
+        "There is no difference"
       ],
       "choices_ar": [
-        "intranet أسرع من extranet",
-        "extranet مجانية بينما intranet مدفوعة",
-        "intranet للمواطنين بينما extranet للموظفين",
-        "intranet تخدم الموظفين فقط، بينما extranet تفتح أنظمة مختارة لشركاء خارجيين"
+        "الـ marketplace بيبيع مخزونه هو بس",
+        "الـ marketplace بيستضيف بائعين كتير مقابل رسم ويكبر من غير ما يملك مخزون، والـ e-tailer بيبيع مخزونه هو ويتحكم فى السعر والجودة",
+        "الـ e-tailer بيستضيف بائعين تانيين",
+        "مفيش فرق بينهم"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "The test is who is allowed in: employees only (intranet) or outside partners too (extranet), for example insurers checking claim status.",
-      "explanation_ar": "المعيار هو من يحق له الدخول: الموظفون فقط (intranet) أم شركاء خارجيون أيضًا (extranet)، مثل شركات التأمين التي تتحقق من حالة المطالبات."
+      "explanation_en": "A marketplace hosts many sellers and takes a fee, scaling without owning stock; an e-tailer sells its own stock and controls price and quality. Subscription is the third B2C model.",
+      "explanation_ar": "الـ marketplace بيستضيف بائعين كتير وياخد رسم، وبيكبر من غير ما يملك مخزون؛ والـ e-tailer بيبيع مخزونه هو وبيتحكم في السعر والجودة. والاشتراك هو الموديل التالت."
     },
     {
       "id": "q4",
       "key": "information-systems/6/q4",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Citizens use a government portal online to obtain a public service. Which model is this?",
-      "question_ar": "يستخدم المواطنون بوابة حكومية عبر الإنترنت للحصول على خدمة عامة. ما النموذج هنا؟",
+      "question_en": "A platform taking a percentage of every sale it enables — which revenue model is that?",
+      "question_ar": "منصة بتاخد نسبة من كل عملية بيع تحصل عليها — ده أنهى نموذج إيراد؟",
       "image": null,
       "choices_en": [
-        "B2C",
-        "G2C",
-        "B2B",
-        "B2G"
+        "Advertising",
+        "Subscription",
+        "Transaction fee",
+        "Freemium"
       ],
       "choices_ar": [
-        "B2C",
-        "G2C",
-        "B2B",
-        "B2G"
+        "Advertising",
+        "Subscription",
+        "Transaction fee",
+        "Freemium"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Government delivering services to citizens online is G2C. B2G is the other direction: a business dealing with government.",
-      "explanation_ar": "تقديم الحكومة خدمات للمواطنين عبر الإنترنت هو نموذج G2C. أما B2G فهو الاتجاه الآخر: شركة تتعامل مع الحكومة."
+      "explanation_en": "The revenue models: advertising, sales, subscription, freemium, transaction fee and affiliate.",
+      "explanation_ar": "نماذج الإيراد: إعلانات، وبيع، واشتراك، وfreemium، وعمولة على العملية، وعمولة إحالة (affiliate)."
     },
     {
       "id": "q5",
       "key": "information-systems/6/q5",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A website form validates mobile numbers with the regex pattern ^01[0125][0-9]{8}$. Which number would the form accept?",
-      "question_ar": "يتحقق نموذج على موقع إلكتروني من أرقام الهواتف المحمولة باستخدام regex بالنمط ‎^01[0125][0-9]{8}$‎. أي رقم سيقبله النموذج؟",
+      "question_en": "What is the order of the systems working behind a single order?",
+      "question_ar": "إيه ترتيب الأنظمة اللى بتشتغل ورا طلب واحد؟",
       "image": null,
       "choices_en": [
-        "01112345678",
-        "01912345678",
-        "0101234567",
-        "010123456789"
+        "Pay → browse → deliver → order",
+        "Browse the catalogue → order → pay → fulfil from the warehouse → deliver and support",
+        "Deliver → order → pay",
+        "Order → deliver → pay → browse"
       ],
       "choices_ar": [
-        "01112345678",
-        "01912345678",
-        "0101234567",
-        "010123456789"
+        "الدفع ← التصفح ← التسليم ← الطلب",
+        "تصفح الكتالوج ← الطلب ← الدفع ← التنفيذ من المخزن ← التسليم والدعم",
+        "التسليم ← الطلب ← الدفع",
+        "الطلب ← التسليم ← الدفع ← التصفح"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "The pattern needs 01, then 0, 1, 2 or 5, then exactly eight digits — 11 digits in total. 01112345678 fits; 019... has a 9 in the third place, 0101234567 is one digit short, and 010123456789 is one digit too long.",
-      "explanation_ar": "يتطلب هذا الـ regex أن يبدأ الرقم بـ 01، ثم 0 أو 1 أو 2 أو 5، ثم ثمانية أرقام بالضبط — 11 رقمًا في المجمل. والرقم 01112345678 يناسب النمط؛ أما 019... ففيه 9 في الخانة الثالثة، و0101234567 ينقصه رقم، و010123456789 يزيد رقمًا."
+      "explanation_en": "The customer sees one website, but five or more systems behind it must work together, which is why integration matters.",
+      "explanation_ar": "العميل بيشوف موقع واحد، لكن وراه خمس أنظمة أو أكتر لازم تشتغل مع بعض، وده اللى بيخلّى التكامل مهم."
     },
     {
       "id": "q6",
       "key": "information-systems/6/q6",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A booking form is linked to a spreadsheet. What is the spreadsheet's role?",
-      "question_ar": "نموذج حجز مرتبط بـ spreadsheet. ما دور الـ spreadsheet؟",
+      "question_en": "A network open to employees only is what?",
+      "question_ar": "شبكة مسموح بيها للموظفين بس — إيه هى؟",
       "image": null,
       "choices_en": [
-        "A backup copy of the website",
-        "A list of the company's employees",
-        "A public page listing prices",
-        "The booking database — every submission becomes a row"
+        "Internet",
+        "Extranet",
+        "Intranet",
+        "G2G"
       ],
       "choices_ar": [
-        "نسخة احتياطية من الموقع",
-        "قائمة بموظفي الشركة",
-        "صفحة عامة تعرض الأسعار",
-        "قاعدة بيانات الحجوزات — كل إرسال يصبح صفًا"
+        "Internet",
+        "Extranet",
+        "Intranet",
+        "G2G"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "The linked sheet is the booking database: every form submission becomes a row in it, so bookings can be tracked and checked.",
-      "explanation_ar": "الـ spreadsheet المرتبط هو قاعدة بيانات الحجوزات: كل إرسال للنموذج يصبح صفًا فيه، فيمكن تتبع الحجوزات وفحصها."
+      "explanation_en": "The deciding question is who is allowed in: employees only = intranet, selected outside partners = extranet, anyone = internet.",
+      "explanation_ar": "السؤال الحاسم: مين مسموح له يدخل؟ الموظفين بس = intranet، وشركاء خارجيون مختارون = extranet، والكل = internet."
     },
     {
       "id": "q7",
       "key": "information-systems/6/q7",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which is a benefit of e-government for citizens?",
-      "question_ar": "ما فائدة من فوائد e-government للمواطنين؟",
+      "question_en": "A citizen paying a bill or renewing a licence online is which kind of e-government?",
+      "question_ar": "المواطن بيدفع فاتورة أو يجدّد رخصة أونلاين — ده أنهى نوع حكومة إلكترونية؟",
       "image": null,
       "choices_en": [
-        "Services become more expensive",
-        "Citizens must visit offices more often",
-        "Services are faster and available from anywhere, with no queues",
-        "The government earns less money"
+        "G2B",
+        "G2C",
+        "G2G",
+        "B2C"
       ],
       "choices_ar": [
-        "تصبح الخدمات أغلى",
-        "يجب على المواطنين زيارة المكاتب أكثر",
-        "الخدمات أسرع ومتاحة من أي مكان، بلا طوابير",
-        "الحكومة تكسب مالًا أقل"
+        "G2B",
+        "G2C",
+        "G2G",
+        "B2C"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "For citizens, online government services are faster and available from anywhere, with no queues and no repeated visits.",
-      "explanation_ar": "بالنسبة للمواطنين، خدمات e-government عبر الإنترنت أسرع ومتاحة من أي مكان، بلا طوابير ولا زيارات متكررة."
+      "explanation_en": "G2C is for citizens (bills, certificates, applications), G2B for businesses (tax, licences, procurement) and G2G between ministries.",
+      "explanation_ar": "G2C للمواطنين (فواتير وشهادات وطلبات)، وG2B للشركات (ضرايب وتراخيص ومشتريات)، وG2G بين الوزارات."
     },
     {
       "id": "q8",
       "key": "information-systems/6/q8",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "An e-government portal is evaluated on six criteria. Which of the following is NOT one of them?",
-      "question_ar": "تُقيَّم بوابة e-government وفق ستة معايير. أي مما يلي ليس واحدًا منها؟",
+      "question_en": "What is the core idea of ERP?",
+      "question_ar": "إيه الفكرة الأساسية فى الـ ERP؟",
       "image": null,
       "choices_en": [
-        "Number of employees",
-        "Findability",
-        "Clarity",
-        "Security indicators"
+        "Integrating the main business processes around one shared database so every department works on the same data in real time",
+        "Just accounting software",
+        "Keeping each department's data in its own file",
+        "An online shop"
       ],
       "choices_ar": [
-        "عدد الموظفين",
-        "سهولة الوصول",
-        "الوضوح",
-        "مؤشرات الأمان"
+        "دمج عمليات الشركة الرئيسية حوالين قاعدة بيانات واحدة مشتركة عشان كل قسم يشتغل على نفس البيانات فى الوقت الحقيقى",
+        "برنامج محاسبة بس",
+        "تجميع بيانات كل قسم فى ملف منفصل",
+        "موقع بيع أونلاين"
       ],
       "correct_index": 0,
       "marks": 1,
-      "explanation_en": "The six criteria are findability, clarity, mobile use, language, security indicators, and completing a service. The number of employees is not a criterion.",
-      "explanation_ar": "المعايير الستة هي سهولة الوصول والوضوح واستخدام الهاتف واللغة ومؤشرات الأمان وإتمام الخدمة. وعدد الموظفين ليس معيارًا."
+      "explanation_en": "ERP removes re-typing and scattered data and gives one version of the truth with real-time reports.",
+      "explanation_ar": "الـ ERP بيشيل إعادة الكتابة والبيانات المتفرقة، ويدّى نسخة واحدة من الحقيقة وتقارير فورية."
     },
     {
       "id": "q9",
       "key": "information-systems/6/q9",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A review of a website says only: \"The site is bad.\" Why is this not a proper evaluation?",
-      "question_ar": "يقول تقييم لموقع إلكتروني فقط: «الموقع سيئ». لماذا لا يُعد هذا تقييمًا سليمًا؟",
+      "question_en": "What is the bullwhip effect in supply chain management?",
+      "question_ar": "إيه الـ bullwhip effect فى سلسلة التوريد؟",
       "image": null,
       "choices_en": [
-        "Because the site is actually good",
-        "Because it is an opinion, not an evaluation scored against criteria with evidence",
-        "Because evaluations must be in English",
-        "Because the site has no mobile version"
+        "Small changes in customer demand grow into large swings further up the chain, and shared real-time data reduces it",
+        "The price rising at every stage",
+        "Shipping delays from the factory",
+        "Extra stock in the warehouse"
       ],
       "choices_ar": [
-        "لأن الموقع جيد في الحقيقة",
-        "لأنه مجرد رأي، لا تقييم مبني على معايير ودرجات وأدلة",
-        "لأن التقييمات يجب أن تكون بالإنجليزية",
-        "لأن الموقع بلا نسخة للهاتف"
+        "تغيّرات صغيرة فى طلب العميل بتكبر وتتحول لتقلبات كبيرة وأنت طالع فى السلسلة، ومشاركة بيانات فورية بتقلله",
+        "زيادة سعر المنتج فى كل مرحلة",
+        "تأخير الشحن من المصنع",
+        "تخزين زيادة فى المخزن"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "A proper evaluation scores explicit criteria and supports each score with evidence. \"The site is bad\" is only an opinion.",
-      "explanation_ar": "التقييم السليم يقدّر معايير صريحة ويدعم كل درجة بدليل. أما «الموقع سيئ» فهو مجرد رأي."
+      "explanation_en": "SCM also separates push (produce to forecast) from pull (produce to actual demand).",
+      "explanation_ar": "والـ SCM كمان بيفرّق بين push (إنتاج على التوقّع) وpull (إنتاج على الطلب الفعلى)."
     },
     {
       "id": "q10",
       "key": "information-systems/6/q10",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In a business-model canvas, which element describes how the business earns money?",
-      "question_ar": "في business-model canvas، أي عنصر يصف كيف يحقق العمل إيراداته؟",
+      "question_en": "What is the main lesson from Hershey in 1999?",
+      "question_ar": "إيه الدرس الأساسى من هيرشى ١٩٩٩؟",
       "image": null,
       "choices_en": [
-        "Customer segments",
-        "Channels",
-        "Revenue streams",
-        "Key costs"
+        "Users do not need training",
+        "Go live during your busiest season",
+        "Heavy customisation is cheaper than adapting processes",
+        "Never go live at peak time, and test with real volumes first"
       ],
       "choices_ar": [
-        "customer segments",
-        "channels",
-        "revenue streams",
-        "key costs"
+        "مش محتاج تدريب للمستخدمين",
+        "الأفضل تشغيل النظام فى أكبر موسم",
+        "التخصيص الكتير للبرنامج أرخص من تعديل العمليات",
+        "ماتشغّلش نظام جديد فى وقت الذروة، واختبره بأحجام حقيقية الأول"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "Revenue streams are the ways a business earns money, for example booking fees or in-app payments. Customer segments are who it serves, and key costs are what it spends.",
-      "explanation_ar": "revenue streams هي الطرق التي يحقق بها العمل إيراداته، مثل رسوم الحجز أو المدفوعات داخل التطبيق. أما customer segments فهم من يخدمهم العمل، وkey costs ما ينفقه."
+      "explanation_en": "Hershey compressed the schedule and went live before Halloween, and roughly $100m of orders went unfulfilled. The wider lesson: changing how people work is the hard part, and adapting processes to the software is cheaper than heavy customisation.",
+      "explanation_ar": "هيرشى ضغط الجدول وطلع للنظام قبل الهالوين، فحوالى ١٠٠ مليون دولار من الطلبات ماتنفذتش. والدرس كمان إن أصعب حاجة تغيير طريقة شغل الناس، وإن تعديل العمليات على البرنامج أرخص من تخصيصه بكثافة."
     }
   ]
 }

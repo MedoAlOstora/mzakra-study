@@ -8,250 +8,250 @@
       "key": "information-systems/5/q1",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Why must IS projects be evaluated as investments, according to the lecture?",
-      "question_ar": "لماذا يجب تقييم مشاريع نظم المعلومات كاستثمارات؟",
+      "question_en": "Which three roles does evaluating an IS project serve?",
+      "question_ar": "إيه التلات أدوار اللي بيخدمها تقييم مشروع نظم المعلومات؟",
       "image": null,
       "choices_en": [
-        "Because every IS project is guaranteed to make a profit",
-        "Because IS projects never need management approval",
-        "To check whether the system will return more value than it costs and whether it is the best available option",
-        "Because evaluation replaces the need to build the system"
+        "Marketing, sales and support",
+        "Justify funding, choose between alternatives, and control by measuring benefits afterwards",
+        "Design, programming and testing",
+        "Hiring, training and maintenance"
       ],
       "choices_ar": [
-        "لأن كل مشروع نظم معلومات مضمون الربح",
-        "لأن مشاريع نظم المعلومات لا تحتاج أبدًا إلى موافقة الإدارة",
-        "للتحقق مما إذا كان النظام سيعيد قيمة أكبر مما كلفه وما إذا كان أفضل خيار متاح",
-        "لأن التقييم يغني عن بناء النظام"
+        "التسويق، والبيع، والدعم",
+        "تبرير التمويل، والاختيار بين البدائل، والرقابة بقياس المنافع بعد التنفيذ",
+        "التصميم، والبرمجة، والاختبار",
+        "التوظيف، والتدريب، والصيانة"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Evaluation asks whether the system will return more value than it costs and whether it is the best available option, because IS projects compete for limited resources. Its purposes are to justify funding, choose between alternatives and control whether benefits arrived.",
-      "explanation_ar": "يسأل التقييم عما إذا كان النظام سيعيد قيمة أكبر مما كلفه وما إذا كان أفضل خيار متاح، لأن مشاريع نظم المعلومات تتنافس على موارد محدودة. وأغراضه هي تبرير التمويل والاختيار بين البدائل والتحكم فيما إذا تحققت الفوائد."
+      "explanation_en": "Evaluation justifies funding, compares alternatives fairly, and measures afterwards whether the benefits arrived.",
+      "explanation_ar": "التقييم بيبرر التمويل ويختار بين البدائل بعدالة ويقيس بعد التنفيذ هل تحققت المنافع."
     },
     {
       "id": "q2",
       "key": "information-systems/5/q2",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which of the following is a hidden cost that total cost of ownership (TCO) includes but the purchase price does not?",
-      "question_ar": "أي مما يلي تكلفة خفية يشملها TCO ولا يشملها سعر الشراء؟",
+      "question_en": "How does the purchase price of a system compare with its total cost of ownership (TCO)?",
+      "question_ar": "إزاي سعر شراء النظام بيتقارن بالتكلفة الإجمالية للامتلاك (TCO)؟",
       "image": null,
       "choices_en": [
-        "The hardware purchase price",
-        "Training, support and downtime",
-        "The software licence fee",
-        "The cost of the servers bought on day one"
+        "TCO covers only the purchase price",
+        "Purchase price equals TCO",
+        "Purchase price is usually more than TCO",
+        "Purchase price is often less than a third of TCO"
       ],
       "choices_ar": [
-        "سعر شراء الأجهزة",
-        "التدريب والدعم والتوقف",
-        "رسوم ترخيص البرمجيات",
-        "تكلفة الخوادم المشتراة في اليوم الأول"
+        "الـTCO بيشمل سعر الشراء فقط",
+        "سعر الشراء بيساوي الـTCO",
+        "سعر الشراء غالبًا أكبر من الـTCO",
+        "سعر الشراء غالبًا أقل من ثلث الـTCO"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "TCO is the full cost over a system's whole life. The purchase price is often less than a third of TCO, and the hidden costs are support, training, downtime and upgrades.",
-      "explanation_ar": "TCO هي التكلفة الكاملة على مدى حياة النظام كلها. وغالبًا ما يكون سعر الشراء أقل من ثلث TCO، والتكاليف الخفية هي الدعم والتدريب والتوقف والترقيات."
+      "explanation_en": "TCO is the full cost of acquiring, running and replacing a system over its life; purchase price is often under a third, so compare over three to five years.",
+      "explanation_ar": "TCO هي التكلفة الكاملة للاقتناء والتشغيل والاستبدال طوال عمر النظام؛ وسعر الشراء غالبًا أقل من ثلثها، فالمقارنة تكون على 3 إلى 5 سنوات."
     },
     {
       "id": "q3",
       "key": "information-systems/5/q3",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which of the following is an intangible benefit of an information system?",
-      "question_ar": "أي مما يلي يُعد فائدة غير ملموسة لنظام المعلومات؟",
+      "question_en": "Which of these is a hidden cost rather than a visible one?",
+      "question_ar": "إيه من دول تكلفة خفية مش ظاهرة؟",
       "image": null,
       "choices_en": [
-        "Lower inventory costs",
-        "Fewer staff hours",
-        "Fewer delivery errors",
-        "Better decisions and improved reputation"
+        "Downtime, support and training",
+        "Buying hardware",
+        "Buying software",
+        "Usage licences"
       ],
       "choices_ar": [
-        "تكاليف مخزون أقل",
-        "ساعات عمل أقل",
-        "أخطاء توصيل أقل",
-        "قرارات أفضل وتحسّن السمعة"
+        "وقت التعطل والدعم والتدريب",
+        "شراء الأجهزة",
+        "شراء البرمجيات",
+        "تراخيص الاستخدام"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Intangible benefits are real but hard to measure in money: better decisions, higher customer satisfaction and improved reputation. Lower inventory costs, fewer staff hours and fewer delivery errors are tangible benefits.",
-      "explanation_ar": "الفوائد غير الملموسة حقيقية لكن يصعب قياسها بالمال: قرارات أفضل ورضا عملاء أعلى وتحسّن السمعة. أما تكاليف المخزون الأقل وساعات العمل الأقل وأخطاء التوصيل الأقل فهي فوائد ملموسة."
+      "explanation_en": "Visible costs are hardware and software purchase; hidden costs are support, training, downtime and upgrades — purchase price alone misleads comparisons.",
+      "explanation_ar": "الظاهر: شراء الأجهزة والبرمجيات. الخفي: الدعم والتدريب ووقت التعطل والترقيات — وسعر الشراء وحده مضلّل في المقارنة."
     },
     {
       "id": "q4",
       "key": "information-systems/5/q4",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company invests 600,000 EGP in its ordering portal and gains a net benefit of 250,000 EGP in each year. What is the payback period?",
-      "question_ar": "تستثمر شركة مبلغ 600,000 جنيه في بوابة الطلبات وتحقق صافي فائدة 250,000 جنيه كل سنة. ما الـ payback period؟",
+      "question_en": "A company spends 720,000 EGP on an ordering portal and gains a net benefit of 300,000 EGP each year. What is the payback period?",
+      "question_ar": "شركة صرفت 720,000 جنيه على بوابة طلبات وبتكسب منفعة صافية 300,000 جنيه كل سنة. إيه فترة الاسترداد؟",
       "image": null,
       "choices_en": [
-        "2.4 years",
-        "3.0 years",
-        "4.0 years",
-        "1.5 years"
+        "6 years",
+        "4 years",
+        "2 years",
+        "2.4 years"
       ],
       "choices_ar": [
-        "2.4 سنة",
-        "3.0 سنوات",
-        "4.0 سنوات",
-        "1.5 سنة"
+        "6 سنوات",
+        "4 سنوات",
+        "2 سنة",
+        "2.4 سنة"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "When benefits are equal each year, payback equals initial investment divided by annual net benefit: $\\frac{600,000}{250,000} = 2.4$ years.",
-      "explanation_ar": "عندما تكون الفوائد متساوية كل سنة، يكون الـ payback period هو الاستثمار الأولي مقسومًا على صافي الفائدة السنوية: $\\frac{600,000}{250,000} = 2.4$ سنة."
+      "explanation_en": "Payback = initial investment ÷ annual net benefit = 720,000 ÷ 300,000 = 2.4 years.",
+      "explanation_ar": "فترة الاسترداد = الاستثمار المبدئي ÷ المنفعة الصافية السنوية = 720,000 ÷ 300,000 = 2.4 سنة."
     },
     {
       "id": "q5",
       "key": "information-systems/5/q5",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "For a company, total benefits over four years are 1,000,000 EGP and total cost is 600,000 EGP. What is the ROI?",
-      "question_ar": "تبلغ الفوائد الإجمالية لشركة على مدى أربع سنوات 1,000,000 جنيه، وتبلغ التكلفة الإجمالية 600,000 جنيه. ما الـ ROI؟",
+      "question_en": "Over four years a system brings total benefits of 750,000 EGP and costs 450,000 EGP. What is the ROI?",
+      "question_ar": "على مدى أربع سنوات نظام بيجيب منافع إجمالية 750,000 جنيه وتكلفته 450,000 جنيه. إيه الـROI؟",
       "image": null,
       "choices_en": [
-        "40.0%",
-        "60.0%",
-        "66.7%",
+        "24%",
+        "2.4%",
+        "66.7% over four years",
         "166.7%"
       ],
       "choices_ar": [
-        "40.0%",
-        "60.0%",
-        "66.7%",
+        "24%",
+        "2.4%",
+        "66.7% على أربع سنوات",
         "166.7%"
       ],
       "correct_index": 2,
       "marks": 1,
-      "explanation_en": "$ROI = \\frac{1,000,000 - 600,000}{600,000} \\times 100\\% = 66.7\\%$ over four years.",
-      "explanation_ar": "$ROI = \\frac{1,000,000 - 600,000}{600,000} \\times 100\\% = 66.7\\%$ على مدى أربع سنوات."
+      "explanation_en": "ROI = (total benefits − total cost) ÷ total cost = (750,000 − 450,000) ÷ 450,000 = 66.7% over four years.",
+      "explanation_ar": "ROI = (إجمالي المنافع − إجمالي التكلفة) ÷ إجمالي التكلفة = (750,000 − 450,000) ÷ 450,000 = 66.7% على مدى أربع سنوات."
     },
     {
       "id": "q6",
       "key": "information-systems/5/q6",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "An ordering portal project has an NPV of +47,184 EGP at a 20% discount rate. What should the firm do?",
-      "question_ar": "يبلغ NPV لمشروع بوابة طلبات +47,184 جنيه عند معدل خصم 20%. ماذا يجب أن تفعل الشركة؟",
+      "question_en": "What does a positive NPV mean?",
+      "question_ar": "إيه معنى NPV موجب؟",
       "image": null,
       "choices_en": [
-        "Reject the project, because the NPV is too small",
-        "Accept the project, because a positive NPV means it creates value",
-        "Reject the project, because the discount rate is too high",
-        "Accept the project only if the payback period is also over three years"
+        "The project destroys value — reject",
+        "The project creates value — accept",
+        "The project breaks exactly even",
+        "The project needs a higher discount rate"
       ],
       "choices_ar": [
-        "رفض المشروع، لأن NPV صغير جدًا",
-        "قبول المشروع، لأن NPV الموجب يعني أنه يخلق قيمة",
-        "رفض المشروع، لأن معدل الخصم مرتفع جدًا",
-        "قبول المشروع فقط إذا كان الـ payback period أيضًا أكثر من ثلاث سنوات"
+        "المشروع بيدمّر قيمة — ارفض",
+        "المشروع بيخلق قيمة — اقبل",
+        "المشروع متعادل تمامًا",
+        "المشروع بيحتاج معدل خصم أعلى"
       ],
       "correct_index": 1,
       "marks": 1,
-      "explanation_en": "If NPV > 0, the project creates value and should be accepted. The NPV here is +47,184 EGP even at 20%, so the project creates value.",
-      "explanation_ar": "إذا كان NPV > 0 فإن المشروع يخلق قيمة ويجب قبوله. وNPV هنا هو +47,184 جنيه حتى عند معدل خصم 20%، أي أن المشروع يخلق قيمة."
+      "explanation_en": "NPV above zero means the project creates value, so accept; below zero destroys value, so reject. The discount rate is the return available elsewhere.",
+      "explanation_ar": "NPV > 0 يعني المشروع بيخلق قيمة فتقبل؛ وNPV < 0 بيدمّر قيمة فترفض؛ ومعدل الخصم هو العائد اللي كان ممكن يتحقق في مكان آخر."
     },
     {
       "id": "q7",
       "key": "information-systems/5/q7",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A project's IRR is about 24% and the firm's hurdle rate is 20%. What does this mean?",
-      "question_ar": "يبلغ IRR لمشروع حوالي 24%، ويبلغ hurdle rate للشركة 20%. ما معنى ذلك؟",
+      "question_en": "At the firm's 20% discount rate a project's benefits are worth 550,000 EGP today, and the project costs 500,000 EGP. What is its NPV?",
+      "question_ar": "عند معدل خصم 20% منافع المشروع قيمتها النهارده 550,000 جنيه، وتكلفة المشروع 500,000 جنيه. إيه الـNPV؟",
       "image": null,
       "choices_en": [
-        "Reject the project, because the IRR is below the discount rate",
-        "The project breaks even exactly",
-        "The IRR cannot be compared with a hurdle rate",
-        "Accept the project, because the IRR is above the required return"
+        "+50,000 EGP, so accept the project",
+        "+550,000 EGP, so accept the project",
+        "−50,000 EGP, so reject the project",
+        "Zero, because the IRR equals the discount rate"
       ],
       "choices_ar": [
-        "رفض المشروع، لأن IRR أقل من معدل الخصم",
-        "المشروع يتعادل تمامًا",
-        "لا يمكن مقارنة IRR بـ hurdle rate",
-        "قبول المشروع، لأن IRR أعلى من العائد المطلوب"
+        "+50,000 جنيه، يعني اقبل المشروع",
+        "+550,000 جنيه، يعني اقبل المشروع",
+        "−50,000 جنيه، يعني ارفض المشروع",
+        "صفر، لأن IRR بيساوي معدل الخصم"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "IRR is the discount rate at which NPV equals zero, and it is compared with the firm's required return. At about 24% it is above the 20% hurdle rate, so the project is accepted.",
-      "explanation_ar": "IRR هو معدل الخصم الذي عنده يساوي NPV صفرًا، ويُقارن بالعائد المطلوب للشركة. وعند حوالي 24% فهو أعلى من hurdle rate البالغ 20%، فيُقبل المشروع."
+      "explanation_en": "NPV = present value of the benefits − cost = 550,000 − 500,000 = +50,000 EGP, so the project creates value and is accepted; a positive NPV at the 20% hurdle means the IRR is above 20%.",
+      "explanation_ar": "NPV = القيمة الحالية للمنافع − التكلفة = 550,000 − 500,000 = +50,000 جنيه، فالمشروع بيخلق قيمة وبيتقبل؛ ولما NPV يطلع موجب عند معدل 20% يبقى IRR أعلى من 20%."
     },
     {
       "id": "q8",
       "key": "information-systems/5/q8",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which two methods account for the time value of money?",
-      "question_ar": "أي طريقتين تأخذان القيمة الزمنية للمال في الحسبان؟",
+      "question_en": "What is the core difference between payback and ROI on one side, and NPV and IRR on the other?",
+      "question_ar": "إيه الفرق الأساسي بين فترة الاسترداد وROI من ناحية، وNPV وIRR من ناحية تانية؟",
       "image": null,
       "choices_en": [
-        "Payback period and ROI",
-        "ROI and IRR",
-        "NPV and IRR",
-        "Payback period and NPV"
+        "The last two are easier to compute",
+        "The first two are always more accurate",
+        "The first two ignore the time value of money; the last two account for it",
+        "There is no difference"
       ],
       "choices_ar": [
-        "payback period وROI",
-        "ROI وIRR",
-        "NPV وIRR",
-        "payback period وNPV"
+        "الآخران أسهل في الحساب",
+        "الأولان أدق في كل الحالات",
+        "الأولان بيتجاهلان القيمة الزمنية للمال، والآخران بيراعيانها",
+        "مفيش فرق بينهم"
       ],
       "correct_index": 2,
       "marks": 1,
-      "explanation_en": "NPV and IRR both account for the time value of money: NPV discounts future cash flows to today's value, and IRR is the discount rate at which NPV equals zero. Payback and ROI ignore when the money arrives.",
-      "explanation_ar": "يأخذ NPV وIRR القيمة الزمنية للمال في الحسبان: فـ NPV يخصم التدفقات النقدية المستقبلية إلى قيمة اليوم، وIRR هو معدل الخصم الذي عنده يساوي NPV صفرًا. أما payback period وROI فيتجاهلان توقيت وصول المال."
+      "explanation_en": "Payback and ROI do not account for the time value of money, while NPV and IRR do.",
+      "explanation_ar": "فترة الاسترداد وROI لا تراعيان القيمة الزمنية للمال، وNPV وIRR تراعيانها."
     },
     {
       "id": "q9",
       "key": "information-systems/5/q9",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In the weighted scoring example for a company's system, which option wins and with what total?",
-      "question_ar": "في مثال weighted scoring لنظام شركة، أي خيار يفوز وما مجموعه؟",
+      "question_en": "Three options are scored in a weighted model out of 500: Odoo ERP 420, off-the-shelf 385, custom build 350. Which one wins?",
+      "question_ar": "تلات خيارات اتقيّموا بنموذج مرجح من 500: Odoo ERP بـ420، الجاهز بـ385، البناء المخصص بـ350. مين اللي كسب؟",
       "image": null,
       "choices_en": [
-        "ERP system with 380 out of 500",
-        "Off-the-shelf with 345 out of 500",
-        "Custom build with 315 out of 500",
-        "Off-the-shelf with 380 out of 500"
+        "Odoo ERP with 420",
+        "Off-the-shelf with 385",
+        "Custom build with 350",
+        "Off-the-shelf and custom tied"
       ],
       "choices_ar": [
-        "ERP system بمجموع 380 من 500",
-        "off-the-shelf بمجموع 345 من 500",
-        "custom build بمجموع 315 من 500",
-        "off-the-shelf بمجموع 380 من 500"
+        "Odoo ERP بـ420",
+        "الجاهز (off-the-shelf) بـ385",
+        "البناء المخصص بـ350",
+        "الجاهز والبناء المخصص بالتعادل"
       ],
       "correct_index": 0,
       "marks": 1,
-      "explanation_en": "The ERP system scores 380 out of 500, ahead of off-the-shelf at 345 and custom build at 315. The lecture notes that changing the weights may change the answer, so the discussion matters as much as the number.",
-      "explanation_ar": "يحصل ERP system على 380 من 500، متقدمًا على off-the-shelf (345) وcustom build (315). وتذكر المحاضرة أن تغيير الأوزان قد يغير الإجابة، فالمناقشة مهمة بقدر أهمية الرقم."
+      "explanation_en": "Weighted scoring multiplies each criterion’s weight by its score and adds them up; 420 beats 385 and 350, so Odoo ERP wins, but changing the weights can change the answer.",
+      "explanation_ar": "التقييم المرجح بيضرب وزن كل معيار في درجته ويجمعهم؛ 420 أعلى من 385 و350، فيكسب Odoo ERP، لكن تغيير الأوزان ممكن يغيّر النتيجة."
     },
     {
       "id": "q10",
       "key": "information-systems/5/q10",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "According to Rogers' diffusion of innovation theory, which group adopts first and makes up 2.5% of adopters?",
-      "question_ar": "وفقًا لـ Rogers' diffusion of innovation، أي مجموعة تبدأ الاعتماد وتشكل 2.5% من المعتمدين؟",
+      "question_en": "In Rogers' diffusion of innovation theory, which group should a firm win first?",
+      "question_ar": "في نظرية انتشار الابتكار لـRogers، مين المجموعة اللي لازم تكسبها الأول؟",
       "image": null,
       "choices_en": [
-        "Early adopters",
-        "Innovators",
-        "Early majority",
-        "Laggards"
+        "Laggards (16%)",
+        "Early adopters (13.5%), because their example persuades the majority",
+        "The late majority (34%)",
+        "Innovators (2.5%), because they are the largest group"
       ],
       "choices_ar": [
-        "Early adopters",
-        "Innovators",
-        "Early majority",
-        "Laggards"
+        "المتأخرون (16%)",
+        "المتبنون الأوائل (13.5%) لأن مثالهم يقنع الأغلبية",
+        "الأغلبية المتأخرة (34%)",
+        "المبتكرون (2.5%) لأنهم الأكبر عددًا"
       ],
       "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Innovators (2.5%) try new things first. Early adopters (13.5%) are opinion leaders, the early majority (34%) adopt after seeing proof, the late majority (34%) adopt under pressure, and laggards (16%) adopt last, if ever.",
-      "explanation_ar": "Innovators (2.5%) يجربون الأشياء الجديدة أولًا. وEarly adopters (13.5%) هم قادة الرأي، وEarly majority (34%) يعتمدون بعد رؤية الدليل، وLate majority (34%) يعتمدون تحت الضغط، وLaggards (16%) يعتمدون أخيرًا إن اعتمدوا أصلًا."
+      "explanation_en": "The groups are innovators 2.5%, early adopters 13.5% (opinion leaders), early majority 34%, late majority 34% and laggards 16%; win the early adopters first because their example persuades the majority.",
+      "explanation_ar": "الفئات: مبتكرون 2.5%، متبنون أوائل 13.5% (قادة رأي)، أغلبية مبكرة 34%، أغلبية متأخرة 34%، متأخرون 16% — واكسب المتبنين الأوائل الأول لأن مثالهم يقنع الأغلبية."
     }
   ]
 }

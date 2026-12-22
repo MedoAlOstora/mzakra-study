@@ -314,6 +314,9 @@
     }
     if (!main.querySelector('.nav-back')) main.insertBefore(backArrow(), main.firstChild);
     if (isRunner || isPaperPage) return;
+    /* Exam landing pages: the back arrow is enough. The previous/next bar led
+       to another exam's page and only got in the way, so it is not drawn here. */
+    if (kind === 'exam') return;
     if (kind === 'summary') {
       /* Summary pages: the buttons sit in the page and scroll with it.
          Previous/next above the summary and again below it; the quiz link

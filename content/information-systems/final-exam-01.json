@@ -11,1250 +11,1250 @@
       "key": "information-systems/final-01/q1",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A warehouse thermostat measures the temperature, compares it with the target, and switches the cooling on or off. In system terms, what is the thermostat doing?",
-      "question_ar": "يقيس منظم حرارة المستودع درجة الحرارة، ويقارنها بالهدف، ويشغّل التبريد أو يوقفه. بمصطلحات النظام، ماذا يفعل منظم الحرارة؟",
+      "question_en": "What separates an information system from information technology?",
+      "question_ar": "إيه اللي بيميّز نظام المعلومات عن تكنولوجيا المعلومات؟",
       "image": null,
       "choices_en": [
-        "Setting the boundary between the system and its environment",
-        "Providing the input that the system processes",
-        "Providing feedback that measures the output and controls the process",
-        "Producing the final output delivered to the user"
+        "A system is built from technology, data, people and procedures, while the technology itself is bought",
+        "A system is hardware only",
+        "Technology includes people and procedures",
+        "Both are bought from a vendor"
       ],
       "choices_ar": [
-        "تحديد الحدود بين النظام وبيئته",
-        "توفير المدخلات التي يعالجها النظام",
-        "توفير تغذية راجعة تقيس المخرجات وتتحكم في العملية",
-        "إنتاج المخرجات النهائية المسلَّمة إلى المستخدم"
+        "النظام بيتبني من تكنولوجيا وبيانات وناس وإجراءات، والتكنولوجيا نفسها تُشترى",
+        "النظام أجهزة فقط",
+        "التكنولوجيا بتشمل الناس والإجراءات",
+        "الاتنين بيتشروا من مورد"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Feedback measures the output and feeds it back to control and improve the process, which is exactly what the thermostat does when it compares the temperature with the target and adjusts the cooling.",
-      "explanation_ar": "التغذية الراجعة تقيس المخرجات وتعيدها للتحكم في العملية وتحسينها، وهو بالضبط ما يفعله منظم الحرارة عندما يقارن درجة الحرارة بالهدف ويضبط التبريد."
+      "explanation_en": "The comprehensive summary: you can buy IT but cannot buy an IS; the system is built and people and procedures are always part of it.",
+      "explanation_ar": "الملخص الشامل: تقدر تشتري تكنولوجيا المعلومات، لكن متقدرش تشتري نظام معلومات؛ النظام بيتبني والناس والإجراءات دايمًا جزء منه."
     },
     {
       "id": "q2",
       "key": "information-systems/final-01/q2",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A teacher receives a report showing a class average of 65.8 with two students at risk of failing, and uses it to arrange extra help for them. Why is this report information rather than data?",
-      "question_ar": "تلقّى معلم تقريرًا يوضح متوسط فصل دراسي 65.8 مع طالبين معرضين للرسوب، واستخدمه لترتيب مساعدة إضافية لهما. لماذا يُعد هذا التقرير معلومات وليس بيانات؟",
+      "question_en": "In the DIKW hierarchy, what distinguishes knowledge from information?",
+      "question_ar": "في هرم DIKW، إيه اللي بيميّز المعرفة عن المعلومات؟",
       "image": null,
       "choices_en": [
-        "Because it has been processed and given context, so it is meaningful and supports a decision",
-        "Because it is stored in a database instead of on paper",
-        "Because it contains numbers rather than words",
-        "Because it was produced by a computer rather than by a person"
+        "Knowledge is patterns and experience answering \"how does it work?\", while information is context and meaning answering who, what, when and where",
+        "Knowledge is raw facts",
+        "Information ranks above wisdom",
+        "Knowledge is always smaller than data"
       ],
       "choices_ar": [
-        "لأنه عُولج وأُعطي سياقًا، فأصبح ذا معنى ويدعم قرارًا",
-        "لأنه مخزَّن في قاعدة بيانات بدلًا من الورق",
-        "لأنه يحتوي على أرقام بدلًا من الكلمات",
-        "لأنه أُنتج بواسطة حاسوب بدلًا من شخص"
+        "المعرفة أنماط وخبرة تجيب على «بيشتغل إزاي؟»، والمعلومات سياق ومعنى تجيب على «مين وإيه وإمتى وفين»",
+        "المعرفة حقائق خام",
+        "المعلومات أعلى من الحكمة",
+        "المعرفة أصغر حجمًا من البيانات دائمًا"
       ],
       "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Information is data that has been processed and given context, so it is meaningful, relevant and usable for a purpose and supports a decision or an action — here, arranging extra help for the two students at risk.",
-      "explanation_ar": "المعلومات هي بيانات تمت معالجتها وإعطاؤها سياقًا، فتصبح ذات معنى وملاءمة وقابلة للاستخدام لغرض ما، وتدعم قرارًا أو إجراءً — وهنا ترتيب مساعدة إضافية للطالبين المعرضين للخطر."
+      "explanation_en": "The hierarchy runs data (raw facts), information (context and meaning), knowledge (patterns and experience), wisdom (what should we do).",
+      "explanation_ar": "الهرم: بيانات (حقائق خام) ← معلومات (سياق ومعنى) ← معرفة (أنماط وخبرة) ← حكمة (المفروض نعمل إيه)."
     },
     {
       "id": "q3",
       "key": "information-systems/final-01/q3",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A shop manager knows from years of experience which products sell fastest in winter and why. In the DIKW hierarchy, which level does this represent?",
-      "question_ar": "يعرف مدير متجر من سنوات خبرته أي المنتجات تُباع أسرع في الشتاء ولماذا. في DIKW hierarchy، أي مستوى يمثل ذلك؟",
+      "question_en": "What is the role of feedback in a system?",
+      "question_ar": "إيه دور التغذية الراجعة في النظام؟",
       "image": null,
       "choices_en": [
-        "Data, because it is based on recorded sales figures",
-        "Knowledge, because it is patterns and experience drawn from information: how does it work?",
-        "Wisdom, because it is only about choosing what to sell",
-        "Information, because it is a summary of raw sales records"
+        "It supplies the inputs",
+        "It measures the output and feeds it back to control and improve the process",
+        "It sets the system boundary",
+        "It stores the outputs"
       ],
       "choices_ar": [
-        "البيانات، لأنه مبني على أرقام مبيعات مسجلة",
-        "المعرفة، لأنها أنماط وخبرة مستخلصة من المعلومات: كيف يعمل الأمر؟",
-        "الحكمة، لأنها تتعلق فقط باختيار ما يُباع",
-        "المعلومات، لأنها ملخص لسجلات مبيعات خام"
+        "بتزوّد المدخلات",
+        "بتقيس المخرجات وترجعها للتحكم في العملية وتحسينها",
+        "بتحدد حدود النظام",
+        "بتخزن المخرجات"
       ],
       "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Knowledge is patterns and experience drawn from information — it answers 'how does it work?' — which is what the manager's years of experience provide.",
-      "explanation_ar": "المعرفة هي أنماط وخبرة مستخلصة من المعلومات — وتجيب عن سؤال «كيف يعمل الأمر؟» — وهو ما توفره سنوات خبرة مدير المتجر."
+      "explanation_en": "Feedback measures the output and feeds it back to control and improve the process.",
+      "explanation_ar": "التغذية الراجعة: المخرجات بتتقاس وترجع تاني للتحكم في العملية وتحسينها."
     },
     {
       "id": "q4",
       "key": "information-systems/final-01/q4",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company buys new servers, a database licence and a fast network, but it has no trained staff and no documented procedures for using them. According to the lecture, what is the problem?",
-      "question_ar": "اشترت شركة خوادم جديدة ورخصة قاعدة بيانات وشبكة سريعة، لكن ليس لديها موظفون مدربون ولا إجراءات موثقة لاستخدامها. وفقًا للمحاضرة، ما المشكلة؟",
+      "question_en": "Why is data the bridge between the two sides of a system?",
+      "question_ar": "ليه البيانات هي «الجسر» بين جانبي النظام؟",
       "image": null,
       "choices_en": [
-        "The hardware is the wrong brand for the software",
-        "The company bought information technology, but that alone is not an information system",
-        "The company should have bought a bigger database licence first",
-        "The network is too fast for the servers to handle"
+        "Because the technology side produces it and the human side consumes it",
+        "Because it is stored in the cloud",
+        "Because it is the cheapest component",
+        "Because a boundary separates it from the environment"
       ],
       "choices_ar": [
-        "العتاد من علامة تجارية خاطئة بالنسبة للبرمجيات",
-        "الشركة اشترت تكنولوجيا معلومات، لكن ذلك وحده ليس نظام معلومات",
-        "كان يجب على الشركة شراء رخصة قاعدة بيانات أكبر أولًا",
-        "الشبكة أسرع من أن تتحملها الخوادم"
+        "لأن الجانب التكنولوجي بينتجها والجانب البشري بيستهلكها",
+        "لأنها بتتخزن في السحابة",
+        "لأنها أرخص مكوّن",
+        "لأنها بتتفصل بحدود عن البيئة"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "You can buy information technology, but you cannot buy an information system: people and process are always part of it, and technology alone is never a system.",
-      "explanation_ar": "يمكنك شراء تكنولوجيا المعلومات، لكن لا يمكنك شراء نظام معلومات: فالأفراد والعمليات جزء منه دائمًا، والتكنولوجيا وحدها ليست نظامًا أبدًا."
+      "explanation_en": "Moving from hardware to people, change gets harder, slower and costlier, and data is what passes between the two sides.",
+      "explanation_ar": "كل ما تتحرك من الأجهزة للناس، التغيير بيبقى أصعب وأبطأ وأغلى — والبيانات هي اللي بتعدّي بين الجانبين."
     },
     {
       "id": "q5",
       "key": "information-systems/final-01/q5",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company starts letting an AI system approve routine customer credit requests that staff used to judge by hand. What does this change describe?",
-      "question_ar": "بدأت شركة في السماح لنظام ذكاء اصطناعي بالموافقة على طلبات الائتمان الروتينية للعملاء التي كان الموظفون يحكمون عليها يدويًا. ماذا يصف هذا التغيير؟",
+      "question_en": "What distinguishes digital transformation from digitalisation?",
+      "question_ar": "إيه اللي بيميّز التحول الرقمي عن الرقمنة الرقمية؟",
       "image": null,
       "choices_en": [
-        "Digitisation, because paper credit forms are scanned into PDFs",
-        "The automation boundary moving right, into tasks that once needed human judgement",
-        "A change of scope from workgroup to inter-enterprise",
-        "A move up the DIKW hierarchy from data to wisdom"
+        "Transformation rethinks the business model, while digitalisation changes how a process works",
+        "Both mean turning paper into digital form",
+        "Transformation is about hardware only",
+        "Digitalisation is the final level"
       ],
       "choices_ar": [
-        "الرقمنة، لأن نماذج الائتمان الورقية تُمسح إلى ملفات PDF",
-        "تحريك حد الأتمتة إلى اليمين، نحو مهام كانت تحتاج يومًا إلى الحكم البشري",
-        "تغيير النطاق من مجموعة عمل إلى بين المؤسسات",
-        "الانتقال لأعلى في DIKW hierarchy من البيانات إلى الحكمة"
+        "التحول الرقمي بيعيد التفكير في نموذج العمل، والرقمنة الرقمية بتغيّر طريقة عمل العملية",
+        "الاتنين بمعنى تحويل الورق لرقمي",
+        "التحول الرقمي بيخص الأجهزة فقط",
+        "الرقمنة الرقمية هي المستوى الأخير"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "The automation boundary is the line between the computer side and the human side of a system, and artificial intelligence is best understood as automation that pushes this boundary further right, into tasks that once needed human judgement.",
-      "explanation_ar": "حد الأتمتة هو الخط الفاصل بين جانب الحاسوب وجانب الإنسان في النظام، وأفضل فهم للذكاء الاصطناعي أنه أتمتة تدفع هذا الحد أكثر إلى اليمين، نحو مهام كانت تحتاج يومًا إلى الحكم البشري."
+      "explanation_en": "Digitisation (paper to digital), digitalisation (changing how a process works), transformation (rethinking the business model); only the third changes how value is delivered.",
+      "explanation_ar": "الترتيب: رقمنة (ورقي ← رقمي) ← رقمنة رقمية (تغيير طريقة العملية) ← تحول رقمي (إعادة التفكير في نموذج العمل)؛ والتالت بس بيغيّر تقديم القيمة."
     },
     {
       "id": "q6",
       "key": "information-systems/final-01/q6",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In a matrix structure, staff report to both a functional manager and a project manager. What kind of systems does this structure most need?",
-      "question_ar": "في بنية المصفوفة، يتبع الموظفون مديرًا وظيفيًا ومدير مشروع معًا. ما نوع الأنظمة التي تحتاجها هذه البنية أكثر من غيرها؟",
+      "question_en": "At the tactical level, what decision type and information apply?",
+      "question_ar": "في المستويات التنظيمية، إيه نوع القرار والمعلومات عند المستوى التكتيكي؟",
       "image": null,
       "choices_en": [
-        "A separate isolated system for every department",
-        "A single system that only the project manager can use",
-        "Duplicated systems, one for each product line",
-        "Shared systems for coordination between the two reporting lines"
+        "Semi-structured, a horizon of months, with summaries, comparisons and exceptions",
+        "Unstructured with a horizon of years",
+        "Structured with a horizon of days",
+        "Programmed rules with a horizon of minutes"
       ],
       "choices_ar": [
-        "نظام معزول منفصل لكل قسم",
-        "نظام واحد لا يستطيع استخدامه إلا مدير المشروع",
-        "أنظمة مكررة، نظام لكل خط إنتاج",
-        "أنظمة مشتركة للتنسيق بين خطي التقارير"
+        "شبه مهيكل، وأفق أشهر، ومعلومات ملخصة ومقارنات واستثناءات",
+        "غير مهيكل وأفق سنوات",
+        "مهيكل وأفق أيام",
+        "قواعد مبرمجة وأفق دقائق"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "A matrix structure has staff reporting to both a function and a project, and it needs shared systems for coordination.",
-      "explanation_ar": "في بنية المصفوفة يتبع الموظفون وظيفة ومشروعًا معًا، وتحتاج إلى أنظمة مشتركة للتنسيق."
+      "explanation_en": "Strategic is years and unstructured; tactical is months and semi-structured; operational is days to weeks and structured; transactional is minutes and programmed rules.",
+      "explanation_ar": "الاستراتيجي: سنوات وغير مهيكل؛ التكتيكي: أشهر وشبه مهيكل؛ التشغيلي: أيام إلى أسابيع ومهيكل؛ المعاملاتي: دقائق وقواعد مبرمجة."
     },
     {
       "id": "q7",
       "key": "information-systems/final-01/q7",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A warehouse supervisor plans today's picking schedule using live stock levels and today's orders. Which management level is this, and what kind of information does it need?",
-      "question_ar": "يخطط مشرف مستودع لجدول التقاط اليوم باستخدام مستويات مخزون حية وطلبات اليوم. ما المستوى الإداري لذلك، وما نوع المعلومات التي يحتاجها؟",
+      "question_en": "Which system type is the foundation every other system depends on for data?",
+      "question_ar": "أي نوع نظام هو أساس كل الأنظمة الأخرى في البيانات؟",
       "image": null,
       "choices_en": [
-        "Strategic level, needing summarised external information and forecasts",
-        "Tactical level, needing summaries and comparisons over months",
-        "Operational level, needing detailed, internal, current information",
-        "Transactional level, needing only programmed rules for recording sales"
+        "TPS",
+        "MIS",
+        "DSS",
+        "EIS"
       ],
       "choices_ar": [
-        "المستوى الاستراتيجي، ويحتاج إلى معلومات خارجية ملخصة وتوقعات",
-        "المستوى التكتيكي، ويحتاج إلى ملخصات ومقارنات على مدى أشهر",
-        "المستوى التشغيلي، ويحتاج إلى معلومات مفصلة وداخلية وحديثة",
-        "المستوى التعاملي، ويحتاج فقط إلى قواعد مبرمجة لتسجيل المبيعات"
+        "TPS",
+        "MIS",
+        "DSS",
+        "EIS"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "The operational level is supervisors doing daily scheduling and control, and operational decisions look days to weeks ahead and need detailed, internal, current information.",
-      "explanation_ar": "المستوى التشغيلي هو المشرفون الذين يقومون بالجدولة والتحكم اليوميين، والقرارات التشغيلية تنظر لأيام إلى أسابيع، وتحتاج إلى معلومات مفصلة وداخلية وحديثة."
+      "explanation_en": "A TPS records the routine transactions that keep the organisation running, and every other system depends on it for data.",
+      "explanation_ar": "TPS بيسجل المعاملات الروتينية اللي بتُبقي المنظمة شغالة، وهو الأساس اللي كل الأنظمة الأخرى بتعتمد عليه في البيانات."
     },
     {
       "id": "q8",
       "key": "information-systems/final-01/q8",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "When a customer places an order on a company's portal, the order is recorded and the stock level is updated at that very moment. Which TPS processing form is this?",
-      "question_ar": "عندما يضع عميل طلبًا على بوابة شركة، يُسجَّل الطلب ويُحدَّث مستوى المخزون في تلك اللحظة نفسها. ما شكل معالجة TPS هذا؟",
+      "question_en": "What separates an exception report from a drill-down report?",
+      "question_ar": "إيه الفرق بين تقرير الاستثناء وتقرير التعمُّق؟",
       "image": null,
       "choices_en": [
-        "Batch processing, because orders are collected first",
-        "Online transaction processing (OLTP), because each transaction is processed immediately",
-        "Drill-down reporting, because the manager clicks into the detail",
-        "Exception reporting, because it only appears when stock is low"
+        "They are the same type",
+        "An exception report appears regularly",
+        "A drill-down appears when something unusual happens",
+        "An exception report appears only when something unusual happens; a drill-down starts with a summary and clicks into detail"
       ],
       "choices_ar": [
-        "المعالجة الدفعية، لأن الطلبات تُجمع أولًا",
-        "OLTP، لأن كل معاملة تُعالج فورًا",
-        "تقارير التعمق، لأن المدير ينقر للوصول إلى التفاصيل",
-        "تقارير الاستثناءات، لأنها تظهر فقط عند انخفاض المخزون"
+        "الاتنين نفس النوع",
+        "الاستثناء بيظهر بانتظام",
+        "التعمُّق بيظهر عند حدث غير عادي",
+        "الاستثناء بيظهر عند حدث غير عادي، والتعمُّق بيبدأ بملخص ثم تنقر للتفاصيل"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "In online transaction processing (OLTP), each transaction is processed immediately, so the data is always current — unlike batch processing, where transactions are collected and processed together later.",
-      "explanation_ar": "في OLTP تُعالج كل معاملة فورًا، فتكون البيانات حديثة دائمًا — على عكس المعالجة الدفعية، حيث تُجمع المعاملات وتُعالج معًا لاحقًا."
+      "explanation_en": "The four types are scheduled (regularly), exception (an unusual event such as stock below minimum), on-demand (when a manager asks) and drill-down (summary into detail).",
+      "explanation_ar": "الأنواع الأربعة: مجدولة (بانتظام)، استثناء (حدث غير عادي زي مخزون تحت الحد)، عند الطلب (لما مدير يطلبها)، تعمُّق (من الملخص للتفاصيل)."
     },
     {
       "id": "q9",
       "key": "information-systems/final-01/q9",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A sales manager starts with a weekly sales summary for all warehouses, then clicks on one warehouse to see its daily figures. Which type of MIS report is the manager using?",
-      "question_ar": "بدأ مدير مبيعات بملخص مبيعات أسبوعي لكل المستودعات، ثم نقر على مستودع واحد لرؤية أرقامه اليومية. ما نوع تقرير MIS الذي يستخدمه المدير؟",
+      "question_en": "Why does data flow upward through the system hierarchy?",
+      "question_ar": "ليه البيانات بتتدفق لأعلى في هرم الأنظمة؟",
       "image": null,
       "choices_en": [
-        "A scheduled report, because it is produced every week",
-        "An exception report, because it appears only when something is unusual",
-        "An on-demand report, because it answers a one-off question",
-        "A drill-down report, because it starts with a summary and lets the manager click into the detail"
+        "Because each level works independently",
+        "Because EIS feeds the TPS",
+        "Because MIS takes its data from EIS",
+        "Because an executive dashboard is only as good as the transactions recorded in the TPS, so poor entry corrupts decisions above it"
       ],
       "choices_ar": [
-        "تقرير مجدول، لأنه يُنتج كل أسبوع",
-        "تقرير استثناء، لأنه يظهر فقط عند حدوث شيء غير عادي",
-        "تقرير عند الطلب، لأنه يجيب عن سؤال لمرة واحدة",
-        "تقرير تعمق، لأنه يبدأ بملخص ويتيح للمدير النقر للوصول إلى التفاصيل"
+        "لأن كل مستوى بيشتغل مستقل",
+        "لأن EIS بيغذي TPS",
+        "لأن MIS بياخد بياناته من EIS",
+        "لأن لوحة التنفيذيين بجودة المعاملات المسجلة في TPS، وخطأ الإدخال بيفسد القرارات فوقه"
       ],
       "correct_index": 3,
       "marks": 1,
-      "explanation_en": "Drill-down reports start with a summary and let the manager click into the detail — here, from the weekly summary for all warehouses into one warehouse's daily figures.",
-      "explanation_ar": "تقارير التعمق تبدأ بملخص وتتيح للمدير النقر للوصول إلى التفاصيل — وهنا من الملخص الأسبوعي لكل المستودعات إلى الأرقام اليومية لمستودع واحد."
+      "explanation_en": "TPS records, the database stores, MIS summarises, DSS models, EIS shows; poor TPS entry corrupts decisions at every level above it.",
+      "explanation_ar": "TPS يسجل ← قاعدة البيانات تخزن ← MIS يلخص ← DSS ينمذج ← EIS يعرض؛ فإدخال بيانات ضعيف في TPS بيفسد القرارات في كل مستوى فوقه."
     },
     {
       "id": "q10",
       "key": "information-systems/final-01/q10",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A manager asks the DSS: \"What fuel price would make delivery on the Cairo route unprofitable?\" Which DSS technique is the manager using?",
-      "question_ar": "سأل مدير نظام DSS: «ما سعر الوقود الذي سيجعل التوصيل على مسار القاهرة غير مربح؟» ما أسلوب DSS الذي يستخدمه المدير؟",
+      "question_en": "What is the trade-off between batch and online processing?",
+      "question_ar": "إيه الفرق بين الدفعات والمعالجة الفورية من ناحية المقايضة؟",
       "image": null,
       "choices_en": [
-        "Goal-seeking analysis, because the manager starts from a target outcome and works back to the input value",
-        "A scheduled report, because the answer is produced every week",
-        "An exception report, because it appears only when fuel prices are high",
-        "Batch processing, because the calculation runs at the end of the month"
+        "Batch is always more current",
+        "Batch is efficient but the data is not current; online is current but needs high availability",
+        "Online is always cheaper",
+        "Both cost the same and are equally current"
       ],
       "choices_ar": [
-        "تحليل البحث عن الهدف، لأن المدير يبدأ من نتيجة مستهدفة ويعود إلى قيمة المدخل",
-        "تقرير مجدول، لأن الإجابة تُنتج كل أسبوع",
-        "تقرير استثناء، لأنه يظهر فقط عند ارتفاع أسعار الوقود",
-        "المعالجة الدفعية، لأن الحساب يعمل في نهاية الشهر"
+        "الدفعات أحدث دائمًا",
+        "الدفعات فعّالة لكن البيانات غير حديثة، والفورية حديثة لكنها محتاجة توافرًا عاليًا",
+        "الفورية أرخص دائمًا",
+        "الاتنين بنفس التكلفة والحداثة"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "The DSS signature techniques are what-if analysis and goal-seeking analysis. Goal-seeking starts from a desired outcome — here, the break-even point of the route — and works back to find the input value that produces it.",
-      "explanation_ar": "أسلوبا DSS المميزان هما تحليل «ماذا لو» وتحليل البحث عن الهدف. فالبحث عن الهدف يبدأ من نتيجة مرغوبة — وهنا نقطة التعادل للمسار — ويعود ليجد قيمة المدخل التي تنتجها."
+      "explanation_en": "The summary says batch (monthly payroll) is efficient but not current, while online OLTP (an ATM withdrawal) is current but needs high availability.",
+      "explanation_ar": "الملخص: دفعات (رواتب شهرية) فعّالة لكن غير حديثة؛ فورية OLTP (سحب ATM) حديثة وتحتاج توافرًا عاليًا."
     },
     {
       "id": "q11",
       "key": "information-systems/final-01/q11",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A firm considers buying a market report. With the report, a decision would earn 200,000 EGP; without it, the same decision would earn 150,000 EGP. The report costs 30,000 EGP. What is the net benefit of the information?",
-      "question_ar": "تفكر شركة في شراء تقرير سوق. مع التقرير، سيحقق قرار ما 200,000 جنيه؛ وبدونه، سيحقق القرار نفسه 150,000 جنيه. ويكلف التقرير 30,000 جنيه. ما صافي منفعة المعلومات؟",
+      "question_en": "What is the relationship between Porter's five forces and IS?",
+      "question_ar": "إيه العلاقة بين قوى بورتر الخمس ونظم المعلومات؟",
       "image": null,
       "choices_en": [
-        "50,000 EGP, because that is the value of the information before subtracting its cost",
-        "30,000 EGP, because that is what the report costs",
-        "20,000 EGP, because the value of the information is 50,000 EGP minus its cost of 30,000 EGP",
-        "350,000 EGP, because that is the total of both outcomes"
+        "The five forces are about security",
+        "IS has nothing to do with the forces",
+        "Only the forces change IS",
+        "IS can shift each force in the firm's favour"
       ],
       "choices_ar": [
-        "50,000 جنيه، لأنها قيمة المعلومات قبل طرح تكلفتها",
-        "30,000 جنيه، لأنها تكلفة التقرير",
-        "20,000 جنيه، لأن قيمة المعلومات 50,000 جنيه ناقص تكلفتها 30,000 جنيه",
-        "350,000 جنيه، لأنها مجموع النتيجتين معًا"
+        "القوى الخمس بتخص الأمن",
+        "النظم مالهاش علاقة بالقوى",
+        "القوى بتغيّر النظم فقط",
+        "النظم تقدر تغيّر كل قوة لصالح الشركة"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "The value of information is the outcome with it minus the outcome without it: $200,000 - 150,000 = 50,000$ EGP. The net benefit subtracts the cost: $50,000 - 30,000 = 20,000$ EGP, so the report is worth buying.",
-      "explanation_ar": "قيمة المعلومات هي النتيجة بها ناقص النتيجة بدونها: $200,000 - 150,000 = 50,000$ جنيه. وصافي المنفعة يطرح التكلفة: $50,000 - 30,000 = 20,000$ جنيه، فالتقرير يستحق الشراء."
+      "explanation_en": "The responses are lower costs and faster service for rivalry, raising the entry barrier for new entrants, extra services for substitutes, higher switching costs for customers, and comparing suppliers.",
+      "explanation_ar": "الاستجابات: المنافسون ← تكاليف أقل وخدمة أسرع؛ الداخلون الجدد ← رفع حاجز الدخول؛ البدائل ← خدمات إضافية؛ العملاء ← زيادة تكاليف التحول؛ الموردون ← مقارنة وتنسيق."
     },
     {
       "id": "q12",
       "key": "information-systems/final-01/q12",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company updates its stock sheet only once a week, so orders are accepted for items that are already out of stock. Which quality dimension has failed?",
-      "question_ar": "تُحدِّث شركة جدول مخزونها مرة واحدة في الأسبوع فقط، فتُقبل طلبات لأصناف نفدت بالفعل. أي بُعد من أبعاد الجودة فشل؟",
+      "question_en": "Which support activity in the value chain enables the primary ones?",
+      "question_ar": "إيه أول نشاط داعم في سلسلة القيمة اللي بيمكّن الأنشطة الأساسية؟",
       "image": null,
       "choices_en": [
-        "Accuracy, because the stock figures are wrong",
-        "Timeliness, because the information is not available when needed and is not current",
-        "Relevance, because the stock sheet is not useful for any decision",
-        "Accessibility, because authorised users cannot open the stock sheet"
+        "Inbound logistics",
+        "Firm infrastructure (management, finance, planning, legal)",
+        "Service after the sale",
+        "Marketing and sales"
       ],
       "choices_ar": [
-        "الدقة، لأن أرقام المخزون خاطئة",
-        "التوقيت المناسب، لأن المعلومات غير متاحة عند الحاجة وغير حديثة",
-        "الملاءمة، لأن جدول المخزون غير مفيد لأي قرار",
-        "سهولة الوصول، لأن المستخدمين المصرّح لهم لا يستطيعون فتح جدول المخزون"
+        "اللوجستيات الداخلة",
+        "بنية الشركة (الإدارة والتمويل والتخطيط والشؤون القانونية)",
+        "الخدمة بعد البيع",
+        "التسويق والمبيعات"
       ],
       "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Timeliness means the information is available when needed, and current. A stock sheet updated only once a week is out of date when orders are accepted, so timeliness has failed.",
-      "explanation_ar": "التوقيت المناسب يعني أن المعلومات متاحة عند الحاجة، وحديثة. وجدول مخزون يُحدَّث مرة واحدة في الأسبوع يكون قديمًا عند قبول الطلبات، فالتوقيت المناسب هو البُعد الذي فشل."
+      "explanation_en": "The four support activities are firm infrastructure, human resources, technology development and procurement; all enable the five primary activities.",
+      "explanation_ar": "الأنشطة الداعمة الأربعة: بنية الشركة، الموارد البشرية، تطوير التكنولوجيا، والمشتريات — وكلها بتمكّن الأنشطة الأساسية الخمسة."
     },
     {
       "id": "q13",
       "key": "information-systems/final-01/q13",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "The same customer order is entered twice, causing a double delivery and a billing dispute. Which quality dimension has failed?",
-      "question_ar": "أُدخل الطلب نفسه من عميل مرتين، فحدث توصيل مزدوج ونزاع في الفوترة. أي بُعد من أبعاد الجودة فشل؟",
+      "question_en": "Why is a lasting competitive advantage rarely the software itself?",
+      "question_ar": "ليه الميزة التنافسية اللي بتدوم نادرًا ما تكون البرمجيات نفسها؟",
       "image": null,
       "choices_en": [
-        "Relevance, because the order is not useful for the delivery decision",
-        "Accessibility, because the driver cannot open the order",
-        "Timeliness, because the order arrives too late",
-        "Uniqueness, because the same record appears more than once"
+        "Because software is expensive",
+        "Because a competitor can buy the same software, while what lasts is unique data, processes, people and culture",
+        "Because competitors are barred from it",
+        "Because software is never updated"
       ],
       "choices_ar": [
-        "الملاءمة، لأن الطلب غير مفيد لقرار التوصيل",
-        "سهولة الوصول، لأن السائق لا يستطيع فتح الطلب",
-        "التوقيت المناسب، لأن الطلب يصل متأخرًا جدًا",
-        "التفرد، لأن السجل نفسه يظهر أكثر من مرة"
+        "لأن البرمجيات بتتكلف كتير",
+        "لأن المنافس يقدر يشتري نفس البرنامج، واللي بيدوم بيانات فريدة وعمليات وناس وثقافة",
+        "لأن البرمجيات ممنوعة على المنافسين",
+        "لأن البرمجيات مش بتتحدث"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Uniqueness means each fact or record appears only once, with no duplicates. Entering the same order twice breaks uniqueness and causes double delivery and billing disputes.",
-      "explanation_ar": "التفرد يعني أن كل حقيقة أو سجل يظهر مرة واحدة فقط، بلا تكرار. وإدخال الطلب نفسه مرتين يكسر التفرد ويسبب توصيلًا مزدوجًا ونزاعات في الفوترة."
+      "explanation_en": "Advantage comes from combining IS with complementary assets: unique data built over years, well-designed processes, and skilled people and culture.",
+      "explanation_ar": "الميزة بتيجي من دمج النظم مع أصول مكمّلة: بيانات فريدة اتبنت على مدار سنين، وعمليات مصممة كويس، وأشخاص مهرة وثقافة عمل."
     },
     {
       "id": "q14",
       "key": "information-systems/final-01/q14",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company trains an AI model on stock records that contain many wrong expiry dates, and the model keeps recommending expired products. Which rule does this illustrate?",
-      "question_ar": "درّبت شركة نموذج ذكاء اصطناعي على سجلات مخزون تحتوي على تواريخ انتهاء خاطئة كثيرة، فظل النموذج يوصي بمنتجات منتهية الصلاحية. أي قاعدة يوضح ذلك؟",
+      "question_en": "Among global strategies, what is the IS configuration for a multinational?",
+      "question_ar": "في الاستراتيجيات العالمية، إيه تشكيل النظم للاستراتيجية المتعددة الجنسيات؟",
       "image": null,
       "choices_en": [
-        "The information lifecycle, because the data is archived too early",
-        "Master data management, because there is only one price list",
-        "The value of information, because the forecast costs too much",
-        "Garbage in, garbage out: a system's output cannot be better than its input"
+        "Centralised at home",
+        "Networked, shared global systems",
+        "Decentralised per country",
+        "Duplicated per location"
       ],
       "choices_ar": [
-        "دورة حياة المعلومات، لأن البيانات تُرشَف مبكرًا جدًا",
-        "إدارة البيانات الرئيسية، لأن هناك قائمة أسعار واحدة فقط",
-        "قيمة المعلومات، لأن التنبؤ يكلف كثيرًا جدًا",
-        "garbage in, garbage out: لا يمكن أن تكون مخرجات النظام أفضل من مدخلاته"
+        "مركزية في الوطن",
+        "نظم عالمية مشتركة ومترابطة",
+        "مركزية لكل دولة على حدة (decentralised)",
+        "نظم مكررة في كل موقع"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Garbage in, garbage out means a system's output cannot be better than its input. It matters more now because AI models learn whatever is in the data, including its errors, and repeat them at scale — so quality must be fixed at the source.",
-      "explanation_ar": "«garbage in, garbage out» تعني أن مخرجات النظام لا يمكن أن تكون أفضل من مدخلاته. وهي تهم الآن أكثر لأن نماذج الذكاء الاصطناعي تتعلم كل ما في البيانات، بما فيها أخطاؤها، وتكررها على نطاق واسع — لذلك يجب إصلاح الجودة من المصدر."
+      "explanation_en": "Domestic exporter is centralised at home, multinational decentralised per country, franchiser duplicated per location, and transnational networked and shared.",
+      "explanation_ar": "المصدّر المحلي ← مركزية في الوطن؛ متعددة الجنسيات ← مركزية لكل دولة؛ الامتياز ← مكررة لكل موقع؛ العابرة للوطنية ← شبكية مشتركة."
     },
     {
       "id": "q15",
       "key": "information-systems/final-01/q15",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In data governance at a company, who is responsible for storing, backing up and securing the data?",
-      "question_ar": "في حوكمة البيانات في شركة، من المسؤول عن تخزين البيانات ونسخها احتياطيًا وتأمينها؟",
+      "question_en": "Beyond purchase price, what does TCO include?",
+      "question_ar": "إيه اللي بيشمله الـTCO غير سعر الشراء؟",
       "image": null,
       "choices_en": [
-        "The data owner, who is a business manager accountable for the data asset",
-        "The data user, who enters and uses the data correctly",
-        "The data custodian, who is IT staff that store, back up and secure the data",
-        "The data steward, who defines the rules and monitors quality day to day"
+        "Electricity costs only",
+        "The purchase price only",
+        "Software licences only",
+        "Acquisition, running and eventual replacement over the system's life: hardware, software, implementation, training, operation and change"
       ],
       "choices_ar": [
-        "data owner، وهو مدير أعمال مسؤول عن أصل البيانات",
-        "data user، الذي يُدخل البيانات ويستخدمها بشكل صحيح",
-        "data custodian، وهو موظفو IT الذين يخزنون البيانات وينسخونها احتياطيًا ويؤمنونها",
-        "data steward، الذي يحدد القواعد ويراقب الجودة يومًا بيوم"
+        "تكاليف الكهرباء فقط",
+        "سعر الشراء فقط",
+        "تراخيص البرمجيات فقط",
+        "الاقتناء والتشغيل والاستبدال طوال عمر النظام: أجهزة وبرامج وتنفيذ وتدريب وتشغيل وتغيير"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "The data custodian is IT staff who store, back up and secure the data. The data owner is the accountable business manager, and the data steward defines rules and monitors quality day to day.",
-      "explanation_ar": "الـ data custodian هم موظفو IT الذين يخزنون البيانات وينسخونها احتياطيًا ويؤمنونها. أما الـ data owner فهو مدير الأعمال المسؤول، والـ data steward يحدد القواعد ويراقب الجودة يومًا بيوم."
+      "explanation_en": "TCO is the full cost over the system's life, and purchase price is often under a third of it, so compare over three to five years.",
+      "explanation_ar": "TCO هي التكلفة الكاملة طوال عمر النظام، وسعر الشراء غالبًا أقل من ثلثها؛ فالمقارنة تكون على 3 إلى 5 سنوات."
     },
     {
       "id": "q16",
       "key": "information-systems/final-01/q16",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company decides to serve only small independent retailers in one region, and to serve them better than any rival by using detailed data about their needs. Which IS-enabled strategy is this?",
-      "question_ar": "قررت شركة خدمة متاجر التجزئة الصغيرة المستقلة في منطقة واحدة فقط، وخدمتها أفضل من أي منافس باستخدام بيانات مفصلة عن احتياجاتها. ما الاستراتيجية التي تمكّنها نظم المعلومات هنا؟",
+      "question_en": "In the ordering-portal example, what is the total present value at a 20% discount rate?",
+      "question_ar": "في مثال بوابة الطلبات، إيه القيمة الحالية الإجمالية عند معدل خصم 20%؟",
       "image": null,
       "choices_en": [
-        "Low-cost leadership, because the firm cuts its operating costs",
-        "Focus on a niche, because the firm uses data to serve one market segment better than anyone else",
-        "Product differentiation, because the firm creates a unique product",
-        "Customer and supplier intimacy, because the firm builds ties with suppliers only"
+        "208,333 EGP",
+        "1,000,000 EGP",
+        "400,000 EGP",
+        "647,184 EGP"
       ],
       "choices_ar": [
-        "قيادة التكلفة المنخفضة، لأن الشركة تخفض تكاليف تشغيلها",
-        "التركيز على شريحة سوقية، لأن الشركة تستخدم البيانات لخدمة شريحة واحدة أفضل من أي منافس",
-        "تمييز المنتج، لأن الشركة تنشئ منتجًا فريدًا",
-        "حميمية العملاء والموردين، لأن الشركة تبني روابط مع الموردين فقط"
+        "208,333 جنيه",
+        "1,000,000 جنيه",
+        "400,000 جنيه",
+        "647,184 جنيه"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "Focus on a niche uses data to serve one market segment better than anyone else — here, small independent retailers in one region.",
-      "explanation_ar": "التركيز على شريحة سوقية يستخدم البيانات لخدمة شريحة واحدة أفضل من أي منافس — وهنا متاجر التجزئة الصغيرة المستقلة في منطقة واحدة."
+      "explanation_en": "The present values 208,333 + 173,611 + 144,676 + 120,563 come to 647,184 (rounded). 1,000,000 is the four years' benefits undiscounted, 400,000 is the undiscounted net, and 208,333 is the first year's present value alone. Minus the 600,000 cost the NPV is +47,184, a different figure from the total present value.",
+      "explanation_ar": "مجموع القيم الحالية 208,333 + 173,611 + 144,676 + 120,563 = 647,184 (مقربًا). و1,000,000 هي مجموع المنافع الأربع بدون خصم، و400,000 هي صافي المنافع بدون خصم، و208,333 هي القيمة الحالية للسنة الأولى وحدها. وناقص التكلفة 600,000 يبقى الـNPV = +47,184، وهو رقم مختلف عن مجموع القيم الحالية."
     },
     {
       "id": "q17",
       "key": "information-systems/final-01/q17",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company's main supplier raises its prices sharply and limits the quantities it will deliver. Which of Porter's five forces is putting pressure on the company here?",
-      "question_ar": "رفع المورّد الرئيسي لشركة أسعاره بشدة وحدّد الكميات التي سيسلّمها. أي قوة من قوى بورتر الخمس تضغط على الشركة هنا؟",
+      "question_en": "What is the main weakness of the payback period?",
+      "question_ar": "إيه عيب فترة الاسترداد الأساسي؟",
       "image": null,
       "choices_en": [
-        "Rivalry among existing competitors",
-        "Threat of new entrants",
-        "Threat of substitutes",
-        "Bargaining power of suppliers"
+        "It ignores the initial cost",
+        "It is hard to calculate",
+        "It ignores benefits after payback and the time value of money",
+        "It needs a discount rate"
       ],
       "choices_ar": [
-        "التنافس بين المنافسين الحاليين",
-        "تهديد الداخلين الجدد",
-        "تهديد البدائل",
-        "القوة التفاوضية للموردين"
+        "بتتجاهل التكلفة الأولية",
+        "صعبة الحساب",
+        "بتتجاهل المنافع بعد نقطة الاسترداد والقيمة الزمنية للمال",
+        "بتحتاج معدل خصم"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "The bargaining power of suppliers is how much suppliers can raise prices or limit supply — exactly what the supplier is doing here.",
-      "explanation_ar": "القوة التفاوضية للموردين هي مدى قدرة الموردين على رفع الأسعار أو تقييد الإمداد — وهو بالضبط ما يفعله المورّد هنا."
+      "explanation_en": "Payback is simple and shows how quickly money returns, but ignores benefits after payback and the time value; many firms use it as a first filter, rejecting anything over three years.",
+      "explanation_ar": "فترة الاسترداد بسيطة وتوضح سرعة رجوع المال، لكنها بتتجاهل ما بعد الاسترداد والقيمة الزمنية؛ وشركات كتير بتستخدمها كمرشح أول (ترفض ما فوق 3 سنوات)."
     },
     {
       "id": "q18",
       "key": "information-systems/final-01/q18",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which of the following is a support activity of the value chain, rather than a primary activity?",
-      "question_ar": "أي مما يلي نشاط داعم في سلسلة القيمة، وليس نشاطًا أساسيًا؟",
+      "question_en": "What does the IRR mean in the example?",
+      "question_ar": "إيه معنى IRR في المثال؟",
       "image": null,
       "choices_en": [
-        "Procurement, which buys inputs and services and makes the primary activities possible",
-        "Operations, which transforms inputs into products",
-        "Outbound logistics, which delivers products to customers",
-        "Marketing and sales, which promotes and sells the product"
+        "The ratio of benefits to costs",
+        "The same as NPV but in pounds",
+        "The rate at which NPV is positive",
+        "The discount rate at which NPV equals zero, about 24% — above the 20% hurdle, so accept"
       ],
       "choices_ar": [
-        "المشتريات، التي تشتري المدخلات والخدمات وتجعل الأنشطة الأساسية ممكنة",
-        "العمليات، التي تحوّل المدخلات إلى منتجات",
-        "اللوجستيات الخارجية، التي تسلّم المنتجات إلى العملاء",
-        "التسويق والمبيعات، التي تروّج المنتج وتبيعه"
+        "نسبة المنافع للتكاليف",
+        "نفس NPV لكن بالجنيه",
+        "معدل الخصم اللي عنده NPV موجب",
+        "معدل الخصم اللي عنده NPV = صفر، ونحو 24% — أعلى من معدل القبول 20% فتقبل"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "The four support activities are firm infrastructure, human resources, technology development and procurement. Operations, outbound logistics and marketing and sales are primary activities.",
-      "explanation_ar": "الأنشطة الداعمة الأربعة هي البنية التحتية للشركة والموارد البشرية وتطوير التكنولوجيا والمشتريات. أما العمليات واللوجستيات الخارجية والتسويق والمبيعات فهي أنشطة أساسية."
+      "explanation_en": "IRR is the discount rate where NPV is zero; here it is about 24%, above the required 20%, so the decision is to accept.",
+      "explanation_ar": "IRR هو معدل الخصم اللي عنده NPV = صفر؛ وهنا نحو 24% فوق معدل العائد المطلوب 20%، فالقرار قبول."
     },
     {
       "id": "q19",
       "key": "information-systems/final-01/q19",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A customer finds it hard to leave a supplier because its whole order history, credit record and reorder suggestions live in the supplier's portal. What is this an example of?",
-      "question_ar": "يجد عميل صعوبة في ترك مورّد لأن سجل طلباته كله وسجل ائتمانه واقتراحات إعادة الطلب موجودة في بوابة المورّد. ما مثال ذلك؟",
+      "question_en": "What is the purpose of sensitivity analysis in CBA?",
+      "question_ar": "إيه الغرض من تحليل الحساسية في CBA؟",
       "image": null,
       "choices_en": [
-        "A network effect, because the service becomes more valuable as more customers join",
-        "A value chain, because the firm's activities are broken into primary and support parts",
-        "Switching costs, created by stored history and preferences that make moving to a rival costly",
-        "Strategic alignment, because the IS strategy is reviewed every year"
+        "Setting criterion weights",
+        "Computing ROI more precisely",
+        "Testing how changed assumptions affect the decision — for example if benefits are 30% lower",
+        "Only comparing projects with each other"
       ],
       "choices_ar": [
-        "تأثير الشبكة، لأن الخدمة تصبح أكثر قيمة كلما انضم عملاء أكثر",
-        "سلسلة القيمة، لأن أنشطة الشركة مقسمة إلى أساسية وداعمة",
-        "تكاليف التحويل، التي تخلقها السجلات والتفضيلات المخزنة التي تجعل الانتقال إلى منافس مكلفًا",
-        "المواءمة الاستراتيجية، لأن استراتيجية نظم المعلومات تُراجَع كل عام"
+        "تحديد أوزان المعايير",
+        "حساب ROI بدقة أكبر",
+        "اختبار أثر تغيّر الافتراضات على القرار — مثلًا لو المنافع أقل 30%",
+        "مقارنة المشاريع ببعضها فقط"
       ],
       "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Switching costs are the effort or cost for a customer to move to a rival, created through stored history and preferences and through integration with the customer's own systems — here, the customer's history and credit in the portal.",
-      "explanation_ar": "تكاليف التحويل هي الجهد أو التكلفة التي يتحملها العميل للانتقال إلى منافس، وتُخلق من خلال السجل والتفضيلات المخزنة والتكامل مع أنظمة العميل نفسه — وهنا سجل العميل وائتمانه في البوابة."
+      "explanation_en": "Sensitivity analysis asks what happens if benefits are 30% lower or costs 30% higher, and whether the decision changes.",
+      "explanation_ar": "تحليل الحساسية بيسأل: ماذا لو كانت المنافع أقل 30% أو التكاليف أعلى 30%؟ هل يتغير القرار؟"
     },
     {
       "id": "q20",
       "key": "information-systems/final-01/q20",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A retail chain defines its products and ordering process centrally, but each branch operates locally with its own copy of the same systems. Which global business strategy is this?",
-      "question_ar": "تحدد سلسلة متاجر منتجاتها وعملية الطلب مركزيًا، لكن كل فرع يعمل محليًا بنسخته الخاصة من الأنظمة نفسها. ما استراتيجية الأعمال العالمية هذه؟",
+      "question_en": "What distinguishes AHP from plain weighted scoring?",
+      "question_ar": "إيه اللي بيميّز AHP عن التقييم المرجح العادي؟",
       "image": null,
       "choices_en": [
-        "Domestic exporter, with systems centralised at home",
-        "Franchiser, which defines the product centrally and operates it locally, with duplicated systems in each location",
-        "Multinational, with decentralised systems where each country has its own systems",
-        "Transnational, with networked, shared global systems"
+        "It ignores non-financial criteria",
+        "It uses numbers only",
+        "It derives weights from structured pairwise comparisons with a consistency check",
+        "It works on a single project only"
       ],
       "choices_ar": [
-        "المُصدِّر المحلي، بأنظمة مركزية في الوطن",
-        "صاحب الامتياز، الذي يحدد المنتج مركزيًا ويشغّله محليًا، بأنظمة مكررة في كل موقع",
-        "الشركة متعددة الجنسيات، بأنظمة لامركزية حيث لكل دولة أنظمتها الخاصة",
-        "الشركة عبر الوطنية، بأنظمة شبكية عالمية مشتركة"
+        "بيتجاهل المعايير غير المالية",
+        "بيستخدم الأرقام فقط",
+        "بيستخرج الأوزان من مقارنات ثنائية منظمة مع فحص اتساق الأحكام",
+        "بيشتغل على مشروع واحد فقط"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "A franchiser defines the product centrally and operates it locally, with duplicated systems in each location — unlike a multinational (decentralised, independent units) or a transnational (one shared global network).",
-      "explanation_ar": "صاحب الامتياز يحدد المنتج مركزيًا ويشغّله محليًا، بأنظمة مكررة في كل موقع — على عكس متعددة الجنسيات (لامركزية ووحدات مستقلة) أو عبر الوطنية (شبكة عالمية واحدة مشتركة)."
+      "explanation_en": "AHP compares criteria two at a time (\"is cost more important than fit, and by how much?\"), producing weights from structured judgement rather than guesses, and suits large contested decisions.",
+      "explanation_ar": "AHP بيقارن المعايير اثنين اثنين («هل التكلفة أهم من الملاءمة — وبكم؟») فيطلع أوزان من حُكم منظّم لا تخمين، ويفيد في القرارات الكبيرة المتنازع عليها."
     },
     {
       "id": "q21",
       "key": "information-systems/final-01/q21",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Two ordering systems cost the same to buy, but over five years one needs far more training, support and upgrades than the other. According to the lecture, how should the firm compare them?",
-      "question_ar": "يتساوى نظاما طلب في سعر الشراء، لكن على مدى خمس سنوات يحتاج أحدهما إلى تدريب ودعم وترقيات أكثر بكثير من الآخر. وفقًا للمحاضرة، كيف يجب أن تقارن الشركة بينهما؟",
+      "question_en": "Per Rogers, what is the early majority and its share?",
+      "question_ar": "حسب روجرز، إيه فئة «الأغلبية المبكرة» ونسبتها؟",
       "image": null,
       "choices_en": [
-        "By the purchase price only, because that is the only cost that matters",
-        "By the cost of the hardware only, because software is free to run",
-        "By the cost of training only, because support and upgrades are hidden",
-        "By total cost of ownership (TCO) over 3 to 5 years, not by price alone"
+        "34% who adopt after seeing proof",
+        "13.5% opinion leaders",
+        "2.5% who try first",
+        "16% who adopt last"
       ],
       "choices_ar": [
-        "بسعر الشراء فقط، لأنه التكلفة الوحيدة المهمة",
-        "بتكلفة العتاد فقط، لأن تشغيل البرمجيات مجاني",
-        "بتكلفة التدريب فقط، لأن الدعم والترقيات تكاليف خفية",
-        "بالتكلفة الإجمالية للملكية (TCO) على مدى 3 إلى 5 سنوات، وليس بالسعر وحده"
+        "34% بيتبنوا بعد رؤية الدليل",
+        "13.5% قادة رأي",
+        "2.5% بيجربوا أول",
+        "16% آخر من يتبنى"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Total cost of ownership (TCO) is the full cost of acquiring, running and eventually replacing a system over its whole life. The purchase price is often less than a third of TCO, so options should be compared on TCO over 3 to 5 years, not on price alone.",
-      "explanation_ar": "التكلفة الإجمالية للملكية (TCO) هي التكلفة الكاملة لاقتناء النظام وتشغيله واستبداله في النهاية على مدى حياته كلها. وغالبًا ما يكون سعر الشراء أقل من ثلثها، لذا يجب مقارنة الخيارات على أساسها على مدى 3 إلى 5 سنوات، وليس على السعر وحده."
+      "explanation_en": "The groups are innovators 2.5%, early adopters 13.5% (opinion leaders), early majority 34% after seeing proof, late majority 34% under pressure, and laggards 16%.",
+      "explanation_ar": "الفئات: مبتكرون 2.5%، متبنون أوائل 13.5% (قادة رأي)، أغلبية مبكرة 34% (بعد رؤية الدليل)، أغلبية متأخرة 34% (تحت الضغط)، متأخرون 16%."
     },
     {
       "id": "q22",
       "key": "information-systems/final-01/q22",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A firm invests 800,000 EGP in a new warehouse system and gains a net benefit of 200,000 EGP in each year. What is the payback period?",
-      "question_ar": "استثمرت شركة 800,000 جنيه في نظام مستودعات جديد وحققت صافي فائدة 200,000 جنيه في كل سنة. ما فترة الاسترداد؟",
+      "question_en": "What separates e-business from e-commerce?",
+      "question_ar": "إيه اللى بيفرّق الـ e-business عن الـ e-commerce؟",
       "image": null,
       "choices_en": [
-        "4 years, because $\\frac{800,000}{200,000} = 4$",
-        "2 years, because $\\frac{800,000}{200,000} = 2$",
-        "8 years, because the investment is recovered after eight equal benefits",
-        "0.25 years, because $\\frac{200,000}{800,000} = 0.25$"
+        "E-commerce is broader than e-business",
+        "E-business is only online selling",
+        "E-business uses digital technology across the whole firm, including internal processes, suppliers and partners, and e-commerce is one part of it",
+        "There is no difference between them"
       ],
       "choices_ar": [
-        "4 سنوات، لأن $\\frac{800,000}{200,000} = 4$",
-        "سنتان، لأن $\\frac{800,000}{200,000} = 2$",
-        "8 سنوات، لأن الاستثمار يُسترد بعد ثماني فوائد متساوية",
-        "0.25 سنة، لأن $\\frac{200,000}{800,000} = 0.25$"
+        "الـ e-commerce أشمل من الـ e-business",
+        "الـ e-business بيع أونلاين بس",
+        "الـ e-business بتستخدم التكنولوجيا الرقمية فى الشركة كلها، بما فيها العمليات الداخلية والموردين والشركاء، والـ e-commerce جزء منها",
+        "الاتنين مفيش بينهم فرق"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "When benefits are equal each year, $Payback = \\frac{\\text{initial investment}}{\\text{annual net benefit}} = \\frac{800,000}{200,000} = 4$ years.",
-      "explanation_ar": "عندما تكون الفوائد متساوية كل سنة، تكون $Payback = \\frac{\\text{initial investment}}{\\text{annual net benefit}} = \\frac{800,000}{200,000} = 4$ سنوات."
+      "explanation_en": "The comprehensive summary: e-commerce is buying and selling online, e-business is digitalisation across the firm. Every order needs stock, payment and delivery systems behind it.",
+      "explanation_ar": "الملخص الشامل: الـ e-commerce معاملات بيع وشراء أونلاين، والـ e-business الرقمنة فى الشركة كلها. وكل طلب بيحتاج أنظمة مخزون ودفع وتوصيل وراه."
     },
     {
       "id": "q23",
       "key": "information-systems/final-01/q23",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A project has total benefits of 900,000 EGP over four years and a total cost of 600,000 EGP. What is its return on investment (ROI)?",
-      "question_ar": "لمشروع فوائد إجمالية 900,000 جنيه على مدى أربع سنوات وتكلفة إجمالية 600,000 جنيه. ما قيمة ROI له؟",
+      "question_en": "What separates an extranet from an intranet?",
+      "question_ar": "إيه اللي بيميّز الإكسترانت عن الإنترانت؟",
       "image": null,
       "choices_en": [
-        "150%, because $\\frac{900,000}{600,000} \\times 100\\% = 150\\%$",
-        "33.3%, because $\\frac{900,000 - 600,000}{900,000} \\times 100\\% = 33.3\\%$",
-        "50%, because $\\frac{900,000 - 600,000}{600,000} \\times 100\\% = 50\\%$",
-        "66.7%, because $\\frac{900,000 - 600,000}{450,000} \\times 100\\% = 66.7\\%$"
+        "The extranet shares selected systems with outside partners, while the intranet is for internal work and communication",
+        "The extranet is employees only",
+        "The intranet is for outside partners",
+        "Both are open to the public"
       ],
       "choices_ar": [
-        "150%، لأن $\\frac{900,000}{600,000} \\times 100\\% = 150\\%$",
-        "33.3%، لأن $\\frac{900,000 - 600,000}{900,000} \\times 100\\% = 33.3\\%$",
-        "50%، لأن $\\frac{900,000 - 600,000}{600,000} \\times 100\\% = 50\\%$",
-        "66.7%، لأن $\\frac{900,000 - 600,000}{450,000} \\times 100\\% = 66.7\\%$"
+        "الإكسترانت بيشارك أنظمة مختارة مع شركاء خارجيين، والإنترانت للعمل والتواصل الداخلي",
+        "الإكسترانت للموظفين فقط",
+        "الإنترانت للشركاء الخارجيين",
+        "الاتنين للجمهور"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "$ROI = \\frac{\\text{total benefits} - \\text{total cost}}{\\text{total cost}} \\times 100\\% = \\frac{900,000 - 600,000}{600,000} \\times 100\\% = 50\\%$ over four years.",
-      "explanation_ar": "$ROI = \\frac{\\text{total benefits} - \\text{total cost}}{\\text{total cost}} \\times 100\\% = \\frac{900,000 - 600,000}{600,000} \\times 100\\% = 50\\%$ على مدى أربع سنوات."
+      "explanation_en": "Ask who is allowed in: employees only is the intranet, selected outside partners is the extranet.",
+      "explanation_ar": "اسأل «من المسموح له بالدخول؟»: موظفون فقط = إنترانت؛ شركاء خارجيون مختارون = إكسترانت."
     },
     {
       "id": "q24",
       "key": "information-systems/final-01/q24",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A proposed system has a net present value (NPV) of -20,000 EGP at the firm's discount rate. What should the firm do, and why?",
-      "question_ar": "لنظام مقترح NPV قدره -20,000 جنيه عند معدل خصم الشركة. ماذا يجب أن تفعل الشركة، ولماذا؟",
+      "question_en": "What distinguishes ERP from separate functional silos?",
+      "question_ar": "إيه اللى بيميّز الـ ERP عن الأنظمة المنفصلة (silos)؟",
       "image": null,
       "choices_en": [
-        "Accept it, because a negative NPV means the project is cheap",
-        "Reject it, because $NPV < 0$ means the project destroys value",
-        "Accept it, because NPV ignores the time value of money",
-        "Reject it, because the payback period must be longer than three years"
+        "ERP integrates processes around one shared database, so a single order updates stock, accounts and delivery at once",
+        "ERP keeps each department on its own data",
+        "ERP is only accounting software",
+        "ERP only runs after the month is closed"
       ],
       "choices_ar": [
-        "تقبله، لأن NPV السالب يعني أن المشروع رخيص",
-        "ترفضه، لأن $NPV < 0$ يعني أن المشروع يدمر القيمة",
-        "تقبله، لأن NPV يتجاهل القيمة الزمنية للمال",
-        "ترفضه، لأن فترة الاسترداد يجب أن تكون أطول من ثلاث سنوات"
+        "الـ ERP بيدمج العمليات حوالين قاعدة بيانات واحدة مشتركة، فالطلب الواحد بيحدّث المخزون والحسابات والتسليم فى نفس الوقت",
+        "الـ ERP بيخلى كل قسم يحتفظ ببياناته لوحده",
+        "الـ ERP برنامج محاسبة بس",
+        "الـ ERP بيشتغل بعد إغلاق الشهر بس"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "If $NPV > 0$, the project creates value and should be accepted; if $NPV < 0$, it destroys value and should be rejected. An NPV of -20,000 EGP means the project destroys value.",
-      "explanation_ar": "إذا كان $NPV > 0$ فإن المشروع يخلق قيمة ويجب قبوله؛ وإذا كان $NPV < 0$ فإنه يدمر القيمة ويجب رفضه. وقيمة NPV قدرها -20,000 جنيه يعني أن المشروع يدمر القيمة."
+      "explanation_en": "In silos each department holds its own data, orders are re-typed and reports disagree; ERP gives one version of the truth and real-time reports.",
+      "explanation_ar": "فى الأنظمة المنفصلة كل قسم عنده بياناته والطلبات بتتعاد كتابتها والتقارير بتختلف؛ والـ ERP بيدّى نسخة واحدة من الحقيقة وتقارير فورية."
     },
     {
       "id": "q25",
       "key": "information-systems/final-01/q25",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "According to Rogers' diffusion of innovation theory, which group makes up 34% of adopters and adopts only after seeing proof that the innovation works?",
-      "question_ar": "وفقًا لنظرية Rogers لانتشار الابتكار، أي مجموعة تشكل 34% من المعتمدين وتعتمد فقط بعد رؤية دليل على أن الابتكار يعمل؟",
+      "question_en": "What is the role of master data management in data quality?",
+      "question_ar": "إيه دور قاعدة البيانات الرئيسية (MDM) في جودة البيانات؟",
       "image": null,
       "choices_en": [
-        "The early majority, who adopt after seeing proof",
-        "The innovators, who try new things first",
-        "The early adopters, who are opinion leaders",
-        "The laggards, who adopt last, if ever"
+        "It keeps one authoritative, consistent version of customer and product data across every system",
+        "It takes a daily backup",
+        "It encrypts the databases",
+        "It sets user permissions"
       ],
       "choices_ar": [
-        "الأغلبية المبكرة، التي تعتمد بعد رؤية الدليل",
-        "المبتكرون، الذين يجربون الأشياء الجديدة أولًا",
-        "المتبنون الأوائل، وهم قادة الرأي",
-        "المتأخرون، الذين يعتمدون أخيرًا إن اعتمدوا أصلًا"
+        "بتحافظ على نسخة واحدة موثوقة ومتسقة من بيانات العملاء والمنتجات عبر كل الأنظمة",
+        "بتعمل نسخة احتياطية يومية",
+        "بتشفّر قواعد البيانات",
+        "بتحدد صلاحيات المستخدمين"
       ],
       "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Rogers' categories are innovators 2.5%, early adopters 13.5%, early majority 34%, late majority 34% and laggards 16%. The early majority adopt after seeing proof, which is why winning the early adopters first matters — their example persuades the majority.",
-      "explanation_ar": "فئات Rogers هي المبتكرون 2.5%، والمتبنون الأوائل 13.5%، والأغلبية المبكرة 34%، والأغلبية المتأخرة 34%، والمتأخرون 16%. والأغلبية المبكرة تعتمد بعد رؤية الدليل، ولهذا فإن كسب المتبنين الأوائل أولًا مهم — فمثالهم يقنع الأغلبية."
+      "explanation_en": "MDM is one version of the truth; without it each department keeps its own customer list and reports conflict.",
+      "explanation_ar": "MDM = «نسخة واحدة من الحقيقة»؛ ومن غيرها كل قسم عنده قائمة عملاء خاصة بيه فتطلع تقارير متعارضة."
     },
     {
       "id": "q26",
       "key": "information-systems/final-01/q26",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company's ordering portal is down for a whole day, so no customer can place an order. Which part of the CIA triad has been breached?",
-      "question_ar": "توقفت بوابة طلبات شركة ليوم كامل، فلم يستطع أي عميل وضع طلب. أي جزء من CIA triad تم خرقه؟",
+      "question_en": "In the comparison table, what separates data from information?",
+      "question_ar": "إيه الفرق بين البيانات والمعلومات في جدول المقارنة؟",
       "image": null,
       "choices_en": [
-        "Confidentiality, because customer data was seen by outsiders",
-        "Integrity, because prices were changed without authorisation",
-        "Availability, because the system does not work when it is needed",
-        "None, because a one-day outage is not a security issue"
+        "Information is raw facts",
+        "Data is raw facts with no context; information is data processed and given context that supports a decision",
+        "Data is always more accurate",
+        "There is no difference"
       ],
       "choices_ar": [
-        "السرية، لأن بيانات العملاء رآها غرباء",
-        "السلامة، لأن الأسعار غُيرت دون إذن",
-        "التوافر، لأن النظام لا يعمل عند الحاجة إليه",
-        "لا شيء، لأن توقف يوم واحد ليس مشكلة أمنية"
+        "المعلومات حقائق خام",
+        "البيانات حقائق خام بلا سياق، والمعلومات بيانات اتعالجت واتخذت سياقًا يدعم قرارًا",
+        "البيانات دائمًا أدق",
+        "مفيش فرق"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Availability means systems work when needed, and its breach is an outage — here, the ordering portal down for a day. Each pillar of the CIA triad can fail independently.",
-      "explanation_ar": "التوافر يعني أن الأنظمة تعمل عند الحاجة، وخرقه هو انقطاع — وهنا توقف بوابة الطلبات ليوم كامل. وكل ركيزة من CIA triad يمكن أن تفشل مستقلة عن غيرها."
+      "explanation_en": "The summary says data is raw facts with no context, while information is data processed and given context and meaning that supports a decision.",
+      "explanation_ar": "الملخص: البيانات حقائق وأرقام خام بلا سياق، والمعلومات بيانات عولجت واكتسبت سياقًا ومعنى يدعم قرارًا."
     },
     {
       "id": "q27",
       "key": "information-systems/final-01/q27",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A warehouse computer's files are suddenly encrypted and a message demands payment to unlock them. Which type of malware is this?",
-      "question_ar": "أصبحت ملفات حاسوب في مستودع encrypted فجأة، وظهرت رسالة تطلب دفعًا لاستعادتها. ما نوع الـ malware هذا؟",
+      "question_en": "Which information cost covers surveys, sensors and data-entry time?",
+      "question_ar": "إيه تكلفة المعلومات اللي بتشمل الاستبيانات والحساسات ووقت الإدخال؟",
       "image": null,
       "choices_en": [
-        "A virus, which attaches to files and spreads when they are run",
-        "Ransomware, which encrypts files and demands payment, causing loss of availability",
-        "A worm, which spreads by itself across networks",
-        "Spyware, which secretly records activity"
+        "Disposal",
+        "Processing",
+        "Distribution",
+        "Acquisition"
       ],
       "choices_ar": [
-        "virus، يلتصق بالملفات وينتشر عند تشغيلها",
-        "ransomware، تشفّر الملفات وتطلب دفعًا، فتسبب فقدان التوافر",
-        "worm، تنتشر بنفسها عبر الشبكات",
-        "spyware، تسجل النشاط سرًا"
+        "التخلص (disposal)",
+        "المعالجة (processing)",
+        "التوزيع (distribution)",
+        "الاقتناء (acquisition)"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "Ransomware encrypts files and demands payment, causing loss of availability. A virus attaches to files, a worm spreads by itself, and spyware secretly records activity.",
-      "explanation_ar": "ransomware تشفّر الملفات وتطلب دفعًا، فتسبب فقدان التوافر. أما virus فيلتصق بالملفات، وworm تنتشر بنفسها، وspyware تسجل النشاط سرًا."
+      "explanation_en": "The six costs are acquisition (buying data, surveys, sensors and entry time), processing, storage, distribution, protection and disposal.",
+      "explanation_ar": "التكاليف الستة: اقتناء (شراء بيانات واستبيانات وحساسات ووقت إدخال)، معالجة، تخزين، توزيع، حماية، وتخلص."
     },
     {
       "id": "q28",
       "key": "information-systems/final-01/q28",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "An employee receives an e-mail that looks like it is from the bank, asking her to click a link and enter her login details. What is this attack called?",
-      "question_ar": "تلقت موظفة بريدًا إلكترونيًا يبدو أنه من البنك، يطلب منها النقر على رابط وإدخال بيانات تسجيل دخولها. ما اسم هذا الهجوم؟",
+      "question_en": "Poor data quality makes managers stop trusting reports. Which cost is that?",
+      "question_ar": "إيه نتيجة ضعف جودة البيانات اللي بتخلي المديرين يبطلوا يثقوا في التقارير؟",
       "image": null,
       "choices_en": [
-        "A denial of service attack, because it floods the system until it fails",
-        "An insider attack, because the employee misuses her access",
-        "A worm outbreak, because the message spreads by itself",
-        "Phishing, a form of social engineering that imitates a trusted party to trick people into giving up credentials"
+        "Compliance risk",
+        "Lost trust",
+        "Wasted work",
+        "Wrong decisions"
       ],
       "choices_ar": [
-        "هجوم حرمان من الخدمة، لأنه يغرق النظام حتى يفشل",
-        "هجوم مطلع من الداخل، لأن الموظفة تسيء استخدام وصولها",
-        "تفشي worm، لأن الرسالة تنتشر بنفسها",
-        "phishing، وهو شكل من الهندسة الاجتماعية ينتحل طرفًا موثوقًا لخداع الأفراد للحصول على بيانات الاعتماد"
+        "مخاطرة الامتثال",
+        "فقدان الثقة",
+        "شغل ضائع",
+        "قرارات غلط"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Phishing uses fake e-mails or messages imitating banks, couriers or IT to trick people into giving up information or credentials. It works on trust, urgency and fear, and the best defence is trained people who pause, verify through another channel, and report.",
-      "explanation_ar": "phishing يستخدم رسائل بريد إلكتروني أو رسائل مزيفة تنتحل البنوك أو شركات التوصيل أو قسم IT لخداع الأفراد للحصول على معلومات أو بيانات اعتماد. وهو يعمل على الثقة والاستعجال والخوف، وأفضل دفاع هو أفراد مدربون يتوقفون ويتحققون عبر قناة أخرى ويُبلغون."
+      "explanation_en": "The four costs are wrong decisions, wasted work (hours checking and fixing), lost trust (wrong bills and managers distrusting reports) and compliance risk (wrong data in regulatory reports).",
+      "explanation_ar": "أربع كلف: قرارات غلط، شغل ضائع (ساعات في الفحص والإصلاح)، فقدان الثقة (فواتير غلط ومديرين بيبطلوا يثقوا)، ومخاطرة امتثال (بيانات غلط في التقارير الرقابية)."
     },
     {
       "id": "q29",
       "key": "information-systems/final-01/q29",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company protects its portal with staff training, firewalls, endpoint protection, secure configuration and encrypted backups. An attacker gets past the firewall but is stopped by the endpoint protection. What principle does this illustrate?",
-      "question_ar": "تحمي شركة بوابتها بتدريب الموظفين وfirewalls وendpoint protection والإعداد الآمن وencrypted backups. تجاوز مهاجم firewall لكن أوقفته endpoint protection. ما المبدأ الذي يوضح ذلك؟",
+      "question_en": "What does perishability of information mean?",
+      "question_ar": "إيه معنى قابلية التلف (perishability) للمعلومات؟",
       "image": null,
       "choices_en": [
-        "Defence in depth: layers of safeguards, so one failure does not expose everything",
-        "The 3-2-1 backup rule: three copies, two media, one off-site",
-        "The shared responsibility model: the provider secures the infrastructure",
-        "Single sign-on: one strong login for many systems"
+        "That its value rises over time",
+        "That it is erased in a power cut",
+        "That its value falls over time — stock prices last seconds while a census lasts years",
+        "That it is stored forever"
       ],
       "choices_ar": [
-        "الدفاع في العمق: طبقات من الضوابط، حتى لا يكشف فشل واحد كل شيء",
-        "قاعدة النسخ الاحتياطي 3-2-1: ثلاث نسخ ووسيطان ونسخة خارج الموقع",
-        "نموذج المسؤولية المشتركة: المزود يؤمّن البنية التحتية",
-        "تسجيل الدخول الموحد: تسجيل دخول قوي واحد لأنظمة كثيرة"
+        "إنها بتزيد قيمتها مع الوقت",
+        "إنها بتتمسح لما الكهرباء تقطع",
+        "إن قيمتها بتقل مع الوقت — أسعار البورصة ثوانٍ والتعداد سنين",
+        "إنها بتتخزن للأبد"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Defence in depth means layers — people and policy, network, devices, applications, encryption and backups — so one failure does not expose everything. No single safeguard is enough on its own.",
-      "explanation_ar": "الدفاع في العمق يعني طبقات — الأفراد والسياسات، والشبكة، والأجهزة، والتطبيقات، وencryption والنسخ الاحتياطي — حتى لا يكشف فشل واحد كل شيء. ولا يكفي ضابط واحد وحده."
+      "explanation_en": "Stock prices are useful for seconds, traffic for minutes, stock for hours to days, sales for months and a census for years; timing requirements drive system design.",
+      "explanation_ar": "أسعار البورصة مفيدة لثوانٍ، المرور لدقائق، المخزون لساعات–أيام، المبيعات لشهور، والتعداد لسنين؛ ومتطلبات التوقيت بتقود تصميم النظام."
     },
     {
       "id": "q30",
       "key": "information-systems/final-01/q30",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company moves its ordering system to the cloud. Under the shared responsibility model, which of the following is the cloud provider's job, not the company's?",
-      "question_ar": "نقلت شركة نظام طلباتها إلى السحابة. بموجب نموذج المسؤولية المشتركة، أي مما يلي مهمة مزود السحابة وليس الشركة؟",
+      "question_en": "What separates a tangible from an intangible benefit?",
+      "question_ar": "إيه الفرق بين منفعة ملموسة وغير ملموسة؟",
       "image": null,
       "choices_en": [
-        "Managing user accounts and passwords",
-        "Deciding who may access which data",
-        "Securing the physical data centres and the underlying hardware and network",
-        "Configuring access rights for the company's customers"
+        "Tangible benefits are measurable in money; intangible ones are real but hard to measure and must not be ignored",
+        "Intangible benefits are not real",
+        "Tangible benefits are always ignored",
+        "Both are measured in money"
       ],
       "choices_ar": [
-        "إدارة حسابات المستخدمين وكلمات المرور",
-        "تقرير من يستطيع الوصول إلى أي بيانات",
-        "تأمين مراكز البيانات المادية والعتاد والشبكة الأساسية",
-        "إعداد حقوق الوصول لعملاء الشركة"
+        "الملموسة تُقاس بالمال، وغير الملموسة حقيقية لكن صعبة القياس ولا تتجاهلها",
+        "غير الملموسة غير حقيقية",
+        "الملموسة بتتجاهل دايمًا",
+        "الاتنين بيتقاسوا بالمال"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Under the shared responsibility model, the provider's job is the physical data centres and the underlying hardware and network; the customer's job is user accounts and passwords, data, configuration and access rights. Assuming the provider protects everything is a common mistake.",
-      "explanation_ar": "بموجب نموذج المسؤولية المشتركة، مهمة المزود هي مراكز البيانات المادية والعتاد والشبكة الأساسية؛ ومهمة العميل هي حسابات المستخدمين وكلمات المرور والبيانات والإعدادات وحقوق الوصول. وافتراض أن المزود يحمي كل شيء خطأ شائع."
+      "explanation_en": "Tangible examples are less inventory, fewer staff hours and fewer delivery errors; intangible ones are better decisions, customer satisfaction and reputation, which should be described clearly and estimated where possible.",
+      "explanation_ar": "الملموس: مخزون أقل وساعات عمل أقل وأخطاء تسليم أقل. غير الملموس: قرارات أفضل ورضا عملاء وسمعة — حقيقية وتوصف بوضوح وتقدّر حيثما أمكن."
     },
     {
       "id": "q31",
       "key": "information-systems/final-01/q31",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company's ordering portal takes orders from customers, checks stock, and sends picking lists to the warehouses. The customers, the suppliers and the delivery drivers are outside the portal, but they all interact with it. In system terms, what are the customers, suppliers and drivers?",
-      "question_ar": "تستقبل بوابة طلبات شركة الطلبات من العملاء، وتتحقق من المخزون، وترسل قوائم التحضير إلى المستودعات. العملاء والموردون وسائقو التوصيل خارج البوابة، لكنهم جميعًا يتفاعلون معها. بمصطلحات النظام، ماذا يمثل العملاء والموردون والسائقون؟",
+      "question_en": "Three warehouses with three price lists fail which dimension?",
+      "question_ar": "إيه البُعد اللي بيفشل لما تبقى تلات مخازن بتلات قوائم أسعار؟",
       "image": null,
       "choices_en": [
-        "The system's environment: everything outside the system that interacts with it",
-        "The system's input: the data the system processes",
-        "The system's feedback: the measure of the output that controls the process",
-        "The system's output: the final result delivered to the user"
+        "Timeliness",
+        "Completeness",
+        "Consistency",
+        "Accessibility"
       ],
       "choices_ar": [
-        "بيئة النظام: كل ما هو خارج النظام ويتفاعل معه",
-        "مدخلات النظام: البيانات التي يعالجها النظام",
-        "التغذية الراجعة للنظام: قياس المخرجات الذي يتحكم في العملية",
-        "مخرجات النظام: النتيجة النهائية المسلَّمة إلى المستخدم"
+        "التوقيت",
+        "الاكتمال",
+        "الاتساق (consistency)",
+        "سهولة الوصول"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "The boundary separates the system from its environment, and the environment is everything outside the system that interacts with it — here the customers, suppliers and drivers.",
-      "explanation_ar": "الحدود تفصل النظام عن بيئته، والبيئة هي كل ما هو خارج النظام ويتفاعل معه — وهنا العملاء والموردون والسائقون."
+      "explanation_en": "Consistency means the same fact agrees across systems; three price lists mean customers are charged different prices.",
+      "explanation_ar": "الاتساق معناه نفس الحقيقة متفقة عبر الأنظمة؛ وتلات قوائم أسعار معناها العملاء بيتحاسبوا بأسعار مختلفة."
     },
     {
       "id": "q32",
       "key": "information-systems/final-01/q32",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company's system keeps every customer order on file so that it can be retrieved months later when a billing dispute arises. Which of the four functions of an information system is this?",
-      "question_ar": "يحتفظ نظام شركة بكل طلب عميل في ملفاته حتى يمكن استرجاعه بعد أشهر عند نشوء نزاع على الفاتورة. أي وظيفة من الوظائف الأربع لنظام المعلومات هذه؟",
+      "question_en": "What is the first step in the data quality improvement cycle?",
+      "question_ar": "إيه الخطوة الأولى في دورة تحسين جودة البيانات؟",
       "image": null,
       "choices_en": [
-        "Collecting information, by capturing data at its source",
-        "Processing information, by transforming and computing it",
-        "Storing information, by keeping it for later retrieval",
-        "Distributing information, by sending it to the right person"
+        "Control",
+        "Measure",
+        "Analyse",
+        "Define: decide which data matters and the rules it must meet"
       ],
       "choices_ar": [
-        "جمع المعلومات، عن طريق التقاط البيانات من مصدرها",
-        "معالجة المعلومات، عن طريق تحويلها وحسابها",
-        "تخزين المعلومات، عن طريق الاحتفاظ بها لاسترجاعها لاحقًا",
-        "توزيع المعلومات، عن طريق إرسالها إلى الشخص المناسب"
+        "التحكم",
+        "القياس",
+        "التحليل",
+        "التعريف: تحديد البيانات المهمة والقواعد اللي لازم تحققها"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "Storing is keeping information for later retrieval, which is exactly what happens when orders are filed and retrieved months later for a billing dispute.",
-      "explanation_ar": "التخزين هو الاحتفاظ بالمعلومات لاسترجاعها لاحقًا، وهو بالضبط ما يحدث عندما تُحفظ الطلبات وتُسترجع بعد أشهر عند نزاع على الفاتورة."
+      "explanation_en": "The order is define, measure, analyse, improve, control; cleaning once without fixing the process only postpones the problem.",
+      "explanation_ar": "الترتيب: تعريف ← قياس ← تحليل ← تحسين ← تحكم؛ والتنضيف مرة واحدة من غير إصلاح العملية بيأجل المشكلة بس."
     },
     {
       "id": "q33",
       "key": "information-systems/final-01/q33",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company runs one shared ordering system that serves the whole organisation: the head office, the warehouses and the sales department all work on the same system. Which scope is this?",
-      "question_ar": "تدير شركة نظام طلبات واحدًا مشتركًا يخدم المنظمة كلها: المكتب الرئيسي والمستودعات وقسم المبيعات يعملون جميعًا على النظام نفسه. ما نطاق هذا النظام؟",
+      "question_en": "In the value chain, which activity transforms inputs into products?",
+      "question_ar": "في سلسلة القيمة، إيه النشاط اللي بيحوّل المدخلات لمنتجات؟",
       "image": null,
       "choices_en": [
-        "Personal scope, serving one user",
-        "Enterprise scope, serving the whole organisation",
-        "Workgroup scope, serving one department",
-        "Inter-enterprise scope, serving several organisations"
+        "Inbound logistics",
+        "Operations",
+        "Outbound logistics",
+        "Service"
       ],
       "choices_ar": [
-        "نطاق شخصي، يخدم مستخدمًا واحدًا",
-        "نطاق مؤسسي، يخدم المنظمة كلها",
-        "نطاق مجموعة عمل، يخدم قسمًا واحدًا",
-        "نطاق بين المؤسسات، يخدم عدة منظمات"
+        "اللوجستيات الداخلة",
+        "العمليات (operations)",
+        "اللوجستيات الخارجة",
+        "الخدمة"
       ],
       "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Enterprise scope means one system serving the whole organisation, which is the case when head office, warehouses and sales all share the same ordering system.",
-      "explanation_ar": "النطاق المؤسسي يعني نظامًا واحدًا يخدم المنظمة كلها، وهو ما يحدث عندما يشترك المكتب الرئيسي والمستودعات والمبيعات في نظام الطلبات نفسه."
+      "explanation_en": "Primary activities in order are inbound logistics (receive and store), operations (transform into products), outbound logistics (deliver), marketing and sales, and service.",
+      "explanation_ar": "الأساسية بالترتيب: لوجستيات داخلة (استلام وتخزين) ← عمليات (تحويل لمنتجات) ← لوجستيات خارجة (توصيل) ← تسويق ومبيعات ← خدمة."
     },
     {
       "id": "q34",
       "key": "information-systems/final-01/q34",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company's sales department keeps its own customer list, the warehouse keeps a separate stock list, and finance keeps a third list of who owes money — and no list matches the others. What is this an example of?",
-      "question_ar": "يحتفظ قسم المبيعات في شركة بقائمة عملاء خاصة به، ويحتفظ المستودع بقائمة مخزون منفصلة، وتحتفظ الإدارة المالية بقائمة ثالثة بأسماء المدينين — ولا تتطابق أي قائمة مع الأخرى. ما هذا مثال عليه؟",
+      "question_en": "What creates switching costs for a customer?",
+      "question_ar": "إيه اللي بيخلق تكاليف انتقال (switching costs) للعميل؟",
       "image": null,
       "choices_en": [
-        "A matrix structure working well, with shared systems for coordination",
-        "A flat structure, with fast decisions and a data-driven culture",
-        "A divisional structure, with duplicated systems in each division",
-        "A functional structure, creating isolated systems, one per department"
+        "The rival's number of branches",
+        "Television advertising",
+        "Stored history and preferences, and integration with the customer's own systems",
+        "The product price alone"
       ],
       "choices_ar": [
-        "بنية مصفوفة تعمل بشكل جيد، بأنظمة مشتركة للتنسيق",
-        "بنية مسطحة، بقرارات سريعة وثقافة قائمة على البيانات",
-        "بنية قطاعية، بأنظمة مكررة في كل قطاع",
-        "بنية وظيفية، تخلق أنظمة معزولة، نظام لكل قسم"
+        "عدد فروع المنافس",
+        "الإعلانات التلفزيونية",
+        "سجل وتفضيلات محفوظة وتكامل مع نظم العميل نفسه",
+        "سعر المنتج فقط"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Functional structures risk isolated systems, one per department, so the same facts are recorded differently in each place and the lists never match.",
-      "explanation_ar": "البنى الوظيفية معرضة لخطر الأنظمة المعزولة، نظام لكل قسم، فتُسجَّل الحقائق نفسها بشكل مختلف في كل مكان ولا تتطابق القوائم أبدًا."
+      "explanation_en": "Switching costs are the effort or cost of a customer moving to a rival, created by stored history and preferences and integration with their systems — used fairly, through real value, not trapped data.",
+      "explanation_ar": "تكاليف الانتقال هي مجهود أو تكلفة انتقال العميل لمنافس، وبتتخلق بسجل وتفضيلات محفوظة وتكامل مع نظمه — وتُستخدم بعدل بالقيمة الحقيقية لا بحبس البيانات."
     },
     {
       "id": "q35",
       "key": "information-systems/final-01/q35",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company is hiring two leaders: one to align the internal ordering, warehouse and finance systems with the business strategy, and one to lead the technology inside the products it sells to customers. Which pair of roles is correct?",
-      "question_ar": "توظف شركة قائدين: أحدهما لمواءمة أنظمة الطلبات والمستودعات والمالية الداخلية مع استراتيجية العمل، والآخر لقيادة التكنولوجيا داخل المنتجات التي تبيعها للعملاء. ما الزوج الصحيح من الأدوار؟",
+      "question_en": "What are the six drivers of globalisation?",
+      "question_ar": "إيه محركات العولمة الستة؟",
       "image": null,
       "choices_en": [
-        "CIO for the internal systems and business alignment, CTO for the technology in the products sold",
-        "CTO for the internal systems and business alignment, CIO for the technology in the products sold",
-        "CIO for both jobs, because the two roles are the same",
-        "CTO for both jobs, because internal systems are a product"
+        "Confidentiality, integrity, availability, regulation, standards, infrastructure",
+        "Hardware, software, data, procedures, people, networks",
+        "Inputs, processing, outputs, feedback, boundary, environment",
+        "The internet, cloud, global logistics, trade agreements, mobile access and remote work"
       ],
       "choices_ar": [
-        "مدير نظم معلومات (CIO) للأنظمة الداخلية والمواءمة مع العمل، ومدير تقنية (CTO) للتكنولوجيا داخل المنتجات المباعة",
-        "مدير تقنية (CTO) للأنظمة الداخلية والمواءمة مع العمل، ومدير نظم معلومات (CIO) للتكنولوجيا داخل المنتجات المباعة",
-        "مدير نظم معلومات (CIO) للوظيفتين، لأن الدورين هما نفس الشيء",
-        "مدير تقنية (CTO) للوظيفتين، لأن الأنظمة الداخلية منتج"
+        "السرية، السلامة، التوافر، التنظيم، المعايير، البنية",
+        "الأجهزة، البرامج، البيانات، الإجراءات، الناس، الشبكات",
+        "المدخلات، المعالجة، المخرجات، التغذية الراجعة، الحدود، البيئة",
+        "الإنترنت، السحابة، اللوجستيات العالمية، الاتفاقيات التجارية، الوصول عبر المحمول، والعمل عن بُعد"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "The CIO focuses on internal systems and business alignment, while the CTO focuses on the technology in the products sold to customers.",
-      "explanation_ar": "يركز مدير نظم المعلومات (CIO) على الأنظمة الداخلية والمواءمة مع العمل، بينما يركز مدير التقنية (CTO) على التكنولوجيا داخل المنتجات المباعة للعملاء."
+      "explanation_en": "The six drivers are the internet (near-zero communication cost), cloud computing, global logistics, trade agreements, mobile access and remote work.",
+      "explanation_ar": "المحركات الستة: الإنترنت (تكلفة اتصال شبه صفر)، الحوسبة السحابية، اللوجستيات العالمية، الاتفاقيات التجارية، الوصول عبر المحمول، والعمل عن بُعد."
     },
     {
       "id": "q36",
       "key": "information-systems/final-01/q36",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company's three warehouses keep three different price lists, so the same product is charged at three different prices. Which approach fixes this by keeping one authoritative, consistent version of the shared core data?",
-      "question_ar": "تحتفظ مستودعات شركة الثلاثة بثلاث قوائم أسعار مختلفة، فيُحاسَب المنتج نفسه بثلاثة أسعار مختلفة. ما النهج الذي يصلح ذلك بالاحتفاظ بنسخة واحدة موثوقة ومتسقة من البيانات الأساسية المشتركة؟",
+      "question_en": "What is the regulation challenge for global information systems?",
+      "question_ar": "إيه تحدي «التنظيم» (regulation) في نظم المعلومات العالمية؟",
       "image": null,
       "choices_en": [
-        "Information overload, because there is too much data to use",
-        "The information lifecycle, because data is archived too early",
-        "Master data management, keeping one authoritative version of customers, products, suppliers and locations",
-        "Garbage in, garbage out, because the input data is wrong"
+        "Uneven network quality",
+        "Different time zones",
+        "Different currencies and taxes",
+        "Data-protection and localisation laws across borders"
       ],
       "choices_ar": [
-        "الحمل الزائد للمعلومات، لأن البيانات أكثر من اللازم",
-        "دورة حياة المعلومات، لأن البيانات تُؤرشف مبكرًا جدًا",
-        "إدارة البيانات الرئيسية، بالاحتفاظ بنسخة واحدة موثوقة للعملاء والمنتجات والموردين والمواقع",
-        "garbage in, garbage out، لأن بيانات المدخلات خاطئة"
+        "تفاوت جودة الشبكات",
+        "اختلاف المناطق الزمنية",
+        "اختلاف العملات والضرائب",
+        "قوانين حماية وتوطين البيانات عبر الحدود"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "Master data management keeps one authoritative, consistent version of the core shared data — customers, products, suppliers and locations — across every system, so the three price lists become one.",
-      "explanation_ar": "إدارة البيانات الرئيسية تحتفظ بنسخة واحدة موثوقة ومتسقة من البيانات الأساسية المشتركة — العملاء والمنتجات والموردون والمواقع — عبر كل الأنظمة، فتصبح قوائم الأسعار الثلاث قائمة واحدة."
+      "explanation_en": "The six challenges are language and culture, currencies and taxes, time zones, regulation (data-protection and localisation laws), infrastructure, and standards.",
+      "explanation_ar": "التحديات الستة: لغة وثقافة، عملات وضرائب، مناطق زمنية، تنظيم (قوانين حماية وتوطين البيانات)، بنية تحتية، ومعايير."
     },
     {
       "id": "q37",
       "key": "information-systems/final-01/q37",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company's managers complain that the important signals are buried because the portal shows them every report, every alert and every message, all the time. What problem is this?",
-      "question_ar": "يشتكي مديرو شركة من أن الإشارات المهمة مدفونة لأن البوابة تعرض عليهم كل تقرير وكل تنبيه وكل رسالة طوال الوقت. ما هذه المشكلة؟",
+      "question_en": "What advantage does Egypt offer as an outsourcing destination?",
+      "question_ar": "إيه ميزة مصر كوجهة للإسناد الخارجي؟",
       "image": null,
       "choices_en": [
-        "Information overload: too much information buries the important signals in noise",
-        "Information perishability: information loses value over time",
-        "Garbage in, garbage out: the output cannot be better than the input",
-        "Master data management: there is no single version of the data"
+        "Laws that allow any use of data",
+        "A language advantage (Arabic, English, French) for regional and European markets, plus ITIDA support",
+        "Network costs lower than anywhere",
+        "No competition"
       ],
       "choices_ar": [
-        "الحمل الزائد للمعلومات: كثرة المعلومات تدفن الإشارات المهمة في الضجيج",
-        "قابلية المعلومات للتلف: المعلومات تفقد قيمتها مع مرور الوقت",
-        "garbage in, garbage out: المخرجات لا يمكن أن تكون أفضل من المدخلات",
-        "إدارة البيانات الرئيسية: لا توجد نسخة واحدة من البيانات"
+        "قوانين بتسمح بأي استخدام للبيانات",
+        "ميزة اللغة (عربي وإنجليزي وفرنسي) لأسواق إقليمية وأوروبية، ودعم ITIDA",
+        "تكاليف شبكات أقل من كل مكان",
+        "غياب المنافسة"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Too much information means the important signals get buried in noise; the right information matters more than more information.",
-      "explanation_ar": "كثرة المعلومات تعني أن الإشارات المهمة تُدفن في الضجيج؛ فالمعلومات الصحيحة أهم من كثرة المعلومات."
+      "explanation_en": "The summary lists IT outsourcing, the language advantage, ITIDA support for IT exports, and data rules (Law 151/2020 and GDPR).",
+      "explanation_ar": "الملخص بيذكر: إسناد تكنولوجيا المعلومات، وميزة اللغة، ودعم ITIDA لصادرات تكنولوجيا المعلومات، وقواعد بيانات (قانون 151/2020 وGDPR)."
     },
     {
       "id": "q38",
       "key": "information-systems/final-01/q38",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company automates its ordering and route planning so that its cost per delivered order falls below every rival's, and it competes mainly on price. Which IS-enabled strategy is this?",
-      "question_ar": "أتمتت شركة طلباتها وتخطيط مساراتها حتى انخفضت تكلفتها لكل طلب مسلَّم إلى ما دون كل منافسيها، وأصبحت تنافس أساسًا بالسعر. ما استراتيجية نظم المعلومات هذه؟",
+      "question_en": "What do the prevent, detect and recover controls mean?",
+      "question_ar": "إيه معنى «منع ← كشف ← استرداد» في الضوابط؟",
       "image": null,
       "choices_en": [
-        "Product differentiation, because it creates a unique product",
-        "Focus on a niche, because it serves one market segment",
-        "Customer and supplier intimacy, because it builds ties with suppliers only",
-        "Low-cost leadership, because systems cut operating costs below rivals"
+        "Prevent: backups; detect: encryption; recover: passwords",
+        "Prevent: passwords, firewalls, encryption; detect: alerts and monitoring; recover: backups and redundancy",
+        "All three are the same",
+        "Prevent: training only; detect: backups; recover: a firewall"
       ],
       "choices_ar": [
-        "تمييز المنتج، لأنها تخلق منتجًا فريدًا",
-        "التركيز على شريحة، لأنها تخدم قطاعًا سوقيًا واحدًا",
-        "حميمية العملاء والموردين، لأنها تبني روابط مع الموردين فقط",
-        "قيادة التكلفة المنخفضة، لأن الأنظمة تخفض تكاليف التشغيل إلى ما دون المنافسين"
+        "منع: نسخ احتياطي؛ كشف: تشفير؛ استرداد: كلمات مرور",
+        "منع: كلمات مرور وجدار ناري وتشفير؛ كشف: تنبيهات ومراقبة؛ استرداد: نسخ احتياطية وتكرار",
+        "التلاتة نفس الحاجة",
+        "منع: تدريب فقط؛ كشف: نسخ؛ استرداد: جدار ناري"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Low-cost leadership uses information systems to cut operating costs below rivals, so the firm can compete mainly on price.",
-      "explanation_ar": "قيادة التكلفة المنخفضة تستخدم نظم المعلومات لخفض تكاليف التشغيل إلى ما دون المنافسين، فتستطيع الشركة أن تنافس أساسًا بالسعر."
+      "explanation_en": "Technology controls work in three stages: prevent (stop incidents), detect (notice them) and recover (restore service), and work best with good policies and trained people.",
+      "explanation_ar": "الضوابط التقنية بتشتغل على تلات مراحل: المنع (إيقاف الحوادث)، الكشف (ملاحظتها)، والاسترداد (استعادة الخدمة) — وبتشتغل أحسن مع سياسات كويسة وناس مدرّبة."
     },
     {
       "id": "q39",
       "key": "information-systems/final-01/q39",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "More and more customers join a company's ordering portal, and because so many customers are on it, suppliers also want to join — which makes the portal even more useful for the customers. What is this?",
-      "question_ar": "ينضم عملاء أكثر فأكثر إلى بوابة طلبات شركة، ولأن عددًا كبيرًا من العملاء عليها، يرغب الموردون أيضًا في الانضمام — مما يجعل البوابة أكثر فائدة للعملاء. ما هذا؟",
+      "question_en": "What separates symmetric encryption from public-key encryption?",
+      "question_ar": "إيه اللي بيميّز التشفير المتماثل عن المفتاح العام؟",
       "image": null,
       "choices_en": [
-        "A network effect: the service becomes more valuable as more people use it",
-        "Switching costs: stored history makes moving to a rival costly",
-        "A value chain: activities are broken into primary and support parts",
-        "Strategic alignment: IS investments serve business goals"
+        "Neither uses keys",
+        "Symmetric is always slower",
+        "Public-key uses one shared key",
+        "Symmetric uses one shared key and is fast; public-key uses a public and a private key"
       ],
       "choices_ar": [
-        "تأثير الشبكة: الخدمة تصبح أكثر قيمة كلما استخدمها عدد أكبر من الناس",
-        "تكاليف التحويل: السجل المخزن يجعل الانتقال إلى منافس مكلفًا",
-        "سلسلة قيمة: الأنشطة مقسمة إلى أنشطة أساسية وأنشطة داعمة",
-        "المواءمة الاستراتيجية: استثمارات نظم المعلومات تخدم أهداف العمل"
+        "الاتنين مش بيستخدموا مفاتيح",
+        "المتماثل أبطأ دائمًا",
+        "العام مفتاح واحد مشترك",
+        "المتماثل مفتاح مشترك واحد وسريع، والعام بيستخدم مفتاحين عام وخاص"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "A network effect means a service becomes more valuable as more people use it — here each new customer makes the portal more attractive to suppliers, and each new supplier makes it more useful to customers.",
-      "explanation_ar": "تأثير الشبكة يعني أن الخدمة تصبح أكثر قيمة كلما استخدمها عدد أكبر من الناس — فهنا كل عميل جديد يجعل البوابة أكثر جاذبية للموردين، وكل مورد جديد يجعلها أكثر فائدة للعملاء."
+      "explanation_en": "Symmetric uses one shared key and is fast; public-key uses a public and a private key. You see it in the HTTPS padlock and in encrypted phones and laptops.",
+      "explanation_ar": "المتماثل: مفتاح مشترك واحد، سريع. المفتاح العام: مفتاح عام وخاص. وتراه في قفل المتصفح (HTTPS) وفي الموبايلات واللابتوبات المشفّرة."
     },
     {
       "id": "q40",
       "key": "information-systems/final-01/q40",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company's new portal improves the firm's reputation with customers and helps managers make better decisions, but neither effect can be put directly into pounds. What kind of benefits are these?",
-      "question_ar": "حسّنت بوابة شركة جديدة سمعة الشركة لدى العملاء وساعدت المديرين على اتخاذ قرارات أفضل، لكن لا يمكن قياس أي من الأثرين بالجنيه مباشرة. ما نوع هذه الفوائد؟",
+      "question_en": "Why does prompt patching matter?",
+      "question_ar": "ليه التحديث (patching) بسرعة مهم؟",
       "image": null,
       "choices_en": [
-        "Tangible benefits, because they can be measured in money",
-        "Hidden costs, because they are part of total cost of ownership",
-        "Intangible benefits, real but hard to measure in money",
-        "Total cost of ownership, because it covers the whole life of the system"
+        "Because it speeds up the device",
+        "Because most attacks use flaws that are already known and fixed",
+        "Because it removes the need for passwords",
+        "Because it stops social engineering"
       ],
       "choices_ar": [
-        "فوائد ملموسة، لأنها يمكن قياسها بالمال",
-        "تكاليف خفية، لأنها جزء من التكلفة الإجمالية للملكية",
-        "فوائد غير ملموسة، حقيقية لكن يصعب قياسها بالمال",
-        "التكلفة الإجمالية للملكية، لأنها تغطي عمر النظام كله"
+        "لأن التحديث بيزود سرعة الجهاز",
+        "لأن أغلب الهجمات بتستخدم ثغرات معروفة ومتصلّحة بالفعل",
+        "لأن التحديث بيلغي الحاجة لكلمات المرور",
+        "لأن التحديث بيمنع الهندسة الاجتماعية"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Intangible benefits such as better decisions and a better reputation are real, but they are hard to measure in money — unlike tangible benefits, which can be measured directly.",
-      "explanation_ar": "الفوائد غير الملموسة مثل القرارات الأفضل والسمعة الأفضل حقيقية، لكن يصعب قياسها بالمال — على عكس الفوائد الملموسة التي يمكن قياسها مباشرة."
+      "explanation_en": "The summary says to install security updates quickly because most attacks use known, already-fixed flaws; hardening then removes unused software and default passwords.",
+      "explanation_ar": "الملخص: تثبيت تحديثات الأمان بسرعة لأن أغلب الهجمات بتستخدم ثغرات معروفة ومتصلّحة؛ والتقوية (hardening) بتشيل البرامج غير المستخدمة وكلمات المرور الافتراضية."
     },
     {
       "id": "q41",
       "key": "information-systems/final-01/q41",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Before approving the portal, a company's managers ask: would we still approve it if the benefits were 30% lower or the costs 30% higher? What is this test called?",
-      "question_ar": "قبل الموافقة على البوابة، يسأل مديرو شركة: هل سنوافق عليها أيضًا إذا كانت الفوائد أقل بنسبة 30% أو التكاليف أعلى بنسبة 30%؟ ما اسم هذا الاختبار؟",
+      "question_en": "What does network segmentation do?",
+      "question_ar": "إيه وظيفة التجزئة (segmentation) في الشبكة؟",
       "image": null,
       "choices_en": [
-        "The payback period, because it measures how fast the money returns",
-        "Return on investment, because it compares benefits with costs",
-        "Weighted scoring, because it scores options against criteria",
-        "Sensitivity analysis, because it tests whether the decision changes when the assumptions change"
+        "It takes backups",
+        "It encrypts all data",
+        "It separates networks so an attack cannot spread",
+        "It manages passwords"
       ],
       "choices_ar": [
-        "فترة الاسترداد، لأنها تقيس سرعة عودة المال",
-        "العائد على الاستثمار، لأنه يقارن الفوائد بالتكاليف",
-        "التقييم الموزون، لأنه يقيّم الخيارات وفق معايير",
-        "تحليل الحساسية، لأنه يختبر ما إذا كان القرار يتغير عند تغير الافتراضات"
+        "بتعمل نسخ احتياطي",
+        "بتشفر كل البيانات",
+        "بتفصل الشبكات عشان الهجوم ما ينتشرش",
+        "بتدير كلمات المرور"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Sensitivity analysis asks whether the decision changes if benefits are 30% lower or costs 30% higher — it tests how sensitive the decision is to the assumptions.",
-      "explanation_ar": "تحليل الحساسية يسأل ما إذا كان القرار يتغير إذا كانت الفوائد أقل بنسبة 30% أو التكاليف أعلى بنسبة 30% — فهو يختبر مدى حساسية القرار للافتراضات."
+      "explanation_en": "Network controls include firewall filtering, intrusion detection, VPN, segmentation that stops an attack spreading, secure Wi-Fi with a separate guest network, and DDoS protection.",
+      "explanation_ar": "ضوابط الشبكة: جدار ناري يرشح الحركة، كشف تسلل، VPN مشفر، تجزئة تمنع انتشار الهجوم، واي فاي آمن وشبكة ضيوف منفصلة، وحماية DDoS."
     },
     {
       "id": "q42",
       "key": "information-systems/final-01/q42",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A warehouse employee downloads a free program that looks like a useful stock calculator, but hidden inside it is code that opens a back door into the company's network. What type of malware is this?",
-      "question_ar": "نزّل موظف مستودع برنامجًا مجانيًا يبدو كآلة حاسبة مفيدة للمخزون، لكن بداخله كود مخفي يفتح بابًا خلفيًا إلى شبكة الشركة. ما نوع الـ malware هذا؟",
+      "question_en": "Why test restores of backups?",
+      "question_ar": "إيه نتيجة اختبار الاستعادة في النسخ الاحتياطي؟",
       "image": null,
       "choices_en": [
-        "A virus, which attaches to files and spreads when they are run",
-        "A Trojan horse, hidden inside useful-looking software",
-        "A worm, which spreads by itself across networks",
-        "Spyware, which secretly records activity"
+        "Because it removes the need for backups",
+        "Because it saves space",
+        "Because a backup never restored is only a hope",
+        "Because it prevents ransomware"
       ],
       "choices_ar": [
-        "virus، يلتصق بالملفات وينتشر عند تشغيلها",
-        "Trojan horse، مخفي داخل برنامج يبدو مفيدًا",
-        "worm، تنتشر بنفسها عبر الشبكات",
-        "spyware، يسجل النشاط سرًا"
+        "لأنه بيلغي الحاجة للنسخ",
+        "لأن الاختبار بيوفر مساحة",
+        "لأن نسخة عمرها ما اتستعادت مجرد أمل",
+        "لأنه بيمنع الفدية"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "A Trojan horse is malware hidden inside useful-looking software; unlike a worm it does not spread by itself, and unlike a virus it does not attach to files.",
-      "explanation_ar": "Trojan horse هو malware مخفي داخل برنامج يبدو مفيدًا؛ وعلى عكس worm لا ينتشر بنفسه، وعلى عكس virus لا يلتصق بالملفات."
+      "explanation_en": "The availability steps are 3-2-1 backups, testing restores (a backup never restored is only a hope), UPS power protection, redundancy and a disaster-recovery plan.",
+      "explanation_ar": "من خطوات التوافر: نسخ 3-2-1، واختبار الاستعادة (نسخة عمرها ما اتستعادت مجرد أمل)، وحماية كهرباء UPS، وتكرار، وخطة تعافٍ من الكوارث."
     },
     {
       "id": "q43",
       "key": "information-systems/final-01/q43",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "An attacker floods a company's ordering portal with fake requests until real customers cannot reach it at all. What is this attack called?",
-      "question_ar": "يغمر مهاجم بوابة طلبات شركة بطلبات وهمية حتى لا يتمكن العملاء الحقيقيون من الوصول إليها إطلاقًا. ما اسم هذا الهجوم؟",
+      "question_en": "What is the first step in the organisational security framework?",
+      "question_ar": "إيه أول خطوة في الإطار التنظيمي للأمن؟",
       "image": null,
       "choices_en": [
-        "Phishing, because it imitates a trusted party",
-        "A denial of service (DoS) attack, because it floods the system until it fails",
-        "Pretexting, because it uses an invented story",
-        "An insider attack, because it comes from inside the firm"
+        "Continuity planning",
+        "The password policy",
+        "Audit",
+        "Risk assessment: what is valuable, what threatens it, and how likely"
       ],
       "choices_ar": [
-        "phishing، لأنه يقلد طرفًا موثوقًا",
-        "هجوم DoS، لأنه يغمر النظام حتى يتعطل",
-        "اختلاق قصة، لأنه يستخدم قصة مختلقة",
-        "هجوم داخلي، لأنه يأتي من داخل الشركة"
+        "تخطيط الاستمرارية",
+        "سياسة كلمات المرور",
+        "التدقيق",
+        "تقييم المخاطر: إيه القيّم وإيه بيهدده واحتماله قد إيه"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "A denial of service attack floods a system with requests until it cannot serve real users — a breach of availability in the CIA triad.",
-      "explanation_ar": "هجوم DoS يغمر النظام بالطلبات حتى يعجز عن خدمة المستخدمين الحقيقيين — وهو خرق لعنصر التوافر في CIA triad."
+      "explanation_en": "The order is risk assessment, security policy, access-control policy, continuity planning, then audit.",
+      "explanation_ar": "الترتيب: تقييم المخاطر ← سياسة الأمن ← سياسة ضبط الوصول ← تخطيط الاستمرارية ← التدقيق."
     },
     {
       "id": "q44",
       "key": "information-systems/final-01/q44",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company lets its outside partners check the status of an order online. Which kind of network is this?",
-      "question_ar": "تتيح شركة لشركائها الخارجيين التحقق من حالة طلب عبر الإنترنت. ما نوع هذه الشبكة؟",
+      "question_en": "What is the trade-off between security and usability?",
+      "question_ar": "إيه المقايضة بين الأمن وسهولة الاستخدام؟",
       "image": null,
       "choices_en": [
-        "An intranet, because only the company's staff use it",
-        "An extranet, because it opens a selected system to outside partners",
-        "A B2C website, because it sells to consumers",
-        "An e-government portal, because it is run by the state"
+        "Ease of use lowers risk",
+        "More security always speeds work up",
+        "More security means fewer incidents but slower work and frustrated users who find risky workarounds",
+        "There is no trade-off"
       ],
       "choices_ar": [
-        "intranet، لأن موظفي الشركة فقط يستخدمونها",
-        "extranet، لأنها تفتح نظامًا مختارًا لشركاء خارجيين",
-        "موقع B2C، لأنه يبيع للمستهلكين",
-        "بوابة حكومية، لأن الدولة تديرها"
+        "سهولة الاستخدام بتقلل المخاطر",
+        "أمن أكتر بيزود السرعة دائمًا",
+        "أمن أكتر يعني حوادث أقل لكن شغل أبطأ ومستخدمين محبطين بيلاقوا حلول بديلة خطيرة",
+        "مفيش مقايضة"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Outside partners are not employees, so opening a selected system to them is an extranet. An intranet serves employees only.",
-      "explanation_ar": "الشركاء الخارجيون ليسوا موظفين، لذا فإن فتح نظام مختار لهم هو extranet. أما الـ intranet فتخدم الموظفين فقط."
+      "explanation_en": "The summary says the best safeguard is one people actually use, so design security to fit the way people work.",
+      "explanation_ar": "الملخص: أفضل حماية هي اللي الناس بتستخدمها فعلاً — فصمّم الأمن على طريقة شغل الناس."
     },
     {
       "id": "q45",
       "key": "information-systems/final-01/q45",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A business sends weekly reports to a government ministry through an online system. Which e-business model is this?",
-      "question_ar": "ترسل شركة تقارير أسبوعية إلى وزارة حكومية عبر نظام إلكتروني. ما نموذج التجارة الإلكترونية لهذا؟",
+      "question_en": "Which Egyptian law covers personal data protection?",
+      "question_ar": "إيه القانون المصري الخاص بحماية البيانات الشخصية؟",
       "image": null,
       "choices_en": [
-        "B2C",
-        "B2B",
-        "B2G",
-        "G2C"
+        "Law 175 of 2020",
+        "Law 175 of 2018",
+        "Law 151 of 2018",
+        "Law 151 of 2020"
       ],
       "choices_ar": [
-        "B2C",
-        "B2B",
-        "B2G",
-        "G2C"
+        "قانون 175 لسنة 2020",
+        "قانون 175 لسنة 2018",
+        "قانون 151 لسنة 2018",
+        "قانون 151 لسنة 2020"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "A business dealing with a government body is B2G. G2C is the opposite direction: government delivering services to citizens.",
-      "explanation_ar": "تعامل شركة مع جهة حكومية هو نموذج B2G. أما G2C فهو الاتجاه الآخر: حكومة تقدم خدمات للمواطنين."
+      "explanation_en": "Law 175/2018 is the anti-cybercrime law and Law 151/2020 covers personal data protection; banks and payment firms follow Central Bank requirements.",
+      "explanation_ar": "قانون 175/2018 لمكافحة جرائم تقنية المعلومات، وقانون 151/2020 لحماية البيانات الشخصية؛ والبنوك وشركات الدفع بتتبع متطلبات البنك المركزي."
     },
     {
       "id": "q46",
       "key": "information-systems/final-01/q46",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A website form rejects the mobile number 01987654321 but accepts the number 01587654321. Why?",
-      "question_ar": "يرفض نموذج موقع إلكتروني رقم الهاتف 01987654321 لكنه يقبل الرقم 01587654321. لماذا؟",
+      "question_en": "In the malware table, what separates a virus from a Trojan horse?",
+      "question_ar": "إيه الفرق بين فيروس وحصان طروادة في جدول البرمجيات الخبيثة؟",
       "image": null,
       "choices_en": [
-        "The form only accepts numbers starting with 010",
-        "The validation pattern allows 0, 1, 2 or 5 after 01, and 9 is not allowed",
-        "The form rejects numbers with more than ten digits",
-        "The number 01987654321 belongs to another network"
+        "A Trojan spreads by itself",
+        "A virus attaches to files and spreads when they run; a Trojan hides in useful-looking software and gives secret access",
+        "A virus encrypts files",
+        "Both record activity"
       ],
       "choices_ar": [
-        "النموذج يقبل فقط الأرقام التي تبدأ بـ 010",
-        "قاعدة regex تسمح بـ 0 أو 1 أو 2 أو 5 بعد 01، والرقم 9 غير مسموح به",
-        "النموذج يرفض الأرقام التي تزيد عن عشرة أرقام",
-        "الرقم 01987654321 يخص شبكة أخرى"
+        "حصان طروادة ينتشر لوحده",
+        "الفيروس يلتصق بالملفات وينتشر لما تشتغل، وحصان طروادة مختبئ في برنامج شكله مفيد وبيدي وصول سري",
+        "الفيروس بيشفر الملفات",
+        "الاتنين بيسجلوا النشاط"
       ],
       "correct_index": 1,
       "marks": 1,
-      "explanation_en": "The regex ^01[0125][0-9]{8}$ allows only 0, 1, 2 or 5 as the third digit. 015... passes, 019... fails because 9 is not in the allowed set.",
-      "explanation_ar": "regex ‎^01[0125][0-9]{8}$‎ يسمح فقط بـ 0 أو 1 أو 2 أو 5 كرقم ثالث. فالرقم 015... يمر، بينما 019... يفشل لأن 9 ليست ضمن المجموعة المسموح بها."
+      "explanation_en": "The table lists a virus (damage and spread), a worm (fast outbreaks), a Trojan (secret access), ransomware (loss of availability) and spyware (loss of confidentiality).",
+      "explanation_ar": "الجدول: فيروس (تلف وانتشار)، دودة (تفشٍّ سريع)، حصان طروادة (وصول سري)، فدية (فقدان التوافر)، تجسس (فقدان السرية)."
     },
     {
       "id": "q47",
       "key": "information-systems/final-01/q47",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A company tests its online order form several times: the submitted rows appear in the linked spreadsheet, and one invalid mobile number is rejected. What does this prove?",
-      "question_ar": "اختبرت شركة نموذج الطلب الإلكتروني الخاص بها عدة مرات: ظهرت الصفوف المُرسلة في الجدول المرتبط، ورُفض رقم هاتف غير صالح. ماذا يثبت ذلك؟",
+      "question_en": "What is server and network-link redundancy for?",
+      "question_ar": "إيه الغرض من تكرار (redundancy) السيرفرات وروابط الشبكة؟",
       "image": null,
       "choices_en": [
-        "That the site looks attractive",
-        "That the form, the validation and the sheet link all work together",
-        "That the e-government portal is fast",
-        "That the business-model canvas is complete"
+        "Failover so availability continues",
+        "Encrypting data",
+        "Reducing licence cost",
+        "Speeding up updates"
       ],
       "choices_ar": [
-        "أن الموقع يبدو جذابًا",
-        "أن النموذج والتحقق وربط الجدول تعمل معًا",
-        "أن البوابة الحكومية سريعة",
-        "أن business-model canvas مكتملة"
+        "التحويل عند الفشل لاستمرار التوافر",
+        "تشفير البيانات",
+        "تقليل تكلفة الترخيص",
+        "تسريع التحديثات"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Seeing the submitted rows in the sheet proves the form is linked to the sheet, and the rejected number proves the validation works.",
-      "explanation_ar": "رؤية الصفوف المُرسلة في الجدول تثبت أن النموذج مرتبط بالجدول، والرقم المرفوض يثبت أن التحقق يعمل."
+      "explanation_en": "Redundancy is part of availability: spare servers and network links for failover, with UPS, generators and a disaster-recovery plan.",
+      "explanation_ar": "التكرار جزء من التوافر: سيرفرات وروابط شبكة احتياطية للتحويل عند الفشل، مع UPS ومولدات وخطة تعافٍ من الكوارث."
     },
     {
       "id": "q48",
       "key": "information-systems/final-01/q48",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A user evaluates a government portal and gives it 5 out of 5 for findability but 1 out of 5 for completing a service. What does this result mean?",
-      "question_ar": "قيّم مستخدم بوابة حكومية فمنحها 5 من 5 في سهولة العثور على الخدمة و1 من 5 في إتمام الخدمة. ماذا تعني هذه النتيجة؟",
+      "question_en": "What does concentration mean as a reason systems are vulnerable?",
+      "question_ar": "إيه معنى «التركّز» كسبب لتعرض الأنظمة للخطر؟",
       "image": null,
       "choices_en": [
-        "The portal is excellent overall",
-        "The portal is easy to find but hard to actually finish a service on",
-        "The evaluation was done incorrectly",
-        "The portal has no security indicators"
+        "Millions of lines of code",
+        "More users",
+        "Data once on paper across many offices is now in a single database",
+        "Internet connectivity"
       ],
       "choices_ar": [
-        "البوابة ممتازة بشكل عام",
-        "البوابة سهلة العثور عليها لكن من الصعب إتمام خدمة عليها فعلًا",
-        "تم التقييم بطريقة خاطئة",
-        "البوابة بلا مؤشرات أمان"
+        "تعقيد ملايين الأسطر",
+        "زيادة عدد المستخدمين",
+        "بيانات كانت على ورق في مكاتب كتير بقت في قاعدة بيانات واحدة",
+        "الاتصال بالإنترنت"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Each criterion is scored separately: a high findability score and a low completing-a-service score mean the service is easy to reach but hard to finish.",
-      "explanation_ar": "يُقدَّر كل معيار على حدة: تقدير مرتفع في سهولة العثور على الخدمة ومنخفض في إتمام الخدمة يعني أن الوصول إلى الخدمة سهل لكن إتمامها صعب."
+      "explanation_en": "The three reasons are concentration (one database), connectivity (reach from anywhere) and complexity (millions of lines and thousands of users).",
+      "explanation_ar": "التلات أسباب: التركّز (قاعدة واحدة)، والاتصال (وصول من أي مكان)، والتعقيد (ملايين الأسطر وآلاف المستخدمين)."
     },
     {
       "id": "q49",
       "key": "information-systems/final-01/q49",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A business publishes its new website, but there is no \"Book now\" button anywhere on it. What is the problem?",
-      "question_ar": "نشرت شركة موقعها الجديد، لكن لا يوجد زر «اطلب الآن» في أي مكان فيه. ما المشكلة؟",
+      "question_en": "What is the main lesson from Hershey's failed 1999 ERP go-live?",
+      "question_ar": "إيه الدرس الأساسى من فشل هيرشى سنة ١٩٩٩ فى تشغيل الـ ERP؟",
       "image": null,
       "choices_en": [
-        "The site has too many pages",
-        "The site has no call to action, so it never tells visitors what to do next and does not create business",
-        "The site needs a darker colour scheme",
-        "The site is an extranet, not a website"
+        "Never go live at peak time, and test with real volumes before switching over",
+        "Go live during the busiest season so the team learns fast",
+        "Heavy customisation is cheaper than adapting processes",
+        "Users need no training if the software is good"
       ],
       "choices_ar": [
-        "الموقع به صفحات كثيرة جدًا",
-        "الموقع بلا call to action، فلا يخبر زواره بما يفعلونه بعد ذلك ولا يصنع عملًا",
-        "الموقع يحتاج ألوانًا أغمق",
-        "الموقع extranet وليس موقعًا إلكترونيًا"
+        "ماتطلعش نظام جديد فى وقت الذروة، واختبره بأحجام حقيقية قبل التشغيل",
+        "الأفضل التشغيل فى أكبر موسم عشان الفريق يتعلم بسرعة",
+        "التخصيص الكتير للبرنامج أرخص من تعديل العمليات",
+        "المستخدمين مش محتاجين تدريب لو البرنامج كويس"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "A site without a call to action never tells visitors what to do next, so it does not create business — one of the common mistakes when building a business website.",
-      "explanation_ar": "الموقع بلا call to action لا يخبر زواره بما يفعلونه بعد ذلك، فلا يصنع عملًا — وهذا من الأخطاء الشائعة عند بناء موقع تجاري."
+      "explanation_en": "Hershey compressed the schedule and went live before Halloween, so roughly $100m of orders went unfulfilled. The wider lesson: changing how people work is the hard part, and adapting processes is safer than heavy customisation.",
+      "explanation_ar": "هيرشى ضغط الجدول وطلع للنظام قبل الهالوين، فحوالى ١٠٠ مليون دولار من الطلبات ماتنفذتش. والدرس الأشمل إن أصعب حاجة تغيير طريقة شغل الناس، وإن تعديل العمليات على البرنامج أرحم من تخصيصه بكثافة."
     },
     {
       "id": "q50",
       "key": "information-systems/final-01/q50",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In a one-page business-model canvas, which element describes the groups of customers the business serves?",
-      "question_ar": "في business-model canvas من صفحة واحدة، أي عنصر يصف مجموعات العملاء التي تخدمها الشركة؟",
+      "question_en": "Seen through an IS lens, which three angles describe an organisation?",
+      "question_ar": "بعيون نظم المعلومات، إيه التلات جوانب اللي بتوصف المنظمة؟",
       "image": null,
       "choices_en": [
-        "Revenue streams",
-        "Key costs",
-        "Customer segments",
-        "Channels"
+        "Hardware, software and networks",
+        "Structure, processes, and culture and people",
+        "Inputs, processing and outputs",
+        "Strategic, tactical and operational"
       ],
       "choices_ar": [
-        "مصادر الإيراد",
-        "التكاليف الرئيسية",
-        "شرائح العملاء",
-        "القنوات"
+        "الأجهزة والبرامج والشبكات",
+        "الهيكل والعمليات والثقافة والأشخاص",
+        "المدخلات والمعالجة والمخرجات",
+        "الاستراتيجي والتكتيكي والتشغيلي"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Customer segments are the groups of customers a business serves. Revenue streams are how it earns money.",
-      "explanation_ar": "شرائح العملاء هي مجموعات العملاء التي تخدمها الشركة. أما مصادر الإيراد فهي كيف تكسب المال."
+      "explanation_en": "The summary gives three angles: structure (departments, hierarchy, reporting lines), processes (how work actually flows), and culture and people (the habits, values and skills that decide whether a system is used well).",
+      "explanation_ar": "الملخص: المنظمة من تلات جوانب — الهيكل (الأقسام والتسلسل الهرمي وخطوط التقارير)، والعمليات (كيف يتدفق العمل فعلًا)، والثقافة والأشخاص (العادات والقيم والمهارات اللي بتقرر ما إذا كان النظام هيتستخدم كويس)."
     }
   ]
 }

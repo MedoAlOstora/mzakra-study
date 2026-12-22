@@ -58,25 +58,25 @@
       "key": "information-systems/3/q3",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A demand forecast raises a company's profit from 90,000 EGP to 120,000 EGP. What is the value of that information?",
-      "question_ar": "توقع طلب رفع ربح الشركة من 90,000 جنيه لـ120,000 جنيه. إيه قيمة المعلومات دي؟",
+      "question_en": "A demand forecast raises a company's profit from 100,000 EGP to 130,000 EGP. What is the value of that information?",
+      "question_ar": "توقع طلب رفع ربح الشركة من 100,000 جنيه لـ130,000 جنيه. إيه قيمة المعلومات دي؟",
       "image": null,
       "choices_en": [
+        "10,000 EGP",
+        "30,000 EGP = 130,000 − 100,000",
         "20,000 EGP",
-        "30,000 EGP = 120,000 − 90,000",
-        "90,000 EGP",
-        "120,000 EGP"
+        "130,000 EGP"
       ],
       "choices_ar": [
+        "10,000 جنيه",
+        "30,000 جنيه = 130,000 − 100,000",
         "20,000 جنيه",
-        "30,000 جنيه = 120,000 − 90,000",
-        "90,000 جنيه",
-        "120,000 جنيه"
+        "130,000 جنيه"
       ],
       "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Value of information = outcome with it minus outcome without it = 120,000 − 90,000 = 30,000 EGP. Subtract what it costs to produce to get the net benefit.",
-      "explanation_ar": "قيمة المعلومات = النتيجة بوجودها ناقص النتيجة من غيرها = 120,000 − 90,000 = 30,000 جنيه. وتطرح منها تكلفة الحصول عليها للوصول للمنفعة الصافية."
+      "explanation_en": "Value of information = outcome with it minus outcome without it = 130,000 − 100,000 = 30,000; net benefit is 30,000 − 20,000 cost = 10,000.",
+      "explanation_ar": "قيمة المعلومات = النتيجة بالمعلومات − النتيجة بدونها = 130,000 − 100,000 = 30,000؛ وصافي الفائدة 30,000 − 20,000 تكلفة = 10,000."
     },
     {
       "id": "q4",
@@ -233,8 +233,8 @@
       "key": "information-systems/3/q10",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In the perishability table, stock market prices stay useful for?",
-      "question_ar": "حسب جدول قابلية التلف، أسعار البورصة مفيدة لمدة؟",
+      "question_en": "Stock market prices are highly perishable information. How long do they stay useful?",
+      "question_ar": "أسعار البورصة معلومات سريعة التلف. بتفضل مفيدة لمدة قد إيه؟",
       "image": null,
       "choices_en": [
         "Seconds",

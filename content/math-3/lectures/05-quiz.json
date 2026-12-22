@@ -8,250 +8,250 @@
       "key": "math-3/5/q1",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "For the step function \\(f(x)=0\\) on \\([-\\pi,0]\\) and \\(f(x)=\\pi\\) on \\([0,\\pi]\\), what is the constant term \\(a_{0}\\) in the convention \\(f(x)=a_{0}+\\sum_{n=1}^{\\infty}\\left(a_{n}\\cos nx+b_{n}\\sin nx\\right)\\)?",
-      "question_ar": "لدالة الدرجة \\(f(x)=0\\) على \\([-\\pi,0]\\) و\\(f(x)=\\pi\\) على \\([0,\\pi]\\)، ما الحد الثابت \\(a_{0}\\) في الاصطلاح \\(f(x)=a_{0}+\\sum_{n=1}^{\\infty}\\left(a_{n}\\cos nx+b_{n}\\sin nx\\right)\\)؟",
+      "question_en": "In a cosine series on \\([0,\\pi]\\), which coefficients are zero from the start?",
+      "question_ar": "في متسلسلة الجيوب التمام (cosine) على \\([0,\\pi]\\)، إيه المعاملات اللي بتكون صفر من البداية؟",
       "image": null,
       "choices_en": [
-        "\\(0\\)",
-        "\\(\\frac{\\pi}{2}\\)",
-        "\\(\\pi\\)",
-        "\\(2\\pi\\)"
+        "\\(b_{n}=0\\)",
+        "\\(a_{n}=0\\)",
+        "\\(a_{0}=0\\)",
+        "\\(a_{n}=b_{n}=0\\)"
       ],
       "choices_ar": [
-        "\\(0\\)",
-        "\\(\\frac{\\pi}{2}\\)",
-        "\\(\\pi\\)",
-        "\\(2\\pi\\)"
+        "\\(b_{n}=0\\)",
+        "\\(a_{n}=0\\)",
+        "\\(a_{0}=0\\)",
+        "\\(a_{n}=b_{n}=0\\)"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "\\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx=\\frac{1}{2\\pi}\\int_{0}^{\\pi}\\pi\\,dx=\\frac{\\pi}{2}\\), the average value of the function.",
-      "explanation_ar": "\\(a_{0}=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}f(x)\\,dx=\\frac{1}{2\\pi}\\int_{0}^{\\pi}\\pi\\,dx=\\frac{\\pi}{2}\\)، وهو متوسط قيمة الدالة."
+      "explanation_en": "A cosine series has no sine terms at all: \\(b_{n}=0\\) and only \\(a_{0}\\) and \\(a_{n}\\) are computed, with a factor \\(\\dfrac{2}{\\pi}\\).",
+      "explanation_ar": "متسلسلة الـ cosine مفيهاش حدود \\(\\sin\\) خالص، فـ \\(b_{n}=0\\) وبنحسب \\(a_{0}\\) و \\(a_{n}\\) بس بمعامل \\(\\dfrac{2}{\\pi}\\)."
     },
     {
       "id": "q2",
       "key": "math-3/5/q2",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "For the same step function, what are the cosine coefficients \\(a_{n}\\)?",
-      "question_ar": "لهذه الدالة الدرجية نفسها، ما معاملات جيب التمام \\(a_{n}\\)؟",
+      "question_en": "In a sine series on \\([0,\\pi]\\), what is zero?",
+      "question_ar": "في متسلسلة الجيوب (sine) على \\([0,\\pi]\\)، إيه اللي بيكون صفر؟",
       "image": null,
       "choices_en": [
-        "\\(a_{n}=\\frac{2}{n}\\) for odd \\(n\\)",
-        "\\(a_{n}=\\frac{1-(-1)^{n}}{n}\\)",
-        "\\(a_{n}=0\\) for all \\(n\\)",
-        "\\(a_{n}=\\frac{2}{\\pi n^{2}}\\left((-1)^{n}-1\\right)\\)"
+        "\\(b_{n}=0\\)",
+        "\\(a_{0}=a_{n}=0\\)",
+        "\\(a_{0}=0\\) بس",
+        "\\(a_{n}=0\\) بس"
       ],
       "choices_ar": [
-        "\\(a_{n}=\\frac{2}{n}\\) عندما يكون \\(n\\) فرديًا",
-        "\\(a_{n}=\\frac{1-(-1)^{n}}{n}\\)",
-        "\\(a_{n}=0\\) لكل \\(n\\)",
-        "\\(a_{n}=\\frac{2}{\\pi n^{2}}\\left((-1)^{n}-1\\right)\\)"
+        "\\(b_{n}=0\\)",
+        "\\(a_{0}=a_{n}=0\\)",
+        "\\(a_{0}=0\\) بس",
+        "\\(a_{n}=0\\) بس"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "\\(a_{n}=\\frac{1}{\\pi}\\int_{0}^{\\pi}\\pi\\cos nx\\,dx=\\frac{\\sin n\\pi}{n}=0\\), since \\(\\sin n\\pi=0\\).",
-      "explanation_ar": "\\(a_{n}=\\frac{1}{\\pi}\\int_{0}^{\\pi}\\pi\\cos nx\\,dx=\\frac{\\sin n\\pi}{n}=0\\)، لأن \\(\\sin n\\pi=0\\)."
+      "explanation_en": "A sine series keeps only sine terms, so \\(a_{0}=a_{n}=0\\) and only \\(b_{n}\\) is computed, with a factor \\(\\dfrac{2}{\\pi}\\).",
+      "explanation_ar": "متسلسلة الـ sine فيها حدود \\(\\sin\\) بس، فـ \\(a_{0}\\) و \\(a_{n}\\) بصفر وبنحسب \\(b_{n}\\) بمعامل \\(\\dfrac{2}{\\pi}\\)."
     },
     {
       "id": "q3",
       "key": "math-3/5/q3",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "For the same step function, what is the general sine coefficient \\(b_{n}\\)?",
-      "question_ar": "لهذه الدالة الدرجية نفسها، ما معامل الجيب العام \\(b_{n}\\)؟",
+      "question_en": "In the first example (the step function) on \\([-\\pi,\\pi]\\), what is \\(a_{0}\\)?",
+      "question_ar": "في المثال الأول (دالة الدرجة) على \\([-\\pi,\\pi]\\)، إيه قيمة \\(a_{0}\\)؟",
       "image": null,
       "choices_en": [
-        "\\(b_{n}=\\frac{1-(-1)^{n}}{n}\\)",
-        "\\(b_{n}=\\frac{1+(-1)^{n}}{n}\\)",
-        "\\(b_{n}=\\frac{2}{\\pi n}\\left(1-(-1)^{n}\\right)\\)",
-        "\\(b_{n}=0\\) for all \\(n\\)"
+        "\\(\\pi\\)",
+        "\\(\\dfrac{1}{2}\\)",
+        "\\(0\\)",
+        "\\(\\dfrac{\\pi}{2}\\)"
       ],
       "choices_ar": [
-        "\\(b_{n}=\\frac{1-(-1)^{n}}{n}\\)",
-        "\\(b_{n}=\\frac{1+(-1)^{n}}{n}\\)",
-        "\\(b_{n}=\\frac{2}{\\pi n}\\left(1-(-1)^{n}\\right)\\)",
-        "\\(b_{n}=0\\) لكل \\(n\\)"
+        "\\(\\pi\\)",
+        "\\(\\dfrac{1}{2}\\)",
+        "\\(0\\)",
+        "\\(\\dfrac{\\pi}{2}\\)"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "\\(b_{n}=\\frac{1}{\\pi}\\int_{0}^{\\pi}\\pi\\sin nx\\,dx=\\frac{1-\\cos n\\pi}{n}=\\frac{1-(-1)^{n}}{n}\\), so only odd harmonics survive.",
-      "explanation_ar": "\\(b_{n}=\\frac{1}{\\pi}\\int_{0}^{\\pi}\\pi\\sin nx\\,dx=\\frac{1-\\cos n\\pi}{n}=\\frac{1-(-1)^{n}}{n}\\)، فتبقى التوافقيات الفردية فقط."
+      "explanation_en": "The integral splits at zero: the left part is zero and the rest is \\(\\dfrac{1}{2\\pi}\\int_{0}^{\\pi}\\pi\\,dx=\\dfrac{\\pi}{2}\\).",
+      "explanation_ar": "التكامل بيتقسم عند الصفر: الجزء الشمال صفر، والباقي \\(\\dfrac{1}{2\\pi}\\int_{0}^{\\pi}\\pi\\,dx=\\dfrac{\\pi}{2}\\)."
     },
     {
       "id": "q4",
       "key": "math-3/5/q4",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In the expansion of that step function, what is the coefficient of \\(\\sin 3x\\)?",
-      "question_ar": "في فكّ هذه الدالة الدرجية، ما معامل \\(\\sin 3x\\)؟",
+      "question_en": "In the first example, why is \\(a_{n}=0\\)?",
+      "question_ar": "في المثال الأول، ليه \\(a_{n}=0\\)؟",
       "image": null,
       "choices_en": [
-        "\\(2\\)",
-        "\\(\\frac{4}{3\\pi}\\)",
-        "\\(\\frac{2}{5}\\)",
-        "\\(\\frac{2}{3}\\)"
+        "لأن الدالة فردية",
+        "لأن \\(\\cos n\\pi=(-1)^{n}\\)",
+        "لأن تكامل \\(\\cos nx\\) بيدي \\(\\sin n\\pi/n\\) و \\(\\sin n\\pi=0\\) لكل \\(n\\) صحيح",
+        "لأن الفترة متماثلة حول الصفر"
       ],
       "choices_ar": [
-        "\\(2\\)",
-        "\\(\\frac{4}{3\\pi}\\)",
-        "\\(\\frac{2}{5}\\)",
-        "\\(\\frac{2}{3}\\)"
+        "لأن الدالة فردية",
+        "لأن \\(\\cos n\\pi=(-1)^{n}\\)",
+        "لأن تكامل \\(\\cos nx\\) بيدي \\(\\sin n\\pi/n\\) و \\(\\sin n\\pi=0\\) لكل \\(n\\) صحيح",
+        "لأن الفترة متماثلة حول الصفر"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "For odd \\(n\\), \\(b_{n}=\\frac{2}{n}\\); with \\(n=3\\) this gives \\(b_{3}=\\frac{2}{3}\\), as in \\(f(x)=\\frac{\\pi}{2}+2\\sin x+\\frac{2}{3}\\sin 3x+\\cdots\\).",
-      "explanation_ar": "عندما يكون \\(n\\) فرديًا يكون \\(b_{n}=\\frac{2}{n}\\)؛ وبوضع \\(n=3\\) نحصل على \\(b_{3}=\\frac{2}{3}\\)، كما في \\(f(x)=\\frac{\\pi}{2}+2\\sin x+\\frac{2}{3}\\sin 3x+\\cdots\\)."
+      "explanation_en": "\\(\\int\\cos nx\\,dx=\\dfrac{\\sin nx}{n}\\), and at both limits \\(\\sin n\\pi=0\\), so the result is zero for every \\(n\\).",
+      "explanation_ar": "\\(\\int\\cos nx\\,dx=\\dfrac{\\sin nx}{n}\\)، وعند الحدين \\(\\sin n\\pi=0\\)، فالنتيجة صفر لكل \\(n\\)."
     },
     {
       "id": "q5",
       "key": "math-3/5/q5",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In the Fourier cosine series of \\(f(x)=x\\) on \\([0,\\pi]\\), what is \\(a_{n}\\)?",
-      "question_ar": "في متسلسلة فورييه لجيب التمام للدالة \\(f(x)=x\\) على \\([0,\\pi]\\)، ما قيمة \\(a_{n}\\)؟",
+      "question_en": "In the first example, what is \\(b_{n}\\) for odd \\(n\\)?",
+      "question_ar": "في المثال الأول، إيه قيمة \\(b_{n}\\) للأعداد الفردية؟",
       "image": null,
       "choices_en": [
-        "\\(a_{n}=\\frac{1-(-1)^{n}}{n}\\)",
-        "\\(a_{n}=\\frac{2}{\\pi n^{2}}\\left((-1)^{n}-1\\right)\\)",
-        "\\(a_{n}=\\frac{2}{\\pi n^{2}}\\left((-1)^{n}+1\\right)\\)",
-        "\\(a_{n}=0\\) for all \\(n\\)"
+        "\\(\\dfrac{1}{n}\\)",
+        "\\(\\dfrac{4}{\\pi n}\\)",
+        "\\(0\\)",
+        "\\(\\dfrac{2}{n}\\)"
       ],
       "choices_ar": [
-        "\\(a_{n}=\\frac{1-(-1)^{n}}{n}\\)",
-        "\\(a_{n}=\\frac{2}{\\pi n^{2}}\\left((-1)^{n}-1\\right)\\)",
-        "\\(a_{n}=\\frac{2}{\\pi n^{2}}\\left((-1)^{n}+1\\right)\\)",
-        "\\(a_{n}=0\\) لكل \\(n\\)"
+        "\\(\\dfrac{1}{n}\\)",
+        "\\(\\dfrac{4}{\\pi n}\\)",
+        "\\(0\\)",
+        "\\(\\dfrac{2}{n}\\)"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "By parts, \\(a_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}x\\cos nx\\,dx=\\frac{2}{\\pi n^{2}}\\left((-1)^{n}-1\\right)\\).",
-      "explanation_ar": "بالتجزئة، \\(a_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}x\\cos nx\\,dx=\\frac{2}{\\pi n^{2}}\\left((-1)^{n}-1\\right)\\)."
+      "explanation_en": "\\(b_{n}=\\dfrac{1}{n}\\left(1-(-1)^{n}\\right)\\): for odd \\(n\\) the bracket is \\(2\\) so \\(b_{n}=\\dfrac{2}{n}\\), and it is zero for even \\(n\\).",
+      "explanation_ar": "\\(b_{n}=\\dfrac{1}{n}\\left(1-(-1)^{n}\\right)\\)؛ للفردي \\(1-(-1)^{n}=2\\) فيبقى \\(\\dfrac{2}{n}\\)، وللزوجي صفر."
     },
     {
       "id": "q6",
       "key": "math-3/5/q6",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which harmonics appear in the cosine series of \\(f(x)=x\\) on \\([0,\\pi]\\), and with what sign?",
-      "question_ar": "ما التوافقيات التي تظهر في متسلسلة جيب التمام للدالة \\(f(x)=x\\) على \\([0,\\pi]\\)، وبأي إشارة؟",
+      "question_en": "In the second example (cosine series of \\(f(x)=x\\) on \\([0,\\pi]\\)), what is \\(a_{n}\\) for odd \\(n\\)?",
+      "question_ar": "في المثال الثاني (متسلسلة cosine للدالة \\(f(x)=x\\) على \\([0,\\pi]\\))، إيه قيمة \\(a_{n}\\) للأعداد الفردية؟",
       "image": null,
       "choices_en": [
-        "Even harmonics, with positive coefficients",
-        "All harmonics, with positive coefficients",
-        "Odd harmonics, with negative coefficients \\(-\\frac{4}{\\pi n^{2}}\\)",
-        "Odd harmonics, with positive coefficients \\(\\frac{4}{\\pi n^{2}}\\)"
+        "\\(\\dfrac{4}{\\pi n^{2}}\\)",
+        "\\(-\\dfrac{2}{\\pi n}\\)",
+        "\\(-\\dfrac{4}{\\pi n^{2}}\\)",
+        "\\(-\\dfrac{4}{\\pi n}\\)"
       ],
       "choices_ar": [
-        "التوافقيات الزوجية، بمعاملات موجبة",
-        "كل التوافقيات، بمعاملات موجبة",
-        "التوافقيات الفردية، بمعاملات سالبة \\(-\\frac{4}{\\pi n^{2}}\\)",
-        "التوافقيات الفردية، بمعاملات موجبة \\(\\frac{4}{\\pi n^{2}}\\)"
+        "\\(\\dfrac{4}{\\pi n^{2}}\\)",
+        "\\(-\\dfrac{2}{\\pi n}\\)",
+        "\\(-\\dfrac{4}{\\pi n^{2}}\\)",
+        "\\(-\\dfrac{4}{\\pi n}\\)"
       ],
       "correct_index": 2,
       "marks": 1,
-      "explanation_en": "\\(a_{n}=\\frac{2}{\\pi n^{2}}\\left((-1)^{n}-1\\right)\\) is \\(0\\) for even \\(n\\) and \\(-\\frac{4}{\\pi n^{2}}\\) for odd \\(n\\), giving \\(f(x)=\\frac{\\pi}{2}-\\frac{4}{\\pi}\\left(\\cos x+\\frac{\\cos 3x}{9}+\\cdots\\right)\\).",
-      "explanation_ar": "\\(a_{n}=\\frac{2}{\\pi n^{2}}\\left((-1)^{n}-1\\right)\\) يساوي \\(0\\) عندما يكون \\(n\\) زوجيًا و\\(-\\frac{4}{\\pi n^{2}}\\) عندما يكون \\(n\\) فرديًا، فيعطي \\(f(x)=\\frac{\\pi}{2}-\\frac{4}{\\pi}\\left(\\cos x+\\frac{\\cos 3x}{9}+\\cdots\\right)\\)."
+      "explanation_en": "\\(a_{n}=\\dfrac{2}{\\pi n^{2}}\\left((-1)^{n}-1\\right)\\); for odd \\(n\\) the bracket is \\(-2\\), giving \\(-\\dfrac{4}{\\pi n^{2}}\\), which is why the denominators are squares \\(1,9,25\\).",
+      "explanation_ar": "\\(a_{n}=\\dfrac{2}{\\pi n^{2}}\\left((-1)^{n}-1\\right)\\)، وللفردي \\((-1)^{n}-1=-2\\) فيبقى \\(-\\dfrac{4}{\\pi n^{2}}\\)، وده سبب وجود المربعات \\(1,9,25\\) في المقامات."
     },
     {
       "id": "q7",
       "key": "math-3/5/q7",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In the Fourier sine series of \\(f(x)=1\\) on \\([0,\\pi]\\), what is \\(b_{n}\\)?",
-      "question_ar": "في متسلسلة فورييه للجيب للدالة \\(f(x)=1\\) على \\([0,\\pi]\\)، ما قيمة \\(b_{n}\\)؟",
+      "question_en": "In the third example (sine series of \\(f(x)=1\\) on \\([0,\\pi]\\)), what is \\(b_{n}\\) for odd \\(n\\)?",
+      "question_ar": "في المثال الثالث (متسلسلة sine للدالة \\(f(x)=1\\) على \\([0,\\pi]\\))، إيه قيمة \\(b_{n}\\) للأعداد الفردية؟",
       "image": null,
       "choices_en": [
-        "\\(b_{n}=\\frac{1-(-1)^{n}}{n}\\)",
-        "\\(b_{n}=\\frac{2n}{\\pi}\\cdot\\frac{(-1)^{n}+1}{n^{2}-1}\\)",
-        "\\(b_{n}=0\\) for all \\(n\\)",
-        "\\(b_{n}=\\frac{2}{\\pi n}\\left(1-(-1)^{n}\\right)\\)"
+        "\\(\\dfrac{4}{\\pi n}\\)",
+        "\\(\\dfrac{2}{n}\\)",
+        "\\(\\dfrac{4}{\\pi n^{2}}\\)",
+        "\\(\\dfrac{2}{\\pi n}\\)"
       ],
       "choices_ar": [
-        "\\(b_{n}=\\frac{1-(-1)^{n}}{n}\\)",
-        "\\(b_{n}=\\frac{2n}{\\pi}\\cdot\\frac{(-1)^{n}+1}{n^{2}-1}\\)",
-        "\\(b_{n}=0\\) لكل \\(n\\)",
-        "\\(b_{n}=\\frac{2}{\\pi n}\\left(1-(-1)^{n}\\right)\\)"
+        "\\(\\dfrac{4}{\\pi n}\\)",
+        "\\(\\dfrac{2}{n}\\)",
+        "\\(\\dfrac{4}{\\pi n^{2}}\\)",
+        "\\(\\dfrac{2}{\\pi n}\\)"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "\\(b_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}\\sin nx\\,dx=\\frac{2}{\\pi n}\\left(1-(-1)^{n}\\right)\\), with \\(a_{0}=0\\) and \\(a_{n}=0\\) in a sine series.",
-      "explanation_ar": "\\(b_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}\\sin nx\\,dx=\\frac{2}{\\pi n}\\left(1-(-1)^{n}\\right)\\)، مع \\(a_{0}=0\\) و\\(a_{n}=0\\) في متسلسلة الجيب."
+      "explanation_en": "\\(b_{n}=\\dfrac{2}{\\pi n}\\left(1-(-1)^{n}\\right)\\), which for odd \\(n\\) is \\(\\dfrac{4}{\\pi n}\\).",
+      "explanation_ar": "\\(b_{n}=\\dfrac{2}{\\pi n}\\left(1-(-1)^{n}\\right)\\)، وللفردي بيبقى \\(\\dfrac{4}{\\pi n}\\)."
     },
     {
       "id": "q8",
       "key": "math-3/5/q8",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In the sine series of \\(f(x)=1\\) on \\([0,\\pi]\\), what is the coefficient of \\(\\sin x\\)?",
-      "question_ar": "في متسلسلة الجيب للدالة \\(f(x)=1\\) على \\([0,\\pi]\\)، ما معامل \\(\\sin x\\)؟",
+      "question_en": "In the fourth example (sine series of \\(f(x)=\\cos x\\)), which value of \\(n\\) must be computed separately?",
+      "question_ar": "في المثال الرابع (متسلسلة sine للدالة \\(f(x)=\\cos x\\))، إيه قيمة \\(n\\) اللي لازم تتحسب لوحدها؟",
       "image": null,
       "choices_en": [
-        "\\(\\frac{4}{\\pi}\\)",
-        "\\(2\\)",
-        "\\(\\frac{2}{\\pi}\\)",
-        "\\(\\frac{8}{\\pi}\\)"
+        "\\(n=0\\) لأن \\(a_{0}\\) منفصل",
+        "\\(n=2\\) لأن البسط بيبقى صفر",
+        "مفيش حالة خاصة",
+        "\\(n=1\\) لأن المقام \\(n^{2}-1\\) بيبقى صفر"
       ],
       "choices_ar": [
-        "\\(\\frac{4}{\\pi}\\)",
-        "\\(2\\)",
-        "\\(\\frac{2}{\\pi}\\)",
-        "\\(\\frac{8}{\\pi}\\)"
+        "\\(n=0\\) لأن \\(a_{0}\\) منفصل",
+        "\\(n=2\\) لأن البسط بيبقى صفر",
+        "مفيش حالة خاصة",
+        "\\(n=1\\) لأن المقام \\(n^{2}-1\\) بيبقى صفر"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "For odd \\(n\\), \\(b_{n}=\\frac{4}{\\pi n}\\); with \\(n=1\\), \\(b_{1}=\\frac{4}{\\pi}\\), as in \\(f(x)\\sim\\frac{4}{\\pi}\\left(\\sin x+\\frac{\\sin 3x}{3}+\\cdots\\right)\\).",
-      "explanation_ar": "عندما يكون \\(n\\) فرديًا يكون \\(b_{n}=\\frac{4}{\\pi n}\\)؛ وبوضع \\(n=1\\) يكون \\(b_{1}=\\frac{4}{\\pi}\\)، كما في \\(f(x)\\sim\\frac{4}{\\pi}\\left(\\sin x+\\frac{\\sin 3x}{3}+\\cdots\\right)\\)."
+      "explanation_en": "The formula carries \\(\\dfrac{1}{n^{2}-1}\\), which blows up at \\(n=1\\); \\(b_{1}\\) has to be integrated directly and it comes out zero.",
+      "explanation_ar": "الصيغة فيها \\(\\dfrac{1}{n^{2}-1}\\)، فعند \\(n=1\\) المقام بصفر، ولازم نحسب \\(b_{1}\\) من التكامل مباشرة وبيطلع صفر."
     },
     {
       "id": "q9",
       "key": "math-3/5/q9",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which identity is used to evaluate \\(b_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}\\cos x\\sin nx\\,dx\\) in the sine series of \\(f(x)=\\cos x\\)?",
-      "question_ar": "ما المتطابقة المستخدمة لحساب \\(b_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}\\cos x\\sin nx\\,dx\\) في متسلسلة الجيب للدالة \\(f(x)=\\cos x\\)؟",
+      "question_en": "A factor \\(\\left((-1)^{n}+1\\right)\\) means which terms survive?",
+      "question_ar": "المعامل \\(\\left((-1)^{n}+1\\right)\\) معناه إن أي حدود بتفضل؟",
       "image": null,
       "choices_en": [
-        "\\(\\sin nx\\cos x=\\frac{1}{2}\\left(\\sin(n+1)x-\\sin(n-1)x\\right)\\)",
-        "\\(\\sin nx\\cos x=\\frac{1}{2}\\left(\\sin(n+1)x+\\sin(n-1)x\\right)\\)",
-        "\\(\\sin nx\\cos x=\\sin(n+1)x+\\sin(n-1)x\\)",
-        "\\(\\sin nx\\cos x=\\frac{1}{2}\\left(\\cos(n+1)x+\\cos(n-1)x\\right)\\)"
+        "الحدود الفردية بس",
+        "الحدود الزوجية بس",
+        "كل الحدود",
+        "مفيش حدود"
       ],
       "choices_ar": [
-        "\\(\\sin nx\\cos x=\\frac{1}{2}\\left(\\sin(n+1)x-\\sin(n-1)x\\right)\\)",
-        "\\(\\sin nx\\cos x=\\frac{1}{2}\\left(\\sin(n+1)x+\\sin(n-1)x\\right)\\)",
-        "\\(\\sin nx\\cos x=\\sin(n+1)x+\\sin(n-1)x\\)",
-        "\\(\\sin nx\\cos x=\\frac{1}{2}\\left(\\cos(n+1)x+\\cos(n-1)x\\right)\\)"
+        "الحدود الفردية بس",
+        "الحدود الزوجية بس",
+        "كل الحدود",
+        "مفيش حدود"
       ],
       "correct_index": 1,
       "marks": 1,
-      "explanation_en": "This is the case \\(m=1\\) of \\(\\sin nx\\cos mx=\\frac{1}{2}\\left(\\sin(n+m)x+\\sin(n-m)x\\right)\\).",
-      "explanation_ar": "هذه هي حالة \\(m=1\\) من المتطابقة \\(\\sin nx\\cos mx=\\frac{1}{2}\\left(\\sin(n+m)x+\\sin(n-m)x\\right)\\)."
+      "explanation_en": "For odd \\(n\\), \\((-1)^{n}+1=0\\) so the term dies; for even \\(n\\) it is \\(2\\). Only even terms survive, the opposite of the \\(1-(-1)^{n}\\) case.",
+      "explanation_ar": "للفردي \\((-1)^{n}+1=0\\) فيختفي، وللزوجي بيساوي \\(2\\)، فالحدود الزوجية بس هي اللي تفضل (عكس المعامل \\(1-(-1)^{n}\\))."
     },
     {
       "id": "q10",
       "key": "math-3/5/q10",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In the sine series of \\(f(x)=\\cos x\\) on \\([0,\\pi]\\), what is \\(b_{2}\\), and what happens at \\(n=1\\)?",
-      "question_ar": "في متسلسلة الجيب للدالة \\(f(x)=\\cos x\\) على \\([0,\\pi]\\)، ما قيمة \\(b_{2}\\)، وماذا يحدث عند \\(n=1\\)؟",
+      "question_en": "What is \\(\\sin n\\pi\\) for any integer \\(n\\)?",
+      "question_ar": "إيه قيمة \\(\\sin n\\pi\\) لأي \\(n\\) صحيح؟",
       "image": null,
       "choices_en": [
-        "\\(b_{2}=0\\), and \\(b_{1}=\\frac{4}{\\pi}\\)",
-        "\\(b_{2}=\\frac{8}{3\\pi}\\), and \\(b_{1}\\) is infinite",
-        "\\(b_{2}=\\frac{8}{3\\pi}\\), and \\(b_{1}=0\\) checked directly from its integral",
-        "\\(b_{2}=\\frac{4}{\\pi}\\), and \\(b_{1}=0\\)"
+        "\\((-1)^{n}\\)",
+        "\\(1\\)",
+        "\\(0\\)",
+        "\\((-1)^{n+1}\\)"
       ],
       "choices_ar": [
-        "\\(b_{2}=0\\)، و\\(b_{1}=\\frac{4}{\\pi}\\)",
-        "\\(b_{2}=\\frac{8}{3\\pi}\\)، و\\(b_{1}\\) لا نهائي",
-        "\\(b_{2}=\\frac{8}{3\\pi}\\)، و\\(b_{1}=0\\) يُفحص مباشرة من تكامله",
-        "\\(b_{2}=\\frac{4}{\\pi}\\)، و\\(b_{1}=0\\)"
+        "\\((-1)^{n}\\)",
+        "\\(1\\)",
+        "\\(0\\)",
+        "\\((-1)^{n+1}\\)"
       ],
       "correct_index": 2,
       "marks": 1,
-      "explanation_en": "\\(b_{n}=\\frac{2n}{\\pi}\\cdot\\frac{(-1)^{n}+1}{n^{2}-1}\\) gives \\(b_{2}=\\frac{4}{\\pi}\\cdot\\frac{2}{3}=\\frac{8}{3\\pi}\\). At \\(n=1\\) the formula has denominator \\(n^{2}-1=0\\), but directly \\(b_{1}=\\frac{2}{\\pi}\\int_{0}^{\\pi}\\sin x\\cos x\\,dx=0\\).",
-      "explanation_ar": "\\(b_{n}=\\frac{2n}{\\pi}\\cdot\\frac{(-1)^{n}+1}{n^{2}-1}\\) يعطي \\(b_{2}=\\frac{4}{\\pi}\\cdot\\frac{2}{3}=\\frac{8}{3\\pi}\\). وعند \\(n=1\\) يكون مقام القانون \\(n^{2}-1=0\\)، لكن مباشرةً \\(b_{1}=\\frac{2}{\\pi}\\int_{0}^{\\pi}\\sin x\\cos x\\,dx=0\\)."
+      "explanation_en": "\\(\\sin n\\pi=0\\) always, which is what kills many terms, while \\(\\cos n\\pi=(-1)^{n}\\).",
+      "explanation_ar": "\\(\\sin n\\pi=0\\) دايماً، وده اللي بيخلي حدود كتير تختفي، أما \\(\\cos n\\pi=(-1)^{n}\\)."
     }
   ]
 }

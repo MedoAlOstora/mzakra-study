@@ -8,250 +8,250 @@
       "key": "technical-writing/2/q1",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In the technical writing lifecycle, which step comes immediately before testing / review and revision?",
-      "question_ar": "في دورة حياة الكتابة التقنية، أي خطوة تأتي مباشرة قبل الاختبار / المراجعة والتنقيح؟",
+      "question_en": "What is the last of the seven steps in the technical writing development lifecycle?",
+      "question_ar": "إيه آخر خطوة في دورة تطوير الكتابة التقنية (السبع خطوات)؟",
       "image": null,
       "choices_en": [
         "Delivery / production",
-        "Research and content development",
-        "Evaluation and feedback",
-        "Disposition"
+        "Evaluation & feedback",
+        "Disposition",
+        "Testing / review & revision"
       ],
       "choices_ar": [
-        "التسليم / الإنتاج",
-        "البحث وتطوير المحتوى",
-        "التقييم والتغذية الراجعة",
-        "التصرف النهائي"
+        "التسليم والإنتاج (Delivery / production)",
+        "التقييم والتغذية الراجعة (Evaluation & feedback)",
+        "التصرف في المستند (Disposition)",
+        "اختبار ومراجعة وتنقيح (Testing / review & revision)"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "The lifecycle order is identification of audience needs and scope, planning, research and content development, then testing / review and revision.",
-      "explanation_ar": "ترتيب دورة الحياة هو تحديد احتياجات الجمهور والنطاق، ثم التخطيط، ثم البحث وتطوير المحتوى، ثم الاختبار / المراجعة والتنقيح."
+      "explanation_en": "The order runs identification of audience needs and scope, planning, research and content development, testing and revision, delivery, evaluation and feedback, and finally disposition.",
+      "explanation_ar": "الترتيب: تحديد احتياجات الجمهور والنطاق، التخطيط، البحث وتطوير المحتوى، الاختبار والمراجعة والتنقيح، التسليم والإنتاج، التقييم والتغذية الراجعة، وأخيراً التصرف."
     },
     {
       "id": "q2",
       "key": "technical-writing/2/q2",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In the technical writing lifecycle, what does the final step, disposition, involve?",
-      "question_ar": "في دورة حياة الكتابة التقنية، ماذا تتضمن الخطوة الأخيرة، وهي التصرف النهائي (disposition)؟",
+      "question_en": "What does the disposition step mean?",
+      "question_ar": "خطوة التصرف (Disposition) معناها إيه؟",
       "image": null,
       "choices_en": [
-        "Research and content development",
-        "Testing and review",
-        "Revision, archiving, or destruction",
-        "Identifying the audience"
+        "Revision, archiving or destruction of the document",
+        "Destruction of the document only",
+        "Delivering the document to the client",
+        "Writing a first draft"
       ],
       "choices_ar": [
-        "البحث وتطوير المحتوى",
-        "الاختبار والمراجعة",
-        "المراجعة أو الأرشفة أو الإتلاف",
-        "تحديد الجمهور"
+        "تنقيح أو أرشفة أو إتلاف المستند",
+        "إتلاف المستند بس",
+        "تسليم المستند للعميل",
+        "كتابة مسودة أولى"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Disposition is the last step and means revision, archiving, or destruction of the document.",
-      "explanation_ar": "التصرف النهائي هو الخطوة الأخيرة ويعني مراجعة المستند أو أرشفته أو إتلافه."
+      "explanation_en": "Disposition is not deletion only: it can be revision, archiving or destruction, which is why it is separate from the earlier revision step.",
+      "explanation_ar": "التصرف مش إتلاف بس؛ ممكن يكون تنقيح أو أرشفة أو إتلاف، وده اللي بيخليها خطوة مستقلة عن التنقيح."
     },
     {
       "id": "q3",
       "key": "technical-writing/2/q3",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Why is careful planning before beginning technical writing worthwhile?",
-      "question_ar": "لماذا يستحق التخطيط الدقيق قبل بدء الكتابة التقنية العناء؟",
+      "question_en": "What is the order of the Four C\\'s?",
+      "question_ar": "إيه ترتيب الـ Four C\\'s؟",
       "image": null,
       "choices_en": [
-        "It pays off both during and after the writing process",
-        "It removes the need to know the audience",
-        "It allows superfluous material to be kept",
-        "It replaces the need for revision"
+        "Correctness, then Clarity, then Conciseness, then Consistency",
+        "Clarity, then Conciseness, then Consistency, then Correctness",
+        "Conciseness, then Clarity, then Correctness, then Consistency",
+        "Clarity, then Consistency, then Conciseness, then Correctness"
       ],
       "choices_ar": [
-        "يعود بفائدة كبيرة أثناء عملية الكتابة وبعدها",
-        "يلغي الحاجة إلى معرفة الجمهور",
-        "يسمح بالإبقاء على المواد الزائدة",
-        "يغني عن الحاجة إلى المراجعة"
+        "Correctness ثم Clarity ثم Conciseness ثم Consistency",
+        "Clarity ثم Conciseness ثم Consistency ثم Correctness",
+        "Conciseness ثم Clarity ثم Correctness ثم Consistency",
+        "Clarity ثم Consistency ثم Conciseness ثم Correctness"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Careful planning before beginning pays off handsomely during and after writing.",
-      "explanation_ar": "التخطيط الدقيق قبل البدء يعود بفائدة كبيرة أثناء الكتابة وبعدها."
+      "explanation_en": "The lecture order is clarity, conciseness, consistency, correctness.",
+      "explanation_ar": "الترتيب في المحاضرة: الوضوح، الإيجاز، الاتساق، الصحة."
     },
     {
       "id": "q4",
       "key": "technical-writing/2/q4",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is one common form of superfluous material in a technical manuscript?",
-      "question_ar": "ما أحد الأشكال الشائعة للمواد الزائدة في مخطوط تقني؟",
+      "question_en": "What is a comma splice?",
+      "question_ar": "إيه الـ comma splice؟",
       "image": null,
       "choices_en": [
-        "A clear heading",
-        "A concrete example",
-        "Consistent abbreviations",
-        "Simple wordiness"
+        "An incomplete sentence",
+        "Two sentences run together with no separation",
+        "A pronoun that does not match in number",
+        "Two independent clauses joined by a comma only"
       ],
       "choices_ar": [
-        "عنوان واضح",
-        "مثال ملموس",
-        "اختصارات متسقة",
-        "الإطناب البسيط في الكلمات"
+        "جملة ناقصة غير مكتملة",
+        "جملتان متلاصقتان بدون أي فاصل",
+        "ضمير مش متطابق في العدد",
+        "جملتان مستقلتان مربوطتين بفاصلة بس"
       ],
       "correct_index": 3,
       "marks": 1,
-      "explanation_en": "Simple wordiness is a common form of superfluous material that must be eliminated.",
-      "explanation_ar": "الإطناب البسيط في الكلمات شكل شائع للمواد الزائدة التي يجب حذفها."
+      "explanation_en": "A comma splice joins two independent clauses with a comma only, while running them together with no separator is a run-on.",
+      "explanation_ar": "الـ comma splice هو ربط جملتين مستقلتين بفاصلة لوحدها، أما التلاصق بدون فاصل فهو run-on."
     },
     {
       "id": "q5",
       "key": "technical-writing/2/q5",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What does uniformity of presentation require in a technical manuscript?",
-      "question_ar": "ماذا تتطلب وحدة العرض في مخطوط تقني؟",
+      "question_en": "What is the correct fix for \"Running down the street, the house was on fire\"?",
+      "question_ar": "إيه التصحيح الصحيح للجملة «Running down the street, the house was on fire»؟",
       "image": null,
       "choices_en": [
-        "Several competing interpretations of the facts",
-        "A diversity of perspective throughout",
-        "Only one interpretation of the facts",
-        "Long and heavy words"
+        "When the man ran down the street, the house was on fire.",
+        "The house was on fire, running down the street.",
+        "Running down the street, the house was burning.",
+        "The house, running down the street, was on fire."
       ],
       "choices_ar": [
-        "عدة تفسيرات متنافسة للحقائق",
-        "تنوع في وجهات النظر في كل النص",
-        "تفسير واحد فقط للحقائق",
-        "كلمات طويلة وثقيلة"
+        "When the man ran down the street, the house was on fire.",
+        "The house was on fire, running down the street.",
+        "Running down the street, the house was burning.",
+        "The house, running down the street, was on fire."
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "A technical manuscript should present only one interpretation of the facts.",
-      "explanation_ar": "يجب أن يقدم المخطوط التقني تفسيرًا واحدًا فقط للحقائق."
+      "explanation_en": "The error attaches \"running\" to the house; the correction makes clear who was running.",
+      "explanation_ar": "الخطأ إن «running» اتعلقت بالبيت، والتصحيح بيوضح مين اللي كان بيجري."
     },
     {
       "id": "q6",
       "key": "technical-writing/2/q6",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In what kind of writing do technical writers specialize?",
-      "question_ar": "في أي نوع من الكتابة يتخصص الكُتّاب التقنيون؟",
+      "question_en": "Who is the semi-technical audience?",
+      "question_ar": "الجمهور «semi-technical» معناه مين؟",
       "image": null,
       "choices_en": [
-        "Vague and ambiguous writing",
-        "Writing with many interpretations",
-        "Wordy and duplicated writing",
-        "Precise, unambiguous writing"
+        "General readers, students or children",
+        "Technical experts",
+        "Other technicians or equipment operators",
+        "Executive managers only"
       ],
       "choices_ar": [
-        "كتابة غامضة وملتبسة",
-        "كتابة ذات تفسيرات كثيرة",
-        "كتابة مطنبة ومكررة",
-        "كتابة دقيقة وغير ملتبسة"
+        "القراء العاديين أو الطلبة أو الأطفال",
+        "الخبراء التقنيين",
+        "فنيين تانيين أو مشغّلي معدات",
+        "المدراء التنفيذيين بس"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Technical writers specialize in precise, unambiguous writing, such as product manuals and guides.",
-      "explanation_ar": "يتخصص الكُتّاب التقنيون في الكتابة الدقيقة وغير الملتبسة، مثل أدلة المنتجات وإرشاداتها."
+      "explanation_en": "There are three types: highly technical (experts), semi-technical (technicians and operators) and non-technical (general readers, students, children).",
+      "explanation_ar": "الأنواع تلاتة: تقني عالي (خبراء)، نص تقني (فنيين ومشغّلين)، غير تقني (قراء عاديين وطلبة وأطفال)."
     },
     {
       "id": "q7",
       "key": "technical-writing/2/q7",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which revision best improves conciseness without losing meaning?",
-      "question_ar": "أي تنقيح يحسّن الإيجاز أكثر دون فقدان المعنى؟",
+      "question_en": "What does the principle of uniformity of presentation mean?",
+      "question_ar": "مبدأ «Uniformity of presentation» معناه إيه؟",
       "image": null,
       "choices_en": [
-        "Adding background the reader does not need",
-        "Removing superfluous words and repeated ideas",
-        "Using a different term for the same concept each time",
-        "Replacing precise numbers with vague words"
+        "The document should present as many perspectives as possible",
+        "A technical manuscript should present only one interpretation of the facts",
+        "The document should be written in a literary style",
+        "The document should use as many images as possible"
       ],
       "choices_ar": [
-        "إضافة خلفية لا يحتاجها القارئ",
-        "حذف الكلمات الزائدة والأفكار المكررة",
-        "استخدام مصطلح مختلف للمفهوم نفسه في كل مرة",
-        "استبدال الأرقام الدقيقة بكلمات غامضة"
+        "المستند يعرض أكبر عدد من وجهات النظر",
+        "المستند التقني يعرض تفسير واحد للحقائق",
+        "المستند يتكتب بأسلوب أدبي",
+        "المستند يستخدم أكبر عدد من الصور"
       ],
       "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Conciseness means saying what is needed without superfluous words or repeated ideas, while keeping the meaning complete.",
-      "explanation_ar": "الإيجاز يعني قول ما يلزم دون كلمات زائدة أو أفكار مكررة، مع بقاء المعنى كاملًا."
+      "explanation_en": "A technical manuscript presents only one interpretation of the facts, unlike non-technical writing where a diversity of perspective can be valuable.",
+      "explanation_ar": "المستند التقني بيعرض تفسير واحد بس للحقائق، وده اللي بيفرقه عن الكتابة غير التقنية اللي ممكن تتنوع فيها وجهات النظر."
     },
     {
       "id": "q8",
       "key": "technical-writing/2/q8",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "To achieve clarity, what does being concrete mean?",
-      "question_ar": "لتحقيق الوضوح، ماذا يعني أن تكون ملموسًا (concrete)؟",
+      "question_en": "What is the first step in achieving clarity?",
+      "question_ar": "إيه أول خطوة في تحقيق الوضوح (clarity)؟",
       "image": null,
       "choices_en": [
-        "Using words that give clear, direct images to the reader",
-        "Using big words instead of small ones",
-        "Using vague and ambiguous terms",
-        "Breaking every sentence into fragments"
+        "Use a lot of detail",
+        "Break up long paragraphs",
+        "Know your audience",
+        "Provide examples and analogies"
       ],
       "choices_ar": [
-        "استخدام كلمات تعطي القارئ صورًا واضحة ومباشرة",
-        "استخدام كلمات كبيرة بدلًا من الصغيرة",
-        "استخدام مصطلحات غامضة وملتبسة",
-        "تقسيم كل جملة إلى أجزاء ناقصة"
+        "استخدم تفاصيل كتير",
+        "قسّم الفقرات الطويلة",
+        "اعرف جمهورك",
+        "استخدم أمثلة وتشبيهات"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Being concrete means using words that give clear, direct images to the reader.",
-      "explanation_ar": "أن تكون ملموسًا يعني استخدام كلمات تعطي القارئ صورًا واضحة ومباشرة."
+      "explanation_en": "The clarity list starts with knowing your audience, then being concrete, avoiding vague terms, using sufficient detail, avoiding mechanical errors, and providing examples and analogies.",
+      "explanation_ar": "قائمة الوضوح بتبدأ بـ «اعرف جمهورك»، وبعدها كون محدد، وابعد عن الغامض، واستخدم تفاصيل كافية، وابعد عن الأخطاء الميكانيكية، وقدّم أمثلة وتشبيهات."
     },
     {
       "id": "q9",
       "key": "technical-writing/2/q9",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which sentence contains a faulty modifier?",
-      "question_ar": "أي جملة تحتوي على وصف مُعدِّل خاطئ (faulty modifier)؟",
+      "question_en": "Which of these is a rule for conciseness?",
+      "question_ar": "أي واحدة من دول من قواعد الإيجاز (conciseness)؟",
       "image": null,
       "choices_en": [
-        "When the man ran down the street, the house was on fire.",
-        "The house was on fire when the man ran down the street.",
-        "The man ran down the street past the burning house.",
-        "Running down the street, the house was on fire."
+        "Use long and heavy words",
+        "Avoid wordy expressions",
+        "Repeat the idea across several paragraphs",
+        "Add superfluous detail"
       ],
       "choices_ar": [
-        "عندما ركض الرجل في الشارع، كان المنزل يحترق.",
-        "كان المنزل يحترق عندما ركض الرجل في الشارع.",
-        "ركض الرجل في الشارع مارًّا بالمنزل المحترق.",
-        "أثناء الركض في الشارع، كان المنزل يحترق."
+        "استخدم كلمات كبيرة وثقيلة",
+        "ابعد عن التعبيرات المطوّلة",
+        "كرر الفكرة في أكتر من فقرة",
+        "استخدم تفاصيل إضافية غير لازمة"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "'Running down the street, the house was on fire' wrongly suggests the house was running, so the modifier is faulty.",
-      "explanation_ar": "جملة «أثناء الركض في الشارع، كان المنزل يحترق» توحي خطأً بأن المنزل كان يركض، لذا فالوصف المعدِّل خاطئ."
+      "explanation_en": "Conciseness means no superfluous detail, avoiding wordy expressions, and considering alternatives to words, with one idea to each paragraph.",
+      "explanation_ar": "الإيجاز: متحطش تفاصيل غير لازمة، وابعد عن التعبيرات المطوّلة، وفكّر في بدائل للكلمات — وفكرة واحدة لكل فقرة."
     },
     {
       "id": "q10",
       "key": "technical-writing/2/q10",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Who belongs to the semi-technical audience type?",
-      "question_ar": "من ينتمي إلى نوع الجمهور شبه التقني؟",
+      "question_en": "What is a run-on sentence?",
+      "question_ar": "إيه الـ run-on sentence؟",
       "image": null,
       "choices_en": [
-        "Technical experts",
-        "General readers and children",
-        "Other technicians or equipment operators",
-        "Students only"
+        "An incomplete sentence",
+        "Two sentences joined by a comma only",
+        "A word that does not agree with the verb",
+        "Two sentences run together without proper separation"
       ],
       "choices_ar": [
-        "الخبراء التقنيون",
-        "القراء العامون والأطفال",
-        "تقنيون آخرون أو مشغّلو المعدات",
-        "الطلاب فقط"
+        "جملة ناقصة",
+        "جملتين بينهم فاصلة بس",
+        "كلمة مش متطابقة مع الفعل",
+        "جملتين متلاصقتين بدون فاصل مناسب"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "The semi-technical audience consists of other technicians or equipment operators.",
-      "explanation_ar": "يتكون الجمهور شبه التقني من تقنيين آخرين أو مشغّلي المعدات."
+      "explanation_en": "A run-on is two sentences run together without proper separation; the comma splice is the version joined by a comma only.",
+      "explanation_ar": "الـ run-on جملتين ملزوقين في بعض من غير فصل صحيح، والـ comma splice حالة خاصة منهم بفاصلة بس."
     }
   ]
 }

@@ -8,250 +8,250 @@
       "key": "math-3/7/q1",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "If the sampling period is \\(T=0.02\\) seconds, what is the sampling frequency \\(f_s\\)?",
-      "question_ar": "إذا كانت فترة أخذ العينات \\(T=0.02\\) ثانية، فما تردد أخذ العينات \\(f_s\\)؟",
+      "question_en": "How is the sampling frequency \\(f_{s}\\) related to the sampling period \\(T\\)?",
+      "question_ar": "إيه علاقة تردد أخذ العينات \\(f_{s}\\) بزمن العينة \\(T\\)؟",
       "image": null,
       "choices_en": [
-        "\\(0.02\\) Hz",
-        "\\(20\\) Hz",
-        "\\(50\\) Hz",
-        "\\(500\\) Hz"
+        "\\(f_{s}=T\\)",
+        "\\(f_{s}=\\dfrac{T}{2}\\)",
+        "\\(f_{s}=2\\pi T\\)",
+        "\\(f_{s}=\\dfrac{1}{T}\\)"
       ],
       "choices_ar": [
-        "\\(0.02\\) Hz",
-        "\\(20\\) Hz",
-        "\\(50\\) Hz",
-        "\\(500\\) Hz"
+        "\\(f_{s}=T\\)",
+        "\\(f_{s}=\\dfrac{T}{2}\\)",
+        "\\(f_{s}=2\\pi T\\)",
+        "\\(f_{s}=\\dfrac{1}{T}\\)"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "\\(f_s=\\frac{1}{T}=\\frac{1}{0.02}=50\\) Hz.",
-      "explanation_ar": "\\(f_s=\\frac{1}{T}=\\frac{1}{0.02}=50\\) Hz."
+      "explanation_en": "The sampling frequency is the reciprocal of the period: \\(f_{s}=\\dfrac{1}{T}\\), and that is what appears in the exponent of the sampling function series.",
+      "explanation_ar": "التردد هو مقلوب الزمن الدوري: \\(f_{s}=\\dfrac{1}{T}\\)، وده اللي بيدخل في أس متسلسلة دالة أخذ العينات."
     },
     {
       "id": "q2",
       "key": "math-3/7/q2",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "How is the sampled signal \\(x_s(t)\\) obtained from \\(x(t)\\) and the sampling function \\(p(t)\\)?",
-      "question_ar": "كيف نحصل على الإشارة المأخوذة عيناتها \\(x_s(t)\\) من \\(x(t)\\) ودالة أخذ العينات \\(p(t)\\)؟",
+      "question_en": "What defines the sampled signal \\(x_{s}(t)\\)?",
+      "question_ar": "إيه تعريف إشارة أخذ العينات \\(x_{s}(t)\\)؟",
       "image": null,
       "choices_en": [
-        "\\(x_s(t)=x(t)p(t)\\)",
-        "\\(x_s(t)=x(t)+p(t)\\)",
-        "\\(x_s(t)=\\frac{x(t)}{p(t)}\\)",
-        "\\(x_s(t)=p(t)-x(t)\\)"
+        "\\(x_{s}(t)=x(t)+p(t)\\)",
+        "\\(x_{s}(t)=x(t)\\,p(t)\\)",
+        "\\(x_{s}(t)=x(t-T)\\)",
+        "\\(x_{s}(t)=\\dfrac{x(t)}{p(t)}\\)"
       ],
       "choices_ar": [
-        "\\(x_s(t)=x(t)p(t)\\)",
-        "\\(x_s(t)=x(t)+p(t)\\)",
-        "\\(x_s(t)=\\frac{x(t)}{p(t)}\\)",
-        "\\(x_s(t)=p(t)-x(t)\\)"
+        "\\(x_{s}(t)=x(t)+p(t)\\)",
+        "\\(x_{s}(t)=x(t)\\,p(t)\\)",
+        "\\(x_{s}(t)=x(t-T)\\)",
+        "\\(x_{s}(t)=\\dfrac{x(t)}{p(t)}\\)"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Sampling is multiplication by the sampling function: \\(x_s(t)=x(t)p(t)\\).",
-      "explanation_ar": "أخذ العينات هو الضرب في دالة أخذ العينات: \\(x_s(t)=x(t)p(t)\\)."
+      "explanation_en": "The signal is multiplied by the sampling function, which keeps its values at the sampling instants and zero between them.",
+      "explanation_ar": "الإشارة بتتضرب في دالة أخذ العينات، وده اللي بيخليها تساوي قيم الإشارة عند لحظات العينات وبصفر بينهم."
     },
     {
       "id": "q3",
       "key": "math-3/7/q3",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is the Fourier series coefficient \\(C_n\\) of \\(p(t)\\)?",
-      "question_ar": "ما معامل متسلسلة Fourier وهو \\(C_n\\) للدالة \\(p(t)\\)؟",
+      "question_en": "What is the spectrum of the sampled signal \\(X_{s}(f)\\)?",
+      "question_ar": "إيه شكل طيف الإشارة بعد أخذ العينات \\(X_{s}(f)\\)؟",
       "image": null,
       "choices_en": [
-        "\\(C_n=\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\)",
-        "\\(C_n=\\frac{1}{T}\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\)",
-        "\\(C_n=\\frac{1}{T}\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{2jn\\pi f_s t}\\,dt\\)",
-        "\\(C_n=T\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\)"
+        "\\(X(f)\\cdot X(f-f_{s})\\)",
+        "\\(\\sum_{n=-\\infty}^{\\infty}C_{n}X(f+n T)\\)",
+        "\\(\\sum_{n=-\\infty}^{\\infty}C_{n}X(f-n f_{s})\\)",
+        "\\(\\sum_{n=-\\infty}^{\\infty}C_{n}X(f)\\)"
       ],
       "choices_ar": [
-        "\\(C_n=\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\)",
-        "\\(C_n=\\frac{1}{T}\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\)",
-        "\\(C_n=\\frac{1}{T}\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{2jn\\pi f_s t}\\,dt\\)",
-        "\\(C_n=T\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\)"
+        "\\(X(f)\\cdot X(f-f_{s})\\)",
+        "\\(\\sum_{n=-\\infty}^{\\infty}C_{n}X(f+n T)\\)",
+        "\\(\\sum_{n=-\\infty}^{\\infty}C_{n}X(f-n f_{s})\\)",
+        "\\(\\sum_{n=-\\infty}^{\\infty}C_{n}X(f)\\)"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "The integral over one period equals \\(C_nT\\), so dividing by \\(T\\) gives \\(C_n=\\frac{1}{T}\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\), with the minus sign in the exponential.",
-      "explanation_ar": "التكامل على فترة واحدة يساوي \\(C_nT\\)، وبالقسمة على \\(T\\) نحصل على \\(C_n=\\frac{1}{T}\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)e^{-2jn\\pi f_s t}\\,dt\\)، بإشارة السالب في الأس."
+      "explanation_en": "The spectrum becomes copies of the original, each shifted by a multiple of \\(f_{s}\\) and weighted by \\(C_{n}\\).",
+      "explanation_ar": "الطيف بيطلع نسخ من طيف الإشارة الأصلية، كل نسخة متزحزحة بمضاعف من \\(f_{s}\\) ومضروبة في المعامل \\(C_{n}\\)."
     },
     {
       "id": "q4",
       "key": "math-3/7/q4",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is the spectrum \\(X_s(f)\\) of the sampled signal?",
-      "question_ar": "ما طيف \\(X_s(f)\\) للإشارة المأخوذة عيناتها؟",
+      "question_en": "What is the definition of the Z-transform of \\(x(nT)\\)?",
+      "question_ar": "إيه تعريف تحويل Z للإشارة \\(x(nT)\\)؟",
       "image": null,
       "choices_en": [
-        "\\(X_s(f)=X(f)p(f)\\)",
-        "\\(X_s(f)=\\sum_{n=-\\infty}^{\\infty}C_n X(f+nf_s)\\)",
-        "\\(X_s(f)=C_0 X(f)\\)",
-        "\\(X_s(f)=\\sum_{n=-\\infty}^{\\infty}C_n X(f-nf_s)\\)"
+        "\\(\\sum_{n=0}^{\\infty}x(nT)z^{n}\\)",
+        "\\(\\int_{0}^{\\infty}x(t)e^{-st}\\,dt\\)",
+        "\\(\\sum_{n=1}^{\\infty}x(nT)z^{-n}\\)",
+        "\\(\\sum_{n=0}^{\\infty}x(nT)z^{-n}\\)"
       ],
       "choices_ar": [
-        "\\(X_s(f)=X(f)p(f)\\)",
-        "\\(X_s(f)=\\sum_{n=-\\infty}^{\\infty}C_n X(f+nf_s)\\)",
-        "\\(X_s(f)=C_0 X(f)\\)",
-        "\\(X_s(f)=\\sum_{n=-\\infty}^{\\infty}C_n X(f-nf_s)\\)"
+        "\\(\\sum_{n=0}^{\\infty}x(nT)z^{n}\\)",
+        "\\(\\int_{0}^{\\infty}x(t)e^{-st}\\,dt\\)",
+        "\\(\\sum_{n=1}^{\\infty}x(nT)z^{-n}\\)",
+        "\\(\\sum_{n=0}^{\\infty}x(nT)z^{-n}\\)"
       ],
       "correct_index": 3,
       "marks": 1,
-      "explanation_en": "Combining the exponentials in the Fourier integral shifts the argument to \\(f-nf_s\\): \\(X_s(f)=\\sum_{n=-\\infty}^{\\infty}C_n X(f-nf_s)\\).",
-      "explanation_ar": "جمع الدوال الأسية في تكامل Fourier يزيح المتغير إلى \\(f-nf_s\\): فيكون \\(X_s(f)=\\sum_{n=-\\infty}^{\\infty}C_n X(f-nf_s)\\)."
+      "explanation_en": "\\(Z[x(nT)]=\\sum_{n=0}^{\\infty}x(nT)z^{-n}=x(0)+x(T)z^{-1}+x(2T)z^{-2}+\\dots\\), starting at \\(n=0\\) because the first sample is at zero.",
+      "explanation_ar": "\\(Z[x(nT)]=\\sum_{n=0}^{\\infty}x(nT)z^{-n}=x(0)+x(T)z^{-1}+x(2T)z^{-2}+\\dots\\)، والمجموع يبدأ من \\(n=0\\) لأن أول عينة عند الصفر."
     },
     {
       "id": "q5",
       "key": "math-3/7/q5",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In \\(X_s(f)=\\sum_{n=-\\infty}^{\\infty}C_n X(f-nf_s)\\), what is the term with \\(n=2\\)?",
-      "question_ar": "في \\(X_s(f)=\\sum_{n=-\\infty}^{\\infty}C_n X(f-nf_s)\\)، ما الحد الذي فيه \\(n=2\\)؟",
+      "question_en": "What is the relation between \\(z\\), \\(s\\) and \\(T\\)?",
+      "question_ar": "إيه علاقة \\(z\\) بـ \\(s\\) و \\(T\\)؟",
       "image": null,
       "choices_en": [
-        "\\(C_2 X(f+2f_s)\\)",
-        "\\(C_{-2} X(f-2f_s)\\)",
-        "\\(C_2 X(f-2f_s)\\)",
-        "\\(2C_2 X(f-f_s)\\)"
+        "\\(z=e^{sT}\\)",
+        "\\(z=e^{st}\\)",
+        "\\(z=sT\\)",
+        "\\(z=e^{T/s}\\)"
       ],
       "choices_ar": [
-        "\\(C_2 X(f+2f_s)\\)",
-        "\\(C_{-2} X(f-2f_s)\\)",
-        "\\(C_2 X(f-2f_s)\\)",
-        "\\(2C_2 X(f-f_s)\\)"
+        "\\(z=e^{sT}\\)",
+        "\\(z=e^{st}\\)",
+        "\\(z=sT\\)",
+        "\\(z=e^{T/s}\\)"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Put \\(n=2\\) in \\(C_n X(f-nf_s)\\) to get \\(C_2 X(f-2f_s)\\).",
-      "explanation_ar": "ضع \\(n=2\\) في \\(C_n X(f-nf_s)\\) فتحصل على \\(C_2 X(f-2f_s)\\)."
+      "explanation_en": "\\(z=e^{sT}\\) with capital \\(T\\), the sampling period, which is what makes \\(z^{-n}=e^{-snT}\\).",
+      "explanation_ar": "\\(z=e^{sT}\\) بحرف \\(T\\) الكبير (زمن العينة)، وده اللي بيخلي \\(z^{-n}=e^{-snT}\\)."
     },
     {
       "id": "q6",
       "key": "math-3/7/q6",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is the definition of the Z-transform of the samples \\(x(nT)\\)?",
-      "question_ar": "ما تعريف تحويل Z للعينات \\(x(nT)\\)؟",
+      "question_en": "What is the relation between the Laplace and Z transforms?",
+      "question_ar": "إيه العلاقة بين تحويل لابلاس وتحويل Z؟",
       "image": null,
       "choices_en": [
-        "\\(Z\\left[x(nT)\\right]=\\int_{0}^{\\infty}x(t)e^{-st}\\,dt\\)",
-        "\\(Z\\left[x(nT)\\right]=\\sum_{n=0}^{\\infty}x(nT)Z^{-n}\\)",
-        "\\(Z\\left[x(nT)\\right]=\\sum_{n=0}^{\\infty}x(nT)Z^{n}\\)",
-        "\\(Z\\left[x(nT)\\right]=\\sum_{n=-\\infty}^{\\infty}x(nT)Z^{-n}\\)"
+        "\\(L\\{x(t)\\}=T\\,Z[x(nT)]\\) عند \\(z=e^{sT}\\)",
+        "\\(L\\{x(t)\\}=\\dfrac{1}{T}Z[x(nT)]\\) عند \\(z=e^{sT}\\)",
+        "\\(L\\{x(t)\\}=Z[x(nT)]\\) عند \\(z=sT\\)",
+        "\\(L\\{x(t)\\}=Z[x(nT)]\\) عند \\(z=e^{sT}\\)"
       ],
       "choices_ar": [
-        "\\(Z\\left[x(nT)\\right]=\\int_{0}^{\\infty}x(t)e^{-st}\\,dt\\)",
-        "\\(Z\\left[x(nT)\\right]=\\sum_{n=0}^{\\infty}x(nT)Z^{-n}\\)",
-        "\\(Z\\left[x(nT)\\right]=\\sum_{n=0}^{\\infty}x(nT)Z^{n}\\)",
-        "\\(Z\\left[x(nT)\\right]=\\sum_{n=-\\infty}^{\\infty}x(nT)Z^{-n}\\)"
+        "\\(L\\{x(t)\\}=T\\,Z[x(nT)]\\) عند \\(z=e^{sT}\\)",
+        "\\(L\\{x(t)\\}=\\dfrac{1}{T}Z[x(nT)]\\) عند \\(z=e^{sT}\\)",
+        "\\(L\\{x(t)\\}=Z[x(nT)]\\) عند \\(z=sT\\)",
+        "\\(L\\{x(t)\\}=Z[x(nT)]\\) عند \\(z=e^{sT}\\)"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "The integral of Laplace is replaced by a sum from \\(n=0\\): \\(Z\\left[x(nT)\\right]=\\sum_{n=0}^{\\infty}x(nT)Z^{-n}\\), where \\(Z=e^{sT}\\).",
-      "explanation_ar": "يُستبدل تكامل Laplace بمجموع يبدأ من \\(n=0\\): \\(Z\\left[x(nT)\\right]=\\sum_{n=0}^{\\infty}x(nT)Z^{-n}\\)، حيث \\(Z=e^{sT}\\)."
+      "explanation_en": "Approximating the integral by a sum multiplies each term by the sample width \\(T\\), so the two forms differ by that factor: \\(L=T\\,Z\\) at \\(z=e^{sT}\\).",
+      "explanation_ar": "لما نقارب التكامل بمجموع، كل حد بيتضرب في عرض العينة \\(T\\)، فيطلع الفرق بين الصيغتين معامل \\(T\\): \\(L=T\\,Z\\) عند \\(z=e^{sT}\\)."
     },
     {
       "id": "q7",
       "key": "math-3/7/q7",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "A sequence has \\(x(0)=3\\), \\(x(T)=2\\), \\(x(2T)=-1\\) and all later samples zero. What is its Z-transform?",
-      "question_ar": "متتابعة فيها \\(x(0)=3\\) و\\(x(T)=2\\) و\\(x(2T)=-1\\) وكل العينات التالية صفر. ما تحويل Z لها؟",
+      "question_en": "What is the Z-transform of the unit pulse (one at \\(n=0\\), zero otherwise)?",
+      "question_ar": "إيه تحويل Z للنبضة الوحدية (وحدة عند \\(n=0\\) وصفر غير كده)؟",
       "image": null,
       "choices_en": [
-        "\\(3+2Z^{-1}-Z^{-2}\\)",
-        "\\(3+2Z-Z^{2}\\)",
-        "\\(3-2Z^{-1}+Z^{-2}\\)",
-        "\\(2+3Z^{-1}-Z^{-2}\\)"
+        "\\(\\dfrac{z}{z-1}\\)",
+        "\\(1\\)",
+        "\\(\\dfrac{1}{1-z^{-1}}\\)",
+        "\\(z\\)"
       ],
       "choices_ar": [
-        "\\(3+2Z^{-1}-Z^{-2}\\)",
-        "\\(3+2Z-Z^{2}\\)",
-        "\\(3-2Z^{-1}+Z^{-2}\\)",
-        "\\(2+3Z^{-1}-Z^{-2}\\)"
+        "\\(\\dfrac{z}{z-1}\\)",
+        "\\(1\\)",
+        "\\(\\dfrac{1}{1-z^{-1}}\\)",
+        "\\(z\\)"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Use the expansion \\(x(0)+x(T)Z^{-1}+x(2T)Z^{-2}+\\cdots\\) with the given values: \\(3+2Z^{-1}-Z^{-2}\\).",
-      "explanation_ar": "استخدم المفكوك \\(x(0)+x(T)Z^{-1}+x(2T)Z^{-2}+\\cdots\\) مع القيم المعطاة: \\(3+2Z^{-1}-Z^{-2}\\)."
+      "explanation_en": "Every term but the first vanishes: \\(Z=1+0+0+\\dots=1\\).",
+      "explanation_ar": "المجموع كله بيختفي إلا أول حد: \\(Z=1+0+0+\\dots=1\\)."
     },
     {
       "id": "q8",
       "key": "math-3/7/q8",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is the Z-transform of the unit pulse, where \\(x(0)=1\\) and \\(x(nT)=0\\) for \\(n\\neq 0\\)?",
-      "question_ar": "ما تحويل Z لنبضة الوحدة unit pulse، حيث \\(x(0)=1\\) و\\(x(nT)=0\\) عندما \\(n\\neq 0\\)؟",
+      "question_en": "What is the Z-transform of the unit step sequence (one for every \\(n\\ge 0\\))?",
+      "question_ar": "إيه تحويل Z لمتتابعة الدرجة الوحدية (واحد لكل \\(n\\ge 0\\))؟",
       "image": null,
       "choices_en": [
-        "\\(Z^{-1}\\)",
-        "\\(\\frac{1}{1-Z^{-1}}\\)",
-        "\\(0\\)",
+        "\\(\\dfrac{z}{z+1}\\)",
+        "\\(\\dfrac{1}{z-1}\\)",
+        "\\(\\dfrac{z}{z-1}=\\dfrac{1}{1-z^{-1}}\\)",
         "\\(1\\)"
       ],
       "choices_ar": [
-        "\\(Z^{-1}\\)",
-        "\\(\\frac{1}{1-Z^{-1}}\\)",
-        "\\(0\\)",
+        "\\(\\dfrac{z}{z+1}\\)",
+        "\\(\\dfrac{1}{z-1}\\)",
+        "\\(\\dfrac{z}{z-1}=\\dfrac{1}{1-z^{-1}}\\)",
         "\\(1\\)"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Only the first term survives: \\(x(0)+x(T)Z^{-1}+\\cdots=1+0=1\\).",
-      "explanation_ar": "يتبقى الحد الأول فقط: \\(x(0)+x(T)Z^{-1}+\\cdots=1+0=1\\)."
+      "explanation_en": "It is a geometric series with ratio \\(z^{-1}\\): \\(\\dfrac{1}{1-z^{-1}}\\), which becomes \\(\\dfrac{z}{z-1}\\) when top and bottom are multiplied by \\(z\\). Same answer.",
+      "explanation_ar": "مجموع هندسي نسبته \\(z^{-1}\\): \\(\\dfrac{1}{1-z^{-1}}\\)، وبالضرب في \\(z\\) بسطاً ومقاماً بيبقى \\(\\dfrac{z}{z-1}\\)، ونفس الناتج."
     },
     {
       "id": "q9",
       "key": "math-3/7/q9",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is the Z-transform of the unit step sequence, where \\(x(nT)=1\\) for \\(n\\geq 0\\)?",
-      "question_ar": "ما تحويل Z لمتتابعة خطوة الوحدة unit step، حيث \\(x(nT)=1\\) عندما \\(n\\geq 0\\)؟",
+      "question_en": "What is the coefficient \\(C_{n}\\) of the sampling function series?",
+      "question_ar": "إيه صيغة معامل متسلسلة دالة أخذ العينات \\(C_{n}\\)؟",
       "image": null,
       "choices_en": [
-        "\\(1\\)",
-        "\\(\\frac{1}{1-Z^{-1}}\\)",
-        "\\(\\frac{1}{1+Z^{-1}}\\)",
-        "\\(\\frac{Z^{-1}}{1-Z^{-1}}\\)"
+        "\\(\\dfrac{1}{T}\\int_{-T/2}^{T/2}p(t)e^{-2jn\\pi f_{s}t}\\,dt\\)",
+        "\\(\\dfrac{1}{2T}\\int_{-T/2}^{T/2}p(t)e^{-2jn\\pi f_{s}t}\\,dt\\)",
+        "\\(\\dfrac{1}{T}\\int_{0}^{\\infty}p(t)e^{-2jn\\pi f_{s}t}\\,dt\\)",
+        "\\(T\\int_{-T/2}^{T/2}p(t)e^{-2jn\\pi f_{s}t}\\,dt\\)"
       ],
       "choices_ar": [
-        "\\(1\\)",
-        "\\(\\frac{1}{1-Z^{-1}}\\)",
-        "\\(\\frac{1}{1+Z^{-1}}\\)",
-        "\\(\\frac{Z^{-1}}{1-Z^{-1}}\\)"
+        "\\(\\dfrac{1}{T}\\int_{-T/2}^{T/2}p(t)e^{-2jn\\pi f_{s}t}\\,dt\\)",
+        "\\(\\dfrac{1}{2T}\\int_{-T/2}^{T/2}p(t)e^{-2jn\\pi f_{s}t}\\,dt\\)",
+        "\\(\\dfrac{1}{T}\\int_{0}^{\\infty}p(t)e^{-2jn\\pi f_{s}t}\\,dt\\)",
+        "\\(T\\int_{-T/2}^{T/2}p(t)e^{-2jn\\pi f_{s}t}\\,dt\\)"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "The transform is \\(1+Z^{-1}+Z^{-2}+\\cdots\\), a geometric series with sum \\(\\frac{1}{1-Z^{-1}}\\).",
-      "explanation_ar": "التحويل هو \\(1+Z^{-1}+Z^{-2}+\\cdots\\)، وهي متسلسلة هندسية مجموعها \\(\\frac{1}{1-Z^{-1}}\\)."
+      "explanation_en": "In the proof only the \\(m=n\\) term survives, worth \\(C_{n}T\\), so we divide by \\(T\\) with the integral taken over one full period.",
+      "explanation_ar": "في الإثبات بيفضل حد واحد بس (لما \\(m=n\\)) وقيمته \\(C_{n}T\\)، فبنقسم على \\(T\\) والتكامل على دورة واحدة كاملة."
     },
     {
       "id": "q10",
       "key": "math-3/7/q10",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In the lecture check on the unit step, what is \\(\\lim_{T\\to 0}\\frac{T}{1-e^{-sT}}\\)?",
-      "question_ar": "في تحقق المحاضرة على خطوة الوحدة، ما قيمة \\(\\lim_{T\\to 0}\\frac{T}{1-e^{-sT}}\\)؟",
+      "question_en": "When is \\(L\\{x(t)\\}=T\\,Z[x(nT)]\\) exact?",
+      "question_ar": "العلاقة \\(L\\{x(t)\\}=T\\,Z[x(nT)]\\) بتكون مضبوطة تماماً إمتى؟",
       "image": null,
       "choices_en": [
-        "\\(0\\)",
-        "\\(s\\)",
-        "\\(\\frac{1}{s}\\)",
-        "\\(1\\)"
+        "لأي قيمة لـ \\(T\\)",
+        "في النهاية لما \\(T\\to 0\\) بس",
+        "لما \\(T=1\\) بس",
+        "لما \\(s=0\\) بس"
       ],
       "choices_ar": [
-        "\\(0\\)",
-        "\\(s\\)",
-        "\\(\\frac{1}{s}\\)",
-        "\\(1\\)"
+        "لأي قيمة لـ \\(T\\)",
+        "في النهاية لما \\(T\\to 0\\) بس",
+        "لما \\(T=1\\) بس",
+        "لما \\(s=0\\) بس"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "With \\(s=j\\omega\\) the limit becomes \\(\\frac{1}{j\\omega}=\\frac{1}{s}\\), agreeing with \\(\\mathcal{L}\\{1\\}=\\frac{1}{s}\\).",
-      "explanation_ar": "بوضع \\(s=j\\omega\\) تصبح النهاية \\(\\frac{1}{j\\omega}=\\frac{1}{s}\\)، متفقة مع \\(\\mathcal{L}\\{1\\}=\\frac{1}{s}\\)."
+      "explanation_en": "Approximating the integral by a sum is exact only in the limit \\(T\\to 0\\), where \\(\\dfrac{T}{1-e^{-sT}}\\to\\dfrac{1}{s}\\), matching the Laplace transform.",
+      "explanation_ar": "تقريب التكامل بمجموع بيبقى مضبوط في النهاية \\(T\\to 0\\)، وعندها \\(\\dfrac{T}{1-e^{-sT}}\\to\\dfrac{1}{s}\\) زي تحويل لابلاس بالظبط."
     }
   ]
 }

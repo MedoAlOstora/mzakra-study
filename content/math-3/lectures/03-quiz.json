@@ -8,250 +8,250 @@
       "key": "math-3/3/q1",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{s-3}\\right\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{s-3}\\right\\}\\)؟",
+      "question_en": "What is the shift law for the inverse transform?",
+      "question_ar": "إيه صيغة قانون الإزاحة في التحويل العكسي؟",
       "image": null,
       "choices_en": [
-        "\\(e^{-3t}\\)",
-        "\\(e^{3t}\\)",
-        "\\(\\cos(3t)\\)",
-        "\\(3e^{t}\\)"
+        "\\(\\mathcal{L}^{-1}\\{F(s-a)\\}=e^{-at}f(t)\\)",
+        "\\(\\mathcal{L}^{-1}\\{F(s-a)\\}=e^{at}f(t)\\)",
+        "\\(\\mathcal{L}^{-1}\\{F(s-a)\\}=e^{at}F(t)\\)",
+        "\\(\\mathcal{L}^{-1}\\{F(s-a)\\}=f(t-a)\\)"
       ],
       "choices_ar": [
-        "\\(e^{-3t}\\)",
-        "\\(e^{3t}\\)",
-        "\\(\\cos(3t)\\)",
-        "\\(3e^{t}\\)"
+        "\\(\\mathcal{L}^{-1}\\{F(s-a)\\}=e^{-at}f(t)\\)",
+        "\\(\\mathcal{L}^{-1}\\{F(s-a)\\}=e^{at}f(t)\\)",
+        "\\(\\mathcal{L}^{-1}\\{F(s-a)\\}=e^{at}F(t)\\)",
+        "\\(\\mathcal{L}^{-1}\\{F(s-a)\\}=f(t-a)\\)"
       ],
       "correct_index": 1,
       "marks": 1,
-      "explanation_en": "\\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{s-a}\\right\\}=e^{at}\\) with \\(a=3\\), giving \\(e^{3t}\\).",
-      "explanation_ar": "\\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{s-a}\\right\\}=e^{at}\\) مع \\(a=3\\)، فيعطي \\(e^{3t}\\)."
+      "explanation_en": "If a form you know is shifted to \\(s-a\\), pull out \\(e^{at}\\) and work with the original form.",
+      "explanation_ar": "لو الصيغة اللي تعرفها متزحزحة لـ \\(s-a\\)، تطلع \\(e^{at}\\) بره وتشتغل على الصيغة الأصلية."
     },
     {
       "id": "q2",
       "key": "math-3/3/q2",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which partial-fraction form is correct for \\(\\frac{P(s)}{(s-1)(s+2)}\\)?",
-      "question_ar": "ما صورة الكسور الجزئية الصحيحة لـ\\(\\frac{P(s)}{(s-1)(s+2)}\\)؟",
+      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\dfrac{1}{(s+4)^{2}+5}\\right\\}\\)?",
+      "question_ar": "إيه التحويل العكسي لـ \\(\\dfrac{1}{(s+4)^{2}+5}\\)؟",
       "image": null,
       "choices_en": [
-        "\\(\\frac{A}{s-1}+\\frac{B}{s+2}\\)",
-        "\\(\\frac{As+B}{(s-1)(s+2)}\\)",
-        "\\(\\frac{A}{s+1}+\\frac{B}{s-2}\\)",
-        "\\(\\frac{A}{(s-1)^{2}}+\\frac{B}{s+2}\\)"
+        "\\(\\dfrac{1}{\\sqrt{5}}e^{-4t}\\sin\\sqrt{5}\\,t\\)",
+        "\\(\\dfrac{1}{\\sqrt{5}}e^{4t}\\sin\\sqrt{5}\\,t\\)",
+        "\\(e^{-4t}\\cos\\sqrt{5}\\,t\\)",
+        "\\(\\dfrac{1}{5}e^{-4t}\\sin\\sqrt{5}\\,t\\)"
       ],
       "choices_ar": [
-        "\\(\\frac{A}{s-1}+\\frac{B}{s+2}\\)",
-        "\\(\\frac{As+B}{(s-1)(s+2)}\\)",
-        "\\(\\frac{A}{s+1}+\\frac{B}{s-2}\\)",
-        "\\(\\frac{A}{(s-1)^{2}}+\\frac{B}{s+2}\\)"
+        "\\(\\dfrac{1}{\\sqrt{5}}e^{-4t}\\sin\\sqrt{5}\\,t\\)",
+        "\\(\\dfrac{1}{\\sqrt{5}}e^{4t}\\sin\\sqrt{5}\\,t\\)",
+        "\\(e^{-4t}\\cos\\sqrt{5}\\,t\\)",
+        "\\(\\dfrac{1}{5}e^{-4t}\\sin\\sqrt{5}\\,t\\)"
       ],
       "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Each distinct linear factor takes a constant numerator over that same factor.",
-      "explanation_ar": "كل عامل خطي مختلف يأخذ بسطًا ثابتًا فوق العامل نفسه."
+      "explanation_en": "The denominator is \\((s-a)^{2}+b^{2}\\) with \\(a=-4\\) and \\(b=\\sqrt{5}\\); the rule wants \\(b\\) on top, so a \\(\\dfrac{1}{\\sqrt{5}}\\) appears, and the shift gives \\(e^{-4t}\\).",
+      "explanation_ar": "المقام \\((s-a)^{2}+b^{2}\\) مع \\(a=-4\\) و \\(b=\\sqrt{5}\\)، والقاعدة عايزة \\(b\\) في البسط فنطلع \\(\\dfrac{1}{\\sqrt{5}}\\)، والزحزحة بتدي \\(e^{-4t}\\)."
     },
     {
       "id": "q3",
       "key": "math-3/3/q3",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In the partial-fraction form of \\(\\frac{2-5s}{(s-6)(s^{2}+11)}\\), what numerator belongs over \\(s^{2}+11\\)?",
-      "question_ar": "في صورة الكسور الجزئية لـ\\(\\frac{2-5s}{(s-6)(s^{2}+11)}\\)، ما البسط الذي يوضع فوق \\(s^{2}+11\\)؟",
+      "question_en": "Which partial-fraction form fits \\(\\dfrac{2-5s}{(s-6)(s^{2}+11)}\\)?",
+      "question_ar": "إيه الشكل الصحيح للكسور الجزئية للدالة \\(\\dfrac{2-5s}{(s-6)(s^{2}+11)}\\)؟",
       "image": null,
       "choices_en": [
-        "A constant \\(B\\) only",
-        "\\(Bs^{2}+C\\)",
-        "\\(Bs+C\\)",
-        "\\(B\\) over \\(s\\) plus \\(C\\) over \\(11\\)"
+        "\\(\\dfrac{A}{s-6}+\\dfrac{Bs+C}{s^{2}+11}\\)",
+        "\\(\\dfrac{A}{s-6}+\\dfrac{B}{s^{2}+11}\\)",
+        "\\(\\dfrac{A}{s-6}+\\dfrac{B}{s-\\sqrt{11}}+\\dfrac{C}{s+\\sqrt{11}}\\)",
+        "\\(\\dfrac{As+B}{s-6}+\\dfrac{C}{s^{2}+11}\\)"
       ],
       "choices_ar": [
-        "ثابت \\(B\\) فقط",
-        "\\(Bs^{2}+C\\)",
-        "\\(Bs+C\\)",
-        "\\(B\\) فوق \\(s\\) زائد \\(C\\) فوق \\(11\\)"
+        "\\(\\dfrac{A}{s-6}+\\dfrac{Bs+C}{s^{2}+11}\\)",
+        "\\(\\dfrac{A}{s-6}+\\dfrac{B}{s^{2}+11}\\)",
+        "\\(\\dfrac{A}{s-6}+\\dfrac{B}{s-\\sqrt{11}}+\\dfrac{C}{s+\\sqrt{11}}\\)",
+        "\\(\\dfrac{As+B}{s-6}+\\dfrac{C}{s^{2}+11}\\)"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "An irreducible quadratic factor takes a numerator one degree lower, namely \\(Bs+C\\).",
-      "explanation_ar": "العامل التربيعي غير القابل للتحليل يأخذ بسطًا أقل بدرجة واحدة، أي \\(Bs+C\\)."
+      "explanation_en": "\\(s^{2}+11\\) does not factor over the reals, so the quadratic takes a linear numerator \\(Bs+C\\) and the linear factor takes a constant \\(A\\).",
+      "explanation_ar": "\\(s^{2}+11\\) ما بيتحللش على الأعداد الحقيقية، فالعامل التربيعي بياخد بسط خطي \\(Bs+C\\)، والعامل الخطي بياخد ثابت \\(A\\)."
     },
     {
       "id": "q4",
       "key": "math-3/3/q4",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "For \\(\\frac{s+7}{(s-5)(s+2)}=\\frac{A}{s-5}+\\frac{B}{s+2}\\), what is \\(A\\)?",
-      "question_ar": "إذا كان \\(\\frac{s+7}{(s-5)(s+2)}=\\frac{A}{s-5}+\\frac{B}{s+2}\\)، فما قيمة \\(A\\)؟",
+      "question_en": "For \\(\\dfrac{s+7}{s^{2}+3s-10}=\\dfrac{A}{s+5}+\\dfrac{B}{s-2}\\), what is \\(A\\)?",
+      "question_ar": "في \\(\\dfrac{s+7}{s^{2}+3s-10}=\\dfrac{A}{s+5}+\\dfrac{B}{s-2}\\)، إيه قيمة \\(A\\)؟",
       "image": null,
       "choices_en": [
-        "\\(\\frac{5}{7}\\)",
-        "\\(-\\frac{5}{7}\\)",
-        "\\(\\frac{7}{12}\\)",
-        "\\(\\frac{12}{7}\\)"
+        "\\(-\\dfrac{2}{7}\\)",
+        "\\(\\dfrac{9}{7}\\)",
+        "\\(\\dfrac{2}{7}\\)",
+        "\\(-2\\)"
       ],
       "choices_ar": [
-        "\\(\\frac{5}{7}\\)",
-        "\\(-\\frac{5}{7}\\)",
-        "\\(\\frac{7}{12}\\)",
-        "\\(\\frac{12}{7}\\)"
+        "\\(-\\dfrac{2}{7}\\)",
+        "\\(\\dfrac{9}{7}\\)",
+        "\\(\\dfrac{2}{7}\\)",
+        "\\(-2\\)"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Clearing denominators gives \\(s+7=A(s+2)+B(s-5)\\); substituting \\(s=5\\) gives \\(12=7A\\), so \\(A=\\frac{12}{7}\\).",
-      "explanation_ar": "التخلص من المقامات يعطي \\(s+7=A(s+2)+B(s-5)\\)؛ والتعويض بـ\\(s=5\\) يعطي \\(12=7A\\)، إذن \\(A=\\frac{12}{7}\\)."
+      "explanation_en": "Multiply through: \\(s+7=A(s-2)+B(s+5)\\). Substituting \\(s=-5\\) kills the \\(B\\) term: \\(2=-7A\\), so \\(A=-\\dfrac{2}{7}\\).",
+      "explanation_ar": "نضرب في المقام المشترك: \\(s+7=A(s-2)+B(s+5)\\). نعوّض \\(s=-5\\) فيختفي الحد اللي فيه \\(B\\): \\(2=-7A\\) أي \\(A=-\\dfrac{2}{7}\\)."
     },
     {
       "id": "q5",
       "key": "math-3/3/q5",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\frac{s}{s^{2}+9}\\right\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}^{-1}\\left\\{\\frac{s}{s^{2}+9}\\right\\}\\)؟",
+      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\dfrac{s+7}{s^{2}+3s-10}\\right\\}\\)?",
+      "question_ar": "إيه التحويل العكسي للدالة \\(\\dfrac{s+7}{s^{2}+3s-10}\\)؟",
       "image": null,
       "choices_en": [
-        "\\(\\sin(3t)\\)",
-        "\\(\\cos(3t)\\)",
-        "\\(\\cos(9t)\\)",
-        "\\(e^{3t}\\)"
+        "\\(-\\dfrac{2}{7}e^{5t}+\\dfrac{9}{7}e^{-2t}\\)",
+        "\\(\\dfrac{2}{7}e^{-5t}+\\dfrac{9}{7}e^{2t}\\)",
+        "\\(-\\dfrac{2}{7}e^{-5t}+\\dfrac{9}{7}e^{2t}\\)",
+        "\\(-\\dfrac{2}{7}e^{-5t}-\\dfrac{9}{7}e^{2t}\\)"
       ],
       "choices_ar": [
-        "\\(\\sin(3t)\\)",
-        "\\(\\cos(3t)\\)",
-        "\\(\\cos(9t)\\)",
-        "\\(e^{3t}\\)"
+        "\\(-\\dfrac{2}{7}e^{5t}+\\dfrac{9}{7}e^{-2t}\\)",
+        "\\(\\dfrac{2}{7}e^{-5t}+\\dfrac{9}{7}e^{2t}\\)",
+        "\\(-\\dfrac{2}{7}e^{-5t}+\\dfrac{9}{7}e^{2t}\\)",
+        "\\(-\\dfrac{2}{7}e^{-5t}-\\dfrac{9}{7}e^{2t}\\)"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "\\(\\mathcal{L}^{-1}\\left\\{\\frac{s}{s^{2}+a^{2}}\\right\\}=\\cos(at)\\) with \\(a^{2}=9\\), so \\(a=3\\) and the answer is \\(\\cos(3t)\\).",
-      "explanation_ar": "\\(\\mathcal{L}^{-1}\\left\\{\\frac{s}{s^{2}+a^{2}}\\right\\}=\\cos(at)\\) مع \\(a^{2}=9\\)، إذن \\(a=3\\) والإجابة \\(\\cos(3t)\\)."
+      "explanation_en": "The denominator is \\(s^{2}+3s-10=(s+5)(s-2)\\) with \\(B=\\dfrac{9}{7}\\) and \\(A=-\\dfrac{2}{7}\\); reading each bracket as \\((s-a)\\) gives \\((s+5)\\to e^{-5t}\\) and \\((s-2)\\to e^{2t}\\).",
+      "explanation_ar": "المقام \\(s^{2}+3s-10=(s+5)(s-2)\\)، و \\(B=\\dfrac{9}{7}\\) و \\(A=-\\dfrac{2}{7}\\). والقوس بيتقرأ \\((s-a)\\): \\((s+5)\\to e^{-5t}\\) و \\((s-2)\\to e^{2t}\\)."
     },
     {
       "id": "q6",
       "key": "math-3/3/q6",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{s^{2}+9}\\right\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{s^{2}+9}\\right\\}\\)؟",
+      "question_en": "By the cover-up method, how do you get \\(B\\) in \\(\\dfrac{s+7}{(s+5)(s-2)}\\)?",
+      "question_ar": "بطريقة التغطية، إزاي نطلع \\(B\\) في \\(\\dfrac{s+7}{(s+5)(s-2)}\\)؟",
       "image": null,
       "choices_en": [
-        "\\(\\sin(3t)\\)",
-        "\\(3\\sin(3t)\\)",
-        "\\(\\frac{1}{3}\\sin(3t)\\)",
-        "\\(\\frac{1}{3}\\cos(3t)\\)"
+        "نغطي \\((s+5)\\) ونعوّض \\(s=-5\\)",
+        "نعوّض \\(s=0\\) في الكسر كله",
+        "نغطي \\((s-2)\\) ونعوّض \\(s=2\\)",
+        "نشتق البسط بالنسبة لـ \\(s\\)"
       ],
       "choices_ar": [
-        "\\(\\sin(3t)\\)",
-        "\\(3\\sin(3t)\\)",
-        "\\(\\frac{1}{3}\\sin(3t)\\)",
-        "\\(\\frac{1}{3}\\cos(3t)\\)"
+        "نغطي \\((s+5)\\) ونعوّض \\(s=-5\\)",
+        "نعوّض \\(s=0\\) في الكسر كله",
+        "نغطي \\((s-2)\\) ونعوّض \\(s=2\\)",
+        "نشتق البسط بالنسبة لـ \\(s\\)"
       ],
       "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Write \\(\\frac{1}{s^{2}+9}=\\frac{1}{3}\\cdot\\frac{3}{s^{2}+9}\\); the standard sine pair then gives \\(\\frac{1}{3}\\sin(3t)\\).",
-      "explanation_ar": "اكتب \\(\\frac{1}{s^{2}+9}=\\frac{1}{3}\\cdot\\frac{3}{s^{2}+9}\\)؛ فيعطي زوج الجيب القياسي \\(\\frac{1}{3}\\sin(3t)\\)."
+      "explanation_en": "Each constant comes from covering its own factor and substituting its root: \\(B=[(s-2)F(s)]_{s=2}=\\dfrac{2+7}{2+5}=\\dfrac{9}{7}\\).",
+      "explanation_ar": "كل ثابت بيطلع بتغطية عامله وتعويض جذره: \\(B=[(s-2)F(s)]_{s=2}=\\dfrac{2+7}{2+5}=\\dfrac{9}{7}\\)."
     },
     {
       "id": "q7",
       "key": "math-3/3/q7",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Completing the square, \\(s^{2}+8s+21\\) equals which of the following?",
-      "question_ar": "بإكمال المربع، أي مما يلي يساوي \\(s^{2}+8s+21\\)؟",
+      "question_en": "In the second example, what is the \\(b\\) that goes into the sine and cosine?",
+      "question_ar": "في المثال الثاني، إيه قيمة \\(b\\) اللي بتدخل في جيب وجيب تمام الزاوية؟",
       "image": null,
       "choices_en": [
-        "\\((s+4)^{2}+5\\)",
-        "\\((s+4)^{2}+21\\)",
-        "\\((s+8)^{2}+5\\)",
-        "\\((s-4)^{2}+5\\)"
+        "\\(11\\)",
+        "\\(121\\)",
+        "\\(\\dfrac{11}{2}\\)",
+        "\\(\\sqrt{11}\\)"
       ],
       "choices_ar": [
-        "\\((s+4)^{2}+5\\)",
-        "\\((s+4)^{2}+21\\)",
-        "\\((s+8)^{2}+5\\)",
-        "\\((s-4)^{2}+5\\)"
+        "\\(11\\)",
+        "\\(121\\)",
+        "\\(\\dfrac{11}{2}\\)",
+        "\\(\\sqrt{11}\\)"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "\\((s+4)^{2}=s^{2}+8s+16\\), and \\(21-16=5\\), so \\(s^{2}+8s+21=(s+4)^{2}+5\\).",
-      "explanation_ar": "\\((s+4)^{2}=s^{2}+8s+16\\)، و\\(21-16=5\\)، إذن \\(s^{2}+8s+21=(s+4)^{2}+5\\)."
+      "explanation_en": "The denominator \\(s^{2}+11\\) matches \\(s^{2}+b^{2}\\), so \\(b=\\sqrt{11}\\): the angle is \\(\\sqrt{11}\\,t\\) and the sine term carries \\(\\dfrac{1}{\\sqrt{11}}\\).",
+      "explanation_ar": "المقام \\(s^{2}+11\\) على صيغة \\(s^{2}+b^{2}\\)، يعني \\(b=\\sqrt{11}\\)، فالزاوية \\(\\sqrt{11}\\,t\\) وقبل الـ \\(\\sin\\) معامل \\(\\dfrac{1}{\\sqrt{11}}\\)."
     },
     {
       "id": "q8",
       "key": "math-3/3/q8",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\frac{s+4}{(s+4)^{2}+5}\\right\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}^{-1}\\left\\{\\frac{s+4}{(s+4)^{2}+5}\\right\\}\\)؟",
+      "question_en": "In the third example \\(\\dfrac{1-3s}{s^{2}+8s+21}\\), how is the numerator written in terms of \\((s+4)\\)?",
+      "question_ar": "في المثال الثالث \\(\\dfrac{1-3s}{s^{2}+8s+21}\\)، إزاي نكتب البسط بالنسبة لـ \\((s+4)\\)؟",
       "image": null,
       "choices_en": [
-        "\\(e^{4t}\\cos(\\sqrt{5}\\,t)\\)",
-        "\\(\\cos(\\sqrt{5}\\,t)\\)",
-        "\\(e^{-4t}\\sin(\\sqrt{5}\\,t)\\)",
-        "\\(e^{-4t}\\cos(\\sqrt{5}\\,t)\\)"
+        "\\(3(s+4)-11\\)",
+        "\\(-3(s+4)+13\\)",
+        "\\(-3(s+4)-13\\)",
+        "\\(-(s+4)+5\\)"
       ],
       "choices_ar": [
-        "\\(e^{4t}\\cos(\\sqrt{5}\\,t)\\)",
-        "\\(\\cos(\\sqrt{5}\\,t)\\)",
-        "\\(e^{-4t}\\sin(\\sqrt{5}\\,t)\\)",
-        "\\(e^{-4t}\\cos(\\sqrt{5}\\,t)\\)"
+        "\\(3(s+4)-11\\)",
+        "\\(-3(s+4)+13\\)",
+        "\\(-3(s+4)-13\\)",
+        "\\(-(s+4)+5\\)"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "This is the cosine pair shifted by \\(a=-4\\), so the first shifting theorem multiplies \\(\\cos(\\sqrt{5}\\,t)\\) by \\(e^{-4t}\\).",
-      "explanation_ar": "هذا زوج جيب التمام مزاحًا بمقدار \\(a=-4\\)، فتضرب نظرية الإزاحة الأولى \\(\\cos(\\sqrt{5}\\,t)\\) في \\(e^{-4t}\\)."
+      "explanation_en": "The denominator is \\(s^{2}+8s+21=(s+4)^{2}+5\\), and \\(1-3s=-3(s+4)+13\\): the \\((s+4)\\) part gives the cosine, the leftover constant gives the sine.",
+      "explanation_ar": "المقام \\(s^{2}+8s+21=(s+4)^{2}+5\\). ونكتب \\(1-3s=-3s+1=-3(s+4)+13\\) عشان الجزء اللي فيه \\((s+4)\\) يدينا \\(\\cos\\) والباقي يدينا \\(\\sin\\)."
     },
     {
       "id": "q9",
       "key": "math-3/3/q9",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "After clearing denominators in a partial-fraction equation, why substitute a root of the denominator?",
-      "question_ar": "بعد التخلص من المقامات في معادلة الكسور الجزئية، لماذا نعوّض بجذر للمقام؟",
+      "question_en": "In the third example, what is the inverse transform?",
+      "question_ar": "في المثال الثالث، إيه التحويل العكسي؟",
       "image": null,
       "choices_en": [
-        "It makes every term vanish",
-        "It changes the degree of the equation",
-        "It makes all but one unknown term vanish",
-        "It removes the need for coefficients"
+        "\\(-3e^{4t}\\cos\\sqrt{5}\\,t+\\dfrac{13}{\\sqrt{5}}e^{4t}\\sin\\sqrt{5}\\,t\\)",
+        "\\(-3e^{-4t}\\sin\\sqrt{5}\\,t+\\dfrac{13}{\\sqrt{5}}e^{-4t}\\cos\\sqrt{5}\\,t\\)",
+        "\\(-3e^{-4t}\\cos 5t+13e^{-4t}\\sin 5t\\)",
+        "\\(-3e^{-4t}\\cos\\sqrt{5}\\,t+\\dfrac{13}{\\sqrt{5}}e^{-4t}\\sin\\sqrt{5}\\,t\\)"
       ],
       "choices_ar": [
-        "يجعل كل حد يختفي",
-        "يغيّر درجة المعادلة",
-        "يجعل كل حد مجهول يختفي عدا واحدًا",
-        "يزيل الحاجة إلى المعاملات"
+        "\\(-3e^{4t}\\cos\\sqrt{5}\\,t+\\dfrac{13}{\\sqrt{5}}e^{4t}\\sin\\sqrt{5}\\,t\\)",
+        "\\(-3e^{-4t}\\sin\\sqrt{5}\\,t+\\dfrac{13}{\\sqrt{5}}e^{-4t}\\cos\\sqrt{5}\\,t\\)",
+        "\\(-3e^{-4t}\\cos 5t+13e^{-4t}\\sin 5t\\)",
+        "\\(-3e^{-4t}\\cos\\sqrt{5}\\,t+\\dfrac{13}{\\sqrt{5}}e^{-4t}\\sin\\sqrt{5}\\,t\\)"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "A root makes the factor multiplying the other unknowns equal to \\(0\\), leaving one unknown to solve for directly.",
-      "explanation_ar": "الجذر يجعل العامل المضروب في المجاهيل الأخرى يساوي \\(0\\)، فيبقى مجهول واحد يُحل مباشرة."
+      "explanation_en": "The shift \\(a=-4\\) gives \\(e^{-4t}\\) and \\(b=\\sqrt{5}\\); the constant \\(\\dfrac{13}{\\sqrt{5}}\\) lands on the sine, since \\(\\dfrac{1}{s^{2}+b^{2}}\\) maps to \\(\\dfrac{1}{b}\\sin bt\\).",
+      "explanation_ar": "الإزاحة \\(a=-4\\) بتدي \\(e^{-4t}\\)، و \\(b=\\sqrt{5}\\)، والثابت \\(\\dfrac{13}{\\sqrt{5}}\\) بيدخل على \\(\\sin\\) لأن \\(\\dfrac{1}{s^{2}+b^{2}}\\) بيتحول لـ \\(\\dfrac{1}{b}\\sin bt\\)."
     },
     {
       "id": "q10",
       "key": "math-3/3/q10",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\frac{3}{s-2}-\\frac{1}{s+4}\\right\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}^{-1}\\left\\{\\frac{3}{s-2}-\\frac{1}{s+4}\\right\\}\\)؟",
+      "question_en": "What is the correct factorisation of \\(s^{2}+3s-10\\)?",
+      "question_ar": "إيه التحليل الصحيح للمقام \\(s^{2}+3s-10\\)؟",
       "image": null,
       "choices_en": [
-        "\\(3e^{-2t}-e^{4t}\\)",
-        "\\(3e^{2t}-e^{-4t}\\)",
-        "\\(e^{2t}-3e^{-4t}\\)",
-        "\\(3e^{2t}+e^{-4t}\\)"
+        "\\((s-5)(s+2)\\)",
+        "\\((s+5)(s-2)\\)",
+        "\\((s-5)(s-2)\\)",
+        "\\((s+5)(s+2)\\)"
       ],
       "choices_ar": [
-        "\\(3e^{-2t}-e^{4t}\\)",
-        "\\(3e^{2t}-e^{-4t}\\)",
-        "\\(e^{2t}-3e^{-4t}\\)",
-        "\\(3e^{2t}+e^{-4t}\\)"
+        "\\((s-5)(s+2)\\)",
+        "\\((s+5)(s-2)\\)",
+        "\\((s-5)(s-2)\\)",
+        "\\((s+5)(s+2)\\)"
       ],
       "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Each piece uses \\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{s-a}\\right\\}=e^{at}\\): \\(\\frac{3}{s-2}\\) gives \\(3e^{2t}\\) and \\(-\\frac{1}{s+4}\\) gives \\(-e^{-4t}\\).",
-      "explanation_ar": "كل جزء يستخدم \\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{s-a}\\right\\}=e^{at}\\): فـ\\(\\frac{3}{s-2}\\) يعطي \\(3e^{2t}\\) و\\(-\\frac{1}{s+4}\\) يعطي \\(-e^{-4t}\\)."
+      "explanation_en": "Expanding \\((s+5)(s-2)\\) gives \\(s^{2}+3s-10\\). The pair \\((s-5)(s+2)\\) gives \\(s^{2}-3s-10\\), which is the sign slip in the source.",
+      "explanation_ar": "نفك \\((s+5)(s-2)=s^{2}+3s-10\\). التحليل \\((s-5)(s+2)\\) بيدي \\(s^{2}-3s-10\\)، ودي غلطة إشارة في المصدر."
     }
   ]
 }

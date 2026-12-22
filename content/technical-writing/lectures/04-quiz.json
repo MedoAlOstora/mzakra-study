@@ -8,250 +8,250 @@
       "key": "technical-writing/4/q1",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "How does a research paper differ from an essay?",
-      "question_ar": "إزاي الـ research paper بيختلف عن الـ essay؟",
+      "question_en": "What separates an essay from a research paper?",
+      "question_ar": "إيه الفرق بين المقال (essay) والورقة البحثية؟",
       "image": null,
       "choices_en": [
-        "It builds on what you know and deliberately finds out what experts know about the subject",
-        "It uses only what you personally know and have thought about a subject",
-        "It avoids surveying a field of knowledge",
-        "It presents no interpretation, evaluation, or argument"
+        "A research paper is always shorter than an essay",
+        "There is no difference between them",
+        "An essay must have references while a research paper need not",
+        "An essay uses what you personally know; a research paper builds on that and finds out what experts know"
       ],
       "choices_ar": [
-        "بيبني على اللي تعرفه وبيسعى بوعي إنه يعرف الخبراء يعرفوا إيه عن الموضوع",
-        "بيستخدم بس اللي تعرفه شخصيًا وفكرت فيه عن الموضوع",
-        "بيتجنب مسح مجال من المعرفة",
-        "مش بيقدم أي تفسير أو تقييم أو حجة"
+        "الورقة البحثية أقصر من المقال دايماً",
+        "مفيش فرق بينهم",
+        "المقال لازم مراجع، والورقة البحثية مش محتاجة",
+        "المقال بيستخدم اللي انت عارفه بنفسك، والورقة البحثية بتبني على ده وتكتشف اللي الخبراء عارفينه"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "A research paper is based on original research and on finding out what experts know, while an essay relies on personal knowledge and thought.",
-      "explanation_ar": "الـ research paper مبني على بحث أصلي وعلى معرفة اللي الخبراء يعرفوه، بينما الـ essay بيعتمد على المعرفة والتفكير الشخصي."
+      "explanation_en": "A research paper expands what you know with a deliberate attempt to find out what experts know and to survey the field for the best information.",
+      "explanation_ar": "الورقة البحثية بتوسّع اللي انت عارفه بمحاولة مقصودة لمعرفة اللي الخبراء عارفينه ومسح المجال لأفضل معلومة فيه."
     },
     {
       "id": "q2",
       "key": "technical-writing/4/q2",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which approach to choosing a research topic is recommended?",
-      "question_ar": "إيه الأسلوب الموصى بيه لاختيار موضوع البحث؟",
+      "question_en": "What are the four writing stages in order?",
+      "question_ar": "إيه ترتيب مراحل الكتابة الأربعة؟",
       "image": null,
       "choices_en": [
-        "Choose a very technical and highly specialized subject",
-        "Choose a controversial topic to attract attention",
-        "Choose a subject with limited access to data",
-        "Choose a manageable topic that interests you and focus on a limited aspect of it"
+        "Choose a topic, then research it, then make an outline, then the actual writing",
+        "Choose the topic, then write, then research, then outline",
+        "Research, then write, then outline, then choose the topic",
+        "Outline, then choose the topic, then write, then research"
       ],
       "choices_ar": [
-        "اختر موضوع تقني جدًا ومتخصص أوي",
-        "اختر موضوع مثير للجدل عشان يجذب الانتباه",
-        "اختر موضوع الوصول لبياناته محدود",
-        "اختر موضوع تقدر تديره وبيهمك وركز على جانب محدود منه"
+        "اختيار الموضوع ثم البحث فيه ثم عمل مخطط ثم الكتابة الفعلية",
+        "اختيار الموضوع ثم الكتابة ثم البحث ثم المخطط",
+        "البحث ثم الكتابة ثم المخطط ثم اختيار الموضوع",
+        "عمل مخطط ثم اختيار الموضوع ثم الكتابة ثم البحث"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "The topic should interest and challenge you, be manageable, and be narrowed to a limited aspect.",
-      "explanation_ar": "الموضوع لازم يهمك ويتحداك، وتقدر تديره، ويتضيق لجانب محدود منه."
+      "explanation_en": "The four stages are choosing the topic, researching it, outlining, and writing; with good planning the writing practically falls into place.",
+      "explanation_ar": "أربع مراحل: اختيار الموضوع، البحث، المخطط، الكتابة — ومع التخطيط الجيد الكتابة بتقع في مكانها تقريباً."
     },
     {
       "id": "q3",
       "key": "technical-writing/4/q3",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What are the four main stages of writing a research paper?",
-      "question_ar": "إيه المراحل الأربع الرئيسية لكتابة research paper؟",
+      "question_en": "What is section 3 in the list of ten paper sections?",
+      "question_ar": "إيه القسم رقم 3 في قائمة أقسام الورقة البحثية العشرة؟",
       "image": null,
       "choices_en": [
-        "Printing, binding, submitting, and defending",
-        "Choosing a topic, researching your topic, making an outline, and doing the actual writing",
-        "Writing the abstract, references, appendix, and acknowledgements only",
-        "Selecting a journal, paying fees, reviewing, and publishing"
+        "Methodology",
+        "Objectives",
+        "Review of Literature",
+        "Results / Findings"
       ],
       "choices_ar": [
-        "الطباعة والتجليد والتسليم والمناقشة",
-        "اختيار الموضوع، وبحث الموضوع، وعمل outline، والكتابة الفعلية",
-        "كتابة الـ abstract والـ references والـ appendix والـ acknowledgements بس",
-        "اختيار journal ودفع الرسوم والمراجعة والنشر"
+        "Methodology",
+        "Objectives",
+        "Review of Literature",
+        "Results / Findings"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Good organization follows four stages: choosing a topic, researching it, making an outline, and writing.",
-      "explanation_ar": "التنظيم الجيد بيتبع أربع مراحل: اختيار الموضوع، وبحثه، وعمل outline، والكتابة."
+      "explanation_en": "The list runs abstract, introduction, review of literature, objectives, methodology and database, analysis and discussion, results, recommendations, conclusions, references.",
+      "explanation_ar": "الترتيب: ملخص، مقدمة، مراجعة الأدبيات، الأهداف، المنهجية وقاعدة البيانات، التحليل والمناقشة، النتائج، التوصيات، الاستنتاجات، المراجع."
     },
     {
       "id": "q4",
       "key": "technical-writing/4/q4",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is the main purpose of an abstract?",
-      "question_ar": "إيه الغرض الرئيسي من الـ abstract؟",
+      "question_en": "In a thesis report, where does the figure caption go and where does the table caption go?",
+      "question_ar": "في تقرير الرسالة، فين بيتكتب عنوان الشكل وفين بيتكتب عنوان الجدول؟",
       "image": null,
       "choices_en": [
-        "To list every citation used in the paper",
-        "To present the full methodology in detail",
-        "To briefly summarize the paper and help the reader quickly ascertain its purpose",
-        "To replace the introduction, results, and conclusions"
+        "The figure caption goes below the figure and the table caption above the table",
+        "Both go above",
+        "Both go below",
+        "Figure caption above and table caption below"
       ],
       "choices_ar": [
-        "إنه يسرد كل citation مستخدم في الورقة",
-        "إنه يقدم الـ methodology كاملة بالتفصيل",
-        "إنه يلخص الورقة باختصار ويساعد القارئ يعرف غرضها بسرعة",
-        "إنه يحل محل الـ introduction والـ results والـ conclusions"
+        "عنوان الشكل تحت الشكل، وعنوان الجدول فوق الجدول",
+        "الاتنين فوق",
+        "الاتنين تحت",
+        "عنوان الشكل فوق وعنوان الجدول تحت"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "An abstract is a brief summary at the beginning of the manuscript that acts as its point of entry.",
-      "explanation_ar": "الـ abstract ملخص مختصر في بداية المخطوطة وبيعمل كنقطة دخول ليها."
+      "explanation_en": "The figure caption sits below the figure as \"Fig. 1.5\" and the table caption above the table as \"Table 1.5\", both size 12 bold in title case.",
+      "explanation_ar": "عنوان الشكل بيتكتب تحته زي «Fig. 1.5»، وعنوان الجدول فوقه زي «Table 1.5»، والاتنين بحجم 12 عريض وبصيغة Title Case."
     },
     {
       "id": "q5",
       "key": "technical-writing/4/q5",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which set belongs to secondary methods or sources in the methodology and database section?",
-      "question_ar": "إيه المجموعة اللي بتنتمي للطرق أو المصادر الثانوية في قسم الـ methodology وقاعدة البيانات؟",
+      "question_en": "How do a thesis and a dissertation differ in timing?",
+      "question_ar": "إيه الفرق في التوقيت بين الرسالة (thesis) والأطروحة (dissertation)؟",
       "image": null,
       "choices_en": [
-        "Going personally to the field",
-        "Using a questionnaire with respondents",
-        "Interviewing customers directly",
-        "Census data, books, journals, newspapers, theses, and the internet"
+        "Both come at the end of the PhD",
+        "A thesis is for the PhD and a dissertation for the master's",
+        "A thesis is presented at the end of a master's programme; a dissertation is submitted and defended to earn the PhD",
+        "Both come before study begins"
       ],
       "choices_ar": [
-        "النزول شخصيًا للميدان",
-        "استخدام questionnaire مع المستجيبين",
-        "مقابلة العملاء مباشرة",
-        "بيانات التعداد والكتب والـ journals والجرائد والرسائل العلمية والإنترنت"
+        "الاتنين في نهاية الدكتوراه",
+        "الرسالة للدكتوراه والأطروحة للماجستير",
+        "الرسالة بتُقدَّم في نهاية برنامج الماجستير، والأطروحة بتُقدَّم وتُدافَع عنها للحصول على الدكتوراه",
+        "الاتنين قبل بداية الدراسة"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Primary methods include fieldwork and questionnaires, while secondary sources include census data, books, journals, and similar records.",
-      "explanation_ar": "الطرق الأولية بتشمل العمل الميداني والـ questionnaire، بينما المصادر الثانوية بتشمل بيانات التعداد والكتب والـ journals وسجلات مشابهة."
+      "explanation_en": "A thesis closes the master\\'s programme, while a dissertation is submitted and defended for the PhD, which is what separates them.",
+      "explanation_ar": "الرسالة في نهاية الماجستير، والأطروحة في الدكتوراه وبتُدافَع عنها، وده اللي بيفرقهم عن بعض في الوظيفة والتوقيت."
     },
     {
       "id": "q6",
       "key": "technical-writing/4/q6",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What should most research paper conclusions do?",
-      "question_ar": "معظم conclusions الـ research paper المفروض تعمل إيه؟",
+      "question_en": "Which field uses APA, and what is its in-text form?",
+      "question_ar": "نمط الاستشهاد APA بيتستخدم في أي مجال وبأي شكل داخل النص؟",
       "image": null,
       "choices_en": [
-        "Restate the thesis in reworded form and briefly summarize the supporting points",
-        "Introduce a completely new topic for the first time",
-        "List all references and citations",
-        "Repeat the abstract word for word"
+        "Social sciences, with the author's last name and year in parentheses",
+        "Sciences, with author, date and page and no superscripts",
+        "IEEE journals only",
+        "Humanities, with the author's name and page number"
       ],
       "choices_ar": [
-        "تعيد صياغة الـ thesis وتلخص النقاط الداعمة باختصار",
-        "تقدم موضوع جديد تمامًا لأول مرة",
-        "تسرد كل الـ references والـ citations",
-        "تكرر الـ abstract كلمة بكلمة"
+        "العلوم الاجتماعية، باسم عائلة المؤلف والسنة بين قوسين",
+        "العلوم، بالاسم والتاريخ والصفحة بدون أرقام علوية",
+        "مجلات IEEE بس",
+        "الإنسانيات، باسم المؤلف ورقم الصفحة"
       ],
       "correct_index": 0,
       "marks": 1,
-      "explanation_en": "A conclusion restates the thesis, summarizes the points made, and explains why they support the case.",
-      "explanation_ar": "الـ conclusion بيعيد صياغة الـ thesis، ويلخص النقاط المطروحة، ويشرح ليه بتدعم القضية."
+      "explanation_en": "APA serves the social sciences with the author\\'s last name and year in parentheses, while MLA uses the author\\'s name and page number with a Works Cited page.",
+      "explanation_ar": "APA للعلوم الاجتماعية وبيكون باسم عائلة المؤلف والسنة بين قوسين، أما MLA فباسم المؤلف ورقم الصفحة وقائمة Works Cited."
     },
     {
       "id": "q7",
       "key": "technical-writing/4/q7",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "How are APA in-text citations typically formed, and where is APA mainly used?",
-      "question_ar": "إزاي بتتكون APA in-text citations عادةً، وفين بتستخدم APA أساسًا؟",
+      "question_en": "Which font and spacing are required for the thesis report?",
+      "question_ar": "إيه الخط والتباعد المطلوب في تقرير الرسالة؟",
       "image": null,
       "choices_en": [
-        "Author name and page number; mainly in humanities studies",
-        "Numbered superscripts only; mainly in engineering journals",
-        "Author's last name and year of publication in parentheses; mainly in social science studies",
-        "Title and publisher only; mainly in foreign-language studies"
+        "Arial, single spacing, size 14",
+        "Times New Roman, single spacing, size 10",
+        "Any font with double spacing",
+        "Times New Roman, 1½ line spacing, body text size 12"
       ],
       "choices_ar": [
-        "اسم المؤلف ورقم الصفحة؛ أساسًا في دراسات العلوم الإنسانية",
-        "أرقام علوية مرقمة بس؛ أساسًا في journals الهندسة",
-        "اسم عائلة المؤلف وسنة النشر بين قوسين؛ أساسًا في دراسات العلوم الاجتماعية",
-        "العنوان والناشر بس؛ أساسًا في دراسات اللغات الأجنبية"
+        "Arial وتباعد مفرد وحجم 14",
+        "Times New Roman وتباعد مفرد وحجم 10",
+        "أي خط بتباعد مزدوج",
+        "Times New Roman وتباعد سطر ونصف وحجم النص 12"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "APA is used for social science studies and cites the author's last name with the publication year in parentheses.",
-      "explanation_ar": "APA بتستخدم لدراسات العلوم الاجتماعية وبتستشهد باسم عائلة المؤلف مع سنة النشر بين قوسين."
+      "explanation_en": "The guidelines require Times New Roman, 1½ spacing and body text 12, with chapter headings 16 bold uppercase.",
+      "explanation_ar": "الإرشادات بتطلب Times New Roman وتباعد سطر ونصف والنص الأساسي 12، وعناوين الفصول 16 عريض بحروف كبيرة."
     },
     {
       "id": "q8",
       "key": "technical-writing/4/q8",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is the primary difference between a thesis and a dissertation?",
-      "question_ar": "إيه الفرق الأساسي بين الـ thesis والـ dissertation؟",
+      "question_en": "What is the rule on writing style and references in the thesis report?",
+      "question_ar": "إيه القاعدة في أسلوب الكتابة والمراجع في تقرير الرسالة؟",
       "image": null,
       "choices_en": [
-        "A thesis is always longer than a dissertation",
-        "A thesis is presented at the culmination of a master's program, while a dissertation is presented to earn a Ph.D.",
-        "A dissertation is submitted before starting a doctoral program",
-        "A thesis contributes new theories, while a dissertation only compiles existing knowledge"
+        "First person is allowed and references are alphabetical",
+        "Never write in the first person, write \"author\", and references are numbered [1] in order of occurrence",
+        "References are always numbered alphabetically",
+        "There are no style rules"
       ],
       "choices_ar": [
-        "الـ thesis دايمًا أطول من الـ dissertation",
-        "الـ thesis بتتقدم في نهاية برنامج الماجستير، بينما الـ dissertation بتتقدم للحصول على Ph.D.",
-        "الـ dissertation بتتسلم قبل بدء برنامج الدكتوراه",
-        "الـ thesis بتساهم بنظريات جديدة، بينما الـ dissertation بتجمع المعرفة الموجودة بس"
+        "الكتابة بصيغة المتكلم مسموحة، والمراجع أبجدياً",
+        "ممنوع الكتابة بصيغة المتكلم ونكتب «author»، والمراجع بتترقم [1] بترتيب ظهورها",
+        "المراجع بتترقم بترتيب أبجدي دايماً",
+        "مفيش قواعد للأسلوب"
       ],
       "correct_index": 1,
       "marks": 1,
-      "explanation_en": "The timing differs: a thesis completes a master's program, whereas a dissertation is submitted and defended for a Ph.D.",
-      "explanation_ar": "التوقيت بيختلف: الـ thesis بتكمل برنامج الماجستير، بينما الـ dissertation بتتسلم وتتناقش للحصول على Ph.D."
+      "explanation_en": "First person is out; write \"author\", and references are numbered in the order they occur in the text.",
+      "explanation_ar": "ممنوع صيغة المتكلم ونكتب «author»، والمراجع بتترقم بترتيب ظهورها في النص."
     },
     {
       "id": "q9",
       "key": "technical-writing/4/q9",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What happens during the initial screening of a submitted journal article?",
-      "question_ar": "إيه اللي بيحصل أثناء الفرز الأولي لمقال مقدم لـ journal؟",
+      "question_en": "What does the initial screening do in the journal review process?",
+      "question_ar": "إيه وظيفة الفحص المبدئي (initial screening) في عملية تحكيم المجلة؟",
       "image": null,
       "choices_en": [
-        "A journal editor screens the manuscript and decides whether to send it for full peer review",
-        "Two or more peer reviewers immediately publish the article",
-        "The author chooses the final reviewers and acceptance date",
-        "The article is accepted without checking scope or style guidelines"
+        "It only checks spelling",
+        "The editor decides whether to send the manuscript for full peer review or reject it early",
+        "It prints the manuscript",
+        "It pays the reviewers"
       ],
       "choices_ar": [
-        "محرر الـ journal بيفحص المخطوطة وبيقرر يبعتها لـ peer review كاملة ولا لأ",
-        "اتنين أو أكتر من الـ peer reviewers بينشروا المقال فورًا",
-        "المؤلف بيختار المراجعين النهائيين وتاريخ القبول",
-        "المقال بيتقبل من غير فحص النطاق أو إرشادات الأسلوب"
+        "بيدقق الإملاء بس",
+        "المحرر بيقرر لو المخطوطة تستاهل تتبعت للتحكيم الكامل أو تترفض قبل كده",
+        "بيطبع المخطوطة",
+        "بيدفع للمراجعين"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Only after clearing initial screening is an article sent to two or more independent peer reviewers.",
-      "explanation_ar": "بس بعد اجتياز الفرز الأولي المقال بيتبعت لاتنين أو أكتر من الـ peer reviewers المستقلين."
+      "explanation_en": "The screening asks whether the manuscript is good enough and fits the journal, and a rapid rejection saves reviewer time and lets the author submit elsewhere sooner.",
+      "explanation_ar": "الفحص المبدئي بيحدد إذا كانت المخطوطة كويسة كفاية ومتوافقة مع أهداف المجلة، والرفض السريع بيوفر وقت المراجعين وبيخلي المؤلف يقدّم لمجلة تانية أسرع."
     },
     {
       "id": "q10",
       "key": "technical-writing/4/q10",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which statement about plagiarism is correct?",
-      "question_ar": "إيه العبارة الصحيحة عن الـ plagiarism؟",
+      "question_en": "How are references numbered in the thesis report?",
+      "question_ar": "إزاي بترقم المراجع في تقرير الرسالة؟",
       "image": null,
       "choices_en": [
-        "Paraphrased or translated material never needs a citation",
-        "A picture taken from the internet does not need its source cited",
-        "Only living authors' work must be cited",
-        "Presenting another's work or ideas as your own is plagiarism, and paraphrased material must still be cited"
+        "Alphabetically by author name",
+        "By publication date",
+        "They are not numbered",
+        "As [1] in the order they occur in the text"
       ],
       "choices_ar": [
-        "المادة المعاد صياغتها أو المترجمة مش محتاجة citation أبدًا",
-        "الصورة المأخوذة من الإنترنت مش محتاجة ذكر مصدرها",
-        "شغل المؤلفين الأحياء بس هو اللي لازم يُستشهد بيه",
-        "تقديم شغل أو أفكار حد تاني على إنها بتاعتك هو plagiarism، والمادة المعاد صياغتها لازم يُستشهد بيها برضه"
+        "بالترتيب الأبجدي لأسماء المؤلفين",
+        "بترتيب تاريخ النشر",
+        "بدون أرقام",
+        "بالأرقام [1] بترتيب ظهورها في النص"
       ],
       "correct_index": 3,
       "marks": 1,
-      "explanation_en": "Plagiarism is presenting another's work or ideas as your own, and citation is still required after paraphrasing or translating.",
-      "explanation_ar": "الـ plagiarism هو تقديم شغل أو أفكار حد تاني على إنها بتاعتك، والـ citation لسه مطلوب بعد إعادة الصياغة أو الترجمة."
+      "explanation_en": "References are numbered [1] in order of occurrence, cited as \"Chatterji et al in [1], have discussed…\".",
+      "explanation_ar": "المراجع بتترقم [1] بترتيب ظهورها في النص، والاستشهاد بيكون زي «Chatterji et al in [1], have discussed…»."
     }
   ]
 }

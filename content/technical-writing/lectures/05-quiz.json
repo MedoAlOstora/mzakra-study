@@ -8,250 +8,250 @@
       "key": "technical-writing/5/q1",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which set best describes what a good dissertation should demonstrate?",
-      "question_ar": "أي مجموعة تصف بشكل أفضل ما يجب أن تُظهره dissertation جيدة؟",
+      "question_en": "What is the supervisor\\'s role?",
+      "question_ar": "إيه دور المشرف (supervisor) في الرسالة؟",
       "image": null,
       "choices_en": [
-        "Copying previous research accurately, using many illustrations, and avoiding criticism of published work",
-        "Choosing a broad topic, collecting as much data as possible, and presenting it without evaluation",
-        "Independent original research, familiarity with related literature, ability to criticise and evaluate work, and concise focused writing in your own words",
-        "A long report written mainly from other authors' wording, with methods left unexplained"
+        "They advise and guide, but do not tell you what to do, edit or proof-read, or pre-mark the work",
+        "They proof-read and correct the language for you",
+        "They write the dissertation for you",
+        "They give you the final mark before submission"
       ],
       "choices_ar": [
-        "نسخ البحث السابق بدقة، واستخدام رسوم كثيرة، وتجنب نقد العمل المنشور",
-        "اختيار موضوع واسع، وجمع أكبر قدر ممكن من البيانات، وعرضها دون تقييم",
-        "بحث مستقل وأصلي، ومعرفة بالأدبيات ذات الصلة، وقدرة على نقد العمل وتقييمه، وكتابة مركزة وموجزة بكلماتك الخاصة",
-        "تقرير طويل مكتوب أساسًا بصياغة مؤلفين آخرين، مع ترك المناهج دون شرح"
+        "بينصح ويرشد، بس مش بيقولك تعمل إيه ولا بيصحّح أو بيراجع الإملاء ولا بيديك درجة مقدماً",
+        "بيصحّح الإملاء واللغة نيابة عنك",
+        "بيكتب الرسالة بدالك",
+        "بيديك الدرجة النهائية قبل التسليم"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "A good dissertation shows independent original research, knowledge of the literature, critical evaluation, and concise focused writing in a logical order.",
-      "explanation_ar": "تُظهر dissertation الجيدة بحثًا مستقلًا وأصليًا، ومعرفة بالأدبيات، وتقييمًا نقديًا، وكتابة مركزة وموجزة بترتيب منطقي."
+      "explanation_en": "The supervisor advises and guides only; editing and proof-reading are your responsibility, and so is keeping them informed early rather than at the deadline.",
+      "explanation_ar": "المشرف بيوجه ويرشد بس، والتصحيح والمراجعة مسؤوليتك انت، والتواصل مسؤوليتك كمان: خليه على علم أول بأول بدل ما تستنى قبل الموعد."
     },
     {
       "id": "q2",
       "key": "technical-writing/5/q2",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is the supervisor's role in a dissertation?",
-      "question_ar": "ما دور المشرف في dissertation؟",
+      "question_en": "In the dissertation structure, what comes directly after the abstract?",
+      "question_ar": "في ترتيب أجزاء الرسالة، إيه اللي بييجي بعد الملخص (Abstract) مباشرة؟",
       "image": null,
       "choices_en": [
-        "To edit and proof-read the work and pre-mark it as good enough",
-        "To advise and guide, while the student communicates regularly and starts discussions with suggestions",
-        "To remind the student of every task and decide everything for them",
-        "To collect the data and write the chapters the student finds difficult"
+        "Literature Review",
+        "Introduction",
+        "Acknowledgements",
+        "Methodology"
       ],
       "choices_ar": [
-        "تحرير العمل وتدقيقه لغويًا وتصحيحه مسبقًا والتأكد أنه جيد بما يكفي",
-        "تقديم النصح والإرشاد، بينما يتواصل الطالب بانتظام ويبدأ النقاشات باقتراحاته",
-        "تذكير الطالب بكل مهمة واتخاذ كل القرارات نيابة عنه",
-        "جمع البيانات وكتابة الفصول التي يجدها الطالب صعبة"
+        "مراجعة الأدبيات (Literature Review)",
+        "المقدمة (Introduction)",
+        "شكر وتقدير (Acknowledgements)",
+        "المنهجية (Methodology)"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "The supervisor advises and guides rather than editing, proof-reading, or telling the student exactly what to do; communication is the student's responsibility.",
-      "explanation_ar": "المشرف ينصح ويرشد بدلًا من التحرير أو التدقيق اللغوي أو إخبار الطالب بما يفعله بالضبط؛ والتواصل مسؤولية الطالب."
+      "explanation_en": "The order runs research proposal, title, abstract, acknowledgements, introduction, literature review, methodology, results and discussion, conclusion, bibliography, appendices.",
+      "explanation_ar": "الترتيب: مقترح البحث، صفحة العنوان، الملخص، الشكر والتقدير، المقدمة، مراجعة الأدبيات، المنهجية، النتائج والمناقشة، الخاتمة، المراجع، الملاحق."
     },
     {
       "id": "q3",
       "key": "technical-writing/5/q3",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What should an abstract include?",
-      "question_ar": "ماذا يجب أن يتضمن abstract؟",
+      "question_en": "What is a Gantt chart?",
+      "question_ar": "إيه الـ Gantt chart؟",
       "image": null,
       "choices_en": [
-        "Only the title, the author's name, and the date of submission",
-        "A full copy of the questionnaires and statistical tables used",
-        "Thanks to everyone who helped, listed in order of importance",
-        "The issues researched and why, the methods chosen and why, the results, and the conclusions"
+        "A personal record of ideas, problems and solutions",
+        "A timetable with tasks down the left and weeks or months across the top, estimating time per section and milestone dates",
+        "The questionnaire template",
+        "A list of the references you will use"
       ],
       "choices_ar": [
-        "العنوان واسم المؤلف وتاريخ التسليم فقط",
-        "نسخة كاملة من الاستبيانات والجداول الإحصائية المستخدمة",
-        "شكر كل من ساعد، مرتبين حسب الأهمية",
-        "القضايا التي بُحثت وسببها، والمناهج المختارة وسببها، والنتائج، والاستنتاجات"
+        "سجل شخصي للأفكار والمشاكل والحلول",
+        "جدول زمني: المهام على الشمال والأسابيع أو الشهور فوق، وبيقدّر وقت كل جزء ومواعيد الإنجاز",
+        "نموذج الاستبيان",
+        "قائمة المراجع اللي هتستخدمها"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "An abstract is a short condensed summary covering the issues and why, methods and why, results, and conclusions.",
-      "explanation_ar": "abstract ملخص قصير مكثف يغطي القضايا وسببها، والمناهج وسببها، والنتائج، والاستنتاجات."
+      "explanation_en": "A Gantt chart is simpler than a log book: a timetable that helps you meet deadlines and judge feasibility, and the point is to actually use it.",
+      "explanation_ar": "الـ Gantt أبسط من الـ log book: جدول زمني بيساعدك تلحق المواعيد وتحكم على جدوى الخطة، والأهم إنك تستخدمه فعلاً مش تكتبه للشكل."
     },
     {
       "id": "q4",
       "key": "technical-writing/5/q4",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "How should a literature review treat past research?",
-      "question_ar": "كيف يجب أن تتعامل مراجعة الأدبيات مع البحث السابق؟",
+      "question_en": "What does the M in SMART stand for?",
+      "question_ar": "إيه معنى حرف M في معايير SMART؟",
       "image": null,
       "choices_en": [
-        "Critically, by identifying research themes or comparing papers by alternative methodologies, not by listing summaries chronologically",
-        "By listing summaries of articles in chronological order without comment",
-        "By describing only research that agrees with the student's opinion",
-        "By copying the conclusions of recognised authorities without evaluation"
+        "Motivated: you must be enthusiastic",
+        "Main: it must be the main aim",
+        "Modern: it must be up to date",
+        "Measurable: there should be a definable outcome"
       ],
       "choices_ar": [
-        "بشكل نقدي، بتحديد موضوعات البحث أو مقارنة الأوراق حسب منهجيات بديلة، لا بسرد ملخصات بترتيب زمني",
-        "بسرد ملخصات المقالات بترتيب زمني دون تعليق",
-        "بوصف البحث الذي يتفق مع رأي الطالب فقط",
-        "بنسخ استنتاجات السلطات المعترف بها دون تقييم"
+        "Motivated — لازم تكون متحمس",
+        "Main — لازم يكون الهدف الرئيسي",
+        "Modern — لازم يكون حديث",
+        "Measurable — لازم يكون فيه ناتج قابل للقياس"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "A literature review must be comprehensive, critical, and informative, organised by themes or methodologies, and end by identifying the intended contribution.",
-      "explanation_ar": "يجب أن تكون مراجعة الأدبيات شاملة ونقدية ومفيدة، منظمة حسب الموضوعات أو المنهجيات، وتنتهي بتحديد المساهمة المقصودة."
+      "explanation_en": "SMART is specific, measurable, achievable, realistic and time constrained; the M means there must be a definable outcome.",
+      "explanation_ar": "SMART: محدد، قابل للقياس، قابل للتحقيق، واقعي، ومحدد بوقت. والـ M معناها إن لازم يكون فيه ناتج قابل للقياس."
     },
     {
       "id": "q5",
       "key": "technical-writing/5/q5",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What must the methodology section do besides describing the methods chosen?",
-      "question_ar": "ماذا يجب أن يفعل قسم المنهجية بجانب وصف المناهج المختارة؟",
+      "question_en": "What matters most in a literature review?",
+      "question_ar": "إيه أهم شرط في مراجعة الأدبيات (literature review)؟",
       "image": null,
       "choices_en": [
-        "Repeat the abstract in more detail",
-        "Explain why those research, data-collection, and analysis methods are appropriate for the research",
-        "Present the final conclusions before the results are known",
-        "List every source consulted, whether it was used or not"
+        "Summarising each study in one line",
+        "A critical evaluation, not merely descriptions listed chronologically",
+        "Ordering the studies by year of publication",
+        "Using as many references as possible"
       ],
       "choices_ar": [
-        "تكرار abstract بتفصيل أكبر",
-        "شرح لماذا مناهج البحث وجمع البيانات وتحليلها هذه مناسبة للبحث",
-        "عرض الاستنتاجات النهائية قبل معرفة النتائج",
-        "سرد كل مصدر تمت مراجعته، سواء استُخدم أم لا"
+        "تلخيص كل دراسة في سطر",
+        "تقييم نقدي وليس مجرد سرد أو ملخصات مرتبة زمنياً",
+        "ترتيب الدراسات حسب سنة النشر",
+        "استخدام أكبر عدد من المراجع"
       ],
       "correct_index": 1,
       "marks": 1,
-      "explanation_en": "Methodology describes the research framework and justifies why the chosen methods of collection and analysis fit the research.",
-      "explanation_ar": "تصف المنهجية إطار البحث وتبرر لماذا تناسب مناهج الجمع والتحليل المختارة البحث."
+      "explanation_en": "A review is not a description of past research: it needs a critical evaluation showing your view and its link to your proposal, identifying themes or comparing methodologies, and ending with your contribution.",
+      "explanation_ar": "المراجعة مش وصف للبحوث السابقة؛ لازم تقييم نقدي بيوضح وجهة نظرك وصلته باقتراحك، ويحدد الثيمات أو يقارن المنهجيات، وينتهي ببيان مساهمتك."
     },
     {
       "id": "q6",
       "key": "technical-writing/5/q6",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is the difference between aims and objectives?",
-      "question_ar": "ما الفرق بين الأهداف العامة والأهداف المحددة؟",
+      "question_en": "Which research philosophy points to quantitative work and which to qualitative?",
+      "question_ar": "أي فلسفة بحث بتتجه للأسلوب الكمي وأي واحدة للنوعي؟",
       "image": null,
       "choices_en": [
-        "Aims are the specific steps, and objectives are the general hopes",
-        "Aims and objectives are identical and can be used interchangeably",
-        "Aims are what you hope to achieve, stated generally; objectives are how you intend to achieve them, with specific means",
-        "Aims belong in the appendices, and objectives belong in the abstract"
+        "Both with qualitative",
+        "Positivist with qualitative and interpretivist with quantitative",
+        "Both with quantitative",
+        "Positivist goes with quantitative and interpretivist with qualitative"
       ],
       "choices_ar": [
-        "الأهداف العامة هي الخطوات المحددة، والأهداف المحددة هي الآمال العامة",
-        "الأهداف العامة والمحددة متطابقة ويمكن استخدامها بالتبادل",
-        "الأهداف العامة هي ما تأمل تحقيقه، مذكورة بشكل عام؛ والأهداف المحددة هي كيف تنوي تحقيقها، بوسائل محددة",
-        "الأهداف العامة مكانها الملاحق، والأهداف المحددة مكانها abstract"
+        "الاتنين للنوعي",
+        "الوضعية للنوعي والتفسيرية للكمي",
+        "الاتنين للكمي",
+        "الوضعية (positivist) للكمي، والتفسيرية (interpretivist) للنوعي"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "Aims state generally what you hope to achieve by the end; objectives give the specific means of answering the research question.",
-      "explanation_ar": "تذكر الأهداف العامة بشكل عام ما تأمل تحقيقه في النهاية؛ وتعطي الأهداف المحددة الوسائل المحددة للإجابة عن سؤال البحث."
+      "explanation_en": "The positivist view is factual and tends to quantitative work, while the interpretivist one identifies and discusses themes and tends to qualitative work.",
+      "explanation_ar": "الوضعية منظور وقائعي فبتتجه للكمي، والتفسيرية بتشتغل على تحديد ومناقشة الثيمات فبتتجه للنوعي."
     },
     {
       "id": "q7",
       "key": "technical-writing/5/q7",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "In S.M.A.R.T. objectives, what does 'Measurable' require?",
-      "question_ar": "في أهداف S.M.A.R.T.، ماذا يتطلب عنصر «قابل للقياس»؟",
+      "question_en": "Which of these is a disadvantage of questionnaires?",
+      "question_ar": "إيه من عيوب الاستبيانات (questionnaires)؟",
       "image": null,
       "choices_en": [
-        "There should be a definable outcome",
-        "The objective should be as ambitious as possible",
-        "The objective should avoid all detail",
-        "The objective should have no time-frame"
+        "Response rates are often low, and there is no chance to clarify what a question means",
+        "They cost a lot and are very slow",
+        "They cannot reach a large group",
+        "They prevent comparing answers"
       ],
       "choices_ar": [
-        "يجب أن تكون هناك نتيجة قابلة للتحديد",
-        "يجب أن يكون الهدف طموحًا قدر الإمكان",
-        "يجب أن يتجنب الهدف كل التفاصيل",
-        "يجب ألا يكون للهدف إطار زمني"
+        "نسبة الاستجابة غالباً منخفضة، ومفيش فرصة توضح معنى سؤال",
+        "بتكلف فلوس كتير وبطيئة جداً",
+        "مبتوصلش لعدد كبير من الناس",
+        "بتمنع المقارنة بين الإجابات"
       ],
       "correct_index": 0,
       "marks": 1,
-      "explanation_en": "S.M.A.R.T. objectives are Specific, Measurable with a definable outcome, Achievable, Realistic, and Time constrained.",
-      "explanation_ar": "أهداف S.M.A.R.T. محددة، وقابلة للقياس بنتيجة قابلة للتحديد، وقابلة للتحقيق، وواقعية، ومقيدة بالوقت."
+      "explanation_en": "The drawbacks are low response rates, especially by post, no chance to clarify a question, and restricted answers that may not reflect the respondent; the advantages are being cheap, fast, reaching many people and allowing easy comparison.",
+      "explanation_ar": "العيوب: نسبة استجابة منخفضة خاصة بالبريد، ومفيش توضيح لمعنى السؤال، والاختيارات المحدودة ممكن متعبّرش عن رأي المستجيب؛ أما الميزة إنها رخيصة وسريعة وبتوصل لعدد كبير وبتقارن الإجابات بسهولة."
     },
     {
       "id": "q8",
       "key": "technical-writing/5/q8",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is a Gantt chart used for in dissertation planning?",
-      "question_ar": "لأي غرض يُستخدم Gantt chart في تخطيط dissertation؟",
+      "question_en": "What separates aims from objectives?",
+      "question_ar": "إيه الفرق بين الأهداف (aims) والغايات الإجرائية (objectives)؟",
       "image": null,
       "choices_en": [
-        "Recording references so they are not lost",
-        "Analysing numeric data with frequency tests and correlations",
-        "Thanking people who helped with the research",
-        "Estimating time for each section and milestones, as a timetable to meet deadlines and judge feasibility"
+        "Aims are how you get there and objectives are the general end",
+        "They are the same thing",
+        "Aims are what you hope to achieve in general terms; objectives are how you will achieve them",
+        "Aims belong to the first chapter and objectives to the last"
       ],
       "choices_ar": [
-        "تسجيل المراجع حتى لا تضيع",
-        "تحليل البيانات الرقمية باختبارات التكرار والارتباطات",
-        "شكر الأشخاص الذين ساعدوا في البحث",
-        "تقدير الوقت لكل قسم ومرحلة، كجدول زمني للالتزام بالمواعيد والحكم على إمكانية التنفيذ"
+        "الأهداف إزاي هتوصل، والغايات هي النتيجة العامة",
+        "الاتنين نفس الحاجة",
+        "الأهداف هي اللي عايز توصله في النهاية بشكل عام، والغايات هي إزاي هتوصل له",
+        "الأهداف للفصل الأول والغايات للأخير"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "A Gantt chart is a timetable of tasks against weeks or months that helps avoid time drifting and a last-minute rush.",
-      "explanation_ar": "Gantt chart جدول زمني للمهام مقابل الأسابيع أو الشهور يساعد على تجنب انزلاق الوقت والاندفاع في اللحظة الأخيرة."
+      "explanation_en": "An aim is what you hope to achieve, clear but in general terms; objectives are the specific means of answering the research question.",
+      "explanation_ar": "الـ aim = اللي عايز تحققه في النهاية بكلمات واضحة لكن عامة، والـ objectives = الوسائل المحددة للإجابة على سؤال البحث."
     },
     {
       "id": "q9",
       "key": "technical-writing/5/q9",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which pairing of research philosophy and approach is correct?",
-      "question_ar": "أي اقتران بين فلسفة البحث والمنهج صحيح؟",
+      "question_en": "How are appendices organised?",
+      "question_ar": "إزاي بتترتب الملاحق (Appendices)؟",
       "image": null,
       "choices_en": [
-        "Positivist with qualitative themes; interpretivist with numeric hypothesis testing",
-        "Positivist and interpretivist both require questionnaires only",
-        "Positivist, factual perspective, tends toward quantitative; interpretivist, identifying themes, tends toward qualitative",
-        "Interpretivist tends toward experiments in a controlled environment only"
+        "Every item gets its own appendix in any order",
+        "Similar materials go in the same appendix, numbered like 1a and 1b",
+        "Alphabetically by file name",
+        "A dissertation has no appendices"
       ],
       "choices_ar": [
-        "الوضعية مع موضوعات نوعية؛ والتفسيرية مع اختبار فرضيات رقمي",
-        "الوضعية والتفسيرية كلتاهما تتطلبان الاستبيانات فقط",
-        "الوضعية، منظور واقعي، تميل إلى الكمي؛ والتفسيرية، تحديد الموضوعات، تميل إلى النوعي",
-        "التفسيرية تميل إلى التجارب في بيئة مضبوطة فقط"
+        "كل مستند في ملحق لوحده بأي ترتيب",
+        "المواد المتشابهة بتتحط في نفس الملحق وبتترقم زي 1a و 1b",
+        "بالترتيب الأبجدي لأسماء الملفات",
+        "مفيش ملاحق في الرسالة"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "A positivist factual perspective usually selects a quantitative approach, while an interpretivist theme-based perspective usually selects a qualitative approach.",
-      "explanation_ar": "المنظور الواقعي الوضعي يختار عادة منهجًا كميًا، بينما المنظور التفسيري القائم على الموضوعات يختار عادة منهجًا نوعيًا."
+      "explanation_en": "Appendices hold the evidence-gathering items such as questionnaires, surveys, letters and statistical tables, with similar material grouped and numbered 1a, 1b.",
+      "explanation_ar": "الملاحق فيها أدوات جمع الأدلة: الاستبيانات والمسوحات والخطابات والجداول الإحصائية، والمواد المتشابهة في نفس الملحق وبتترقم 1a و 1b."
     },
     {
       "id": "q10",
       "key": "technical-writing/5/q10",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "Which is a recognised disadvantage of questionnaires?",
-      "question_ar": "أي مما يلي عيب معروف للاستبيانات؟",
+      "question_en": "What slip is there in the heading of the quantitative-methods section?",
+      "question_ar": "إيه الغلطة اللي في عنوان قسم البحث الكمي؟",
       "image": null,
       "choices_en": [
-        "Response rates are often low, there is no chance to clarify questions, and answer choices may restrict respondents' views",
-        "They are expensive and need special equipment for every respondent",
-        "Answers cannot be compared because questions differ for each person",
-        "They always reveal the respondent's identity, so anonymity is impossible"
+        "The heading says \"Qualitative\" while the content is quantitative (numbers, SPSS)",
+        "There is no problem with the heading",
+        "The heading says quantitative while the content is qualitative",
+        "The heading is about methodology and the content about results"
       ],
       "choices_ar": [
-        "معدلات الاستجابة غالبًا منخفضة، ولا توجد فرصة لتوضيح الأسئلة، وقد تقيد خيارات الإجابة آراء المستجيبين",
-        "إنها مكلفة وتحتاج معدات خاصة لكل مستجيب",
-        "لا يمكن مقارنة الإجابات لأن الأسئلة تختلف لكل شخص",
-        "إنها تكشف دائمًا هوية المستجيب، فإخفاء الهوية مستحيل"
+        "العنوان مكتوب «Qualitative» بس المحتوى كمي (أرقام وSPSS)",
+        "مفيش أي مشكلة في العنوان",
+        "العنوان «Quantitative» والمحتوى نوعي",
+        "العنوان بيتكلم عن المنهجية والمحتوى عن النتائج"
       ],
       "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Questionnaires are cheap, quick, standardised, and can be anonymous, but response rates can be low and clarification is not possible.",
-      "explanation_ar": "الاستبيانات رخيصة وسريعة وموحدة ويمكن أن تكون مجهولة الهوية، لكن معدلات الاستجابة قد تكون منخفضة والتوضيح غير ممكن."
+      "explanation_en": "The lecture heading reads \"Qualitative\" but the content is about numbers, datasets and SPSS, which is quantitative; the summary flags the mix-up.",
+      "explanation_ar": "العنوان في المحاضرة مكتوب «Qualitative» لكن المحتوى بيتكلم عن الأرقام وقواعد البيانات وSPSS، يعني كمي، والملخص بيوضح اللبس ده."
     }
   ]
 }

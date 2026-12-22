@@ -8,250 +8,250 @@
       "key": "math-3/2/q1",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}\\{\\cosh 4t\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}\\{\\cosh 4t\\}\\)؟",
+      "question_en": "What is the Laplace transform of \\(\\sinh 3t\\)?",
+      "question_ar": "إيه تحويل لابلاس للدالة \\(\\sinh 3t\\)؟",
       "image": null,
       "choices_en": [
-        "\\(\\frac{4}{s^{2}-16}\\)",
-        "\\(\\frac{s}{s^{2}+16}\\)",
-        "\\(\\frac{s}{s^{2}-16}\\)",
-        "\\(\\frac{4}{s^{2}+16}\\)"
+        "\\(\\dfrac{s}{s^{2}-9}\\)",
+        "\\(\\dfrac{3}{s^{2}-9}\\)",
+        "\\(\\dfrac{3}{s^{2}+9}\\)",
+        "\\(\\dfrac{s}{s^{2}+9}\\)"
       ],
       "choices_ar": [
-        "\\(\\frac{4}{s^{2}-16}\\)",
-        "\\(\\frac{s}{s^{2}+16}\\)",
-        "\\(\\frac{s}{s^{2}-16}\\)",
-        "\\(\\frac{4}{s^{2}+16}\\)"
+        "\\(\\dfrac{s}{s^{2}-9}\\)",
+        "\\(\\dfrac{3}{s^{2}-9}\\)",
+        "\\(\\dfrac{3}{s^{2}+9}\\)",
+        "\\(\\dfrac{s}{s^{2}+9}\\)"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "For \\(\\cosh at\\) the numerator is \\(s\\) and the denominator is \\(s^{2}-a^{2}\\). With \\(a=4\\), this gives \\(\\frac{s}{s^{2}-16}\\).",
-      "explanation_ar": "في \\(\\cosh at\\) البسط هو \\(s\\) والمقام هو \\(s^{2}-a^{2}\\). وعند \\(a=4\\) نحصل على \\(\\frac{s}{s^{2}-16}\\)."
+      "explanation_en": "Hyperbolic: the denominator takes the minus sign \\(s^{2}-a^{2}\\), and the numerator is \\(a=3\\).",
+      "explanation_ar": "دالة زائدية، فالمقام بالإشارة السالبة \\(s^{2}-a^{2}\\)، والبسط هو \\(a=3\\)."
     },
     {
       "id": "q2",
       "key": "math-3/2/q2",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}\\{2\\cos 5t-\\sin 5t\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}\\{2\\cos 5t-\\sin 5t\\}\\)؟",
+      "question_en": "What is the Laplace transform of \\(\\cosh 4t\\)?",
+      "question_ar": "إيه تحويل لابلاس للدالة \\(\\cosh 4t\\)؟",
       "image": null,
       "choices_en": [
-        "\\(\\frac{2s-5}{s^{2}+25}\\)",
-        "\\(\\frac{2s+5}{s^{2}+25}\\)",
-        "\\(\\frac{2s-1}{s^{2}+25}\\)",
-        "\\(\\frac{s-5}{s^{2}+25}\\)"
+        "\\(\\dfrac{s}{s^{2}-16}\\)",
+        "\\(\\dfrac{4}{s^{2}-16}\\)",
+        "\\(\\dfrac{s}{s^{2}+16}\\)",
+        "\\(\\dfrac{4}{s^{2}+16}\\)"
       ],
       "choices_ar": [
-        "\\(\\frac{2s-5}{s^{2}+25}\\)",
-        "\\(\\frac{2s+5}{s^{2}+25}\\)",
-        "\\(\\frac{2s-1}{s^{2}+25}\\)",
-        "\\(\\frac{s-5}{s^{2}+25}\\)"
+        "\\(\\dfrac{s}{s^{2}-16}\\)",
+        "\\(\\dfrac{4}{s^{2}-16}\\)",
+        "\\(\\dfrac{s}{s^{2}+16}\\)",
+        "\\(\\dfrac{4}{s^{2}+16}\\)"
       ],
       "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Transform term by term: \\(2\\cdot\\frac{s}{s^{2}+25}-\\frac{5}{s^{2}+25}=\\frac{2s-5}{s^{2}+25}\\).",
-      "explanation_ar": "حول حدا حدا: \\(2\\cdot\\frac{s}{s^{2}+25}-\\frac{5}{s^{2}+25}=\\frac{2s-5}{s^{2}+25}\\)."
+      "explanation_en": "\\(\\cosh\\) has numerator \\(s\\) and denominator \\(s^{2}-a^{2}\\); with \\(a=4\\) the denominator is \\(s^{2}-16\\).",
+      "explanation_ar": "الزائدية \\(\\cosh\\) بسطها \\(s\\) ومقامها \\(s^{2}-a^{2}\\)، و \\(a=4\\) فالمقام \\(s^{2}-16\\)."
     },
     {
       "id": "q3",
       "key": "math-3/2/q3",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}\\{e^{2t}t^{3}\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}\\{e^{2t}t^{3}\\}\\)؟",
+      "question_en": "What is the Laplace transform of \\(e^{2t}t^{3}\\)?",
+      "question_ar": "إيه تحويل لابلاس للدالة \\(e^{2t}t^{3}\\)؟",
       "image": null,
       "choices_en": [
-        "\\(\\frac{6}{(s+2)^{4}}\\)",
-        "\\(\\frac{6}{(s-2)^{4}}\\)",
-        "\\(\\frac{3!}{(s-2)^{3}}\\)",
-        "\\(\\frac{6}{s^{4}}\\)"
+        "\\(\\dfrac{6}{(s+2)^{4}}\\)",
+        "\\(\\dfrac{6}{(s-2)^{3}}\\)",
+        "\\(\\dfrac{6}{(s-2)^{4}}\\)",
+        "\\(\\dfrac{6}{s^{4}}\\)"
       ],
       "choices_ar": [
-        "\\(\\frac{6}{(s+2)^{4}}\\)",
-        "\\(\\frac{6}{(s-2)^{4}}\\)",
-        "\\(\\frac{3!}{(s-2)^{3}}\\)",
-        "\\(\\frac{6}{s^{4}}\\)"
+        "\\(\\dfrac{6}{(s+2)^{4}}\\)",
+        "\\(\\dfrac{6}{(s-2)^{3}}\\)",
+        "\\(\\dfrac{6}{(s-2)^{4}}\\)",
+        "\\(\\dfrac{6}{s^{4}}\\)"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "Merging replaces \\(s\\) by \\(s-2\\) in \\(\\mathcal{L}\\{t^{3}\\}=\\frac{3!}{s^{4}}\\), and \\(3!=6\\), giving \\(\\frac{6}{(s-2)^{4}}\\).",
-      "explanation_ar": "الدمج يستبدل \\(s\\) بـ \\(s-2\\) في \\(\\mathcal{L}\\{t^{3}\\}=\\frac{3!}{s^{4}}\\)، و\\(3!=6\\)، فنحصل على \\(\\frac{6}{(s-2)^{4}}\\)."
+      "explanation_en": "Start from \\(\\mathcal{L}\\{t^{n}\\}=\\dfrac{n!}{s^{n+1}}\\) and replace every \\(s\\) by \\(s-a\\): with \\(n=3\\), \\(a=2\\) this gives \\(\\dfrac{3!}{(s-2)^{4}}=\\dfrac{6}{(s-2)^{4}}\\).",
+      "explanation_ar": "من \\(\\mathcal{L}\\{t^{n}\\}=\\dfrac{n!}{s^{n+1}}\\) نستبدل كل \\(s\\) بـ \\(s-a\\): مع \\(n=3\\) و \\(a=2\\) يبقى \\(\\dfrac{3!}{(s-2)^{4}}=\\dfrac{6}{(s-2)^{4}}\\)."
     },
     {
       "id": "q4",
       "key": "math-3/2/q4",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}\\{e^{2t}\\sin 3t\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}\\{e^{2t}\\sin 3t\\}\\)؟",
+      "question_en": "What is the Laplace transform of \\(e^{-2t}\\cos 3t\\)?",
+      "question_ar": "إيه تحويل لابلاس للدالة \\(e^{-2t}\\cos 3t\\)؟",
       "image": null,
       "choices_en": [
-        "\\(\\frac{s-2}{(s-2)^{2}+9}\\)",
-        "\\(\\frac{3}{(s+2)^{2}+9}\\)",
-        "\\(\\frac{3}{s^{2}+9}\\)",
-        "\\(\\frac{3}{(s-2)^{2}+9}\\)"
+        "\\(\\dfrac{s-2}{(s-2)^{2}+9}\\)",
+        "\\(\\dfrac{3}{(s+2)^{2}+9}\\)",
+        "\\(\\dfrac{s+2}{(s+2)^{2}-9}\\)",
+        "\\(\\dfrac{s+2}{(s+2)^{2}+9}\\)"
       ],
       "choices_ar": [
-        "\\(\\frac{s-2}{(s-2)^{2}+9}\\)",
-        "\\(\\frac{3}{(s+2)^{2}+9}\\)",
-        "\\(\\frac{3}{s^{2}+9}\\)",
-        "\\(\\frac{3}{(s-2)^{2}+9}\\)"
+        "\\(\\dfrac{s-2}{(s-2)^{2}+9}\\)",
+        "\\(\\dfrac{3}{(s+2)^{2}+9}\\)",
+        "\\(\\dfrac{s+2}{(s+2)^{2}-9}\\)",
+        "\\(\\dfrac{s+2}{(s+2)^{2}+9}\\)"
       ],
       "correct_index": 3,
       "marks": 1,
-      "explanation_en": "Replace \\(s\\) by \\(s-2\\) in \\(\\mathcal{L}\\{\\sin 3t\\}=\\frac{3}{s^{2}+9}\\), giving \\(\\frac{3}{(s-2)^{2}+9}\\).",
-      "explanation_ar": "استبدل \\(s\\) بـ \\(s-2\\) في \\(\\mathcal{L}\\{\\sin 3t\\}=\\frac{3}{s^{2}+9}\\)، فنحصل على \\(\\frac{3}{(s-2)^{2}+9}\\)."
+      "explanation_en": "Here \\(a=-2\\), so \\(s\\) becomes \\(s-(-2)=s+2\\) in \\(\\dfrac{s}{s^{2}+9}\\); the denominator keeps the plus sign because \\(\\cos\\) is trigonometric, not hyperbolic.",
+      "explanation_ar": "هنا \\(a=-2\\)، فنستبدل \\(s\\) بـ \\(s-(-2)=s+2\\) في \\(\\dfrac{s}{s^{2}+9}\\)، والمقام يبقى بالإشارة الموجبة لأن \\(\\cos\\) مش زائدية."
     },
     {
       "id": "q5",
       "key": "math-3/2/q5",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}\\{t\\cos t\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}\\{t\\cos t\\}\\)؟",
+      "question_en": "What is the rule for the Laplace transform of \\(t^{n}f(t)\\)?",
+      "question_ar": "إيه قاعدة تحويل لابلاس للدالة \\(t^{n}f(t)\\)؟",
       "image": null,
       "choices_en": [
-        "\\(\\frac{1-s^{2}}{(s^{2}+1)^{2}}\\)",
-        "\\(\\frac{s}{(s^{2}+1)^{2}}\\)",
-        "\\(\\frac{s^{2}-1}{(s^{2}+1)^{2}}\\)",
-        "\\(\\frac{1}{(s^{2}+1)^{2}}\\)"
+        "\\((-1)^{n}\\dfrac{d^{n}}{ds^{n}}F(s)\\)",
+        "\\((-1)^{n}\\dfrac{d^{n}}{dt^{n}}f(t)\\)",
+        "\\(F(s-n)\\)",
+        "\\(\\dfrac{d^{n}}{ds^{n}}F(s)\\)"
       ],
       "choices_ar": [
-        "\\(\\frac{1-s^{2}}{(s^{2}+1)^{2}}\\)",
-        "\\(\\frac{s}{(s^{2}+1)^{2}}\\)",
-        "\\(\\frac{s^{2}-1}{(s^{2}+1)^{2}}\\)",
-        "\\(\\frac{1}{(s^{2}+1)^{2}}\\)"
+        "\\((-1)^{n}\\dfrac{d^{n}}{ds^{n}}F(s)\\)",
+        "\\((-1)^{n}\\dfrac{d^{n}}{dt^{n}}f(t)\\)",
+        "\\(F(s-n)\\)",
+        "\\(\\dfrac{d^{n}}{ds^{n}}F(s)\\)"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "With \\(n=1\\), \\(\\mathcal{L}\\{t\\cos t\\}=-\\frac{d}{ds}\\left(\\frac{s}{s^{2}+1}\\right)=-\\frac{(s^{2}+1)-2s^{2}}{(s^{2}+1)^{2}}=\\frac{s^{2}-1}{(s^{2}+1)^{2}}\\).",
-      "explanation_ar": "عند \\(n=1\\)، \\(\\mathcal{L}\\{t\\cos t\\}=-\\frac{d}{ds}\\left(\\frac{s}{s^{2}+1}\\right)=-\\frac{(s^{2}+1)-2s^{2}}{(s^{2}+1)^{2}}=\\frac{s^{2}-1}{(s^{2}+1)^{2}}\\)."
+      "explanation_en": "Multiplying by \\(t^{n}\\) means differentiating \\(F(s)\\) \\(n\\) times with respect to \\(s\\), times \\((-1)^{n}\\).",
+      "explanation_ar": "الضرب في \\(t^{n}\\) يعني اشتقاق \\(F(s)\\) عدد \\(n\\) مرة بالنسبة لـ \\(s\\)، مضروب في \\((-1)^{n}\\)."
     },
     {
       "id": "q6",
       "key": "math-3/2/q6",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\frac{4}{s}-\\frac{1}{s+3}\\right\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}^{-1}\\left\\{\\frac{4}{s}-\\frac{1}{s+3}\\right\\}\\)؟",
+      "question_en": "What is the Laplace transform of \\(t^{2}\\sin 2t\\)?",
+      "question_ar": "إيه تحويل لابلاس للدالة \\(t^{2}\\sin 2t\\)؟",
       "image": null,
       "choices_en": [
-        "\\(4-e^{-3t}\\)",
-        "\\(4-e^{3t}\\)",
-        "\\(4e^{-3t}\\)",
-        "\\(4+e^{-3t}\\)"
+        "\\(\\dfrac{12s^{2}-16}{(s^{2}+4)^{2}}\\)",
+        "\\(\\dfrac{16-12s^{2}}{(s^{2}+4)^{3}}\\)",
+        "\\(\\dfrac{-4s}{(s^{2}+4)^{2}}\\)",
+        "\\(\\dfrac{12s^{2}-16}{(s^{2}+4)^{3}}\\)"
       ],
       "choices_ar": [
-        "\\(4-e^{-3t}\\)",
-        "\\(4-e^{3t}\\)",
-        "\\(4e^{-3t}\\)",
-        "\\(4+e^{-3t}\\)"
+        "\\(\\dfrac{12s^{2}-16}{(s^{2}+4)^{2}}\\)",
+        "\\(\\dfrac{16-12s^{2}}{(s^{2}+4)^{3}}\\)",
+        "\\(\\dfrac{-4s}{(s^{2}+4)^{2}}\\)",
+        "\\(\\dfrac{12s^{2}-16}{(s^{2}+4)^{3}}\\)"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "Invert term by term: \\(\\mathcal{L}^{-1}\\left\\{\\frac{4}{s}\\right\\}=4\\) and \\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{s+3}\\right\\}=e^{-3t}\\), keeping the minus sign.",
-      "explanation_ar": "أوجد التحويل العكسي حدا حدا: \\(\\mathcal{L}^{-1}\\left\\{\\frac{4}{s}\\right\\}=4\\) و\\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{s+3}\\right\\}=e^{-3t}\\)، مع الاحتفاظ بإشارة الناقص."
+      "explanation_en": "With \\(n=2\\), differentiate \\(F(s)=\\dfrac{2}{s^{2}+4}\\) twice: the first derivative is \\(\\dfrac{-4s}{(s^{2}+4)^{2}}\\) and the second is \\(\\dfrac{12s^{2}-16}{(s^{2}+4)^{3}}\\); \\((-1)^{2}=+1\\), so the sign stays.",
+      "explanation_ar": "مع \\(n=2\\) نشتق \\(F(s)=\\dfrac{2}{s^{2}+4}\\) مرتين: المشتقة الأولى \\(\\dfrac{-4s}{(s^{2}+4)^{2}}\\)، والثانية \\(\\dfrac{12s^{2}-16}{(s^{2}+4)^{3}}\\)، و \\((-1)^{2}=+1\\)."
     },
     {
       "id": "q7",
       "key": "math-3/2/q7",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\frac{6}{s^{2}+9}\\right\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}^{-1}\\left\\{\\frac{6}{s^{2}+9}\\right\\}\\)؟",
+      "question_en": "What is the Laplace transform of \\(4\\cos 4t-\\sin 4t+2\\cos 10t\\)?",
+      "question_ar": "إيه تحويل لابلاس للدالة \\(4\\cos 4t-\\sin 4t+2\\cos 10t\\)؟",
       "image": null,
       "choices_en": [
-        "\\(6\\sin 3t\\)",
-        "\\(2\\sin 3t\\)",
-        "\\(2\\cos 3t\\)",
-        "\\(2\\sinh 3t\\)"
+        "\\(\\dfrac{4s+4}{s^{2}+16}+\\dfrac{2s}{s^{2}+100}\\)",
+        "\\(\\dfrac{4s-4}{s^{2}-16}+\\dfrac{2s}{s^{2}+100}\\)",
+        "\\(\\dfrac{4s-4}{s^{2}+16}+\\dfrac{2s}{s^{2}+100}\\)",
+        "\\(\\dfrac{4s-1}{s^{2}+16}+\\dfrac{2s}{s^{2}+100}\\)"
       ],
       "choices_ar": [
-        "\\(6\\sin 3t\\)",
-        "\\(2\\sin 3t\\)",
-        "\\(2\\cos 3t\\)",
-        "\\(2\\sinh 3t\\)"
+        "\\(\\dfrac{4s+4}{s^{2}+16}+\\dfrac{2s}{s^{2}+100}\\)",
+        "\\(\\dfrac{4s-4}{s^{2}-16}+\\dfrac{2s}{s^{2}+100}\\)",
+        "\\(\\dfrac{4s-4}{s^{2}+16}+\\dfrac{2s}{s^{2}+100}\\)",
+        "\\(\\dfrac{4s-1}{s^{2}+16}+\\dfrac{2s}{s^{2}+100}\\)"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "marks": 1,
-      "explanation_en": "The sine rule needs numerator \\(3\\), so \\(\\frac{6}{s^{2}+9}=2\\cdot\\frac{3}{s^{2}+9}\\), whose inverse is \\(2\\sin 3t\\).",
-      "explanation_ar": "قانون الجيب يحتاج بسطا قدره \\(3\\)، لذا \\(\\frac{6}{s^{2}+9}=2\\cdot\\frac{3}{s^{2}+9}\\)، وتحويلها العكسي هو \\(2\\sin 3t\\)."
+      "explanation_en": "The transform distributes over the terms: \\(4\\cdot\\dfrac{s}{s^{2}+16}-\\dfrac{4}{s^{2}+16}+2\\cdot\\dfrac{s}{s^{2}+100}\\), so the first numerator is \\(4s-4\\). The minus on \\(\\sin\\) goes onto its numerator.",
+      "explanation_ar": "التحويل بيتوزع على الحدود: \\(4\\cdot\\dfrac{s}{s^{2}+16}-\\dfrac{4}{s^{2}+16}+2\\cdot\\dfrac{s}{s^{2}+100}\\)، فبسط الجزء الأول \\(4s-4\\). الإشارة السالبة على \\(\\sin\\) بتنزل على بسطها."
     },
     {
       "id": "q8",
       "key": "math-3/2/q8",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\frac{s}{s^{2}-16}\\right\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}^{-1}\\left\\{\\frac{s}{s^{2}-16}\\right\\}\\)؟",
+      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\dfrac{6}{s}-\\dfrac{1}{s-8}+\\dfrac{4}{s-3}\\right\\}\\)?",
+      "question_ar": "إيه التحويل العكسي \\(\\mathcal{L}^{-1}\\left\\{\\dfrac{6}{s}-\\dfrac{1}{s-8}+\\dfrac{4}{s-3}\\right\\}\\)؟",
       "image": null,
       "choices_en": [
-        "\\(\\cos 4t\\)",
-        "\\(\\sinh 4t\\)",
-        "\\(\\sin 4t\\)",
-        "\\(\\cosh 4t\\)"
+        "\\(6+e^{8t}+4e^{3t}\\)",
+        "\\(6-e^{8t}+4e^{3t}\\)",
+        "\\(6-e^{-8t}+4e^{-3t}\\)",
+        "\\(6t-e^{8t}+4e^{3t}\\)"
       ],
       "choices_ar": [
-        "\\(\\cos 4t\\)",
-        "\\(\\sinh 4t\\)",
-        "\\(\\sin 4t\\)",
-        "\\(\\cosh 4t\\)"
+        "\\(6+e^{8t}+4e^{3t}\\)",
+        "\\(6-e^{8t}+4e^{3t}\\)",
+        "\\(6-e^{-8t}+4e^{-3t}\\)",
+        "\\(6t-e^{8t}+4e^{3t}\\)"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "marks": 1,
-      "explanation_en": "The minus in the denominator and the numerator \\(s\\) match the \\(\\cosh at\\) rule with \\(a=4\\), giving \\(\\cosh 4t\\).",
-      "explanation_ar": "الناقص في المقام والبسط \\(s\\) يطابقان قانون \\(\\cosh at\\) عند \\(a=4\\)، فنحصل على \\(\\cosh 4t\\)."
+      "explanation_en": "Each term takes its rule: \\(\\dfrac{1}{s}\\to 1\\) and \\(\\dfrac{1}{s-a}\\to e^{at}\\), and the signs carry over: \\(6-e^{8t}+4e^{3t}\\).",
+      "explanation_ar": "كل حد بياخد قاعدته: \\(\\dfrac{1}{s}\\to 1\\)، \\(\\dfrac{1}{s-a}\\to e^{at}\\)، والإشارات بتفضل زي ما هي: \\(6-e^{8t}+4e^{3t}\\)."
     },
     {
       "id": "q9",
       "key": "math-3/2/q9",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{s^{4}}\\right\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{s^{4}}\\right\\}\\)؟",
+      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\dfrac{6s}{s^{2}+25}-\\dfrac{3}{s^{2}+25}\\right\\}\\)?",
+      "question_ar": "إيه التحويل العكسي \\(\\mathcal{L}^{-1}\\left\\{\\dfrac{6s}{s^{2}+25}-\\dfrac{3}{s^{2}+25}\\right\\}\\)؟",
       "image": null,
       "choices_en": [
-        "\\(\\frac{t^{4}}{4!}\\)",
-        "\\(t^{3}\\)",
-        "\\(\\frac{t^{3}}{6}\\)",
-        "\\(\\frac{t^{3}}{3}\\)"
+        "\\(6\\cos 5t-\\dfrac{3}{5}\\sin 5t\\)",
+        "\\(6\\sin 5t-\\dfrac{3}{5}\\cos 5t\\)",
+        "\\(6\\cos 5t+\\dfrac{3}{5}\\sin 5t\\)",
+        "\\(6\\cos 5t-3\\sin 5t\\)"
       ],
       "choices_ar": [
-        "\\(\\frac{t^{4}}{4!}\\)",
-        "\\(t^{3}\\)",
-        "\\(\\frac{t^{3}}{6}\\)",
-        "\\(\\frac{t^{3}}{3}\\)"
+        "\\(6\\cos 5t-\\dfrac{3}{5}\\sin 5t\\)",
+        "\\(6\\sin 5t-\\dfrac{3}{5}\\cos 5t\\)",
+        "\\(6\\cos 5t+\\dfrac{3}{5}\\sin 5t\\)",
+        "\\(6\\cos 5t-3\\sin 5t\\)"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "marks": 1,
-      "explanation_en": "Match \\(\\frac{1}{s^{n+1}}\\) with \\(n=3\\): the inverse is \\(\\frac{t^{3}}{3!}=\\frac{t^{3}}{6}\\).",
-      "explanation_ar": "طابق \\(\\frac{1}{s^{n+1}}\\) عند \\(n=3\\): التحويل العكسي هو \\(\\frac{t^{3}}{3!}=\\frac{t^{3}}{6}\\)."
+      "explanation_en": "Here \\(25=5^{2}\\), and the \\(\\sin\\) rule needs numerator \\(5\\). Pull \\(\\dfrac{3}{5}\\) outside: \\(6\\cos 5t-\\dfrac{3}{5}\\sin 5t\\).",
+      "explanation_ar": "المقام \\(25=5^{2}\\)، فقاعدة \\(\\sin\\) عايزة بسط \\(5\\). نطلع \\(\\dfrac{3}{5}\\) بره: \\(6\\cos 5t-\\dfrac{3}{5}\\sin 5t\\)."
     },
     {
       "id": "q10",
       "key": "math-3/2/q10",
       "type": "mcq",
       "answer_mode": "mcq",
-      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{2s-6}\\right\\}\\)?",
-      "question_ar": "ما قيمة \\(\\mathcal{L}^{-1}\\left\\{\\frac{1}{2s-6}\\right\\}\\)؟",
+      "question_en": "What is \\(\\mathcal{L}^{-1}\\left\\{-\\dfrac{7}{s^{5}}\\right\\}\\)?",
+      "question_ar": "إيه التحويل العكسي \\(\\mathcal{L}^{-1}\\left\\{-\\dfrac{7}{s^{5}}\\right\\}\\)؟",
       "image": null,
       "choices_en": [
-        "\\(e^{3t}\\)",
-        "\\(\\frac{1}{2}e^{3t}\\)",
-        "\\(\\frac{1}{2}e^{6t}\\)",
-        "\\(2e^{3t}\\)"
+        "\\(7\\dfrac{t^{4}}{4!}\\)",
+        "\\(-7\\dfrac{t^{4}}{4}\\)",
+        "\\(-7\\dfrac{t^{5}}{5!}\\)",
+        "\\(-7\\dfrac{t^{4}}{4!}\\)"
       ],
       "choices_ar": [
-        "\\(e^{3t}\\)",
-        "\\(\\frac{1}{2}e^{3t}\\)",
-        "\\(\\frac{1}{2}e^{6t}\\)",
-        "\\(2e^{3t}\\)"
+        "\\(7\\dfrac{t^{4}}{4!}\\)",
+        "\\(-7\\dfrac{t^{4}}{4}\\)",
+        "\\(-7\\dfrac{t^{5}}{5!}\\)",
+        "\\(-7\\dfrac{t^{4}}{4!}\\)"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "marks": 1,
-      "explanation_en": "First write \\(\\frac{1}{2s-6}=\\frac{1}{2}\\cdot\\frac{1}{s-3}\\); its inverse is \\(\\frac{1}{2}e^{3t}\\).",
-      "explanation_ar": "اكتب أولا \\(\\frac{1}{2s-6}=\\frac{1}{2}\\cdot\\frac{1}{s-3}\\)؛ وتحويلها العكسي هو \\(\\frac{1}{2}e^{3t}\\)."
+      "explanation_en": "\\(\\dfrac{1}{s^{5}}\\) means \\(n+1=5\\), so \\(n=4\\) and it maps to \\(\\dfrac{t^{4}}{4!}\\); the minus sign carries over: \\(-7\\dfrac{t^{4}}{4!}\\).",
+      "explanation_ar": "\\(\\dfrac{1}{s^{5}}\\) معناها \\(n+1=5\\) أي \\(n=4\\)، فترجع \\(\\dfrac{t^{4}}{4!}\\)، والإشارة السالبة تفضل: \\(-7\\dfrac{t^{4}}{4!}\\)."
     }
   ]
 }

@@ -90,9 +90,7 @@ window.MZPractice = (function () {
       : (k === '0' ? (lang === 'en' ? 'Whole subject' : 'على المادة كلها')
         : (lang === 'en' ? 'Lecture ' + k : 'محاضرة ' + k));
     var m = /^(.*?\d+)/.exec(raw);
-    var out = m ? m[1].trim() : raw;
-    if (out.length > 22) out = out.slice(0, 21) + '…';
-    return out;
+    return m ? m[1].trim() : raw;
   }
 
   function gid(subjectId, k) {

@@ -84,6 +84,74 @@ window.MZPractice = (function () {
     return lang === 'en' ? (found.en || found.ar) : found.ar;
   }
 
+  /* اسم مختصر للمجموعة يبان في شريط الانتقال فوق. */
+  function shortLabel(k, byTopic) {
+    var raw = byTopic ? topicLabel(k)
+      : (k === '0' ? (lang === 'en' ? 'Whole subject' : 'على المادة كلها')
+        : (lang === 'en' ? 'Lecture ' + k : 'محاضرة ' + k));
+    var m = /^(.*?\d+)/.exec(raw);
+    var out = m ? m[1].trim() : raw;
+    if (out.length > 22) out = out.slice(0, 21) + '…';
+    return out;
+  }
+
+  function gid(subjectId, k) {
+    return String(subjectId).replace(/[^a-z0-9]/gi, '') + '-' + String(k).replace(/[^a-z0-9]/gi, '');
+  }
+
+  function jumpBar() { return document.querySelector('#panel-essays .essay-jump'); }
+
+  function jumpGroups() {
+    var panel = document.getElementById('panel-essays');
+    return panel ? [].slice.call(panel.querySelectorAll('.essay-group')) : [];
+  }
+
+  /* بيعلّم المجموعة اللي هو واقف فيها دلوقتي على الشريط. */
+  function markActive() {
+    var groups = jumpGroups();
+    var bar = jumpBar();
+    if (!groups.length || !bar) return;
+    var offset = bar.getBoundingClientRect().height + 96;
+    var current = groups[0].getAttribute('data-g');
+    groups.forEach(function (g) {
+      if (g.getBoundingClientRect().top - offset <= 0) current = g.getAttribute('data-g');
+    });
+    var chips = [].slice.call(bar.querySelectorAll('.essay-chip'));
+    chips.forEach(function (c) {
+      var on = c.getAttribute('data-goto') === current;
+      c.classList.toggle('is-active', on);
+      if (!on) return;
+      var cr = c.getBoundingClientRect(), br = bar.getBoundingClientRect();
+      if (cr.left < br.left) bar.scrollLeft -= (br.left - cr.left + 12);
+      else if (cr.right > br.right) bar.scrollLeft += (cr.right - br.right + 12);
+    });
+  }
+
+  function bindJump() {
+    if (window.__mzEssayJumpBound) return;
+    window.__mzEssayJumpBound = true;
+    document.addEventListener('click', function (e) {
+      var chip = e.target && e.target.closest ? e.target.closest('.essay-chip[data-goto]') : null;
+      if (!chip) return;
+      var target = null;
+      jumpGroups().forEach(function (g) {
+        if (g.getAttribute('data-g') === chip.getAttribute('data-goto')) target = g;
+      });
+      if (!target) return;
+      var bar = jumpBar();
+      var top = target.getBoundingClientRect().top + (window.pageYOffset || 0)
+        - (bar ? bar.getBoundingClientRect().height : 0) - 84;
+      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+    });
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(function () { ticking = false; markActive(); });
+    }, { passive: true });
+    window.addEventListener('resize', function () { markActive(); });
+  }
+
   function render(subjectId) {
     var list = DATA[subjectId] || [];
     if (!list.length) return '';
@@ -114,9 +182,23 @@ window.MZPractice = (function () {
 
     var dir = lang === 'en' ? 'ltr' : 'rtl';
 
+    /* شريط انتقال سريع بين المحاضرات فوق الأسئلة. */
+    var jump = '<nav class="essay-jump" aria-label="'
+      + (lang === 'en' ? 'Jump to a lecture' : 'انتقل لمحاضرة') + '"><div class="essay-jump-inner">';
+    order.forEach(function (k, gi) {
+      jump += '<button type="button" class="essay-chip' + (gi === 0 ? ' is-active' : '') + '"'
+        + ' data-goto="' + esc(k) + '" aria-label="' + esc(shortLabel(k, byTopic)) + '">'
+        + '<span class="essay-chip-t">' + esc(shortLabel(k, byTopic)) + '</span>'
+        + '<span class="essay-chip-n">' + groups[k].length + '</span></button>';
+    });
+    jump += '</div></nav>';
+    html += jump;
+
     order.forEach(function (k) {
       var label = byTopic ? topicLabel(k) : (k === '0' ? 'أسئلة على المادة كلها' : 'محاضرة ' + k);
-      html += '<h3 class="group-sub" style="margin:22px 0 10px">' + esc(label) + '</h3>';
+      html += '<section class="essay-group" id="essay-g-' + gid(subjectId, k) + '" data-g="' + esc(k) + '">'
+        + '<header class="essay-group-head"><h2>' + esc(label) + '</h2>'
+        + '<span class="essay-group-n">' + groups[k].length + (lang === 'en' ? ' questions' : ' سؤال') + '</span></header>';
       groups[k].forEach(function (q, i) {
         var id = idOf(subjectId, k, i);
         var note = '';
@@ -139,6 +221,7 @@ window.MZPractice = (function () {
               : '<p class="meta">' + (lang === 'en' ? 'No written model answer for this question.' : 'لا يوجد حل نموذجى مكتوب لهذا السؤال.') + '</p>')
           + '</div></article>';
       });
+      html += '</section>';
     });
     html += '</section>';
 
@@ -182,6 +265,8 @@ window.MZPractice = (function () {
         if (box && sid) box.innerHTML = render(sid);
         paint();
         window.scrollTo(0, y);
+        bindJump();
+        markActive();
       });
       document.body.appendChild(btn);
       document.body.classList.add('has-lang-float');
@@ -189,6 +274,8 @@ window.MZPractice = (function () {
     btn.setAttribute('data-subject', subjectId);
     paint();
     syncFloat();
+    bindJump();
+    markActive();
     if (!window.__mzEssayFloatBound) {
       window.__mzEssayFloatBound = true;
       document.addEventListener('click', function (e) {

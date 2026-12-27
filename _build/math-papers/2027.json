@@ -1,0 +1,105 @@
+{
+ "id": "math3-2027",
+ "year": 2027,
+ "tagAr": "امتحان ٢٠٢٧",
+ "tagEn": "2027 paper",
+ "titleAr": "امتحان ٢٠٢٧ — رياضيات ٣",
+ "titleEn": "Mathematics III — First Term Exam 2026-2027",
+ "metaAr": "الورقة الأصلية: امتحان الفصل الأول (٢٠٢٦-٢٠٢٧) — الزمن: ٣ ساعات — الفرقة الثانية — Mathematics III — كلية الحاسبات والمعلومات، جامعة كفر الشيخ — General & Bio. — واضع الامتحان: Prof. Dr. Osama Abo-Seida — التاريخ المطبوع على الورقة: 27-12-2026 — الورقة مش مطبوع عليها درجات",
+ "metaEn": "Original paper: first term exam (2026-2027) — Time: 3 Hours — Second year — Mathematics III — Faculty of Computers & Information, Kafrelsheikh University — General & Bio. — examiner: Prof. Dr. Osama Abo-Seida — date printed on the paper: 27-12-2026 — no marks printed on the paper",
+ "noteAr": "صفحة واحدة مطبوعة — «Answer the following questions» — خمسة أسئلة",
+ "noteEn": "One printed page — \"Answer the following questions\" — five questions",
+ "questions": [
+  {
+   "key": "math-3/math3-2027/q1",
+   "no": "1(a)",
+   "type": "essay",
+   "question": {
+    "ar": "(أ) أوجد تحويل لابلاس للدالة \\(h(t)=t^{2}\\sin(2t)\\).",
+    "en": "(a) Find the Laplace transform of the function \\(h(t)=t^{2}\\sin(2t)\\)."
+   },
+   "modelAnswer": {
+    "ar": "نستخدم القاعدة \\(\\mathcal{L}\\{t^{n}f(t)\\}=(-1)^{n}\\dfrac{d^{n}}{ds^{n}}F(s)\\) وعندنا \\(n=2\\)، حيث \\(F(s)=\\mathcal{L}\\{\\sin 2t\\}=\\dfrac{2}{s^{2}+4}\\).\nوبما أن \\((-1)^{2}=+1\\) فالإشارة لا تتغير، والمعنى أننا نشتق مرتين:\n\\[\\mathcal{L}\\{t^{2}\\sin 2t\\}=\\frac{d^{2}}{ds^{2}}\\left[\\frac{2}{s^{2}+4}\\right].\\]\nالمشتقة الأولى: نكتب \\(\\dfrac{2}{s^{2}+4}=2(s^{2}+4)^{-1}\\) ونشتق بقاعدة السلسلة، ومشتقة ما داخل القوس \\(\\dfrac{d}{ds}(s^{2}+4)=2s\\):\n\\[F'(s)=2\\left[-(s^{2}+4)^{-2}\\right](2s)=\\frac{-4s}{(s^{2}+4)^{2}}.\\]\nالمشتقة الثانية بقاعدة القسمة، ونسمى الأجزاء أولًا: \\(u=-4s\\) و\\(u'=-4\\)، و\\(v=(s^{2}+4)^{2}\\) و\\(v'=2(s^{2}+4)(2s)=4s(s^{2}+4)\\):\n\\[F''(s)=\\frac{(-4)(s^{2}+4)^{2}-(-4s)\\cdot 4s(s^{2}+4)}{(s^{2}+4)^{4}}.\\]\nنفك البسط: \\(-(-4s)=+4s\\)، و\\(4s\\cdot 4s=16s^{2}\\)، فيصير البسط \\(-4(s^{2}+4)^{2}+16s^{2}(s^{2}+4)\\):\n\\[F''(s)=\\frac{-4(s^{2}+4)^{2}+16s^{2}(s^{2}+4)}{(s^{2}+4)^{4}}.\\]\nنأخذ \\((s^{2}+4)\\) عاملًا مشتركًا من البسط ونقسم المقام عليه مرة واحدة:\n\\[F''(s)=\\frac{-4(s^{2}+4)+16s^{2}}{(s^{2}+4)^{3}}=\\frac{12s^{2}-16}{(s^{2}+4)^{3}}.\\]\nوبما أن \\((-1)^{2}=+1\\) تبقى الإشارة كما هى، فالناتج:\n\\[\\mathcal{L}\\{t^{2}\\sin 2t\\}=\\frac{12s^{2}-16}{(s^{2}+4)^{3}}=\\frac{4(3s^{2}-4)}{(s^{2}+4)^{3}}.\\]\nونفس الناتج من الصيغة الجاهزة \\(\\mathcal{L}\\{t^{2}\\sin at\\}=\\dfrac{2a(3s^{2}-a^{2})}{(s^{2}+a^{2})^{3}}\\) عند \\(a=2\\).",
+    "en": "Use \\(\\mathcal{L}\\{t^{n}f(t)\\}=(-1)^{n}\\dfrac{d^{n}}{ds^{n}}F(s)\\) with \\(n=2\\), where \\(F(s)=\\mathcal{L}\\{\\sin 2t\\}=\\dfrac{2}{s^{2}+4}\\).\nSince \\((-1)^{2}=+1\\) the sign does not change, so we differentiate twice:\n\\[\\mathcal{L}\\{t^{2}\\sin 2t\\}=\\frac{d^{2}}{ds^{2}}\\left[\\frac{2}{s^{2}+4}\\right].\\]\nFirst derivative: write \\(\\dfrac{2}{s^{2}+4}=2(s^{2}+4)^{-1}\\) and use the chain rule, with \\(\\dfrac{d}{ds}(s^{2}+4)=2s\\):\n\\[F'(s)=2\\left[-(s^{2}+4)^{-2}\\right](2s)=\\frac{-4s}{(s^{2}+4)^{2}}.\\]\nSecond derivative by the quotient rule, naming the parts first: \\(u=-4s\\), \\(u'=-4\\), \\(v=(s^{2}+4)^{2}\\), \\(v'=2(s^{2}+4)(2s)=4s(s^{2}+4)\\):\n\\[F''(s)=\\frac{(-4)(s^{2}+4)^{2}-(-4s)\\cdot 4s(s^{2}+4)}{(s^{2}+4)^{4}}.\\]\nOpen the numerator: \\(-(-4s)=+4s\\) and \\(4s\\cdot 4s=16s^{2}\\), so the numerator becomes \\(-4(s^{2}+4)^{2}+16s^{2}(s^{2}+4)\\):\n\\[F''(s)=\\frac{-4(s^{2}+4)^{2}+16s^{2}(s^{2}+4)}{(s^{2}+4)^{4}}.\\]\nTake \\((s^{2}+4)\\) out of the numerator and divide the denominator by it once:\n\\[F''(s)=\\frac{-4(s^{2}+4)+16s^{2}}{(s^{2}+4)^{3}}=\\frac{12s^{2}-16}{(s^{2}+4)^{3}}.\\]\nWith \\((-1)^{2}=+1\\) the sign stays as it is, so\n\\[\\mathcal{L}\\{t^{2}\\sin 2t\\}=\\frac{12s^{2}-16}{(s^{2}+4)^{3}}=\\frac{4(3s^{2}-4)}{(s^{2}+4)^{3}}.\\]\nThe same value comes from the ready form \\(\\mathcal{L}\\{t^{2}\\sin at\\}=\\dfrac{2a(3s^{2}-a^{2})}{(s^{2}+a^{2})^{3}}\\) with \\(a=2\\)."
+   }
+  },
+  {
+   "key": "math-3/math3-2027/q2",
+   "no": "1(b)",
+   "type": "essay",
+   "question": {
+    "ar": "(ب) إذا كان \\(F(s)=\\dfrac{3s-2}{2s^{2}-6s-2}\\)، أوجد تحويل لابلاس العكسى للدالة \\(F(s)\\).",
+    "en": "(b) If \\(F(s)=\\dfrac{3s-2}{2s^{2}-6s-2}\\) Find the inverse Laplace transform of the function \\(F(s)\\)."
+   },
+   "modelAnswer": {
+    "ar": "نقسم البسط والمقام على ٢ ليكون معامل \\(s^{2}\\) واحدًا:\n\\[F(s)=\\frac{\\frac{3}{2}s-1}{s^{2}-3s-1}.\\]\nنكمل المربع فى المقام:\n\\[s^{2}-3s-1=\\left(s-\\frac{3}{2}\\right)^{2}-\\frac{9}{4}-1=\\left(s-\\frac{3}{2}\\right)^{2}-\\frac{13}{4}.\\]\nونكتب البسط بدلالة \\(\\left(s-\\frac{3}{2}\\right)\\):\n\\[\\frac{3}{2}s-1=\\frac{3}{2}\\left(s-\\frac{3}{2}\\right)+\\frac{5}{4}.\\]\nفنفصل الكسر إلى جزأين، جزء بسطه \\(\\left(s-\\frac{3}{2}\\right)\\) وجزء بسطه ثابت:\n\\[F(s)=\\frac{3}{2}\\cdot\\frac{s-\\frac{3}{2}}{\\left(s-\\frac{3}{2}\\right)^{2}-\\frac{13}{4}}+\\frac{5}{4}\\cdot\\frac{1}{\\left(s-\\frac{3}{2}\\right)^{2}-\\frac{13}{4}}.\\]\nنستخدم قانونى الإزاحة مع الدوال الزائدية:\n\\[\\mathcal{L}^{-1}\\left\\{\\frac{s-a}{(s-a)^{2}-b^{2}}\\right\\}=e^{at}\\cosh bt,\\qquad \\mathcal{L}^{-1}\\left\\{\\frac{b}{(s-a)^{2}-b^{2}}\\right\\}=e^{at}\\sinh bt.\\]\nهنا \\(a=\\frac{3}{2}\\) و\\(b^{2}=\\frac{13}{4}\\) أى \\(b=\\frac{\\sqrt{13}}{2}\\)، وبسط الجزء الثانى \\(\\frac{5}{4}\\) وليس \\(b\\)، فنضرب ونقسم على \\(b\\): \\(\\dfrac{5/4}{\\sqrt{13}/2}=\\dfrac{5}{2\\sqrt{13}}\\).\n\\[f(t)=e^{\\frac{3}{2}t}\\left[\\frac{3}{2}\\cosh\\left(\\frac{\\sqrt{13}}{2}t\\right)+\\frac{5}{2\\sqrt{13}}\\sinh\\left(\\frac{\\sqrt{13}}{2}t\\right)\\right].\\]\nجذور المقام حقيقية، ولهذا يظهر الناتج بالزائدى \\(\\cosh\\) و\\(\\sinh\\) لا بالجيب وجيب التمام.",
+    "en": "Divide the numerator and the denominator by 2 so that the coefficient of \\(s^{2}\\) is one:\n\\[F(s)=\\frac{\\frac{3}{2}s-1}{s^{2}-3s-1}.\\]\nComplete the square in the denominator:\n\\[s^{2}-3s-1=\\left(s-\\frac{3}{2}\\right)^{2}-\\frac{9}{4}-1=\\left(s-\\frac{3}{2}\\right)^{2}-\\frac{13}{4}.\\]\nWrite the numerator in terms of \\(\\left(s-\\frac{3}{2}\\right)\\):\n\\[\\frac{3}{2}s-1=\\frac{3}{2}\\left(s-\\frac{3}{2}\\right)+\\frac{5}{4}.\\]\nSplit the fraction into a part whose numerator is \\(\\left(s-\\frac{3}{2}\\right)\\) and a part whose numerator is constant:\n\\[F(s)=\\frac{3}{2}\\cdot\\frac{s-\\frac{3}{2}}{\\left(s-\\frac{3}{2}\\right)^{2}-\\frac{13}{4}}+\\frac{5}{4}\\cdot\\frac{1}{\\left(s-\\frac{3}{2}\\right)^{2}-\\frac{13}{4}}.\\]\nUse the shift rules with the hyperbolic functions:\n\\[\\mathcal{L}^{-1}\\left\\{\\frac{s-a}{(s-a)^{2}-b^{2}}\\right\\}=e^{at}\\cosh bt,\\qquad \\mathcal{L}^{-1}\\left\\{\\frac{b}{(s-a)^{2}-b^{2}}\\right\\}=e^{at}\\sinh bt.\\]\nHere \\(a=\\frac{3}{2}\\) and \\(b^{2}=\\frac{13}{4}\\), so \\(b=\\frac{\\sqrt{13}}{2}\\). The numerator of the second part is \\(\\frac{5}{4}\\), not \\(b\\), so multiply and divide by \\(b\\): \\(\\dfrac{5/4}{\\sqrt{13}/2}=\\dfrac{5}{2\\sqrt{13}}\\).\n\\[f(t)=e^{\\frac{3}{2}t}\\left[\\frac{3}{2}\\cosh\\left(\\frac{\\sqrt{13}}{2}t\\right)+\\frac{5}{2\\sqrt{13}}\\sinh\\left(\\frac{\\sqrt{13}}{2}t\\right)\\right].\\]\nThe roots of the denominator are real, which is why the answer comes out in \\(\\cosh\\) and \\(\\sinh\\), not in \\(\\cos\\) and \\(\\sin\\)."
+   }
+  },
+  {
+   "key": "math-3/math3-2027/q3",
+   "no": "2",
+   "type": "essay",
+   "question": {
+    "ar": "٢- أوجد متسلسلة فورييه الجيبية للدالة \\(f(x)=\\cos x\\) على الفترة \\(x\\in[0,\\pi]\\).",
+    "en": "2- Find the Fourier Sine series of \\(f(x)=\\cos x\\) for \\(x\\in[0,\\pi]\\)"
+   },
+   "modelAnswer": {
+    "ar": "المتسلسلة المطلوبة جيبية فقط، فمعاملا جيب التمام \\(a_{0}\\) و\\(a_{n}\\) يساويان صفرًا، والمطلوب حساب \\(b_{n}\\) وحده:\n\\[b_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}\\cos x\\,\\sin(nx)\\,dx.\\]\nنحوّل حاصل الضرب إلى مجموع:\n\\[\\cos x\\sin(nx)=\\frac{1}{2}\\left[\\sin\\left((n+1)x\\right)+\\sin\\left((n-1)x\\right)\\right].\\]\nونكامل حدًّا حدًّا، مع \\(\\int_{0}^{\\pi}\\sin(kx)\\,dx=\\dfrac{1-(-1)^{k}}{k}\\):\n\\[b_{n}=\\frac{1}{\\pi}\\left[\\frac{1-(-1)^{n+1}}{n+1}+\\frac{1-(-1)^{n-1}}{n-1}\\right].\\]\nوبما أن \\((-1)^{n+1}=(-1)^{n-1}\\) يصير \\(1-(-1)^{n+1}=1+(-1)^{n}\\)، وبجمع الكسرين:\n\\[b_{n}=\\frac{2n}{\\pi\\left(n^{2}-1\\right)}\\left[(-1)^{n}+1\\right],\\qquad n\\neq1.\\]\nثم نفصل الحالات:\n- لو كان \\(n\\) فرديًّا فإن \\((-1)^{n}=-1\\) فيكون \\(b_{n}=0\\).\n- لو كان \\(n=1\\) فإن \\(\\int_{0}^{\\pi}\\cos x\\sin x\\,dx=\\frac{1}{2}\\int_{0}^{\\pi}\\sin 2x\\,dx=0\\)، إذن \\(b_{1}=0\\).\n- لو كان \\(n\\) زوجيًّا فإن \\((-1)^{n}=1\\) فيكون \\(b_{n}=\\dfrac{4n}{\\pi\\left(n^{2}-1\\right)}\\).\nنكتب الدليل الزوجى على الصورة \\(n=2m\\):\n\\[b_{2m}=\\frac{8m}{\\pi\\left(4m^{2}-1\\right)}.\\]\nفتصير المتسلسلة، بعد إعادة تسمية \\(2m\\) بالرمز \\(n\\):\n\\[\\cos x\\sim\\frac{8}{\\pi}\\sum_{n=1}^{\\infty}\\frac{n\\,\\sin(2nx)}{4n^{2}-1},\\qquad 0<x<\\pi.\\]\nتحقق سريع: أول حد عند \\(n=1\\) هو \\(\\dfrac{8}{\\pi}\\cdot\\dfrac{\\sin 2x}{3}\\)، وهو نفس \\(b_{2}\\sin 2x\\) من الحساب المباشر.",
+    "en": "The series asked for is a sine series only, so the cosine coefficients \\(a_{0}\\) and \\(a_{n}\\) are zero and only \\(b_{n}\\) is needed:\n\\[b_{n}=\\frac{2}{\\pi}\\int_{0}^{\\pi}\\cos x\\,\\sin(nx)\\,dx.\\]\nTurn the product into a sum:\n\\[\\cos x\\sin(nx)=\\frac{1}{2}\\left[\\sin\\left((n+1)x\\right)+\\sin\\left((n-1)x\\right)\\right].\\]\nIntegrate term by term, using \\(\\int_{0}^{\\pi}\\sin(kx)\\,dx=\\dfrac{1-(-1)^{k}}{k}\\):\n\\[b_{n}=\\frac{1}{\\pi}\\left[\\frac{1-(-1)^{n+1}}{n+1}+\\frac{1-(-1)^{n-1}}{n-1}\\right].\\]\nSince \\((-1)^{n+1}=(-1)^{n-1}\\), we get \\(1-(-1)^{n+1}=1+(-1)^{n}\\), and adding the two fractions:\n\\[b_{n}=\\frac{2n}{\\pi\\left(n^{2}-1\\right)}\\left[(-1)^{n}+1\\right],\\qquad n\\neq1.\\]\nNow separate the cases:\n- If \\(n\\) is odd then \\((-1)^{n}=-1\\), so \\(b_{n}=0\\).\n- If \\(n=1\\) then \\(\\int_{0}^{\\pi}\\cos x\\sin x\\,dx=\\frac{1}{2}\\int_{0}^{\\pi}\\sin 2x\\,dx=0\\), so \\(b_{1}=0\\).\n- If \\(n\\) is even then \\((-1)^{n}=1\\), so \\(b_{n}=\\dfrac{4n}{\\pi\\left(n^{2}-1\\right)}\\).\nWrite the even index as \\(n=2m\\):\n\\[b_{2m}=\\frac{8m}{\\pi\\left(4m^{2}-1\\right)}.\\]\nSo the series is, after renaming \\(2m\\) back to \\(n\\):\n\\[\\cos x\\sim\\frac{8}{\\pi}\\sum_{n=1}^{\\infty}\\frac{n\\,\\sin(2nx)}{4n^{2}-1},\\qquad 0<x<\\pi.\\]\nQuick check: the first term at \\(n=1\\) is \\(\\dfrac{8}{\\pi}\\cdot\\dfrac{\\sin 2x}{3}\\), which is \\(b_{2}\\sin 2x\\) from the direct calculation."
+   }
+  },
+  {
+   "key": "math-3/math3-2027/q4",
+   "no": "3(a)",
+   "type": "essay",
+   "question": {
+    "ar": "٣- (أ) أوجد تحويل لابلاس للدالة \\(f(t)=t^{n}\\) حيث \\(n\\) عدد صحيح موجب.",
+    "en": "3- (a) Find the Laplace transform of the function \\(f(t)=t^{n}\\), where \\(n\\) is positive integer."
+   },
+   "modelAnswer": {
+    "ar": "من التعريف، مع \\(s>0\\):\n\\[F_{n}(s)=\\int_{0}^{\\infty}t^{n}e^{-st}\\,dt.\\]\nنكامل بالأجزاء مع \\(u=t^{n}\\) و\\(dv=e^{-st}dt\\)، فيكون \\(du=n\\,t^{n-1}dt\\) و\\(v=-\\dfrac{e^{-st}}{s}\\):\n\\[F_{n}(s)=\\left[-\\frac{t^{n}e^{-st}}{s}\\right]_{0}^{\\infty}+\\frac{n}{s}\\int_{0}^{\\infty}t^{n-1}e^{-st}\\,dt.\\]\nالحد الطرفى يروح لصفر عند الطرفين لأن \\(s>0\\)، فيتبقى:\n\\[F_{n}(s)=\\frac{n}{s}F_{n-1}(s).\\]\nنكرر العلاقة حتى يصل الأس إلى صفر:\n\\[F_{n}(s)=\\frac{n}{s}\\cdot\\frac{n-1}{s}\\cdot\\frac{n-2}{s}\\cdots\\frac{1}{s}\\cdot F_{0}(s).\\]\nوحيث \\(F_{0}(s)=\\mathcal{L}\\{1\\}=\\dfrac{1}{s}\\)، والبسط حاصل ضرب \\(1\\cdot2\\cdots n=n!\\)، والمقام فيه \\(s\\) مكررة \\(n+1\\) مرة:\n\\[\\mathcal{L}\\{t^{n}\\}=\\frac{n!}{s^{n+1}}.\\]\nتحقق على الأسس الصغيرة:\n- \\(n=0\\): \\(\\mathcal{L}\\{1\\}=\\dfrac{1}{s}\\).\n- \\(n=1\\): \\(\\mathcal{L}\\{t\\}=\\dfrac{1}{s^{2}}\\).\n- \\(n=2\\): \\(\\mathcal{L}\\{t^{2}\\}=\\dfrac{2}{s^{3}}\\).\n- \\(n=3\\): \\(\\mathcal{L}\\{t^{3}\\}=\\dfrac{6}{s^{4}}\\).\nكل سطر يوافق \\(n!/s^{n+1}\\)، وأس \\(s\\) دائمًا أعلى من أس \\(t\\) بواحد.",
+    "en": "From the definition, with \\(s>0\\):\n\\[F_{n}(s)=\\int_{0}^{\\infty}t^{n}e^{-st}\\,dt.\\]\nIntegrate by parts with \\(u=t^{n}\\) and \\(dv=e^{-st}dt\\), so \\(du=n\\,t^{n-1}dt\\) and \\(v=-\\dfrac{e^{-st}}{s}\\):\n\\[F_{n}(s)=\\left[-\\frac{t^{n}e^{-st}}{s}\\right]_{0}^{\\infty}+\\frac{n}{s}\\int_{0}^{\\infty}t^{n-1}e^{-st}\\,dt.\\]\nThe boundary term is zero at both ends because \\(s>0\\), so\n\\[F_{n}(s)=\\frac{n}{s}F_{n-1}(s).\\]\nRepeat until the power reaches zero:\n\\[F_{n}(s)=\\frac{n}{s}\\cdot\\frac{n-1}{s}\\cdot\\frac{n-2}{s}\\cdots\\frac{1}{s}\\cdot F_{0}(s).\\]\nWith \\(F_{0}(s)=\\mathcal{L}\\{1\\}=\\dfrac{1}{s}\\), the numerator is \\(1\\cdot2\\cdots n=n!\\) and the denominator carries \\(s\\) repeated \\(n+1\\) times:\n\\[\\mathcal{L}\\{t^{n}\\}=\\frac{n!}{s^{n+1}}.\\]\nCheck on small powers:\n- \\(n=0\\): \\(\\mathcal{L}\\{1\\}=\\dfrac{1}{s}\\).\n- \\(n=1\\): \\(\\mathcal{L}\\{t\\}=\\dfrac{1}{s^{2}}\\).\n- \\(n=2\\): \\(\\mathcal{L}\\{t^{2}\\}=\\dfrac{2}{s^{3}}\\).\n- \\(n=3\\): \\(\\mathcal{L}\\{t^{3}\\}=\\dfrac{6}{s^{4}}\\).\nEvery line agrees with \\(n!/s^{n+1}\\), and the power of \\(s\\) is always one higher than the power of \\(t\\)."
+   }
+  },
+  {
+   "key": "math-3/math3-2027/q5",
+   "no": "3(b)",
+   "type": "essay",
+   "question": {
+    "ar": "(ب) أوجد معاملات متسلسلة فورييه \\(C_{n}\\).",
+    "en": "(b) Find the Fourier series coefficients \\(C_{n}\\)."
+   },
+   "modelAnswer": {
+    "ar": "الورقة لا تحدد دالة بعينها، فتُكتب المعاملات من تعريفها. لدالة دورية \\(p(t)\\) دورتها \\(T\\)، حيث \\(p(t)=\\sum_{n=-\\infty}^{\\infty}C_{n}e^{2\\pi jn f_{s}t}\\) و\\(f_{s}=\\dfrac{1}{T}\\):\n\\[C_{n}=\\frac{1}{T}\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)\\,e^{-2\\pi jn f_{s}t}\\,dt.\\]\nومن أين جاءت: نضرب الطرفين فى \\(e^{-2\\pi jn f_{s}t}\\) ونكامل على دورة كاملة؛ كل الحدود تعطى صفرًا لأن الأس لا يلغى إلا عند نفس الدليل \\(n\\)، ويتبقى \\(C_{n}\\int dt=C_{n}T\\)، وبالقسمة على \\(T\\) نحصل على الصيغة.\nوعندما تكون الدورة \\(2\\pi\\) تصبح الصيغة \\(C_{n}=\\dfrac{1}{2\\pi}\\int_{0}^{2\\pi}p(t)e^{-jnt}dt\\).\nوترتبط المعاملات المركبة بالحقيقية كالآتى:\n\\[C_{0}=\\frac{a_{0}}{2},\\qquad C_{n}=\\frac{a_{n}-jb_{n}}{2},\\qquad C_{-n}=\\frac{a_{n}+jb_{n}}{2}\\qquad(n\\ge1).\\]\nلاحظ الإشارة السالبة فى أس التكامل مقابل الموجبة فى المتسلسلة، وهذا الفرق هو أشهر خطأ فى هذا الجزء.",
+    "en": "The paper does not name a particular function, so the coefficients are written from their definition. For a periodic signal \\(p(t)\\) of period \\(T\\), with \\(p(t)=\\sum_{n=-\\infty}^{\\infty}C_{n}e^{2\\pi jn f_{s}t}\\) and \\(f_{s}=\\dfrac{1}{T}\\):\n\\[C_{n}=\\frac{1}{T}\\int_{-\\frac{T}{2}}^{\\frac{T}{2}}p(t)\\,e^{-2\\pi jn f_{s}t}\\,dt.\\]\nWhere it comes from: multiply both sides by \\(e^{-2\\pi jn f_{s}t}\\) and integrate over one full period. Every term vanishes because the exponents cancel only for the same index \\(n\\), what remains is \\(C_{n}\\int dt=C_{n}T\\), and dividing by \\(T\\) gives the formula.\nWhen the period is \\(2\\pi\\) the same formula reads \\(C_{n}=\\dfrac{1}{2\\pi}\\int_{0}^{2\\pi}p(t)e^{-jnt}dt\\).\nThe complex coefficients relate to the real ones as follows:\n\\[C_{0}=\\frac{a_{0}}{2},\\qquad C_{n}=\\frac{a_{n}-jb_{n}}{2},\\qquad C_{-n}=\\frac{a_{n}+jb_{n}}{2}\\qquad(n\\ge1).\\]\nNote the minus sign in the exponent of the integral against the plus sign in the series; mixing the two up is the usual mistake here."
+   }
+  },
+  {
+   "key": "math-3/math3-2027/q6",
+   "no": "4",
+   "type": "essay",
+   "question": {
+    "ar": "٤- أوجد الإشارة الحقيقية \\(x_{s}(f)\\) عند حالة أعلى تردد.",
+    "en": "4- Find the Real Signal \\(x_{s}(f)\\) at the case of highest frequency."
+   },
+   "modelAnswer": {
+    "ar": "الورقة لا تحدد إشارة بعينها، فالمطلوب القانون العام. نبدأ من أخذ العينات: تُضرب الإشارة \\(x(t)\\) فى دالة أخذ العينات الدورية \\(p(t)\\) دورتها \\(T\\):\n\\[x_{s}(t)=x(t)\\,p(t),\\qquad p(t)=\\sum_{n=-\\infty}^{\\infty}C_{n}e^{2\\pi jn f_{s}t},\\qquad f_{s}=\\frac{1}{T}.\\]\nنعوّض ونأخذ تحويل فورييه؛ والضرب فى \\(e^{2\\pi jn f_{s}t}\\) فى الزمن معناه إزاحة فى التردد بمقدار \\(n f_{s}\\)، إذن\n\\[X_{s}(f)=\\sum_{n=-\\infty}^{\\infty}C_{n}\\,X\\left(f-n f_{s}\\right).\\]\nأى أن طيف الإشارة المأخوذة عيناتها نسخ من الطيف الأصلى \\(X(f)\\)، نسخة عند كل مضاعف لتردد أخذ العينات، ووزن كل نسخة \\(C_{n}\\).\nوالإشارة حقيقية، فطيفها مرافق متماثل \\(X(-f)=X^{*}(f)\\): المقدار متماثل حول الصفر، والطور إشارته تتعكس.\nأما حالة أعلى تردد: لو كان أعلى تردد فى الإشارة \\(f_{max}\\)، فعرض كل نسخة \\(2f_{max}\\)، ولكى لا تتداخل النسخ:\n\\[f_{s}\\ge 2f_{max},\\qquad T\\le\\frac{1}{2f_{max}}.\\]\nوهذا شرط نايكويست: تردد أخذ العينات لا يقل عن ضعف أعلى تردد، وأعلى تردد يمكن تمثيله هو \\(f_{s}/2\\).\nولو كان \\(f_{s}<2f_{max}\\) تداخلت النسخ، وانطوت الترددات العالية على هيئة ترددات منخفضة (aliasing)، فلا تُسترجع الإشارة الأصلية صحيحة.",
+    "en": "The paper does not name a particular signal, so the answer is the general law. Start from sampling: the signal \\(x(t)\\) is multiplied by the periodic sampling function \\(p(t)\\) of period \\(T\\):\n\\[x_{s}(t)=x(t)\\,p(t),\\qquad p(t)=\\sum_{n=-\\infty}^{\\infty}C_{n}e^{2\\pi jn f_{s}t},\\qquad f_{s}=\\frac{1}{T}.\\]\nSubstitute and take the Fourier transform. Multiplying by \\(e^{2\\pi jn f_{s}t}\\) in time shifts the spectrum in frequency by \\(n f_{s}\\), so\n\\[X_{s}(f)=\\sum_{n=-\\infty}^{\\infty}C_{n}\\,X\\left(f-n f_{s}\\right).\\]\nSo the spectrum of the sampled signal is a set of copies of \\(X(f)\\), one copy at every multiple of the sampling frequency, each weighted by \\(C_{n}\\).\nThe signal is real, so its spectrum is conjugate symmetric, \\(X(-f)=X^{*}(f)\\): the magnitude is symmetric about zero and the phase changes sign.\nNow the highest-frequency case. If the highest frequency in the signal is \\(f_{max}\\), each copy is \\(2f_{max}\\) wide, and the copies must not overlap:\n\\[f_{s}\\ge 2f_{max},\\qquad T\\le\\frac{1}{2f_{max}}.\\]\nThat is the Nyquist condition: the sampling frequency may not be less than twice the highest frequency, and the highest frequency that can be represented is \\(f_{s}/2\\).\nIf \\(f_{s}<2f_{max}\\) the copies overlap, high frequencies fold back as low ones (aliasing), and the original signal cannot be recovered correctly."
+   }
+  },
+  {
+   "key": "math-3/math3-2027/q7",
+   "no": "5",
+   "type": "essay",
+   "question": {
+    "ar": "٥- أوجد تحويل Z باستخدام symbolic tool box للدالة \\(X(nT)=a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\).",
+    "en": "5- Find Z-transform using symbolic tool box \\(X(nT)=a^{n}\\cos\\left(\\dfrac{n\\pi}{2}\\right)\\)."
+   },
+   "modelAnswer": {
+    "ar": "بأدوات MATLAB الرمزية:\nsyms n a z\nf = a^n * cos(n*pi/2);\nX = ztrans(f, n, z)\nالسطر الأول يعرّف الرموز، والثانى يكتب الدالة، والثالث يحسب تحويل Z:\n\\[X(z)=\\frac{z^{2}}{z^{2}+a^{2}}=\\frac{1}{1+a^{2}z^{-2}},\\qquad |z|>|a|.\\]\nوباليد للتحقق، من التعريف:\n\\[X(z)=\\sum_{n=0}^{\\infty}a^{n}\\cos\\left(\\frac{n\\pi}{2}\\right)z^{-n}.\\]\nقيمة \\(\\cos\\left(\\frac{n\\pi}{2}\\right)\\) تتكرر كل أربع خطوات: \\(1,0,-1,0\\). فالحدود الفردية بصفر، والزوجية وحدها تبقى.\nنكتب \\(n=2k\\) فيكون \\(\\cos(k\\pi)=(-1)^{k}\\):\n\\[X(z)=\\sum_{k=0}^{\\infty}a^{2k}(-1)^{k}z^{-2k}=\\sum_{k=0}^{\\infty}\\left(-a^{2}z^{-2}\\right)^{k}.\\]\nوهذه متسلسلة هندسية أول حدها ١ ونسبتها \\(r=-a^{2}z^{-2}\\)، ومجموعها \\(\\dfrac{1}{1-r}\\):\n\\[X(z)=\\frac{1}{1+a^{2}z^{-2}}=\\frac{z^{2}}{z^{2}+a^{2}},\\qquad |z|>|a|.\\]\nالحساب اليدوى يعطى نفس ناتج MATLAB، ومنطقة التقارب \\(|z|>|a|\\).",
+    "en": "With the MATLAB symbolic toolbox:\nsyms n a z\nf = a^n * cos(n*pi/2);\nX = ztrans(f, n, z)\nThe first line declares the symbols, the second writes the sequence, and the third computes the Z-transform:\n\\[X(z)=\\frac{z^{2}}{z^{2}+a^{2}}=\\frac{1}{1+a^{2}z^{-2}},\\qquad |z|>|a|.\\]\nBy hand, from the definition:\n\\[X(z)=\\sum_{n=0}^{\\infty}a^{n}\\cos\\left(\\frac{n\\pi}{2}\\right)z^{-n}.\\]\nThe value of \\(\\cos\\left(\\frac{n\\pi}{2}\\right)\\) repeats every four steps: \\(1,0,-1,0\\). So the odd terms are zero and only the even ones survive.\nWrite \\(n=2k\\), so that \\(\\cos(k\\pi)=(-1)^{k}\\):\n\\[X(z)=\\sum_{k=0}^{\\infty}a^{2k}(-1)^{k}z^{-2k}=\\sum_{k=0}^{\\infty}\\left(-a^{2}z^{-2}\\right)^{k}.\\]\nThis is a geometric series whose first term is 1 and whose ratio is \\(r=-a^{2}z^{-2}\\), so its sum is \\(\\dfrac{1}{1-r}\\):\n\\[X(z)=\\frac{1}{1+a^{2}z^{-2}}=\\frac{z^{2}}{z^{2}+a^{2}},\\qquad |z|>|a|.\\]\nThe hand calculation gives the same result as MATLAB, with region of convergence \\(|z|>|a|\\)."
+   }
+  }
+ ]
+}

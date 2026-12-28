@@ -133,6 +133,9 @@ def main():
             paper['tagAr'] = '٢٠٢٧ أهلية'
             paper['tagEn'] = '2027 qualifying'
 
+    # بنكا الأسئلة بتوع OOP بيقعدوا فى «امتحانات شاملة»: عرض بس، من غير أى
+    # تغيير فى الـ scope أو الدرجات أو المحتوى.
+    oop['banksInFinals'] = True
     oop['pastFinalsInPapers'] = True
     tw['pastFinalsInPapers'] = True
     # سنين الأوراق اللى بقت امتحانات: بترتب كروتها فى مجموعة الامتحانات السابقة

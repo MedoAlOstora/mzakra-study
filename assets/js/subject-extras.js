@@ -288,6 +288,40 @@
     if (badge) badge.textContent = examCount(comp.querySelectorAll('.grid .card').length);
   }
 
+  /* بنوك الأسئلة اللى مسجّلة scope: quiz بتظهر فى مجموعة الكويزات. المادة اللى
+     عليها banksInFinals: true (OOP) بتتنقل كروتها لمجموعة «امتحانات شاملة»
+     زى ما هى: نفس الكارت ونفس اللينك ونفس المحتوى، من غير أى تغيير غير مكانه. */
+  function moveBanksToFinals() {
+    if (!subject.banksInFinals) return;
+    var panel = document.getElementById('panel-exams');
+    if (!panel) return;
+    var comp = null;
+    Array.prototype.forEach.call(panel.querySelectorAll('section.group'), function (sec) {
+      var h = sec.querySelector('h2');
+      if (h && String(h.textContent).replace(/\s+/g, ' ').indexOf('امتحانات شاملة') >= 0) comp = sec;
+    });
+    if (!comp) return;
+    var grid = comp.querySelector('.grid');
+    if (!grid) return;
+    var moved = 0;
+    (subject.finals || []).forEach(function (f) {
+      if (f.scope !== 'quiz') return;
+      if (!/bank|بنك/i.test(String(f.id) + ' ' + String(f.titleAr) + ' ' + String(f.titleEn))) return;
+      var links = panel.querySelectorAll('a[href]');
+      for (var i = 0; i < links.length; i++) {
+        var href = links[i].getAttribute('href') || '';
+        try { href = decodeURIComponent(href); } catch (e) {}
+        if (href.indexOf('exam=' + f.id) < 0) continue;
+        var card = links[i].closest('.card');
+        if (card && !grid.contains(card)) { grid.appendChild(card); moved++; }
+        break;
+      }
+    });
+    if (!moved) return;
+    var badge = comp.querySelector('.count');
+    if (badge) badge.textContent = examCount(grid.querySelectorAll('.card').length);
+  }
+
   /* السطر اللى فوق التابات بيحسب الملخصات من المحاضرات بس، والامتحانات من
      الكويزات والامتحانات الشاملة بس، فماكانش بيطابق كروت التابات: كارت
      «الملخص الشامل» وكروت hideInList مالهمش عد، والميدتيرم والأوراق السابقة
@@ -367,11 +401,12 @@
     markBanks();
     markPastExams();
     markTags();
+    moveBanksToFinals();
     relocatePastFinals();
     /* كروت الملخصات بيتأخروا لحظة (full-summary.js بيضيف كارت الملخص الشامل
        بعد الرسم)، فبنعيد المزامنة كام مرة لحد ما الكروت تستقر. */
     [0, 120, 350, 700, 1200].forEach(function (d) {
-      setTimeout(function () { relocatePastFinals(); syncCounts(); }, d);
+      setTimeout(function () { moveBanksToFinals(); relocatePastFinals(); syncCounts(); }, d);
     });
   })();
 })();

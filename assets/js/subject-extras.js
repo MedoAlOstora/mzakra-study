@@ -46,7 +46,6 @@
       + esc(m.tagAr || 'امتحان الميدتيرم') + '</span></div>' + pages + '</div>'
       + '<h3>' + esc(m.titleAr) + '</h3>'
       + (m.titleEn ? '<p class="name-en" dir="ltr">' + esc(m.titleEn) + '</p>' : '')
-      + '<p>' + esc(m.noteAr || 'الورقة الأصلية زى ما هى، بدون تعديل.') + '</p>'
       + '<div class="card-foot">'
       + '<a class="btn btn--accent" href="' + esc(m.path) + '" target="_blank" rel="noopener">عرض الورقة</a> '
       + '<a class="btn" href="' + esc(m.path) + '" download="' + esc(m.name || '') + '">تحميل</a>'
@@ -64,7 +63,6 @@
       + '<span class="meta">' + String(n) + ' سؤال</span></div>'
       + '<h3>' + esc(p.titleAr) + '</h3>'
       + (p.titleEn ? '<p class="name-en" dir="ltr">' + esc(p.titleEn) + '</p>' : '')
-      + '<p>' + esc(p.noteAr || 'الأسئلة زى ما هى، وكل سؤال جنبه زر إظهار الإجابة. مفيش درجات ولا لوحة متصدرين.') + '</p>'
       + '<div class="card-foot"><a class="btn btn--accent" href="paper.html?subject='
       + encodeURIComponent(subject.id) + '&paper=' + encodeURIComponent(p.id)
       + '">افتح الأسئلة</a></div></article>';
@@ -79,7 +77,6 @@
       + '<span class="meta">' + String(n) + ' أسئلة</span></div>'
       + '<h3>' + esc(p.titleAr) + '</h3>'
       + (p.titleEn ? '<p class="name-en" dir="ltr">' + esc(p.titleEn) + '</p>' : '')
-      + '<p>' + esc(p.noteAr || 'أسئلة الميدتيرم زى ما هى، وكل سؤال جنبه زر إظهار الإجابة. مفيش درجات ولا لوحة متصدرين.') + '</p>'
       + '<div class="card-foot"><a class="btn btn--accent" href="paper.html?subject='
       + encodeURIComponent(subject.id) + '&paper=' + encodeURIComponent(p.id)
       + '">افتح الأسئلة</a></div></article>';
@@ -112,7 +109,6 @@
     if (!pastPapers.length) return '';
     return '<section class="group" data-papers><div class="group-head"><h2>امتحانات سابقة</h2>'
       + '<span class="count">' + paperCount(pastPapers.length) + '</span></div>'
-      + '<p class="group-sub">' + PAPERS_NOTE + '</p>'
       + '<div class="grid">' + pastPapers.map(paperCard).join('') + '</div></section>';
   }
 
@@ -280,8 +276,6 @@
 
     var count = group.querySelector('.count');
     if (count) count.textContent = paperCount(grid.querySelectorAll('.card').length);
-    var note = group.querySelector('.group-sub');
-    if (note) note.textContent = PAPERS_NOTE_MIXED;
 
     /* مجموعة «امتحانات شاملة» بقت ناقصة بعدد الكروت اللى اتنقلت. */
     var comp = null;

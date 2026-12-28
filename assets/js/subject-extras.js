@@ -262,10 +262,21 @@
     }
     if (!grid) return;
 
-    /* كروت الأوراق (٢٠٢٧) موجودة أصلاً، والامتحانات بتتضاف بعدها بترتيب
-       الأحدث، فيبقى الترتيب ٢٠٢٧ ثم ٢٠٢٦ ثم ٢٠٢٥. */
-    moved.sort(function (a, b) { return b.year - a.year; });
-    moved.forEach(function (m) { grid.appendChild(m.card); });
+    /* الترتيب فى المجموعة بالأحدث: كروت الأوراق سنة كتابها من paper.year،
+       وكروت الامتحانات اللى اتنقلت سنة الامتحان نفسها. بنعيد ترتيب الكل عشان
+       «٢٠٢٧ أهلية» تطلع فوق ٢٠٢٦ و٢٠٢٥ مش تحتهم. */
+    var items = [];
+    Array.prototype.forEach.call(grid.children, function (el) {
+      if (!el.classList || !el.classList.contains('card')) return;
+      var pid = el.getAttribute('data-paper'), yr = 0, k;
+      if (pid) {
+        for (k = 0; k < papers.length; k++) if (papers[k].id === pid) yr = Number(papers[k].year) || 0;
+      }
+      items.push({ el: el, year: yr });
+    });
+    moved.forEach(function (m) { items.push({ el: m.card, year: m.year }); });
+    items.sort(function (a, b) { return b.year - a.year; });
+    items.forEach(function (it) { grid.appendChild(it.el); });
 
     var count = group.querySelector('.count');
     if (count) count.textContent = paperCount(grid.querySelectorAll('.card').length);

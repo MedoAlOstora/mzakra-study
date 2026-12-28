@@ -2,7 +2,12 @@
 # -*- coding: utf-8 -*-
 """Put the two 2027 papers where Mohamed wants them (Dec 28, 2026).
 
-1) OOP 2027 stops being a past paper and becomes a comprehensive exam:
+1) OOP 2027 is a registered exam (key oop/oop-2027, scope final, 70 marks,
+   leaderboard) shown in the «امتحانات سابقة» group: pastPaper: true plus
+   pastFinalsInPapers on the subject, which subject-extras.js uses to move its
+   card down. Mohamed named it «٢٠٢٧ أهلية».
+
+   Earlier note:
    subject.finals gets an entry with key 'oop/oop-2027' and scope 'final'.
    Same 71 questions, 70 objective marks, the written C# question stays
    reveal-only. The true/false statements become two-choice questions
@@ -106,10 +111,12 @@ def main():
         'id': PAPER_ID,
         'key': EXAM_KEY,
         'scope': 'final',
-        'tagAr': 'امتحان 2027',
-        'tagEn': '2027 exam',
-        'titleAr': 'امتحان البرمجة الكائنية — نهائي 24/12/2026',
-        'titleEn': 'Object-Oriented Programming — Final Exam, 24/12/2026',
+        'year': 2027,
+        'pastPaper': True,
+        'tagAr': '٢٠٢٧ أهلية',
+        'tagEn': '2027 qualifying',
+        'titleAr': 'امتحان البرمجة الكائنية — ٢٠٢٧ أهلية',
+        'titleEn': 'Object-Oriented Programming — 2027 Qualifying Exam',
         'totalMarks': total,
         'questions': qs,
     }
@@ -118,7 +125,15 @@ def main():
     if not oop['papers']:
         oop.pop('papers', None)
 
+    oop['pastFinalsInPapers'] = True
     tw['pastFinalsInPapers'] = True
+    # سنين الأوراق اللى بقت امتحانات: بترتب كروتها فى مجموعة الامتحانات السابقة
+    # (الأحدث الأول)، لأن ترتيب finals مش بالضرورة ترتيب السنين.
+    for f in tw['finals']:
+        if f['id'] == 'final-03':
+            f['year'] = 2026
+        elif f['id'] == 'final-04':
+            f['year'] = 2025
 
     out = 'window.MZ_CONTENT = ' + json.dumps(doc, ensure_ascii=False, separators=(',', ':')) + ';\n'
     open(CONTENT, 'w', encoding='utf-8').write(out)

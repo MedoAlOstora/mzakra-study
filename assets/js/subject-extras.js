@@ -85,12 +85,34 @@
       + '">افتح الأسئلة</a></div></article>';
   }
 
+  var AR_DIGITS = '٠١٢٣٤٥٦٧٨٩';
+  function digits(n) {
+    return String(n).replace(/[0-9]/g, function (d) { return AR_DIGITS.charAt(Number(d)); });
+  }
+  /* عدّاد المجموعة بالعربى زى باقى الموقع: ورقة واحدة / ورقتان / ٣ ورقات /
+     ١١ ورقة، وامتحان شامل واحد / امتحانان شاملان / ٥ امتحانات شاملة. */
+  function paperCount(n) {
+    if (n === 1) return 'ورقة واحدة';
+    if (n === 2) return 'ورقتان';
+    return digits(n) + (n <= 10 ? ' ورقات' : ' ورقة');
+  }
+  function examCount(n) {
+    if (n === 1) return 'امتحان شامل واحد';
+    if (n === 2) return 'امتحانان شاملان';
+    return digits(n) + (n <= 10 ? ' امتحانات شاملة' : ' امتحانًا شاملًا');
+  }
+  /* ورقة ملهاش درجات، وامتحان سابق مسجّل ليه درجات ولوحة متصدرين: الشرح تحت
+     عنوان المجموعة بيتغيّر لو الاتنين موجودين مع بعض. */
+  var PAPERS_NOTE = 'أوراق الامتحانات السابقة زى ما هى: الأسئلة ومعاها زر إظهار الإجابة. '
+    + 'مفيش درجات ولا محاولات ولا لوحة متصدرين.';
+  var PAPERS_NOTE_MIXED = 'أوراق الامتحانات السابقة زى ما هى: الأسئلة ومعاها زر إظهار الإجابة. '
+    + 'اللى عليها درجات بتتصحح وبتتحفظ نتيجتها فى لوحة المتصدرين، واللى ملهاش درجات مفيش عليها تسجيل.';
+
   function papersGroup() {
     if (!pastPapers.length) return '';
     return '<section class="group" data-papers><div class="group-head"><h2>امتحانات سابقة</h2>'
-      + '<span class="count">' + String(pastPapers.length) + ' ورقة</span></div>'
-      + '<p class="group-sub">أوراق الامتحانات السابقة زى ما هى: الأسئلة ومعاها زر إظهار الإجابة. '
-      + 'مفيش درجات ولا محاولات ولا لوحة متصدرين.</p>'
+      + '<span class="count">' + paperCount(pastPapers.length) + '</span></div>'
+      + '<p class="group-sub">' + PAPERS_NOTE + '</p>'
       + '<div class="grid">' + pastPapers.map(paperCard).join('') + '</div></section>';
   }
 
@@ -202,6 +224,65 @@
     });
   }
 
+  /* امتحانات سابقة مسجّلة كامتحان (ليها مفتاح ودرجات ولوحة متصدرين) — زى
+     امتحانى الكتابة التقنية ٢٠٢٥ و٢٠٢٦ — و Mohamed عايزها تظهر فى مجموعة
+     «امتحانات سابقة»: بننقل كارت الامتحان زى ما هو، بنفس اللينك ونفس المفتاح،
+     من مجموعة «امتحانات شاملة» للمجموعة التانية. مفيش أى حاجة بتتغير فى
+     المحاولات ولا الدرجات، لأن الصفحة اللى بيفتحها الكارت هى هى.
+     المادة اللى تفعّل ده عليها pastFinalsInPapers: true فى content.js. */
+  function relocatePastFinals() {
+    if (!subject.pastFinalsInPapers) return;
+    var panel = document.getElementById('panel-exams');
+    if (!panel) return;
+    var finals = (subject.finals || []).filter(function (f) { return f.pastPaper; });
+    if (!finals.length) return;
+
+    var group = panel.querySelector('[data-papers]');
+    var grid = group && group.querySelector('.grid');
+    var moved = [];
+    finals.forEach(function (f) {
+      var links = panel.querySelectorAll('a[href]');
+      for (var i = 0; i < links.length; i++) {
+        var href = links[i].getAttribute('href') || '';
+        try { href = decodeURIComponent(href); } catch (e) {}
+        if (href.indexOf('exam=' + f.id) < 0) continue;
+        var card = links[i].closest('.card');
+        if (card && (!grid || !grid.contains(card))) {
+          moved.push({ card: card, year: Number(f.year) || 0 });
+        }
+        break;
+      }
+    });
+    if (!moved.length) return;
+
+    if (!group) {
+      panel.insertAdjacentHTML('beforeend', papersGroup());
+      group = panel.querySelector('[data-papers]');
+      grid = group && group.querySelector('.grid');
+    }
+    if (!grid) return;
+
+    /* كروت الأوراق (٢٠٢٧) موجودة أصلاً، والامتحانات بتتضاف بعدها بترتيب
+       الأحدث، فيبقى الترتيب ٢٠٢٧ ثم ٢٠٢٦ ثم ٢٠٢٥. */
+    moved.sort(function (a, b) { return b.year - a.year; });
+    moved.forEach(function (m) { grid.appendChild(m.card); });
+
+    var count = group.querySelector('.count');
+    if (count) count.textContent = paperCount(grid.querySelectorAll('.card').length);
+    var note = group.querySelector('.group-sub');
+    if (note) note.textContent = PAPERS_NOTE_MIXED;
+
+    /* مجموعة «امتحانات شاملة» بقت ناقصة بعدد الكروت اللى اتنقلت. */
+    var comp = null;
+    Array.prototype.forEach.call(panel.querySelectorAll('section.group'), function (sec) {
+      var h = sec.querySelector('h2');
+      if (h && String(h.textContent).replace(/\s+/g, ' ').indexOf('امتحانات شاملة') >= 0) comp = sec;
+    });
+    if (!comp) return;
+    var badge = comp.querySelector('.count');
+    if (badge) badge.textContent = examCount(comp.querySelectorAll('.grid .card').length);
+  }
+
   /* السطر اللى فوق التابات بيحسب الملخصات من المحاضرات بس، والامتحانات من
      الكويزات والامتحانات الشاملة بس، فماكانش بيطابق كروت التابات: كارت
      «الملخص الشامل» وكروت hideInList مالهمش عد، والميدتيرم والأوراق السابقة
@@ -281,8 +362,11 @@
     markBanks();
     markPastExams();
     markTags();
+    relocatePastFinals();
     /* كروت الملخصات بيتأخروا لحظة (full-summary.js بيضيف كارت الملخص الشامل
        بعد الرسم)، فبنعيد المزامنة كام مرة لحد ما الكروت تستقر. */
-    [0, 120, 350, 700, 1200].forEach(function (d) { setTimeout(syncCounts, d); });
+    [0, 120, 350, 700, 1200].forEach(function (d) {
+      setTimeout(function () { relocatePastFinals(); syncCounts(); }, d);
+    });
   })();
 })();

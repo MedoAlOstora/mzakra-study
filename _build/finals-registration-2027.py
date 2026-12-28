@@ -125,6 +125,14 @@ def main():
     if not oop['papers']:
         oop.pop('papers', None)
 
+    # ورقة الكتابة التقنية ٢٠٢٧ بنفس تسمية OOP: «٢٠٢٧ أهلية».
+    for paper in tw.get('papers', []):
+        if paper['id'] == 'tw-2027':
+            paper['titleAr'] = 'امتحان الكتابة التقنية — ٢٠٢٧ أهلية'
+            paper['titleEn'] = 'Technical Writing — 2027 Qualifying Exam'
+            paper['tagAr'] = '٢٠٢٧ أهلية'
+            paper['tagEn'] = '2027 qualifying'
+
     oop['pastFinalsInPapers'] = True
     tw['pastFinalsInPapers'] = True
     # سنين الأوراق اللى بقت امتحانات: بترتب كروتها فى مجموعة الامتحانات السابقة

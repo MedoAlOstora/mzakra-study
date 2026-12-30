@@ -169,13 +169,22 @@
         + '</p>'
       : '';
 
+    /* الورقة الأصلية وحلها لو موجودين: زرار تحميل لكل ملف. */
+    var filesLine = (paper.files && paper.files.length)
+      ? '<div class="paper-files">' + paper.files.map(function (f) {
+          return '<a class="btn" href="' + esc(f.path) + '" download>'
+            + esc(pick({ ar: f.ar, en: f.en })) + '</a>';
+        }).join('') + '</div>'
+      : '';
+
     return '<section class="group"><div class="group-head"><h2>'
       + t('Questions', 'الأسئلة') + '</h2><span class="count">' + qs.length + ' '
       + t('questions', 'سؤال') + '</span></div>'
       + (paper.noteAr || paper.noteEn
         ? '<p class="group-sub" dir="auto">' + esc(pick({ ar: paper.noteAr, en: paper.noteEn })) + '</p>'
         : '')
-      + '<p class="group-sub" dir="' + (lang === 'en' ? 'ltr' : 'rtl') + '">' + intro + '</p>' + scoreLine;
+      + '<p class="group-sub" dir="' + (lang === 'en' ? 'ltr' : 'rtl') + '">' + intro + '</p>'
+      + scoreLine + filesLine;
   }
 
   function choiceList(q, idx) {

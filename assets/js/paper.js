@@ -175,7 +175,12 @@
     var filesLine = (paper.files && paper.files.length)
       ? '<div class="paper-files" dir="' + (lang === 'en' ? 'ltr' : 'rtl') + '">'
         + paper.files.map(function (f) {
-          return '<a class="btn" href="' + esc(f.path) + '" download>'
+          /* الورقة الأصلية هى الزرار الواضح (أخضر بعرض السطر)، وأى ملف تانى
+             (زى الحل) بيبقى زرار عادى تحته. */
+          var primary = !!f.primary;
+          return '<a class="btn' + (primary ? ' btn--accent btn--block' : '')
+            + '" href="' + esc(f.path) + '" download>'
+            + (primary && window.MZ && MZ.icons && MZ.icons.download ? MZ.icons.download : '')
             + esc(pick({ ar: f.ar, en: f.en })) + '</a>';
         }).join('') + '</div>'
       : '';

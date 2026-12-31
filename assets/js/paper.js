@@ -178,7 +178,10 @@
           /* الورقة الأصلية هى الزرار الواضح (أخضر بعرض السطر)، وأى ملف تانى
              (زى الحل) بيبقى زرار عادى تحته. */
           var primary = !!f.primary;
-          return '<a class="btn' + (primary ? ' btn--accent btn--block' : '')
+          /* ورقة عليها أكتر من ملف: الزرارين جنب بعض، فالورقة الأصلية بتاخد
+             اللون بس من غير ما تاخد السطر كله. */
+          var cls = primary ? ' btn--accent' + (paper.inlineFiles ? '' : ' btn--block') : '';
+          return '<a class="btn' + cls
             + '" href="' + esc(f.path) + '" download>'
             + (primary && window.MZ && MZ.icons && MZ.icons.download ? MZ.icons.download : '')
             + esc(pick({ ar: f.ar, en: f.en })) + '</a>';

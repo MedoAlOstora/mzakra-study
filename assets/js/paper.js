@@ -169,9 +169,12 @@
         + '</p>'
       : '';
 
-    /* الورقة الأصلية وحلها لو موجودين: زرار تحميل لكل ملف. */
+    /* الورقة الأصلية وحلها لو موجودين: زرار تحميل لكل ملف.
+       الترتيب على طول: الورقة الأصلية الأول وبعدها الحل، واتجاه السطر بيتبع
+       لغة الصفحة عشان «الأول» يبقى الأول فعلاً فى العين مش فى الـDOM بس. */
     var filesLine = (paper.files && paper.files.length)
-      ? '<div class="paper-files">' + paper.files.map(function (f) {
+      ? '<div class="paper-files" dir="' + (lang === 'en' ? 'ltr' : 'rtl') + '">'
+        + paper.files.map(function (f) {
           return '<a class="btn" href="' + esc(f.path) + '" download>'
             + esc(pick({ ar: f.ar, en: f.en })) + '</a>';
         }).join('') + '</div>'
